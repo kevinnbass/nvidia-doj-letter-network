@@ -20,6 +20,16 @@ Posted 2026-12-07 07:44 PM CST (https://x.com/kevinnbass/status/2130116261656871
 
 Posted 2026-12-07 08:53 PM CST (https://x.com/kevinnbass/status/2130133683352838518). Its page: [`figures/wide-map/README.md`](figures/wide-map/README.md).
 
+## The wide flow map, version 2 (two images)
+
+![The wide flow map, version 2, image 1](figures/wide-map-v2/figure.png)
+
+![The wide flow map, version 2, image 2](figures/wide-map-v2/figure_second.png)
+
+**Money on record from foundations and funds tied to three of Anthropic's Series A investors reaches 21 bodies. The 8 searched put out at least 71 dated acts against China getting Nvidia's chips, and 10 of the 15 signers of the letter asking the Justice Department to investigate Nvidia sign for one of those groups or co-founded the group Anthropic announced $40 million for**
+
+Not yet posted. Its page: [`figures/wide-map-v2/README.md`](figures/wide-map-v2/README.md). It stands on its own: its record, sources, build and audit are under `record/wide-map-v2/`, `sources/wide-map-v2/`, `build/wide-map-v2/` and `audit/wide-map-v2/`, and `audit/wide-map-v2/REPRODUCE.md` gives every step to rebuild it.
+
 ## What these maps say and do not say
 
 - Each tie runs from a signer, to the group the letter prints beside the name, to a funder, to an investor that Anthropic's own Series A page names. On the wide map one more kind of tie is drawn: two signers co-founded Public First Action, the group Anthropic itself announced money for. That is a role, not money to a person.
@@ -58,6 +68,7 @@ python -I build/check.py
 | `sources/` | every saved page and filing a record row names, by its source id (`SRC:<source_id>` in the records): address, date saved, sha256 and the words the row rests on; the IRS returns whole; the grant-list rows used |
 | `build/` | the build, the checks, the document maker, the expected hashes, the environment |
 | `audit/` | for each map, the independent reader's audit (`AUDIT.md`: what was compared, the verdict, what was false or missing, the planted faults) and its counts |
+| `figures/wide-map-v2/`, `record/wide-map-v2/`, `sources/wide-map-v2/`, `build/wide-map-v2/`, `audit/wide-map-v2/` | version 2 of the wide map, self-contained: its images, elements and claims, its record, sources, build, checks and audit |
 | `POSTED.md`, `READERS.md`, `REPRODUCE.md`, `AGENTS.md`, `llms.txt`, `NOTICE`, `CHANGES.md`, `MANIFEST.sha256` | `CHANGES.md`: what v0.1 held and what v1.0 adds |
 
 ## For AI agents

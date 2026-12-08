@@ -1,0 +1,10 @@
+1. Acts found by a written search of each body's own website, Oct. 1, 2023 to Dec. 5, 2026 (CFR and CNAS: analysis
+   sections only); every page naming Nvidia or its chips was read; 9 reposts included; the Nov. 18 letter counted once
+2. The search cannot see PDFs on file hosts it did not open (CNAS, FAI) or that no page links to (checked only at ARI),
+   podcasts, video, social posts or staff writing elsewhere, so 71 is a floor. Not counted: 10 weaker items and 6
+   "U.S. buyers first" items.
+  own PDFs sit on cdn.sanity.io (199 in-window FAI pages link 190, none opened); GovAI's on govai.b-cdn.net (12 pages,
+  12 PDFs, none opened). A3's file list and site search were applied to ARI alone: 17 of ARI's 27 IN rows, 13 of its 18 in my
+- ARI's lead in the count rests on a route used only at ARI (13 of its 18 headline acts); do not present the per-body
+  split as who did most.
+- At least 3 more acts sit in CNAS and FAI PDFs the search never opened; the true floor is higher than 71.

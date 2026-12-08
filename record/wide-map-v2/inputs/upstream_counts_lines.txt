@@ -1,0 +1,5 @@
+rule (all inside funders), Hudson left out: bodies with an act and inside money 13 (ari,caisaf,cfr,cnas,cset,encode,fai,fdd,govai,iaps,ifp,k80,rand); signers tied 10 of 15 (by money 9, by role 1: Chris Stewart); not tied 5 (Colin McGlynn; David Buckley; David Feith; Geoffrey Cain; Randy Manner)
+rule (all inside funders), Hudson counted: bodies with an act and inside money 14 (ari,caisaf,cfr,cnas,cset,encode,fai,fdd,govai,hudson,iaps,ifp,k80,rand); signers tied 11 of 15 (by money 10, by role 1: Chris Stewart); not tied 4 (Colin McGlynn; David Buckley; Geoffrey Cain; Randy Manner)
+rule, RAND left out, Hudson left out: bodies with an act and inside money 12
+rule, RAND left out, Hudson counted: bodies with an act and inside money 13
+journalism: rows final_huang_story=1: 53 at 12 outlets; by current or recent past fellows: 52 rows (current 27, recent past 25) at 11 outlets by 13 people; without translation/copy rows: 50; distinct (outlet, headline): 48 at 11 outlets; NBC News fellow rows 11; rows whose basis names no saved page: 19

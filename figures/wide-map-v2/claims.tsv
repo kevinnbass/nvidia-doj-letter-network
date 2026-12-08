@@ -1,0 +1,21 @@
+claim_id	claim	claim_kind	record_rows	elements	names
+c01	Anthropic's own Series A page says the round was led by Jaan Tallinn and names Dustin Moskovitz and Eric Schmidt among those who took part.	quotation	src.a.sentence; src.a.named	n1.cap	Anthropic; Jaan Tallinn; Dustin Moskovitz; Eric Schmidt
+c02	Its words: "The Series A round was led by Jaan Tallinn".	quotation	src.a.sentence		Jaan Tallinn
+c03	Good Ventures is the charitable foundation of Dustin Moskovitz and Cari Tuna, in the words of Coefficient Giving's release.	fact	veh.gv	veh.gv.tie	Good Ventures; Dustin Moskovitz; Cari Tuna; Coefficient Giving
+c04	Coefficient Giving says it serves Good Ventures "as outsourced foundation staff".	quotation	veh.cg	veh.cg.tie	Coefficient Giving; Good Ventures
+c05	Jaan Tallinn publishes his own ledger of donations.	fact	veh.ledger	veh.ledger.name; veh.ledger.tie	Jaan Tallinn
+c06	The returns of the Eric and Wendy Schmidt Fund for Strategic Innovation name Eric Schmidt its "PRESIDENT & DIRECTOR".	quotation	veh.schmidt	veh.schmidt.tie	Eric and Wendy Schmidt Fund for Strategic Innovation; Eric Schmidt
+c07	Money on record from the foundations and funds tied to these 3 investors reaches 21 bodies on the map (22 counting Hudson's commission money).	count	count.whole.n_inv_drawn; count.whole.n_bodies_money_nocomm; count.whole.n_bodies_money	title; n1.big; n3.big; n3.cap	Hudson
+c08	Georgetown's own release of February 28, 2019: "A $55 million grant is creating the largest center in the United States focused on Artificial Intelligence (AI) and policy at Georgetown".	quotation	cset.release	note.cset	Georgetown
+c09	That center is CSET (Georgetown University).	fact	cset.release; body.cset	body.cset.name	CSET
+c10	Good Ventures' returns show $105,250,000 paid to Georgetown, marked for CSET or for an academic center at its Walsh School.	amount	line.gv.cset	m.gv.cset.1	Good Ventures; Georgetown; CSET; Walsh School
+c11	In February 2026 CSET published an issue brief, "China's Military AI Wish List", which says: "relaxing export controls on advanced, U.S.-origin AI chips will make it easier for the PLA".	quotation	act.cset	tile.cset.0.date; tile.cset.0.label	CSET; China's Military AI Wish List
+c12	Coefficient Giving's grant list shows $22,101,930 awarded to the Tarbell Center for AI Journalism.	amount	line.cg.tarbell	m.cg.tarbell.1	Coefficient Giving; Tarbell Center for AI Journalism
+c13	Good Ventures' returns show payments marked for the Tarbell Fellowship ($999,500 paid).	amount	line.gv.tarbell	m.gv.tarbell.1	Good Ventures; Tarbell Fellowship
+c14	On Oct. 5, 2026 Tarbell announced its own grants; of NPR's Power and Influence team: "Tarbell has awarded the team a grant of $250,000".	quotation	tb.out.npr	tb.head; tb.npr.name; tb.npr.amt; tb.npr.q	Tarbell; NPR's Power and Influence team
+c15	Current or recent past Tarbell fellows wrote at least 33 pieces on the Huang story (read at a saved page), at 9 outlets, between 2026-11-09 and 2026-11-24.	count	pieces.n; pieces.outlets	n6.pre; n6.big; n6.cap	Tarbell
+c16	Anthropic announced $40,000,000 for Public First Action ($20 million on Feb. 12 and $20 million on July 21, 2026); no filing read shows it received.	amount	anth.pfa; pipe.anth.pfa	pfa.line; pfa.money; pfa.sub	Anthropic; Public First Action
+c17	Public First Action's own releases: "Public First Action was founded by former Rep. Brad Carson (D-OK) and former Rep. Chris Stewart (R-UT)".	quotation	pfa.founders	pfa.role	Public First Action; Brad Carson; Chris Stewart
+c18	Brad Carson and Chris Stewart both signed the letter of Nov. 18, 2026 asking the Justice Department to investigate Nvidia.	fact	signer.4.name; signer.15.name; letter.date; letter.ask	s.4.name; s.15.name; hub.date; hub.ask	Brad Carson; Chris Stewart; Nvidia
+c19	Of the letter's 15 signers, 10 sign for a group with this money on record (9) or co-founded Public First Action (1).	count	letter.signers; count.signers.core	n4.big; n4.cap; hub.n	Public First Action
+c20	Counting Hudson, whose money was paid for the Bipartisan Commission on Biodefense it served as fiscal sponsor, it is 11.	count	count.signers.with_commission; line.gv.hudson; hudson.fiscal	n4.cap; m.gv.hudson.1	Hudson; Bipartisan Commission on Biodefense

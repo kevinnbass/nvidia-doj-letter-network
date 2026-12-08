@@ -1,0 +1,110 @@
+element	kind	text	source
+kicker	kicker	SECOND IMAGE · BANDS D AND E · ANTHROPIC'S OWN FUNDING PAGES · 3 INVESTORS' FOUNDATIONS AND FUNDS · 24 BODIES AND THEIR RECORD LINES · WHAT THEY PUT OUT · THE NOV. 18, 2026 LETTER	src.*; count.whole.*; letter.date
+title	title	The same funders' money on record also reaches 6 bodies with no act on the records read, and two journalism bodies, Tarbell and ChinaTalk. Tarbell itself announced grants to NPR's Power and Influence team and to Machine Gods, and current or recent past Tarbell fellows wrote at least 33 pieces on the Huang story at 9 outlets	headline.json
+subtitle	subtitle	Left to right: Anthropic's own Series A and Series B pages; the investors they name, each with the foundations, funds and lists a record ties to them; the bodies of bands D and E, each with its largest record line or every record line; what they put out. The eight searched bodies, the signers' groups, RAND, CSET and the letter are on the first image.	src.*; veh.*; line.*; anth.pfa; letter.signers
+n1.big	number	6	headline.json
+n1.cap	number_caption	bodies with that money on record and no act on the records read; none searched for acts, 2 say so in their own words	headline.json
+n2.big	number	2	headline.json
+n2.cap	number_caption	journalism bodies with that money: the Tarbell Center for AI Journalism and ChinaTalk	headline.json
+n3.pre	number_small	at least	headline.json
+n3.big	number	33	headline.json
+n3.cap	number_caption	pieces on the Huang story by current or recent past Tarbell fellows, read at a saved page, at 9 outlets; 15 more on a headline only	headline.json
+col.1	column_head	1 · THE SOURCE	src.*; veh.*; body.*; acts.*; letter.*
+col.2	column_head	2 · ITS INVESTORS AND THEIR FUNDS	src.*; veh.*; body.*; acts.*; letter.*
+col.3	column_head	3 · THE BODIES · EVERY RECORD LINE	src.*; veh.*; body.*; acts.*; letter.*
+col.4	column_head	4 · WHAT THEY PUT OUT	src.*; veh.*; body.*; acts.*; letter.*
+col.4.note	column_note	Money totals are for all years and purposes and are tied to no act.	foot.money (the readers' ruling C3)
+anth.name	node_dark	Anthropic	anth.page; src.a.sentence; src.b.sentence
+anth.own	node_dark_head	ITS OWN FUNDING PAGES	anth.page; src.b.sentence
+anth.a.date	node_dark_date	$124 million Series A, published May 28, 2021:	anth.round; anth.published
+anth.a.q	node_dark_q	"The Series A round was led by Jaan Tallinn, technology investor and co-founder of Skype. The round included participation from James McClave, Dustin Moskovitz, the Center for Emerging Risk Research, Eric Schmidt, and others."	src.a.sentence
+anth.b.date	node_dark_date	$580 million Series B, published April 29, 2022:	src.b.round; src.b.published
+anth.b.q	node_dark_q	"The Series B round was led by Sam Bankman-Fried, CEO of FTX. The round also included participation from Caroline Ellison, Jim McClave, Nishad Singh, Jaan Tallinn, and the Center for Emerging Risk Research (CERR)."	src.b.sentence
+anth.note	node_dark_small	Gray arrows: money invested in Anthropic, not money from it. The one dark line out of Anthropic is its own announced money.	src.*; anth.pfa
+inv.moskovitz.name	inv_name	Dustin Moskovitz and Cari Tuna	src.a.named; veh.gv; veh.opaf.officers
+inv.moskovitz.role	node_sub	Moskovitz took part in the Series A	src.a.sentence; src.b.sentence
+veh.cg.name	veh_name	Coefficient Giving	veh.cg
+veh.cg.tie	node_tie	formerly Open Philanthropy; serves Good Ventures "as outsourced foundation staff" (its about page); also directs "more than $100 million in funding from donors beyond Good Ventures in 2024": its list does not say whose money each award is	veh.cg.former; veh.cg; veh.cg.others
+veh.gv.name	veh_name	Good Ventures	veh.gv
+veh.gv.tie	node_tie	"the charitable foundation of Dustin Moskovitz and Cari Tuna" (Coefficient Giving's release)	veh.gv
+inv.tallinn.name	inv_name	Jaan Tallinn	src.a.named; veh.gv; veh.opaf.officers
+inv.tallinn.role	node_sub	led the Series A; took part in the Series B	src.a.sentence; src.b.sentence
+veh.ledger.name	veh_name	Jaan Tallinn's own ledger	veh.ledger
+veh.ledger.tie	node_tie	his own published "List of Donations"; last line March 31, 2025	veh.ledger; veh.ledger.last
+veh.sff.name	veh_name	Survival and Flourishing Fund	veh.sff
+veh.sff.tie	node_tie	"a grant-recommendation process for the Funder Jaan Tallinn"; its tables: "Some of the grants below might not happen"	veh.sff; sff.warning
+inv.named.head	node_name	Also named on the two pages	src.a.named; src.b.named
+inv.named.list	node_sub	James McClave (Series A); the Center for Emerging Risk Research (Series A and B); Sam Bankman-Fried, CEO of FTX (led the Series B); Caroline Ellison (Series B); Jim McClave (Series B); Nishad Singh (Series B)	src.a.named; src.b.named; src.b.sentence
+inv.named.none	node_tie	No foundation or fund of theirs with money to a body here was found on the records read. Tied to an investor, with no money to any body here: Open Philanthropy and Open Philanthropy Advisors Inc (officers include Cari Tuna); The Schmidt Family Foundation (Eric and Wendy Schmidt); James McClave's BEMC Foundation and BEMC 4 Association.	veh.nomoney.whose; UPSTREAM rows
+band.D	band_head	D · MONEY ON RECORD, NO ACT ON THE RECORDS READ · THE LARGEST RECORD LINE EACH	counts.json bands
+band.E	band_head	E · THE JOURNALISM ROUTE	counts.json bands
+body.cais.name	group_name	Center for AI Safety	body.cais
+m.cg.cais.1	money	$12,485,288 awarded	line.cg.cais
+m.cg.cais.2	money_sub	4 grants, 2022-2023; the last, Oct. 4, 2023, a "General Support (Exit Grant)"	line.cg.cais; pipe.cg.cais
+note.cais	money_sub	also: $11,052,288 paid by Good Ventures; $3,355,000 disbursed (ledger); $1,435,000 recommended (the fund); $298,000 paid by Eric Schmidt's fund. Each from its own record, never added.	line.*.cais (not drawn); added.*.cais
+tile.cais.head	tag2	not searched for acts	dword.cais
+tile.cais.words	act_label	the Action Fund's sister charity, no signer's group. Tallinn's ledger, Dec. 13, 2024: $300,000 "To support research and analysis of relevance to the Bureau of Industry and Security"	body.cais_sister; cais.bis
+body.horizon.name	group_name	Horizon Institute for Public Service	body.horizon
+m.gv.horizon.1	money	$11,837,990 paid by Good Ventures	line.gv.horizon
+m.gv.horizon.2	money_sub	July 2022-June 2023	line.gv.horizon
+note.horizon	money_sub	also: $100,000 paid by the Action Fund. Each from its own record, never added.	line.*.horizon (not drawn); added.*.horizon
+tile.horizon.head	tag2	says so in its own words	dword.horizon
+tile.horizon.words	act_label	"Horizon does not take policy positions or engage in lobbying."	words.horizon
+body.lawai.name	group_name	Institute for Law & AI (formerly Legal Priorities Project)	body.lawai; body.lawai.note
+m.cg.lawai.1	money	$12,312,054 awarded	line.cg.lawai
+m.cg.lawai.2	money_sub	6 grants, 2023-2026; a 7th record of the same date and amount ($5,338,265) not added	line.cg.lawai
+note.lawai	money_sub	also: $682,900 disbursed (ledger); $75,000 paid by Good Ventures. Each from its own record, never added.	line.*.lawai (not drawn); added.*.lawai
+tile.lawai.head	tag2	not searched for acts	dword.lawai
+body.caip.name	group_name	Center for AI Policy	body.caip
+m.ledger.caip.1	money	$538,000 disbursed	line.ledger.caip
+m.ledger.caip.2	money_sub	3 lines, 2023-2024	line.ledger.caip
+note.caip	money_sub	also: $288,000 recommended (the fund). Each from its own record, never added.	line.*.caip (not drawn); added.*.caip
+tile.caip.head	tag2	not searched for acts	dword.caip
+body.epoch.name	group_name	Epoch AI	body.epoch
+m.cg.epoch.1	money	$93,309,897 awarded	line.cg.epoch
+m.cg.epoch.2	money_sub	8 grants, 2022-2026	line.cg.epoch
+note.epoch	money_sub	also: $600,000 disbursed (ledger); $2,030,000 paid by Good Ventures. Each from its own record, never added.	line.*.epoch (not drawn); added.*.epoch
+tile.epoch.head	tag2	says so in its own words	dword.epoch
+tile.epoch.words	act_label	"Epoch does not advocate for any particular stance on AI policy, and we do not engage in lobbying."	words.epoch
+body.carnegie.name	group_name	Carnegie Endowment for International Peace	body.carnegie
+m.cg.carnegie.1	money	$8,366,504 awarded	line.cg.carnegie
+m.cg.carnegie.2	money_sub	8 grants, 2015-2026	line.cg.carnegie
+note.carnegie	money_sub	also: $25,907 paid by Good Ventures; $200,487 paid by Eric Schmidt's fund. Each from its own record, never added.	line.*.carnegie (not drawn); added.*.carnegie
+tile.carnegie.head	tag2	one piece read; not searched for acts	dword.carnegie
+body.tarbell.name	group_name	Tarbell Center for AI Journalism	body.tarbell
+m.cg.tarbell.1	money	$22,101,930 awarded	line.cg.tarbell
+m.cg.tarbell.2	money_sub	4 grants, 2024-2026	line.cg.tarbell
+m.gv.tarbell.1	money	$999,500 paid by Good Ventures	line.gv.tarbell
+m.gv.tarbell.2	money_sub	4 payments, July 2023-June 2025; to PLAYERS PHILANTHROPY FUND, marked for the Tarbell Fellowship; $575,500 of it also for Training for Good	line.gv.tarbell
+m.ledger.tarbell.1	money	$520,000 disbursed	line.ledger.tarbell
+m.ledger.tarbell.2	money_sub	2 lines, 2024; to Players Philanthropy Fund, marked for the Tarbell Fellowship	line.ledger.tarbell
+m.sff.tarbell.1	money	$520,000 (2024), $783,000 (2025) recommended	line.sff.tarbell
+m.sff.tarbell.2	money_sub	the fund's tables; $200,000 of 2025 a matching pledge	line.sff.tarbell
+note.tarbell	money_sub	also on the list: $999,000 awarded to Training for Good, "Operating Costs and Tarbell Fellowship", Sept. 26, 2023; suspected the same money as Good Ventures' payments: not added	tb.tfg
+tb.head	tile_head2	TARBELL'S OWN GRANTS, ANNOUNCED OCT. 5, 2026	tb.out.npr; tb.out.mg
+tb.npr.name	group_name_small	NPR's Power and Influence team	tb.out.npr
+tb.npr.amt	money	$250,000 announced	tb.out.npr
+tb.npr.q	money_sub	"Tarbell has awarded the team a grant of $250,000"	tb.out.npr
+tb.mg.name	group_name_small	Machine Gods, a show "launching in partnership with NPR"	tb.out.mg
+tb.mg.amt	money	$480,000 announced	tb.out.mg
+tb.mg.q	money_sub	"Tarbell is proud to support their coming launch with a grant of $480,000"	tb.out.mg
+pc.n	tile_n	at least 33	pieces.n
+pc.desc	tile_head	pieces on the Huang story by current or recent past Tarbell fellows, Nov. 9, 2026 to Nov. 24, 2026, read at a saved page, at 9 outlets:	pieces.n; pieces.outlets
+pc.outlets	act_label	NBC News 9 · Los Angeles Times 4 · The Guardian 4 · USA TODAY 4 · CNBC 3 · South China Morning Post 3 · The Dispatch 3 · NPR 2 · Scientific American 1	pieces.n source_words
+pc.more	money_sub	15 more rest on a headline only (not added). Tarbell's own publication, Transformer, printed "Jensen Huang should resign" (Nov. 9, 2026).	pieces.head_only; pieces.n
+pc.not	tag2	A printed piece is not money to the outlet.	JOURNALISM_checked note
+body.chinatalk.name	group_name	ChinaTalk	body.chinatalk
+m.cg.chinatalk.1	money	$3,000,000 awarded	line.cg.chinatalk
+m.cg.chinatalk.2	money_sub	2026: "Podcast, Newsletter, and Related Content"	line.cg.chinatalk
+tile.chinatalk.head	tag2	not searched for acts	body.chinatalk
+key.moskovitz	key	Moskovitz and Tuna: Coefficient Giving, Good Ventures, the Open Philanthropy Action Fund	veh.cg; veh.gv; veh.opaf.name
+key.tallinn	key	Tallinn: his ledger and the Survival and Flourishing Fund	veh.ledger; veh.sff
+key.o	key	outside the rule	veh.fli; veh.fp.name; veh.ftx.name
+key.inv	key	invested in Anthropic (money into it, not from it)	src.a.sentence; src.b.sentence
+key.verbs	key	Verbs are the record's: awarded = Coefficient Giving's list; paid = a tax return (the payer named); disbursed = Tallinn's ledger; recommended = the Survival and Flourishing Fund's tables unless another fund is named. Every money line is drawn the same width.	line.*
+foot.req	foot_bold	An award to a body is not money to a person. The letter names no funder, and no record shows a funder asked for it. No money line is tied to an act.	letter.no_funder
+foot.rule	foot	The rule. The investors are those Anthropic's own Series A and Series B pages name. A foundation, fund or list is drawn inside its investor's box when its own record ties it to that investor (the words are in its box); the Future of Life Institute, Founders Pledge and the FTX Future Fund are drawn outside, gray. An investment in Anthropic is not Anthropic's money. The one line from Anthropic itself is the $40,000,000 it announced for Public First Action; Carson's and Stewart's dotted lines are their role as its co-founders, not money to them. A signer is tied when the group the letter prints beside the name has money on record from a funder inside the rule, or the signer co-founded the group Anthropic itself announced money for. Both are on the first image.	src.*; veh.*; anth.pfa; pfa.founders
+foot.pieces	foot	The pieces: distinct pieces in the Tarbell overlap table marked as on the Huang story, by a current or recent past fellow, whose row names a saved page; a translation, a copy and a second writer's row of one piece are counted once. An outlet that printed a piece is not thereby funded; the only money to an outlet drawn is Tarbell's own grant to NPR's team and to Machine Gods.	pieces.n; tb.out.npr; tb.out.mg
+foot.money	foot	Each amount is the body's whole on the one record named, for all years and purposes. Awarded: Coefficient Giving's list as saved Nov. 25, 2026. Paid: a tax return's schedule of grants paid (Good Ventures' year runs July to June). Disbursed: Tallinn's own ledger, last line March 31, 2025. Recommended: the Survival and Flourishing Fund's 2024 and 2025 tables, the FTX Future Fund's list (last updated September 1, 2022), the Future of Life Institute's grants page. Lines of one family are never added: the list's awards and Good Ventures' payments are partly the same money, and so are the ledger and the fund's tables. A payee named is the payee the record prints, marked for the body. Purposes: every Institute for Progress award is under "Abundance & Growth".	index.saved; veh.ledger.last; veh.ftx.updated; fact.ifp_program; line.*
+foot.search	foot	Bands D and E were not searched for acts. Band D's wording is the upstream reader's for each body: "says so in its own words" where the body's own page says it takes no policy positions or does no lobbying; "not searched for acts" elsewhere. The acts of the eight searched bodies, and the search behind them, are on the first image.	dword.*; BODIES_checked
+foot.src	foot	Sources: Anthropic's Series A and Series B pages and its pages of Feb. 12 and July 21, 2026; Coefficient Giving's release, about page and grant list as saved Nov. 25, 2026; the tax returns of Good Ventures, the Schmidt fund, the Open Philanthropy Action Fund and Founders Pledge; Jaan Tallinn's published ledger; the Survival and Flourishing Fund's tables; the FTX Future Fund's page as archived; the Future of Life Institute's pages; Georgetown's CSET release; rand.org; the bodies' own pages; Tarbell's launch post of Oct. 5, 2026 and the Tarbell overlap table; Public First Action's releases; the letter as posted on ari.us. Built Dec. 8, 2026, from three checked records and the upstream research as its independent reader corrected it.	src.*; veh.*; line.*; letter.address

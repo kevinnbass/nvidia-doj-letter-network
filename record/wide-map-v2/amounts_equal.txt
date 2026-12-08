@@ -1,0 +1,35 @@
+signers: the two records' names, in the letter's order, EQUAL (15 names)
+govai: signers map pipe.cg.govai 46705815 awarded, 15 grants, 2020-2026 | machine map amount.govai 46705815, grants.govai 15, years.govai 2020-2026 | EQUAL
+ifp: signers map pipe.cg.ifp 21456660 awarded, 3 grants, 2021-2026 | machine map amount.ifp 21456660, grants.ifp 3, years.ifp 2021-2026 | EQUAL
+fai: signers map pipe.cg.fai 3690000 awarded, 3 grants, 2023-2026 | machine map amount.fai 3690000, grants.fai 3, years.fai 2023-2026 | EQUAL
+ari: signers map pipe.cg.ari 3446500 awarded, 2 grants, 2024-2025 | machine map amount.ari 3446500, grants.ari 2, years.ari 2024-2025 | EQUAL
+cfr: signers map pipe.cg.cfr 500000 awarded, 1 grants, 2025 | machine map amount.cfr 500000, grants.cfr 1, years.cfr 2025 | EQUAL
+cfr purpose: signers map "Global Health Series" | machine map fact.cfr_grant "Global Health Series" | EQUAL
+cais_sister: signers map pipe.cg.cais 12485288 awarded, 4 grants | machine map fact.cais 12485288, "4 grants; Center for AI Safety" | EQUAL
+signers count: mine 10 / 11 / not tied 4 / without Schmidt 9 and 10 | the reader's counts_checked.txt 10 / 11 / not tied 4 / without Schmidt 9 and 10 | EQUAL
+census: mine total 71, since 17, reposts 9, weaker 10, gain 6, by body {'k80': 1, 'govai': 2, 'iaps': 12, 'ifp': 9, 'cnas': 13, 'fai': 10, 'ari': 18, 'cfr': 6} | the reader's reader_counts.txt: 71, 17, 9, 10, 6, {'k80': 1, 'govai': 2, 'iaps': 12, 'ifp': 9, 'cnas': 13, 'fai': 10, 'ari': 18, 'cfr': 6} | EQUAL
+line.cg.ari 3446500 (2 rows) | version 1 pipe.cg.ari 3446500 | EQUAL
+line.cg.k80 47055325 (14 rows) | version 1 pipe.cg.k80 47055325 | EQUAL
+line.cg.govai 46705815 (15 rows) | version 1 pipe.cg.govai 46705815 | EQUAL
+line.ledger.govai 911000 (3 rows) | version 1 pipe.ledger.govai 911000 | EQUAL
+line.cg.iaps 34207471 (4 rows) | version 1 pipe.cg.iaps 34207471 | EQUAL
+line.cg.ifp 21456660 (3 rows) | version 1 pipe.cg.ifp 21456660 | EQUAL
+line.cg.cnas 14626356 (8 rows) | version 1 pipe.cg.cnas 14626356 | EQUAL
+line.cg.fai 3690000 (3 rows) | version 1 pipe.cg.fai 3690000 | EQUAL
+line.ledger.fai 707000 (3 rows) | version 1 pipe.ledger.fai 707000 (its 2 FP-US lines + ledger.fai_spec, the v1 reader cut 2) | EQUAL
+line.cg.cfr 500000 (1 rows) | version 1 pipe.cg.cfr 500000 | EQUAL
+line.gv.hudson 7200000 (5 rows) | version 1 pipe.gv.hudson 7200000 | EQUAL
+line.ledger.caisaf 3221000 (5 rows) | version 1 pipe.ledger.caisaf 3221000 | EQUAL
+line.schmidt.fdd 300000 (3 rows) | version 1 pipe.schmidt.fdd 300000 | EQUAL
+line.cg.cais 12485288 (4 rows) | version 1 pipe.cg.cais 12485288 | EQUAL
+line.sff.encode SFF_2024 50000 | the signers reader's pipe.sff.encode.2024 50000 | EQUAL
+line.sff.encode SFF_2025 516000 | the signers reader's pipe.sff.encode.2025 516000 | EQUAL
+line.sff.fai SFF_2024 518000 | the signers reader's pipe.sff.fai.2024 518000 | EQUAL
+line.sff.fai SFF_2025 777000 | the signers reader's pipe.sff.fai.2025 777000 | EQUAL
+line.sff.govai SFF_2025 756000 | the signers reader's pipe.sff.govai.2025 756000 | EQUAL
+line.opaf.ari OPAF_990 2948728 | the signers reader's pipe.opaf.ari 2948728 | EQUAL
+line.opaf.govai OPAF_990 400000 | the signers reader's pipe.opaf.govai 400000 | EQUAL
+journalism: distinct pieces by current or recent past fellows 48 at 11 outlets (reader: 48 at 11); of them read at a saved page 33 at 9 outlets; headline only 15
+c1057 funder sentence: in the raw page 1; one-letter control 0
+signers under the three rulings, from the version 2 lines: {'money': 9, 'core': 10, 'with_hudson': 11, 'not_tied': 4, 'nos_core': 9, 'nos_with': 10} | the rulings {'money': 9, 'core': 10, 'with_hudson': 11, 'not_tied': 4, 'nos_core': 9, 'nos_with': 10} | EQUAL
+bodies with an act and inside money: mine (13, 14, 12, 13) | the reader's counts_checked.txt (13, 14, 12, 13) | EQUAL

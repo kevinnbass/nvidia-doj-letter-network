@@ -1,0 +1,253 @@
+tie opaf: words 'Dustin Moskovitz' in SRC:irs-opaf-990-2024__202513209349301211_public.xml: FOUND; reader: 'STANDS'
+tie ftx: words 'The Future Fund is a project of the FTX Foundation' in SRC:ea-aw-011-wayback__text.txt: FOUND; reader: 'STANDS AS WORDED; THINNEST TIE'
+tie fli: words "Jaan Tallinn, who has served on FLI's Board of Directors since its fou" in SRC:tb-ln-funders-114__text.txt: FOUND; reader: 'STANDS (tie words found again: work/reader_check.py R6)'
+tie fp: words 'FP-US' in SRC:jaan-donations__text.txt: FOUND; reader: 'FALSE (part)'
+tie ltbt: words 'Richard Fontaine, CEO of the Center for a New American Security' in SRC:anthropic-ltbt__text.txt: FOUND; reader: 'STANDS'
+tie (no money) Open Philanthropy (EIN 81-0737472) and Open Philan: FOUND
+tie (no money) The Schmidt Family Foundation (EIN 20-4170342): FOUND
+tie (no money) BEMC Foundation (EIN 85-4281986); BEMC 4 Associati: FOUND
+M0076 CG_LIST ari 3000000 USD 2024-08-20: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0099 CG_LIST ari 446500 USD 2025-05-27: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0075 CG_LIST ari_cri 3000000 USD 2024-08-30: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0171 GV_990PF ari_cri 3000000 USD 2024-07-01 to 2025-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2024__202641359349102829_public.xml
+M0201 OPAF_990 ari 2948728 USD 2024-01-01 to 2024-12-31: RE-FOUND in SRC:irs-opaf-990-2024__202513209349301211_public.xml
+M0010 CG_LIST k80 1125000 USD 2017-03-17: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0014 CG_LIST k80 510000 USD 2018-02-06: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0017 CG_LIST k80 4795803 USD 2019-02-22: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0026 CG_LIST k80 3457284 USD 2020-02-14: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0043 CG_LIST k80 3000000 USD 2022-06-08: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0044 CG_LIST k80 1250000 USD 2022-05-26: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0047 CG_LIST k80 2400000 USD 2023-10-27: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0048 CG_LIST k80 4250000 USD 2023-10-10: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0056 CG_LIST k80 5575238 USD 2023-05-04: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0057 CG_LIST k80 2492000 USD 2023-04-27: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0067 CG_LIST k80 1200000 USD 2023-01-30: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0072 CG_LIST k80 6600000 USD 2024-10-27: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0091 CG_LIST k80 7700000 USD 2025-09-11: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0112 CG_LIST k80 2700000 USD 2025-02-20: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0141 GV_990PF k80 1200000 USD 2022-07-01 to 2023-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2022__202441369349105564_public.xml
+M0151 GV_990PF k80 2633333 USD 2023-07-01 to 2024-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2023__202501349349105365_public.xml
+M0153 GV_990PF k80 1616667 USD 2023-07-01 to 2024-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2023__202501349349105365_public.xml
+M0168 GV_990PF k80 6600000 USD 2024-07-01 to 2025-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2024__202641359349102829_public.xml
+M0169 GV_990PF k80 2700000 USD 2024-07-01 to 2025-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2024__202641359349102829_public.xml
+M0275 LEDGER k80 5000 USD 2012-09-06: RE-FOUND in SRC:jaan-donations__text.txt
+M0276 LEDGER k80 15000 USD 2013-10-01: RE-FOUND in SRC:jaan-donations__text.txt
+M0277 LEDGER k80 5000 USD 2013-12-30: RE-FOUND in SRC:jaan-donations__text.txt
+M0278 LEDGER k80 3100 GBP 2014-03-14: RE-FOUND in SRC:jaan-donations__text.txt
+M0281 LEDGER k80 6500 GBP 2014-12-30: RE-FOUND in SRC:jaan-donations__text.txt
+M0285 LEDGER k80 6800 GBP 2016-05-23: RE-FOUND in SRC:jaan-donations__text.txt
+M0286 LEDGER k80 7600 GBP 2016-08-25: RE-FOUND in SRC:jaan-donations__text.txt
+M0287 LEDGER k80 8000 GBP 2016-11-23: RE-FOUND in SRC:jaan-donations__text.txt
+M0289 LEDGER k80 8000 GBP 2017-01-25: RE-FOUND in SRC:jaan-donations__text.txt
+M0290 LEDGER k80 7800 GBP 2017-04-21: RE-FOUND in SRC:jaan-donations__text.txt
+M0293 LEDGER k80 26700 GBP 2017-11-13: RE-FOUND in SRC:jaan-donations__text.txt
+M0294 LEDGER k80 17600 GBP 2018-03-27: RE-FOUND in SRC:jaan-donations__text.txt
+M0296 LEDGER k80 18500 GBP 2018-05-09: RE-FOUND in SRC:jaan-donations__text.txt
+M0297 LEDGER k80 18900 GBP 2018-10-04: RE-FOUND in SRC:jaan-donations__text.txt
+M0298 LEDGER k80 350000 USD 2019-04-22: RE-FOUND in SRC:jaan-donations__text.txt
+M0301 LEDGER k80 280000 USD 2019-09-23: RE-FOUND in SRC:jaan-donations__text.txt
+M0302 LEDGER k80 40000 USD 2019-12-09: RE-FOUND in SRC:jaan-donations__text.txt
+M0303 LEDGER k80 70000 USD 2019-12-16: RE-FOUND in SRC:jaan-donations__text.txt
+M0304 LEDGER k80 120000 USD 2020-06-09: RE-FOUND in SRC:jaan-donations__text.txt
+M0306 LEDGER k80 30000 USD 2020-06-12: RE-FOUND in SRC:jaan-donations__text.txt
+M0309 LEDGER k80 20000 USD 2020-12-16: RE-FOUND in SRC:jaan-donations__text.txt
+M0325 LEDGER k80 12000 USD 2024-02-29: RE-FOUND in SRC:jaan-donations__text.txt
+M0327 LEDGER k80 200000 USD 2024-03-08: RE-FOUND in SRC:jaan-donations__text.txt
+M0024 CG_LIST govai 450000 USD 2020-05-29: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0028 CG_LIST govai 2537600 USD 2021-12-31: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0038 CG_LIST govai 19200 USD 2022-09-20: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0039 CG_LIST govai 50532 USD 2022-09-11: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0054 CG_LIST govai 3000000 USD 2023-05-12: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0068 CG_LIST govai 600000 USD 2024-11-27: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0069 CG_LIST govai 400000 USD 2024-11-27: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0074 CG_LIST govai 2500000 USD 2024-10-04: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0092 CG_LIST govai 10900000 USD 2025-08-19: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0095 CG_LIST govai 2800000 USD 2025-06-15: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0100 CG_LIST govai 1000000 USD 2025-05-18: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0111 CG_LIST govai 2995207 USD 2025-02-27: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0113 CG_LIST govai 441613 USD 2025-02-13: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0126 CG_LIST govai 10691663 USD 2026-03-12: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0130 CG_LIST govai 8320000 USD 2026-02-12: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0172 GV_990PF govai 2500000 USD 2024-07-01 to 2025-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2024__202641359349102829_public.xml
+M0173 GV_990PF govai 495207 USD 2024-07-01 to 2025-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2024__202641359349102829_public.xml
+M0174 GV_990PF govai 441613 USD 2024-07-01 to 2025-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2024__202641359349102829_public.xml
+M0202 OPAF_990 govai 400000 USD 2024-01-01 to 2024-12-31: RE-FOUND in SRC:irs-opaf-990-2024__202513209349301211_public.xml
+M0314 LEDGER govai 591000 USD 2021-12-08: RE-FOUND in SRC:jaan-donations__text.txt
+M0317 LEDGER govai 315000 USD 2023-02-28: RE-FOUND in SRC:jaan-donations__text.txt
+M0326 LEDGER govai 5000 USD 2024-02-29: RE-FOUND in SRC:jaan-donations__text.txt
+M0359 SFF_2025 govai 756000 USD 2025: RE-FOUND in SRC:sff-2025-recommendations__text.txt
+M0081 CG_LIST iaps 828049 USD 2024-04-22: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0085 CG_LIST iaps 3011895 USD 2024-01-10: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0106 CG_LIST iaps 11510081 USD 2025-04-13: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0120 CG_LIST iaps 18857446 USD 2026-05-27: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0159 GV_990PF iaps 1620185 USD 2023-07-01 to 2024-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2023__202501349349105365_public.xml
+M0160 GV_990PF iaps 2100000 USD 2023-07-01 to 2024-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2023__202501349349105365_public.xml
+M0161 GV_990PF iaps 828049 USD 2023-07-01 to 2024-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2023__202501349349105365_public.xml
+M0180 GV_990PF iaps 1391710 USD 2024-07-01 to 2025-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2024__202641359349102829_public.xml
+M0333 LEDGER iaps 20000 USD 2024-06-27: RE-FOUND in SRC:jaan-donations__text.txt
+M0339 LEDGER iaps 10000 USD 2024-07-25: RE-FOUND in SRC:jaan-donations__text.txt
+M0347 LEDGER iaps 153000 USD 2024-12-17: RE-FOUND in SRC:jaan-donations__text.txt
+M0355 SFF_2024 iaps 183000 USD 2024: RE-FOUND in SRC:sff-2024-recommendations__text.txt
+M0364 SFF_2025 iaps 572000 USD 2025: RE-FOUND in SRC:sff-2025-recommendations__text.txt
+M0030 CG_LIST ifp 1615000 USD 2021-10-19: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0062 CG_LIST ifp 9341660 USD 2023-03-15: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0117 CG_LIST ifp 10500000 USD 2026-07-13: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0229 OPAF_990 ifp_action 500000 USD 2022-01-01 to 2022-12-31: RE-FOUND in SRC:irs__202303199349323610_public.xml
+M0258 OPAF_990 ifp_action 1200000 USD 2023-01-01 to 2023-12-31: RE-FOUND in SRC:irs__202403209349313635_public.xml
+M0259 OPAF_990 ifp_action 341660 USD 2023-01-01 to 2023-12-31: RE-FOUND in SRC:irs__202403209349313635_public.xml
+M0366 FTX_FF ifp 480000 USD 2022-05: RE-FOUND in SRC:ea-aw-011-wayback__body.html
+M0008 CG_LIST cnas 260000 USD 2017-08-30: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0012 CG_LIST cnas 400352 USD 2018-09-25: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0020 CG_LIST cnas 116744 USD 2020-10-12: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0021 CG_LIST cnas 24350 USD 2020-10-02: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0031 CG_LIST cnas 101187 USD 2021-09-13: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0035 CG_LIST cnas 250000 USD 2021-03-19: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0041 CG_LIST cnas 5149398 USD 2022-07-07: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0096 CG_LIST cnas 8324325 USD 2025-06-15: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0138 GV_990PF cnas 1533869 USD 2022-07-01 to 2023-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2022__202441369349105564_public.xml
+M0152 GV_990PF cnas 1918660 USD 2023-07-01 to 2024-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2023__202501349349105365_public.xml
+M0170 GV_990PF cnas 1364180 USD 2024-07-01 to 2025-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2024__202641359349102829_public.xml
+M0053 CG_LIST fai 552500 USD 2023-06-28: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0079 CG_LIST fai 423500 USD 2024-07-29: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0123 CG_LIST fai 2714000 USD 2026-04-28: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0323 LEDGER fai 189000 USD 2023-12-27: RE-FOUND in SRC:jaan-donations__text.txt
+M0334 LEDGER fai 25000 USD 2024-07-12: RE-FOUND in SRC:jaan-donations__text.txt
+M0345 LEDGER fai 493000 USD 2024-11-21: RE-FOUND in SRC:jaan-donations__text.txt
+M0354 SFF_2024 fai 518000 USD 2024: RE-FOUND in SRC:sff-2024-recommendations__text.txt
+M0361 SFF_2025 fai 777000 USD 2025: RE-FOUND in SRC:sff-2025-recommendations__text.txt
+M0086 CG_LIST cfr 500000 USD 2025-12-11: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0146 GV_990PF hudson 2600000 USD 2022-07-01 to 2023-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2022__202441369349105564_public.xml
+M0156 GV_990PF hudson 2600000 USD 2023-07-01 to 2024-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2023__202501349349105365_public.xml
+M0176 GV_990PF hudson 300000 USD 2024-07-01 to 2025-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2024__202641359349102829_public.xml
+M0196 GV_990PF hudson 350000 USD 2020-07-01 to 2021-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2020__202231329349104238_public.xml
+M0200 GV_990PF hudson 1350000 USD 2021-07-01 to 2022-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2021__202341359349105939_public.xml
+M0318 LEDGER caisaf 600000 USD 2023-08-22: RE-FOUND in SRC:jaan-donations__text.txt
+M0328 LEDGER caisaf 720000 USD 2024-04-18: RE-FOUND in SRC:jaan-donations__text.txt
+M0329 LEDGER caisaf 1000000 USD 2024-04-24: RE-FOUND in SRC:jaan-donations__text.txt
+M0331 LEDGER caisaf 400000 USD 2024-06-05: RE-FOUND in SRC:jaan-donations__text.txt
+M0342 LEDGER caisaf 501000 USD 2024-11-15: RE-FOUND in SRC:jaan-donations__text.txt
+M0351 SFF_2024 caisaf 1621000 USD 2024: RE-FOUND in SRC:sff-2024-recommendations__text.txt
+M0358 SFF_2025 caisaf 772000 USD 2025: RE-FOUND in SRC:sff-2025-recommendations__text.txt
+M0336 LEDGER encode 10000 USD 2024-07-23: RE-FOUND in SRC:jaan-donations__text.txt
+M0349 LEDGER encode 234000 USD 2025-02-13: RE-FOUND in SRC:jaan-donations__text.txt
+M0353 SFF_2024 encode 50000 USD 2024: RE-FOUND in SRC:sff-2024-recommendations__text.txt
+M0360 SFF_2025 encode 516000 USD 2025: RE-FOUND in SRC:sff-2025-recommendations__text.txt
+M0133 SCHMIDT_990PF fdd 100000 USD 2022-01-01 to 2022-12-31: RE-FOUND in SRC:irs-schmidtfund-990pf-2022__202333199349104368_public.xml
+M0134 SCHMIDT_990PF fdd 100000 USD 2023-01-01 to 2023-12-31: RE-FOUND in SRC:irs-schmidtfund-990pf-2023__202413209349105781_public.xml
+M0136 SCHMIDT_990PF fdd 100000 USD 2024-01-01 to 2024-12-31: RE-FOUND in SRC:irs-schmidtfund-990pf-2024__202543219349108364_public.xml
+M0018 CG_LIST cset 55000000 USD 2019-01-25: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0032 CG_LIST cset 3330000 USD 2021-08-11: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0033 CG_LIST cset 38920000 USD 2021-08-01: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0036 CG_LIST cset 8000000 USD 2021-01-19: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0125 CG_LIST cset 2500000 USD 2026-04-02: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0142 GV_990PF cset 17890000 USD 2022-07-01 to 2023-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2022__202441369349105564_public.xml
+M0143 GV_990PF cset 1180000 USD 2022-07-01 to 2023-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2022__202441369349105564_public.xml
+M0154 GV_990PF cset 19260000 USD 2023-07-01 to 2024-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2023__202501349349105365_public.xml
+M0155 GV_990PF cset 1130000 USD 2023-07-01 to 2024-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2023__202501349349105365_public.xml
+M0198 GV_990PF cset 1020000 USD 2021-07-01 to 2022-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2021__202341359349105939_public.xml
+M0199 GV_990PF cset 15770000 USD 2021-07-01 to 2022-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2021__202341359349105939_public.xml
+M0195 GV_990PF georgetown_other 15000000 USD 2020-07-01 to 2021-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2020__202231329349104238_public.xml
+M0203 GV_990PF georgetown_other 2000000 USD 2018-07-01 to 2019-06-30: RE-FOUND in SRC:irs__202001369349101650_public.xml
+M0204 GV_990PF georgetown_other 5000000 USD 2018-07-01 to 2019-06-30: RE-FOUND in SRC:irs__202001369349101650_public.xml
+M0205 GV_990PF georgetown_other 10000000 USD 2018-07-01 to 2019-06-30: RE-FOUND in SRC:irs__202001369349101650_public.xml
+M0207 GV_990PF georgetown_other 17000000 USD 2019-07-01 to 2020-06-30: RE-FOUND in SRC:irs__202121349349102747_public.xml
+M0027 CG_LIST rand 30751 USD 2020-01-23: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0046 CG_LIST rand 25000 USD 2022-02-18: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0050 CG_LIST rand 10500000 USD 2023-10-02: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0055 CG_LIST rand 16500000 USD 2023-05-09: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0061 CG_LIST rand 5500000 USD 2023-04-06: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0071 CG_LIST rand 6000000 USD 2024-11-05: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0073 CG_LIST rand 450000 USD 2024-10-08: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0077 CG_LIST rand 3400000 USD 2024-08-01: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0078 CG_LIST rand 6000000 USD 2024-08-01: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0080 CG_LIST rand 5000000 USD 2024-07-01: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0083 CG_LIST rand 2500000 USD 2024-04-05: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0088 CG_LIST rand 6000000 USD 2025-11-05: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0089 CG_LIST rand 9500000 USD 2025-09-24: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0090 CG_LIST rand 10000000 USD 2025-09-20: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0098 CG_LIST rand 2500000 USD 2025-05-31: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0101 CG_LIST rand 1050000 USD 2025-05-09: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0104 CG_LIST rand 2000000 USD 2025-05-02: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0147 GV_990PF rand 5500000 USD 2022-07-01 to 2023-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2022__202441369349105564_public.xml
+M0148 GV_990PF rand 10000000 USD 2022-07-01 to 2023-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2022__202441369349105564_public.xml
+M0149 GV_990PF rand 666667 USD 2022-07-01 to 2023-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2022__202441369349105564_public.xml
+M0150 GV_990PF rand 10500000 USD 2022-07-01 to 2023-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2022__202441369349105564_public.xml
+M0163 GV_990PF rand 2500000 USD 2023-07-01 to 2024-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2023__202501349349105365_public.xml
+M0164 GV_990PF rand 2000000 USD 2023-07-01 to 2024-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2023__202501349349105365_public.xml
+M0165 GV_990PF rand 666667 USD 2023-07-01 to 2024-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2023__202501349349105365_public.xml
+M0166 GV_990PF rand 5000000 USD 2023-07-01 to 2024-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2023__202501349349105365_public.xml
+M0167 GV_990PF rand 2500000 USD 2023-07-01 to 2024-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2023__202501349349105365_public.xml
+M0181 GV_990PF rand 2000000 USD 2024-07-01 to 2025-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2024__202641359349102829_public.xml
+M0182 GV_990PF rand 666667 USD 2024-07-01 to 2025-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2024__202641359349102829_public.xml
+M0183 GV_990PF rand 2500000 USD 2024-07-01 to 2025-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2024__202641359349102829_public.xml
+M0324 LEDGER rand 1000000 USD 2024-02-16: RE-FOUND in SRC:jaan-donations__text.txt
+M0340 LEDGER rand 2000000 USD 2024-08-28: RE-FOUND in SRC:jaan-donations__text.txt
+M0362 SFF_2025 rand 1022000 USD 2025: RE-FOUND in SRC:sff-2025-recommendations__text.txt
+M0037 CG_LIST cais 5160000 USD 2022-11-16: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0049 CG_LIST cais 1866559 USD 2023-10-04: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0059 CG_LIST cais 4025729 USD 2023-04-18: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0066 CG_LIST cais 1433000 USD 2023-02-02: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0139 GV_990PF cais 5160000 USD 2022-07-01 to 2023-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2022__202441369349105564_public.xml
+M0140 GV_990PF cais 4025729 USD 2022-07-01 to 2023-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2022__202441369349105564_public.xml
+M0162 GV_990PF cais 1866559 USD 2023-07-01 to 2024-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2023__202501349349105365_public.xml
+M0322 LEDGER cais 909000 USD 2023-12-27: RE-FOUND in SRC:jaan-donations__text.txt
+M0332 LEDGER cais 1000000 USD 2024-06-17: RE-FOUND in SRC:jaan-donations__text.txt
+M0335 LEDGER cais 40000 USD 2024-07-15: RE-FOUND in SRC:jaan-donations__text.txt
+M0338 LEDGER cais 10000 USD 2024-07-24: RE-FOUND in SRC:jaan-donations__text.txt
+M0343 LEDGER cais 1096000 USD 2024-11-21: RE-FOUND in SRC:jaan-donations__text.txt
+M0346 LEDGER cais 300000 USD 2024-12-13: RE-FOUND in SRC:jaan-donations__text.txt
+M0352 SFF_2024 cais 1146000 USD 2024: RE-FOUND in SRC:sff-2024-recommendations__text.txt
+M0357 SFF_2025 cais 289000 USD 2025: RE-FOUND in SRC:sff-2025-recommendations__text.txt
+M0135 SCHMIDT_990PF cais 298000 USD 2024-01-01 to 2024-12-31: RE-FOUND in SRC:irs-schmidtfund-990pf-2024__202543219349108364_public.xml
+M0145 GV_990PF horizon 11837990 USD 2022-07-01 to 2023-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2022__202441369349105564_public.xml
+M0228 OPAF_990 horizon 100000 USD 2022-01-01 to 2022-12-31: RE-FOUND in SRC:irs__202303199349323610_public.xml
+M0051 CG_LIST lawai 75000 USD 2023-08-22: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0052 CG_LIST lawai 170000 USD 2023-06-29: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0063 CG_LIST lawai 34000 USD 2023-02-26: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0084 CG_LIST lawai 300000 USD 2024-03-13: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0103 CG_LIST lawai 5338265 USD 2025-05-02: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0129 CG_LIST lawai 6394789 USD 2026-02-24: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0157 GV_990PF lawai 75000 USD 2023-07-01 to 2024-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2023__202501349349105365_public.xml
+M0365 FTX_FF lawai 480000 USD 2022-04: RE-FOUND in SRC:ea-aw-011-wayback__body.html
+M0367 FTX_FF lawai 700000 USD 2022-06: RE-FOUND in SRC:ea-aw-011-wayback__body.html
+M0312 LEDGER lawai 265000 USD 2021-08-23: RE-FOUND in SRC:jaan-donations__text.txt
+M0316 LEDGER lawai 115000 USD 2022-12-08: RE-FOUND in SRC:jaan-donations__text.txt
+M0320 LEDGER lawai 199900 USD 2023-11-20: RE-FOUND in SRC:jaan-donations__text.txt
+M0321 LEDGER lawai 103000 USD 2023-11-30: RE-FOUND in SRC:jaan-donations__text.txt
+M0319 LEDGER caip 250000 USD 2023-11-17: RE-FOUND in SRC:jaan-donations__text.txt
+M0330 LEDGER caip 10000 USD 2024-06-05: RE-FOUND in SRC:jaan-donations__text.txt
+M0341 LEDGER caip 278000 USD 2024-11-15: RE-FOUND in SRC:jaan-donations__text.txt
+M0350 SFF_2024 caip 288000 USD 2024: RE-FOUND in SRC:sff-2024-recommendations__text.txt
+M0042 CG_LIST epoch 1960000 USD 2022-06-15: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0058 CG_LIST epoch 6922565 USD 2023-04-26: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0064 CG_LIST epoch 188558 USD 2023-02-22: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0097 CG_LIST epoch 8500000 USD 2025-06-06: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0109 CG_LIST epoch 70000 USD 2025-03-12: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0114 CG_LIST epoch 4132488 USD 2025-02-05: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0116 CG_LIST epoch 68796286 USD 2026-08-20: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0127 CG_LIST epoch 2740000 USD 2026-03-12: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0348 LEDGER epoch 600000 USD 2024-12-18: RE-FOUND in SRC:jaan-donations__text.txt
+M0004 CG_LIST carnegie 100000 USD 2015-03-01: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0007 CG_LIST carnegie 613380 USD 2017-12-14: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0045 CG_LIST carnegie 597717 USD 2022-03-29: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0060 CG_LIST carnegie 322000 USD 2023-04-13: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0093 CG_LIST carnegie 160000 USD 2025-07-23: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0105 CG_LIST carnegie 443732 USD 2025-04-13: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0128 CG_LIST carnegie 154675 USD 2026-03-05: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0132 CG_LIST carnegie 5975000 USD 2026-01-14: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0070 CG_LIST tarbell 816000 USD 2024-11-17: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0094 CG_LIST tarbell 1587930 USD 2025-07-15: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0110 CG_LIST tarbell 2888000 USD 2025-03-06: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0131 CG_LIST tarbell 16810000 USD 2026-02-11: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0158 GV_990PF tarbell 287750 USD 2023-07-01 to 2024-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2023__202501349349105365_public.xml
+M0177 GV_990PF tarbell 287750 USD 2024-07-01 to 2025-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2024__202641359349102829_public.xml
+M0178 GV_990PF tarbell 159000 USD 2024-07-01 to 2025-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2024__202641359349102829_public.xml
+M0179 GV_990PF tarbell 265000 USD 2024-07-01 to 2025-06-30: RE-FOUND in SRC:irs-goodventures-990pf-fy2024__202641359349102829_public.xml
+M0337 LEDGER tarbell 10000 USD 2024-07-23: RE-FOUND in SRC:jaan-donations__text.txt
+M0344 LEDGER tarbell 510000 USD 2024-11-21: RE-FOUND in SRC:jaan-donations__text.txt
+M0356 SFF_2024 tarbell 520000 USD 2024: RE-FOUND in SRC:sff-2024-recommendations__text.txt
+M0363 SFF_2025 tarbell 783000 USD 2025: RE-FOUND in SRC:sff-2025-recommendations__text.txt
+M0119 CG_LIST chinatalk 3000000 USD 2026-07-09: RE-FOUND in SRC:coefficient_grants_index_20261125.tsv
+M0190 FP_990 ari_cri 50000 USD 2024-01-01 to 2024-12-31: RE-FOUND in SRC:irs-founderspledge-990-2024__202523079349303352_public.xml
+M0189 FP_990 cnas 156774 USD 2024-01-01 to 2024-12-31: RE-FOUND in SRC:irs-founderspledge-990-2024__202523079349303352_public.xml
+M0191 FP_990 cnas 100000 USD 2023-01-01 to 2023-12-31: RE-FOUND in SRC:irs-founderspledge-990pf-2023__202402359349100515_public.xml
