@@ -12,7 +12,7 @@ sha256 of the copy that was read and the exact words the record rests on.
 The record files name each source by its source_id (SRC:<source_id>); sources/SOURCE_FILES.tsv gives each one's public
 address, the date it was saved and the sha256 of the copy that was read.
 
-The code, the records and the figures are by the repository's author. Their licence is to be stated by him; until then,
-no licence is granted beyond what the law allows without one.
+The code, the records and the figures are by the repository's author. Their licence is in LICENSE.md: Creative Commons
+Attribution 4.0 International (CC BY 4.0) for the tables, text and figures, and the MIT License for the scripts.
 
 No font is included. The figures use Inter (Rasmus Andersson; SIL Open Font License 1.1), installed on the system.
