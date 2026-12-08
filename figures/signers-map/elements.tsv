@@ -1,0 +1,131 @@
+element	kind	text	source
+kicker	kicker	THE LETTER OF NOV. 18, 2026 ASKING THE JUSTICE DEPARTMENT TO INVESTIGATE NVIDIA · WHO FUNDS THE SIGNERS' GROUPS · MONEY ON RECORD	letter.date; letter.ask
+title	title	9 of the 15 signers sign for groups with money on record from funders tied to three of Anthropic's Series A investors; 10 counting Hudson's biodefense-commission money	rulecount (ii) and (iii); letter.signers; inv.tallinn; inv.moskovitz; inv.schmidt; pipe.gv.hudson
+subtitle	subtitle	Left to right: Anthropic's own page on its May 2021 Series A; the investors it names whose foundations or funds reach a signer's group; those funders, each tied to its investor by its own record; the eleven groups the letter prints; the 15 signers; the letter. Every money line carries its record: awarded, paid, disbursed or recommended.	anth.published; veh.*; letter.signers; pipe.*
+n1.big	number	6	rulecount (i)
+n1.cap	number_caption	sign for five groups with awards on Coefficient Giving's list (formerly Open Philanthropy)	rulecount (i); veh.cg.former
+n2.big	number	+3	rulecount (ii) - (i)
+n2.cap	number_caption	for groups with money from Jaan Tallinn's ledger or fund (2) or Eric Schmidt's fund (1)	pipe.ledger.caisaf; pipe.sff.encode.*; pipe.schmidt.fdd
+n3.big	number	+1	rulecount (iii) - (ii)
+n3.cap	number_caption	Hudson: Good Ventures' payments for the biodefense commission it housed as fiscal sponsor	pipe.gv.hudson; hudson.fiscal
+n4.big	number	5	rulecount: total - (iii)
+n4.cap	number_caption	with no such money on record: 2 at groups, 3 sign with a former title and no group	rulecount none_signers; former
+n.nos	number_caption	Without Eric Schmidt's fund: 8, and 9 counting Hudson.	rulecount without schmidt
+col.left	column_head	ANTHROPIC'S PAGE · ITS INVESTORS · THEIR FUNDERS	anth.page
+col.groups	column_head	THE GROUPS THE LETTER PRINTS · MONEY ON RECORD	signer.*.body; pipe.*
+col.signers	column_head	THE SIGNERS, AS THE LETTER PRINTS THEM	signer.*
+anth.name	node_dark	Anthropic	anth.page
+anth.round	node_dark_sub	$124 million Series A, its own page, May 28, 2021	anth.round; anth.published
+anth.also	node_dark_small	The page also names James McClave and the Center for Emerging Risk Research: in no funding record of these groups read here.	inv.mcclave; inv.cerr
+anth.arrow	node_dark_small	Gray arrows: money invested in Anthropic, not money from it.	inv.*
+inv.moskovitz.name	node_name	Dustin Moskovitz	inv.moskovitz
+inv.moskovitz.role	node_sub	took part in the Series A	inv.moskovitz
+inv.tallinn.name	node_name	Jaan Tallinn	inv.tallinn
+inv.tallinn.role	node_sub	led the Series A	inv.tallinn
+inv.schmidt.name	node_name	Eric Schmidt	inv.schmidt
+inv.schmidt.role	node_sub	took part in the Series A	inv.schmidt
+veh.cg.name	node_name	Coefficient Giving	veh.cg
+veh.cg.former	node_sub	formerly Open Philanthropy	veh.cg.former
+veh.cg.tie	node_tie	serves Good Ventures "as outsourced foundation staff" (its about page)	veh.cg
+veh.gv.name	node_name	Good Ventures	veh.gv
+veh.gv.tie	node_tie	"the charitable foundation of Dustin Moskovitz and Cari Tuna" (Coefficient Giving's release)	veh.gv
+veh.ledger.name	node_name	Jaan Tallinn's own ledger	veh.ledger
+veh.ledger.tie	node_tie	his own published "List of Donations"; last line March 31, 2025	veh.ledger; veh.ledger.last
+veh.sff.name	node_name	Survival and Flourishing Fund	veh.sff
+veh.sff.tie	node_tie	"a grant-recommendation process for the Funder Jaan Tallinn" (its own pages)	veh.sff
+veh.fli.name	node_name	Future of Life Institute	veh.fli
+veh.fli.out	node_out	OUTSIDE THE RULE	veh.fli
+veh.fli.tie	node_tie	Tallinn's ledger lists gifts to it, 2014-2021: $1,640,000; none after. No record read makes its grants his.	veh.fli.sum; veh.fli.last; veh.fli
+veh.schmidt.name	node_name	Eric and Wendy Schmidt Fund for Strategic Innovation	veh.schmidt
+veh.schmidt.tie	node_tie	its returns name Eric Schmidt "PRESIDENT & DIRECTOR" (its tax returns, 2022-2024)	veh.schmidt
+group.govai.name	group_name	GovAI	signer.14.body
+m.govai.1	money	$46,705,815 awarded	pipe.cg.govai
+m.govai.2	money_sub	15 grants, 2020-2026, on Coefficient Giving's list	pipe.cg.govai
+group.ifp.name	group_name	Institute for Progress	signer.6.body
+m.ifp.1	money	$21,456,660 awarded	pipe.cg.ifp
+m.ifp.2	money_sub	3 grants, 2021-2026, on Coefficient Giving's list	pipe.cg.ifp
+group.fai.name	group_name	Foundation for American Innovation	signer.7.body
+m.fai.1	money	$3,690,000 awarded	pipe.cg.fai
+m.fai.2	money_sub	3 grants, 2023-2026, on Coefficient Giving's list	pipe.cg.fai
+group.ari.name	group_name	Americans for Responsible Innovation	signer.4.body;signer.12.body
+m.ari.1	money	$3,446,500 awarded	pipe.cg.ari
+m.ari.2	money_sub	2 grants, 2024-2025, on Coefficient Giving's list	pipe.cg.ari
+group.cfr.name	group_name	Council on Foreign Relations	signer.11.body
+m.cfr.1	money	$500,000 awarded	pipe.cg.cfr
+m.cfr.2	money_sub	1 grant, 2025, for a "Global Health Series", on Coefficient Giving's list	pipe.cg.cfr
+group.hudson.name	group_name	Hudson Institute	signer.5.body
+m.hudson.1	money	$7,200,000 paid	pipe.gv.hudson
+m.hudson.2	money_sub	by Good Ventures, July 2020 to June 2025, every payment marked "BIPARTISAN COMMISSION ON BIODEFENSE", the commission Hudson housed as fiscal sponsor (its words in 2020 and 2022: "Hudson Institute is the Commission's fiscal sponsor.")	pipe.gv.hudson; hudson.fiscal
+group.caisaf.name	group_name	Center for AI Safety Action Fund	signer.8.body
+m.caisaf.1	money	$3,221,000 disbursed	pipe.ledger.caisaf
+m.caisaf.2	money_sub	by Jaan Tallinn, 5 lines, 2023-2024, on his own ledger; none on Coefficient Giving's list	pipe.ledger.caisaf
+group.encode.name	group_name	Encode	signer.1.body
+m.encode.1	money	$50,000 (2024), $516,000 (2025) recommended	pipe.sff.encode.2024; pipe.sff.encode.2025
+m.encode.2	money_sub	by the Survival and Flourishing Fund, in its tables for the funder Jaan Tallinn	pipe.sff.encode.2024; pipe.sff.encode.2025
+m.encode.3	money_out	$250,000 recommended, 2024	pipe.fli.encode
+m.encode.4	money_sub	by the Future of Life Institute: outside the rule	pipe.fli.encode
+group.fdd.name	group_name	Foundation for Defense of Democracies	signer.13.body
+m.fdd.1	money	$300,000 paid	pipe.schmidt.fdd
+m.fdd.2	money_sub	by Eric Schmidt's fund, $100,000 a year, 2022-2024, every payment for the "CYBERSPACE SOLARIUM COMMISSION 2.0"	pipe.schmidt.fdd
+group.dp.name	group_name	Demand Progress	signer.10.body
+m.dp.1	money_none	No money on record from the funders searched	none.dp
+m.dp.2	money_sub	its own 2022 disclosure names Omidyar Network, Democracy Fund Voice, Open Society Policy Center	none.dp
+group.tip.name	group_name	Tech Integrity Project	signer.3.body
+m.tip.1	money_none	No money on record from the funders searched	none.tip
+m.tip.2	money_sub	its donors are not public: its returns list them as "RESTRICTED"	none.tip
+sister.name	sister_name	Center for AI Safety	pipe.cg.cais
+sister.tag	money_sub	the Action Fund's sister charity; no signer's group	pipe.cg.cais
+m.sister.1	money_small	$12,485,288 awarded	pipe.cg.cais
+m.sister.2	money_sub	4 grants, 2022-2023, on Coefficient Giving's list; the last, Oct. 4, 2023, an "Exit Grant"	pipe.cg.cais
+former.head	column_head	SIGN WITH A FORMER TITLE · NO GROUP	rulecount former
+s.14.name	signer_name	Jake Steckler	signer.14.name
+s.14.title	signer_title	National Security Research Scholar	signer.14.title
+s.6.name	signer_name	Tim Fist	signer.6.name
+s.6.title	signer_title	President	signer.6.title
+s.7.name	signer_name	Samuel Hammond	signer.7.name
+s.7.title	signer_title	Director of Super Intelligence & Chief Economist	signer.7.title
+s.4.name	signer_name	Brad Carson	signer.4.name
+s.4.title	signer_title	President	signer.4.title
+s.12.name	signer_name	Morgan Plummer	signer.12.name
+s.12.title	signer_title	Vice President of Policy	signer.12.title
+s.11.name	signer_name	Chris McGuire	signer.11.name
+s.11.title	signer_title	Senior Fellow for China and Emerging Technologies	signer.11.title
+s.5.name	signer_name	David Feith	signer.5.name
+s.5.title	signer_title	Senior Fellow	signer.5.title
+s.8.name	signer_name	Varun Krovi	signer.8.name
+s.8.title	signer_title	Executive Director	signer.8.title
+s.1.name	signer_name	Jason Baker	signer.1.name
+s.1.title	signer_title	Director of National Security Policy	signer.1.title
+s.13.name	signer_name	Craig Singleton	signer.13.name
+s.13.title	signer_title	China Program Senior Director and Senior Fellow	signer.13.title
+s.10.name	signer_name	Colin McGlynn	signer.10.name
+s.10.title	signer_title	AI Policy Lead	signer.10.title
+s.3.name	signer_name	Geoffrey Cain	signer.3.name
+s.3.title	signer_title	Policy Director	signer.3.title
+s.2.name	signer_name	David Buckley	signer.2.name
+s.2.title	signer_title	Former Inspector General, Central Intelligence Agency	signer.2.title; signer.2.body
+s.9.name	signer_name	Randy Manner	signer.9.name
+s.9.title	signer_title	Major General (Ret.), U.S. Army	signer.9.title; signer.9.body
+s.15.name	signer_name	Chris Stewart	signer.15.name
+s.15.title	signer_title	Former Congressman, Utah's Second Congressional District	signer.15.title; signer.15.body
+hub.kicker	hub_kicker	THE LETTER	letter.date
+hub.date	hub_date	Nov. 18, 2026	letter.date
+hub.ask	hub	Asks the Justice Department "to investigate Nvidia's knowledge of and response to illegal chip smuggling operations"	letter.ask
+hub.n	hub_n	15	letter.signers
+hub.n.cap	hub	signers	letter.signers
+hub.host	hub	Posted on ari.us. It names no funder.	letter.host; letter.no_funder
+hub.caveat	hub	Its own words: the department's investigations into the smuggling cases "alone do not establish that Nvidia broke U.S. law"	letter.caveat
+key.m	key	Good Ventures and Coefficient Giving (Dustin Moskovitz)	veh.gv; veh.cg
+key.t	key	Tallinn's ledger and the Survival and Flourishing Fund	veh.ledger; veh.sff
+key.s	key	Eric Schmidt's fund	veh.schmidt
+key.h	key	money for a commission the group housed as fiscal sponsor	pipe.gv.hudson
+key.o	key	outside the rule	veh.fli
+key.dot	key	tied by the rule	rulecount
+key.ring	key	no such money on record, or no group	rulecount
+key.w	key	Every money line is drawn the same width; its amount is printed.	pipe.*
+foot.req	foot_bold	An award to a body is not money to a person. The letter names no funder, and no record shows a funder asked for it.	letter.no_funder
+foot.rule	foot	The rule. The investors are those Anthropic's own Series A page names: "The Series A round was led by Jaan Tallinn", and Dustin Moskovitz and Eric Schmidt are named among those taking part. A funder is inside when its own record ties it to one of them (the tie is printed in its box). An investment in Anthropic is not Anthropic's money; nothing here is money from Anthropic.	inv.tallinn; inv.moskovitz; inv.schmidt; veh.*
+foot.same	foot	Tallinn's ledger and the Survival and Flourishing Fund's figures are partly the same money and are never added: the Action Fund's line is the ledger's; Encode's are the fund's, and the ledger's $10,000 and $234,000 to Encode are inside them.	encode.ledger_inside; caisaf.sff_same
+foot.none	foot	No such money on record (Demand Progress, Tech Integrity Project): none found in Coefficient Giving's list, Good Ventures' and the Open Philanthropy funds' filings, Tallinn's ledger, the Survival and Flourishing Fund, the Future of Life Institute, Founders Pledge, Longview, Effective Ventures, the Centre for Effective Altruism and Manifund, or the Schmidt fund's filings for 2020 to 2024.	none.dp; none.tip; none.schmidt_search
+foot.kinds	foot	Awarded: Coefficient Giving's list as saved Nov. 25, 2026, whole group, all years and purposes. Paid: a tax filing's schedule of grants paid. Disbursed: Tallinn's own ledger, whose last line is dated March 31, 2025. Recommended: the fund's or the Institute's own table. The biodefense commission's support page, as saved Nov. 25, 2026, names New Venture Fund as its fiscal sponsor.	pipe.*; veh.ledger.last; hudson.support
+foot.src	foot	Sources: Anthropic's Series A page; Coefficient Giving's release and about page and its grant list as saved Nov. 25, 2026; Good Ventures' and the Schmidt fund's Forms 990-PF; Jaan Tallinn's published ledger; the Survival and Flourishing Fund's 2024 and 2025 tables; the Future of Life Institute's 2024 grants page; the Bipartisan Commission on Biodefense's releases of 2020 and 2022 and its support page; the letter as posted on ari.us. Built Dec. 7, 2026.	anth.page; veh.*; pipe.*; hudson.*; letter.address

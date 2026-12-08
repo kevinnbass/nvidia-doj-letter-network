@@ -1,0 +1,257 @@
+element	kind	text	source
+kicker	kicker	ANTHROPIC'S SERIES A PAGE · ITS INVESTORS' FUNDERS · 14 BODIES AND THEIR MONEY ON RECORD · WHAT THEY PUT OUT · THE NOV. 18, 2026 LETTER TO THE JUSTICE DEPARTMENT	anth.page; count.bodies_drawn; letter.date
+title	title	10 of the 15 signers of the letter asking the Justice Department to investigate Nvidia are tied by record to Anthropic or three of its Series A investors, 11 counting Hudson's biodefense-commission money; the 8 bodies on Coefficient Giving's list that were searched have at least 71 dated acts against China getting Nvidia's chips	count.signers.core; count.signers.with_commission; letter.signers; inv.*; pipe.gv.hudson; acts.total; count.bodies
+subtitle	subtitle	Left to right: Anthropic's own page on its May 2021 Series A, and below, the one group Anthropic itself announced money for; the investors the page names whose foundations or funds reach a body here; those funders, each tied to its investor by a record; 14 bodies and every pipe's amount and record (awarded, paid, disbursed, recommended or announced); what each searched body put out; the letter and its 15 signers as it prints them.	anth.published; anth.pfa; veh.*; pipe.*; letter.signers
+n1.big	number	6	count.signers.list_only
+n1.cap	number_caption	sign for five groups with awards on Coefficient Giving's list (formerly Open Philanthropy)	count.signers.list_only; count.signers.list_groups; veh.cg.former
+n2.big	number	+3	count.signers.other_core
+n2.cap	number_caption	for groups with money from Jaan Tallinn's ledger or fund (2) or Eric Schmidt's fund (1)	pipe.ledger.caisaf; pipe.sff.encode; pipe.schmidt.fdd
+n3.big	number	+1	count.signers.role_only
+n3.cap	number_caption	Chris Stewart: co-founder of Public First Action, which Anthropic itself announced $40 million for	pfa.founders; anth.pfa
+n4.big	number	+1	count.signers.with_commission - count.signers.core
+n4.cap	number_caption	Hudson: Good Ventures' payments for the biodefense commission it housed as fiscal sponsor	pipe.gv.hudson; hudson.fiscal
+n5.big	number	4	count.signers.not_tied
+n5.cap	number_caption	with no such tie on record: 2 at groups, 2 sign with a former title and no group	count.signers.none_signers; count.signers.former_untied
+n6.atleast	number_small	at least	acts.total
+n6.big	number	71	acts.total
+n6.cap	number_caption	dated acts against China getting Nvidia's chips by the 8 bodies searched, Oct. 4, 2023 to Dec. 5, 2026; 17 dated Oct. 29, 2026 or later	acts.total; acts.first; acts.last; acts.since; acts.since_date
+n.nos	number_caption	Without Eric Schmidt's fund: 9, and 10 counting Hudson.	count.signers.nos_core; count.signers.nos_with
+col.1	column_head	1 · THE SOURCE	anth.page; inv.*; veh.*; body.*; acts.*; letter.*
+col.2	column_head	2 · ITS INVESTORS	anth.page; inv.*; veh.*; body.*; acts.*; letter.*
+col.3	column_head	3 · THEIR FUNDERS AND FUNDS	anth.page; inv.*; veh.*; body.*; acts.*; letter.*
+col.4	column_head	4 · BODIES · MONEY ON RECORD	anth.page; inv.*; veh.*; body.*; acts.*; letter.*
+col.5	column_head	5 · WHAT THEY PUT OUT · DATED ACTS AGAINST CHINA GETTING NVIDIA'S CHIPS	anth.page; inv.*; veh.*; body.*; acts.*; letter.*
+col.6	column_head	6 · WHERE IT MEETS	anth.page; inv.*; veh.*; body.*; acts.*; letter.*
+pfa.head	column_head	NOT ON THE LETTER · THE GROUP ANTHROPIC ITSELF ANNOUNCED MONEY FOR	anth.pfa; letter.no_funder
+anth.name	node_dark	Anthropic	anth.page
+anth.round	node_dark_sub	$124 million Series A, its own page, May 28, 2021	anth.round; anth.published
+anth.also	node_dark_small	The page also names James McClave and the Center for Emerging Risk Research: in no funding record of these groups read here.	inv.mcclave; inv.cerr
+anth.arrow	node_dark_small	Gray arrows: money invested in Anthropic in 2021, not money from it. The one dark line out of Anthropic is its own announced money.	inv.*; anth.published; anth.pfa
+inv.moskovitz.name	node_name	Dustin Moskovitz	inv.moskovitz
+inv.moskovitz.role	node_sub	took part in the Series A	inv.moskovitz
+inv.moskovitz.arrow	arrow_label	invested in	inv.moskovitz
+inv.tallinn.name	node_name	Jaan Tallinn	inv.tallinn
+inv.tallinn.role	node_sub	led the Series A	inv.tallinn
+inv.tallinn.arrow	arrow_label	invested in	inv.tallinn
+inv.schmidt.name	node_name	Eric Schmidt	inv.schmidt
+inv.schmidt.role	node_sub	took part in the Series A	inv.schmidt
+inv.schmidt.arrow	arrow_label	invested in	inv.schmidt
+veh.cg.name	node_name	Coefficient Giving	veh.cg
+veh.cg.former	node_sub	formerly Open Philanthropy	veh.cg.former
+veh.cg.tie	node_tie	serves Good Ventures "as outsourced foundation staff" (its about page)	veh.cg
+veh.cg.others	node_tie	also directs "more than $100 million in funding from donors beyond Good Ventures in 2024" (its release): its list does not say whose money each award is	veh.cg.others
+veh.cg.list	node_tie	3,067 grants on its list as saved Nov. 25, 2026; $171,688,127 of them to the 8 bodies searched, all years and purposes	funder.listsize; index.saved; total.main
+veh.gv.name	node_name	Good Ventures	veh.gv
+veh.gv.tie	node_tie	"the charitable foundation of Dustin Moskovitz and Cari Tuna" (Coefficient Giving's release)	veh.gv
+veh.ledger.name	node_name	Jaan Tallinn's own ledger	veh.ledger
+veh.ledger.tie	node_tie	his own published "List of Donations"; last line March 31, 2025	veh.ledger; veh.ledger.last
+veh.sff.name	node_name	Survival and Flourishing Fund	veh.sff
+veh.sff.tie	node_tie	"a grant-recommendation process for the Funder Jaan Tallinn" (its own pages)	veh.sff
+veh.fli.name	node_name	Future of Life Institute	veh.fli
+veh.fli.out	node_out	OUTSIDE THE RULE	veh.fli
+veh.fli.tie	node_tie	Its 2024 tax return names Jaan Tallinn a "DIRECTOR"; his ledger lists gifts to it, 2014-2021: $1,640,000, none after. Drawn outside: no record read makes its grants his money.	veh.fli.director; veh.fli.sum; veh.fli.last; veh.fli
+veh.schmidt.name	node_name	Eric and Wendy Schmidt Fund for Strategic Innovation	veh.schmidt
+veh.schmidt.tie	node_tie	its returns name Eric Schmidt "PRESIDENT & DIRECTOR" (its tax returns, 2022-2024)	veh.schmidt
+body.k80.name	group_name	80,000 Hours	body.k80
+m.k80.1	money	$47,055,325 awarded	pipe.cg.k80
+m.k80.2	money_sub	14 grants, 2017-2025, on Coefficient Giving's list	pipe.cg.k80
+tile.k80.atleast	tile_small	at least	acts.n.k80
+tile.k80.n	tile_n	1	acts.n.k80
+tile.k80.desc	tile_head	dated act against China getting Nvidia's chips;	acts.n.k80
+tile.k80.since	tile_head	1 since Oct. 29, 2026	acts.m.k80; acts.since_date
+tile.k80.0.date	act_date	Nov. 10, 2026	tile.act.k80.1
+tile.k80.0.label	act_label	Piece: the government could "stop approving sales of chips like the H200"	tile.act.k80.1
+tile.k80.other	tile_other_head	THE OTHER WAY, ON ITS OWN SITE	other.c1370
+tile.k80.o0.date	act_date	Nov. 5, 2025	other.c1370
+tile.k80.o0.label	act_label	Podcast page, a guest's view: "policy focus has mistakenly shifted to controlling the chips themselves"	other.c1370
+body.govai.name	group_name	GovAI	body.govai
+m.govai.1	money	$46,705,815 awarded	pipe.cg.govai
+m.govai.2	money_sub	15 grants, 2020-2026, on Coefficient Giving's list	pipe.cg.govai
+m.govai.3	money	$911,000 disbursed	pipe.ledger.govai
+m.govai.4	money_sub	for GovAI by Jaan Tallinn, 3 lines, 2021-2024, on his own ledger; 2 of them paid to the Centre for Effective Altruism and Effective Ventures, marked for GovAI	pipe.ledger.govai
+tile.govai.atleast	tile_small	at least	acts.n.govai
+tile.govai.n	tile_n	2	acts.n.govai
+tile.govai.desc	tile_head	dated acts against China getting Nvidia's chips;	acts.n.govai
+tile.govai.since	tile_head	2 since Oct. 29, 2026	acts.m.govai; acts.since_date
+tile.govai.0.date	act_date	Nov. 18, 2026	tile.act.govai.1
+tile.govai.0.label	act_label	Its national security research scholar signed the letter	tile.act.govai.1
+tile.govai.other	tile_other_head	THE OTHER WAY, ON ITS OWN SITE	other.c1236; other.c1234
+tile.govai.o0.date	act_date	Dec. 15, 2023	other.c1236
+tile.govai.o0.label	act_label	Public comment: "fully restricting compute access via IaaS would result in adverse outcomes"	other.c1236
+tile.govai.o1.date	act_date	Oct. 25, 2023	other.c1234
+tile.govai.o1.label	act_label	Paper: "a blanket ban on this access would likely lead to adverse outcomes"	other.c1234
+body.iaps.name	group_name	Institute for AI Policy and Strategy (IAPS)	body.iaps
+m.iaps.1	money	$34,207,471 awarded	pipe.cg.iaps
+m.iaps.2	money_sub	4 grants, 2024-2026, on Coefficient Giving's list	pipe.cg.iaps
+tile.iaps.atleast	tile_small	at least	acts.n.iaps
+tile.iaps.n	tile_n	12	acts.n.iaps
+tile.iaps.desc	tile_head	dated acts against China getting Nvidia's chips;	acts.n.iaps
+tile.iaps.since	tile_head	3 since Oct. 29, 2026	acts.m.iaps; acts.since_date
+tile.iaps.0.date	act_date	Nov. 24, 2026	tile.act.iaps.4
+tile.iaps.0.label	act_label	Paper: for H200 licenses to China, "reinstate the presumption of denial"	tile.act.iaps.4
+tile.iaps.1.date	act_date	Nov. 23, 2026	tile.act.iaps.3
+tile.iaps.1.label	act_label	Recommendations: "lower the cap on H200 exports to China"	tile.act.iaps.3
+tile.iaps.2.date	act_date	Nov. 2, 2026	tile.act.iaps.2
+tile.iaps.2.label	act_label	Paper: "Limit Licensing of H200 Exports to China"	tile.act.iaps.2
+body.ifp.name	group_name	Institute for Progress	body.ifp
+m.ifp.1	money	$21,456,660 awarded	pipe.cg.ifp
+m.ifp.2	money_sub	3 grants, 2021-2026, on Coefficient Giving's list	pipe.cg.ifp
+tile.ifp.atleast	tile_small	at least	acts.n.ifp
+tile.ifp.n	tile_n	9	acts.n.ifp
+tile.ifp.desc	tile_head	dated acts against China getting Nvidia's chips;	acts.n.ifp
+tile.ifp.since	tile_head	1 since Oct. 29, 2026	acts.m.ifp; acts.since_date
+tile.ifp.0.date	act_date	Nov. 18, 2026	tile.act.ifp.7
+tile.ifp.0.label	act_label	Its president signed the letter	tile.act.ifp.7
+tile.ifp.1.date	act_date	Oct. 19, 2026	tile.act.ifp.6
+tile.ifp.1.label	act_label	Paper: limiting chip access and distillation "could roughly double the US lead by the end of 2027"	tile.act.ifp.6
+tile.ifp.2.date	act_date	Aug. 6, 2026	tile.act.ifp.5
+tile.ifp.2.label	act_label	Paper: pass a bill to "codify restrictions on exports to China" of top Nvidia chips	tile.act.ifp.5
+body.cnas.name	group_name	Center for a New American Security (CNAS)	body.cnas
+m.cnas.1	money	$14,626,356 awarded	pipe.cg.cnas
+m.cnas.2	money_sub	8 grants, 2017-2025, on Coefficient Giving's list	pipe.cg.cnas
+tile.cnas.atleast	tile_small	at least	acts.n.cnas
+tile.cnas.n	tile_n	13	acts.n.cnas
+tile.cnas.desc	tile_head	dated acts against China getting Nvidia's chips;	acts.n.cnas
+tile.cnas.since	tile_head	3 since Oct. 29, 2026	acts.m.cnas; acts.since_date
+tile.cnas.0.date	act_date	Nov. 24, 2026	tile.act.cnas.6
+tile.cnas.0.label	act_label	Reposted a Foreign Affairs piece: "The Real Nvidia Scandal"	tile.act.cnas.6
+tile.cnas.1.date	act_date	Nov. 18, 2026	tile.act.cnas.5
+tile.cnas.1.label	act_label	Insights piece: pair the cloud rule with "a new KYC regime for cloud providers"	tile.act.cnas.5
+tile.cnas.2.date	act_date	Nov. 12, 2026	tile.act.cnas.4
+tile.cnas.2.label	act_label	Insights piece: H200 exports to China were allowed on "faulty logic"	tile.act.cnas.4
+tile.cnas.other	tile_other_head	THE OTHER WAY, ON ITS OWN SITE	other.c0976; other.c0833
+tile.cnas.o0.date	act_date	Aug. 15, 2025	other.c0976
+tile.cnas.o0.label	act_label	Repost from RAND: "the United States should instead rent them to China"	other.c0976
+tile.cnas.o1.date	act_date	Jan. 8, 2024	other.c0833
+tile.cnas.o1.label	act_label	Report: commitments could include "relaxing the 'presumption of denial' licensing policy for chip exports to lower-risk customers in China"	other.c0833
+body.fai.name	group_name	Foundation for American Innovation	body.fai
+m.fai.1	money	$3,690,000 awarded	pipe.cg.fai
+m.fai.2	money_sub	3 grants, 2023-2026, on Coefficient Giving's list	pipe.cg.fai
+m.fai.3	money	$707,000 disbursed	pipe.ledger.fai
+m.fai.4	money_sub	by Jaan Tallinn, 3 lines, 2023-2024, on his own ledger (one of them, $25,000, to Lincoln Network, the name the fund's table gives FAI's grantee)	pipe.ledger.fai; ledger.fai_spec; pipe.sff.fai.2024
+tile.fai.atleast	tile_small	at least	acts.n.fai
+tile.fai.n	tile_n	10	acts.n.fai
+tile.fai.desc	tile_head	dated acts against China getting Nvidia's chips;	acts.n.fai
+tile.fai.since	tile_head	2 since Oct. 29, 2026	acts.m.fai; acts.since_date
+tile.fai.0.date	act_date	Nov. 18, 2026	tile.act.fai.1
+tile.fai.0.label	act_label	Its chief economist signed the letter	tile.act.fai.1
+body.ari.name	group_name	Americans for Responsible Innovation	body.ari
+m.ari.1	money	$3,446,500 awarded	pipe.cg.ari
+m.ari.2	money_sub	2 grants, 2024-2025, on Coefficient Giving's list	pipe.cg.ari
+tile.ari.atleast	tile_small	at least	acts.n.ari
+tile.ari.n	tile_n	18	acts.n.ari
+tile.ari.desc	tile_head	dated acts against China getting Nvidia's chips;	acts.n.ari
+tile.ari.since	tile_head	2 since Oct. 29, 2026	acts.m.ari; acts.since_date
+tile.ari.0.date	act_date	Nov. 30, 2026	tile.act.ari.7
+tile.ari.0.label	act_label	Letter to Congress: investigate "what Nvidia knew about the multiple suspected smuggling operations"	tile.act.ari.7
+tile.ari.1.date	act_date	Nov. 18, 2026	tile.act.ari.6
+tile.ari.1.label	act_label	Posted the letter; its president and its vice president of policy signed	tile.act.ari.6
+tile.ari.2.date	act_date	Feb. 20, 2026	tile.act.ari.5
+tile.ari.2.label	act_label	Letter: shut the cloud route for "foreign bad actors to access advanced AI chips"	tile.act.ari.5
+body.cfr.name	group_name	Council on Foreign Relations	body.cfr
+m.cfr.1	money	$500,000 awarded	pipe.cg.cfr
+m.cfr.2	money_sub	1 grant, 2025, for a "Global Health Series", on Coefficient Giving's list	pipe.cg.cfr
+tile.cfr.atleast	tile_small	at least	acts.n.cfr
+tile.cfr.n	tile_n	6	acts.n.cfr
+tile.cfr.desc	tile_head	dated acts against China getting Nvidia's chips;	acts.n.cfr
+tile.cfr.since	tile_head	3 since Oct. 29, 2026	acts.m.cfr; acts.since_date
+tile.cfr.0.date	act_date	Dec. 5, 2026	tile.act.cfr.4
+tile.cfr.0.label	act_label	Article: a bill "would codify restrictions on the sale of Nvidia's Blackwell chips to China"	tile.act.cfr.4
+tile.cfr.1.date	act_date	Nov. 23, 2026	tile.act.cfr.5
+tile.cfr.1.label	act_label	Article: the chip sales to China were a "geostrategic and moral error"	tile.act.cfr.5
+tile.cfr.2.date	act_date	Nov. 18, 2026	tile.act.cfr.3
+tile.cfr.2.label	act_label	Its senior fellow for China and emerging technologies signed the letter	tile.act.cfr.3
+sister.name	group_name_small	Center for AI Safety	body.cais_sister
+sister.tag	money_sub	the Action Fund's sister charity; no signer's group	pipe.cg.cais
+sister.tag2	tag	not searched for acts	body.cais_sister
+m.sister.1	money_small	$12,485,288 awarded	pipe.cg.cais
+m.sister.2	money_sub	4 grants, 2022-2023, on Coefficient Giving's list; the last, Oct. 4, 2023, an "Exit Grant"; also $298,000 paid by Eric Schmidt's fund, 2024, "SAFEBENCH: LLM SAFETY BENCHMARKING COMPETITION"	pipe.cg.cais; pipe.schmidt.cais
+body.hudson.name	group_name	Hudson Institute	body.hudson
+tag.hudson	tag	not searched for acts; its staff signed the letter	body.hudson
+m.hudson.1	money	$7,200,000 paid	pipe.gv.hudson
+m.hudson.2	money_sub_w	by Good Ventures, July 2020 to June 2025, every payment marked "BIPARTISAN COMMISSION ON BIODEFENSE", the commission Hudson housed as fiscal sponsor (its words in 2020 and 2022: "Hudson Institute is the Commission's fiscal sponsor.")	pipe.gv.hudson; hudson.fiscal
+body.caisaf.name	group_name	Center for AI Safety Action Fund	body.caisaf
+tag.caisaf	tag	not searched for acts; its staff signed the letter	body.caisaf
+m.caisaf.1	money	$3,221,000 disbursed	pipe.ledger.caisaf
+m.caisaf.2	money_sub	by Jaan Tallinn, 5 lines, 2023-2024, on his own ledger; none on Coefficient Giving's list	pipe.ledger.caisaf
+body.encode.name	group_name	Encode	body.encode
+tag.encode	tag	not searched for acts; its staff signed the letter	body.encode
+m.encode.1	money	$50,000 (2024), $516,000 (2025) recommended	pipe.sff.encode
+m.encode.2	money_sub	by the Survival and Flourishing Fund, in its tables for the funder Jaan Tallinn	pipe.sff.encode
+m.encode.3	money_out	$250,000 recommended, 2024	pipe.fli.encode
+m.encode.4	money_sub	by the Future of Life Institute: outside the rule (its return names Jaan Tallinn a director)	pipe.fli.encode; veh.fli.director
+body.fdd.name	group_name	Foundation for Defense of Democracies	body.fdd
+tag.fdd	tag	not searched for acts; its staff signed the letter	body.fdd
+m.fdd.1	money	$300,000 paid	pipe.schmidt.fdd
+m.fdd.2	money_sub_w	by Eric Schmidt's fund, $100,000 a year, 2022-2024, every payment for the "CYBERSPACE SOLARIUM COMMISSION 2.0", a project "housed at the Center on Cyber and Technology Innovation (CCTI) at the Foundation for Defense of Democracies" (its own site)	pipe.schmidt.fdd; csc2.housed
+body.dp.name	group_name	Demand Progress	body.dp
+tag.dp	tag	not searched for acts; its staff signed the letter	body.dp
+m.dp.1	money_none	No money on record from the funders searched	none.dp
+m.dp.2	money_sub	its own 2022 disclosure names Omidyar Network, Democracy Fund Voice, Open Society Policy Center	none.dp
+body.tip.name	group_name	Tech Integrity Project	body.tip
+tag.tip	tag	not searched for acts; its staff signed the letter	body.tip
+m.tip.1	money_none	No money on record from the funders searched	none.tip
+m.tip.2	money_sub	its donors are not public: its returns list them as "RESTRICTED"	none.tip
+pfa.name	group_name	Public First Action	pfa.node; anth.pfa
+pfa.money	money	$40,000,000 announced	pipe.anth.pfa
+pfa.sub	money_sub_w	by Anthropic, $20 million on Feb. 12 and $20 million on July 21, 2026, its words: "cannot be used to influence the election of any candidate for federal, state, or local office". No filing read shows it received.	pipe.anth.pfa; anth.pfa; kevin.readme.pfa
+pfa.role	money_sub_w	its own releases: "Public First Action was founded by former Rep. Brad Carson (D-OK) and former Rep. Chris Stewart (R-UT)"	pfa.founders
+pfa.line	line_label	$40,000,000 announced, Feb. 12 and July 21, 2026	pipe.anth.pfa
+former.head	column_head	SIGN WITH A FORMER TITLE · NO GROUP	count.signers.former
+s.2.name	signer_name	David Buckley	signer.2.name
+s.2.title	signer_title	Former Inspector General, Central Intelligence Agency	signer.2.title; signer.2.body
+s.9.name	signer_name	Randy Manner	signer.9.name
+s.9.title	signer_title	Major General (Ret.), U.S. Army	signer.9.title; signer.9.body
+s.15.name	signer_name	Chris Stewart	signer.15.name
+role.15	role_label	co-founder	pfa.founders; signer.15.name
+s.15.title	signer_title	Former Congressman, Utah's Second Congressional District	signer.15.title; signer.15.body
+s.14.name	signer_name	Jake Steckler	signer.14.name
+s.14.title	signer_title	National Security Research Scholar	signer.14.title
+s.6.name	signer_name	Tim Fist	signer.6.name
+s.6.title	signer_title	President	signer.6.title
+s.7.name	signer_name	Samuel Hammond	signer.7.name
+s.7.title	signer_title	Director of Super Intelligence & Chief Economist	signer.7.title
+s.4.name	signer_name	Brad Carson	signer.4.name
+role.4	role_label	co-founder	pfa.founders; signer.4.name
+s.4.title	signer_title	President	signer.4.title
+s.12.name	signer_name	Morgan Plummer	signer.12.name
+s.12.title	signer_title	Vice President of Policy	signer.12.title
+s.11.name	signer_name	Chris McGuire	signer.11.name
+s.11.title	signer_title	Senior Fellow for China and Emerging Technologies	signer.11.title
+s.5.name	signer_name	David Feith	signer.5.name
+s.5.title	signer_title	Senior Fellow	signer.5.title
+s.8.name	signer_name	Varun Krovi	signer.8.name
+s.8.title	signer_title	Executive Director	signer.8.title
+s.1.name	signer_name	Jason Baker	signer.1.name
+s.1.title	signer_title	Director of National Security Policy	signer.1.title
+s.13.name	signer_name	Craig Singleton	signer.13.name
+s.13.title	signer_title	China Program Senior Director and Senior Fellow	signer.13.title
+s.10.name	signer_name	Colin McGlynn	signer.10.name
+s.10.title	signer_title	AI Policy Lead	signer.10.title
+s.3.name	signer_name	Geoffrey Cain	signer.3.name
+s.3.title	signer_title	Policy Director	signer.3.title
+hub.kicker	hub_kicker	THE LETTER	letter.date
+hub.date	hub_date	Nov. 18, 2026	letter.date
+hub.ask	hub	Asks the Justice Department "to investigate Nvidia's knowledge of and response to illegal chip smuggling operations"	letter.ask
+hub.n	hub_n	15	letter.signers
+hub.n.cap	hub	signers	letter.signers
+hub.host	hub	Posted on ari.us. It names no funder.	letter.host; letter.no_funder
+hub.caveat	hub	Its own words: the department's investigations into the smuggling cases "alone do not establish that Nvidia broke U.S. law"	letter.caveat
+key.m	key	Good Ventures and Coefficient Giving (Dustin Moskovitz)	veh.gv; veh.cg
+key.t	key	Tallinn's ledger and the Survival and Flourishing Fund	veh.ledger; veh.sff
+key.s	key	Eric Schmidt's fund	veh.schmidt
+key.h	key	money for a commission the group housed as fiscal sponsor (Hudson): counted both ways	pipe.gv.hudson
+key.o	key	outside the rule	veh.fli
+key.a	key	dark line: Anthropic's own announced money · dotted dark: co-founder of the group it went to	pipe.anth.pfa; pfa.founders
+key.dot	key	tied by record	count.signers.core
+key.ring	key	no such tie on record, or no group	count.signers.not_tied
+key.red	key	dated Oct. 29, 2026 or later	acts.since_date
+key.w	key	Every money line is drawn the same width; its amount is printed.	pipe.*
+foot.req	foot_bold	An award to a body is not money to a person. The letter names no funder, and no record shows a funder asked for it.	letter.no_funder
+foot.rule	foot	The rule. The investors are those Anthropic's own Series A page names: "The Series A round was led by Jaan Tallinn", and Dustin Moskovitz and Eric Schmidt are named among those taking part. A funder is inside when a record ties it to one of them (the tie is printed in its box); the Future of Life Institute is drawn outside. A signer is tied when the group the letter prints beside the name has money on record from a funder inside the rule, or the signer co-founded the group Anthropic itself announced money for. An investment in Anthropic is not Anthropic's money. The one line from Anthropic itself is the $40,000,000 it announced for Public First Action; Carson's and Stewart's dotted lines are their role as its co-founders, not money to them.	inv.tallinn; inv.moskovitz; inv.schmidt; veh.*; anth.pfa; pfa.founders
+foot.same	foot	Tallinn's ledger and the Survival and Flourishing Fund's figures are partly the same money and are never added: the Action Fund's line is the ledger's; Encode's are the fund's, and the ledger's $10,000 and $234,000 to Encode are inside them. The ledger's $493,000 to the Foundation for American Innovation is inside the fund's 2024 figure for it ($518,000): the line drawn is the ledger's.	encode.ledger_inside; caisaf.sff_same; pipe.ledger.fai; pipe.sff.fai.2024
+foot.money	foot	Money totals are each body's whole on the list or filing named, for all years and purposes, and are tied to no act. Awarded: Coefficient Giving's list as saved Nov. 25, 2026. Paid: a tax filing's schedule of grants paid. Disbursed: Tallinn's own ledger, whose last line is dated March 31, 2025. Recommended: the fund's or the Institute's own table. Announced: Anthropic's own pages of Feb. 12 and July 21, 2026. Purposes the list prints: the Council on Foreign Relations' one award, "Global Health Series"; the Foundation for American Innovation's largest, "Energy Permitting Reforms"; every Institute for Progress award under "Abundance & Growth".	index.saved; veh.ledger.last; anth.pfa; fact.cfr_grant; fact.fai_largest; fact.ifp_program
+foot.ack	foot	Two act pages name the funder, both CNAS's: its Oct. 24, 2023 report, "This project is made possible with the generous support of Open Philanthropy", and its May 7, 2026 report, "This paper was made possible with the generous support of Coefficient Giving". CNAS and CFR print that their pieces are their authors' views. RAND, on Coefficient Giving's list, is not drawn: its one piece on the record asks to rent chips to China instead of selling them.	fact.cnas_ack; fact.cnas_ack2; fact.cnas_views; fact.cfr_views; fact.rand_rent
+foot.search1	foot	The acts: a written search of each of the 8 bodies' own websites, Oct. 1, 2023 to Dec. 5, 2026 (CFR and CNAS: analysis sections only); every page naming Nvidia or its chips was read and an independent reader checked every act; 9 reposts are included and the Nov. 18 letter is counted once for each body whose staff signed it. The other 6 bodies were not searched.	search.window; search.sections; acts.reposts
+foot.search2	foot	The search read ARI's file list and site search and not the other seven bodies'; it did not open the PDFs on CNAS's, FAI's and GovAI's file hosts, or podcasts, video, social posts or staff writing elsewhere. Each number is a floor from an uneven search, not a ranking. Not counted: 10 weaker items and 6 "U.S. buyers first" items.	search.ari_only; search.hosts; search.govai_host; search.kinds; search.not_ranking; acts.weaker; acts.gain
+foot.src	foot	Sources: Anthropic's Series A page and its pages of Feb. 12 and July 21, 2026; Coefficient Giving's release, about page and grant list as saved Nov. 25, 2026; Good Ventures' and the Schmidt fund's Forms 990-PF; Jaan Tallinn's published ledger; the Survival and Flourishing Fund's 2024 and 2025 tables; the Future of Life Institute's 2024 grants page and 2024 Form 990; the Bipartisan Commission on Biodefense's releases of 2020 and 2022 and its support page; the CSC 2.0 project's own site; Public First Action's releases of Feb. 12, June 30, July 17 and Nov. 4, 2026; the bodies' own pages (the census of acts); the letter as posted on ari.us. Built Dec. 7, 2026, from two maps' checked records joined.	anth.page; anth.pfa; veh.*; pipe.*; hudson.*; csc2.housed; pfa.founders; letter.address
