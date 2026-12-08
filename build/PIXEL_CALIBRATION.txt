@@ -1,0 +1,14 @@
+Calibration of build/pixeldiff.py, run 2026-12-08 on the author's machine (float measures; output as printed).
+Columns: (mad, changed share, corr64). 'font variant' = the same build with a private fonts.conf holding only three Inter files.
+signers-map font variant (1.098, 0.01737, 0.9999)
+signers-map X jpeg (posted resized to X size) (1.786, 0.00533, 0.99999)
+signers-map X jpeg vs font variant (1.589, 0.00059, 0.99989)
+signers-map block blanked (1/64 of area) (0.168, 0.00082, 0.99857) vs X (1.933, 0.00608, 0.99857)
+wide-map font variant (1.189, 0.01958, 0.99988)
+wide-map X jpeg (posted resized to X size) (2.5, 0.00399, 0.99998)
+wide-map X jpeg vs font variant (2.39, 0.00161, 0.99987)
+wide-map block blanked (1/64 of area) (0.394, 0.00114, 0.99387) vs X (2.865, 0.00515, 0.99387)
+signers posted vs round-2 successor (18.803, 0.13625, 0.88313)
+wide X jpeg vs signers posted (28.159, 0.17476, 0.45896)
+
+[exited with code 0]

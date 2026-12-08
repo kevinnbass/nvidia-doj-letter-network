@@ -1,0 +1,7 @@
+file	rule	reference	sha256
+signers-map/elements.tsv	bytes		bac606dc6b887eda7a7249e394622e718c5fe9f086bdf168980536b05f6db697
+signers-map/figure.png	pixels	figures/signers-map/figure.png	31d6f77e0764b3e91929bbb87b1fb1e06c1281f6d1e842a61340fcddc97bec7b
+signers-map/figure.html	report		0556fec9e15ac44d7e13e430f91ef8809843ce197f976baee86f2101fb917a3e
+wide-map/elements.tsv	bytes		b337e97ff329c0175852095f5a0e378eb765ca2786db839958dabe77c37561ea
+wide-map/figure.png	pixels	figures/wide-map/figure.png	df4654cee2aaaa3ee50f213b8570b764f4682d2254f19fd87b8883dc3afc9972
+wide-map/figure.html	report		e5c949fd8e952afdabdf72cb8852b896d20fe0c5aa6862dbfb55de0cacdd30dc

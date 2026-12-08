@@ -1,0 +1,10 @@
+what	version	where it comes from	licence or note
+Python	3.14.4	python.org or the system package	
+Playwright (Python)	1.62.0	pip install -r build/requirements.txt	Apache-2.0
+Pillow	12.3.0	pip install -r build/requirements.txt	MIT-CMU
+numpy	2.5.3	pip install -r build/requirements.txt	BSD-3-Clause
+Google Chrome	158.0.8127.88	the installed browser, driven by Playwright with --browser chrome (the posted bytes were made this way)	proprietary; not included
+Inter (font)	4.1 (Debian/Ubuntu package fonts-inter 4.1+ds-1; upstream https://github.com/rsms/inter release 4.1)	installed system-wide, found by fontconfig under the name Inter	SIL Open Font License 1.1; not copied here
+Liberation Sans (fallback font, not used when Inter is present)	2.1.5 (package fonts-liberation 1:2.1.5-3build1)	installed system-wide	SIL Open Font License 1.1; not copied here
+fontconfig	2.17.1	the system's, with its own rendering rules	
+system	Ubuntu 26.04.1 LTS, Linux 7.0.0-44-generic	the author's machine where both figures were rebuilt to the byte	

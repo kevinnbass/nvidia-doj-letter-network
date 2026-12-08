@@ -1,0 +1,4 @@
+map	element	quoted	rests_on	why
+signers-map	m.tip.2	RESTRICTED	record/inputs/signers_roster.tsv	The word is Schedule B of the Tech Integrity Project's own Form 990 as the public copy prints it, read by the roster's reader at ProPublica Nonprofit Explorer; that copy was not saved, so the figure rests on the roster row (Tech Integrity Project, EIN 93-2238299).
+wide-map	m.tip.2	RESTRICTED	record/inputs/signers_roster.tsv	As on the signers map: the roster row; the public copy of the Form 990 was not saved.
+wide-map	foot.search2	U.S. buyers first	record/acts_census.tsv	A class label of the acts census (its reader's name for items whose only ask is that U.S. buyers get chips first), set in quotation marks on the figure; not words of a page.

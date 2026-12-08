@@ -1,0 +1,17 @@
+The independent reader's counts, from its own tie table (50 rows), every row re-read at its record
+signers in the letter: 15; former title, no group: 3 (David Buckley, Randy Manner, Chris Stewart)
+(i) Coefficient Giving's list only: 6 signers at 5 groups (Brad Carson, Tim Fist, Samuel Hammond, Chris McGuire, Morgan Plummer, Jake Steckler)
+core (Moskovitz's and Tallinn's funders, no commission money): 8 at 7 groups
+Public First Action co-founders among the signers (role, by its own releases): Brad Carson, Chris Stewart; of them with no group already tied: Chris Stewart
+R reader (FDD solid like CFR: money for a project its own Center houses; Hudson alone dashed, both ways); Public First role tie OUT: 9 of 15 without commission money, 10 with it; not tied: 5 (2 at groups with nothing on record, 3 former title)
+R reader (FDD solid like CFR: money for a project its own Center houses; Hudson alone dashed, both ways); Public First role tie IN: 10 of 15 without commission money, 11 with it; not tied: 4 (2 at groups with nothing on record, 2 former title)
+S an alternative ruling, not adopted (FDD and Hudson both dashed, both ways); Public First role tie OUT: 8 of 15 without commission money, 10 with it; not tied: 5 (2 at groups with nothing on record, 3 former title)
+S an alternative ruling, not adopted (FDD and Hudson both dashed, both ways); Public First role tie IN: 9 of 15 without commission money, 11 with it; not tied: 4 (2 at groups with nothing on record, 2 former title)
+L the builder's sets as drawn (= R); Public First role tie OUT: 9 of 15 without commission money, 10 with it; not tied: 5 (2 at groups with nothing on record, 3 former title)
+L the builder's sets as drawn (= R); Public First role tie IN: 10 of 15 without commission money, 11 with it; not tied: 4 (2 at groups with nothing on record, 2 former title)
+without the Schmidt fund at all; Public First role tie OUT: 8 of 15 without commission money, 9 with it; not tied: 6 (3 at groups with nothing on record, 3 former title)
+without the Schmidt fund at all; Public First role tie IN: 9 of 15 without commission money, 10 with it; not tied: 5 (3 at groups with nothing on record, 2 former title)
+groups with nothing on record from any funder inside the rule: dp, tip
+second routes into list groups (by vehicle): ari: ['cg', 'opaf']; cfr: ['cg']; fai: ['cg', 'ledger', 'sff']; govai: ['cg', 'ledger', 'opaf', 'sff']; ifp: ['cg']
+The author's published roster (the congress pack's plan, rows T3 and T4): groups of the letter it lists: ['ari', 'caisaf', 'encode', 'fai', 'govai', 'ifp']; signers it names or whose group it lists: 8 of 15 (Jason Baker, Brad Carson, Tim Fist, Samuel Hammond, Varun Krovi, Morgan Plummer, Jake Steckler, Chris Stewart); groups the map ties that it does not list: ['cfr', 'fdd', 'hudson']
+cross-check: the roster's names and order equal the letter's; its A equals (i); its A+B equals the core count: True

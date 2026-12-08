@@ -1,0 +1,34 @@
+act_pages_naming_funder	2
+acts_by_body	{"ari": 18, "cfr": 6, "cnas": 13, "fai": 10, "govai": 2, "iaps": 12, "ifp": 9, "k80": 1}
+acts_first	"2023-10-04"
+acts_gain	6
+acts_last	"2026-12-05"
+acts_reposts	9
+acts_since	17
+acts_since_by_body	{"ari": 2, "cfr": 3, "cnas": 3, "fai": 2, "govai": 2, "iaps": 3, "ifp": 1, "k80": 1}
+acts_total	71
+acts_weaker	10
+cg_list	{"ari": [2, 3446500, ["2026-11-25"]], "cfr": [1, 500000, ["2026-11-25"]], "cnas": [8, 14626356, ["2026-11-25"]], "fai": [3, 3690000, ["2026-11-25"]], "govai": [15, 46705815, ["2026-11-25"]], "iaps": [4, 34207471, ["2026-11-25"]], "ifp": [3, 21456660, ["2026-11-25"]], "k80": [14, 47055325, ["2026-11-25"]]}
+core	10
+hudson_extra	1
+ledger_fai	["3", "707,000"]
+list_groups	5
+list_only	6
+nos_core	9
+nos_with	10
+not_tied	4
+not_tied_former	2
+not_tied_groups	2
+other_core	3
+other_schmidt	1
+other_tallinn	2
+role_only	1
+with_commission	11
+signers core [1, 4, 6, 7, 8, 11, 12, 13, 14, 15]
+signers with commission [1, 4, 5, 6, 7, 8, 11, 12, 13, 14, 15]
+list_only [4, 6, 7, 11, 12, 14]
+other_core [1, 8, 13]
+role_only [15]
+not_tied [2, 3, 9, 10]
+nos_core [1, 4, 6, 7, 8, 11, 12, 14, 15]
+nos_with [1, 4, 5, 6, 7, 8, 11, 12, 14, 15]

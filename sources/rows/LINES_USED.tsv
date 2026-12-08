@@ -1,0 +1,169 @@
+map	record_id	record_kind	record_value	line	text_as_the_record_quotes_it
+signers-map	veh.fli.sum	amount	1640000	1	2014-07-22 50,000
+signers-map	veh.fli.sum	amount	1640000	2	2014-12-12 50,000
+signers-map	veh.fli.sum	amount	1640000	3	2015-01-16 50,000
+signers-map	veh.fli.sum	amount	1640000	4	2015-10-02 25,000
+signers-map	veh.fli.sum	amount	1640000	5	2016-03-10 50,000
+signers-map	veh.fli.sum	amount	1640000	6	2016-12-30 50,000
+signers-map	veh.fli.sum	amount	1640000	7	2017-10-27 100,000
+signers-map	veh.fli.sum	amount	1640000	8	2017-10-27 50,000
+signers-map	veh.fli.sum	amount	1640000	9	2018-04-10 300,000
+signers-map	veh.fli.sum	amount	1640000	10	2019-04-22 50,000
+signers-map	veh.fli.sum	amount	1640000	11	2019-09-05 130,000
+signers-map	veh.fli.sum	amount	1640000	12	2020-06-09 100,000
+signers-map	veh.fli.sum	amount	1640000	13	2020-07-23 30,000
+signers-map	veh.fli.sum	amount	1640000	14	2020-07-30 35,000
+signers-map	veh.fli.sum	amount	1640000	15	2021-01-12 347,000
+signers-map	veh.fli.sum	amount	1640000	16	2021-03-24 200,000
+signers-map	veh.fli.sum	amount	1640000	17	2021-11-08 23,000
+signers-map	pipe.cg.govai	pipe	46705815	1	grants-1381-0 2020-05-29 450000 General Support
+signers-map	pipe.cg.govai	pipe	46705815	2	grants-8418-0 2021-12-31 2537600 AI Field Building
+signers-map	pipe.cg.govai	pipe	46705815	3	grants-11929-0 2022-09-20 19200 Research Assistant
+signers-map	pipe.cg.govai	pipe	46705815	4	grants-12040-0 2022-09-11 50532 Compute Strategy Workshop
+signers-map	pipe.cg.govai	pipe	46705815	5	grants-15414-0 2023-05-12 3000000 General Support
+signers-map	pipe.cg.govai	pipe	46705815	6	grants-24909-0 2024-11-27 600000 General Support
+signers-map	pipe.cg.govai	pipe	46705815	7	grants-24907-0 2024-11-27 400000 General Support
+signers-map	pipe.cg.govai	pipe	46705815	8	grants-23374-0 2024-10-04 2500000 General Support
+signers-map	pipe.cg.govai	pipe	46705815	9	grants-38506-0 2025-08-19 10900000 General Support
+signers-map	pipe.cg.govai	pipe	46705815	10	grants-28980-0 2025-06-15 2800000 General Support
+signers-map	pipe.cg.govai	pipe	46705815	11	grants-28982-0 2025-05-18 1000000 General Support
+signers-map	pipe.cg.govai	pipe	46705815	12	grants-26020-0 2025-02-27 2995207 General Support
+signers-map	pipe.cg.govai	pipe	46705815	13	grants-26103-0 2025-02-13 441613 AI Governance Field-building
+signers-map	pipe.cg.govai	pipe	46705815	14	grants-39725-0 2026-03-12 10691663 General Support
+signers-map	pipe.cg.govai	pipe	46705815	15	grants-39553-0 2026-02-12 8320000 General Support
+signers-map	pipe.cg.ifp	pipe	21456660	1	grants-8212-0 2021-10-19 1615000 Policy Research (Predates Fund)
+signers-map	pipe.cg.ifp	pipe	21456660	2	grants-14329-0 2023-03-15 9341660 General Support (Predates Fund)
+signers-map	pipe.cg.ifp	pipe	21456660	3	grants-39794-0 2026-07-13 10500000 General Support
+signers-map	pipe.cg.fai	pipe	3690000	1	grants-16796-0 2023-06-28 552500 AI Safety Policy Advocacy
+signers-map	pipe.cg.fai	pipe	3690000	2	grants-24073-0 2024-07-29 423500 AI Safety Policy Research and Advocacy (Exit Grant)
+signers-map	pipe.cg.fai	pipe	3690000	3	grants-39457-0 2026-04-28 2714000 Energy Permitting Reforms
+signers-map	pipe.cg.ari	pipe	3446500	1	grants-23085-0 2024-08-20 3000000 General Support
+signers-map	pipe.cg.ari	pipe	3446500	2	grants-36548-0 2025-05-27 446500 Biosecurity Policy
+signers-map	pipe.cg.cfr	pipe	500000	1	grants-36875-0 2025-12-11 500000 Global Health Series
+signers-map	pipe.gv.hudson	pipe	7200000	1	2020-07-01 to 2021-06-30 350000 BIPARTISAN COMMISSION ON BIODEFENSE
+signers-map	pipe.gv.hudson	pipe	7200000	2	2021-07-01 to 2022-06-30 1350000 BIPARTISAN COMMISSION ON BIODEFENSE
+signers-map	pipe.gv.hudson	pipe	7200000	3	2022-07-01 to 2023-06-30 2600000 BIPARTISAN COMMISSION ON BIODEFENSE
+signers-map	pipe.gv.hudson	pipe	7200000	4	2023-07-01 to 2024-06-30 2600000 BIPARTISAN COMMISSION ON BIODEFENSE
+signers-map	pipe.gv.hudson	pipe	7200000	5	2024-07-01 to 2025-06-30 300000 BIPARTISAN COMMISSION ON BIODEFENSE
+signers-map	hudson.nvf	amount	2000000	1	NEW VENTURE FUND | BIPARTISAN COMMISSION ON BIODEFENSE
+signers-map	hudson.fiscal	quote	Hudson Institute is the Commission's fiscal sponsor.	1	Hudson Institute is the Commission's fiscal sponsor. | Hudson Institute is the Commission's fiscal sponsor.
+signers-map	hudson.support	quote	New Venture Fund, the Commission's fiscal sponsor	1	Tax receipts will be provided by New Venture Fund, the Commission's fiscal sponsor.
+signers-map	pipe.ledger.caisaf	pipe	3221000	1	2023-08-22 SFC 600,000 General support
+signers-map	pipe.ledger.caisaf	pipe	3221000	2	2024-04-18 SFC 720,000 General support
+signers-map	pipe.ledger.caisaf	pipe	3221000	3	2024-04-24 SFC 1,000,000 Unconditional gift
+signers-map	pipe.ledger.caisaf	pipe	3221000	4	2024-06-05 SFC 400,000 General support
+signers-map	pipe.ledger.caisaf	pipe	3221000	5	2024-11-15 SFC 501,000 General support
+signers-map	pipe.cg.cais	pipe	12485288	1	grants-12940-0 2022-11-16 5160000 General Support
+signers-map	pipe.cg.cais	pipe	12485288	2	grants-13593-0 2023-02-02 1433000 Philosophy Fellowship and NeurIPS Prizes
+signers-map	pipe.cg.cais	pipe	12485288	3	grants-15417-0 2023-04-18 4025729 General Support
+signers-map	pipe.cg.cais	pipe	12485288	4	grants-23700-0 2023-10-04 1866559 General Support (Exit Grant)
+signers-map	pipe.sff.encode.2024	pipe	50000	1	Encode Justice $0 $21,000 $0 $29,000 $50,000 ($10,000)† March On Foundation General support of Encode Justice Jaan Tallinn
+signers-map	pipe.sff.encode.2025	pipe	516000	1	Encode AI Corporation Main: $12,000 Freedom: $504,000 Fairness: $0 Mean: $0 $516,000 Speculation: ($234,000)† Encode AI Corporation General support Jaan Tallinn
+signers-map	pipe.fli.encode	pipe	250000	1	Encode Amount recommended $250,000.00
+signers-map	pipe.schmidt.fdd	pipe	300000	1	2022 100000 SUPPORT FOR THE CENTER FOR CYBER TECHNOLOGY AND INNOVATION'S CYBERSPACE SOLARIUM COMMISSION 2.0
+signers-map	pipe.schmidt.fdd	pipe	300000	2	2023 100000 SUPPORT FOR FDD CENTER CYBER TECHNOLOGY AND INNOVATIONS CYBERSPACE SOLARIUM COMMISSION 2.0 (CSC 2.0)
+signers-map	pipe.schmidt.fdd	pipe	300000	3	2024 100000 CYBERSPACE SOLARIUM COMMISSION 2.0 SUPPORT 2024-2025
+wide-map	veh.fli.sum	amount	1640000	1	2014-07-22 50,000
+wide-map	veh.fli.sum	amount	1640000	2	2014-12-12 50,000
+wide-map	veh.fli.sum	amount	1640000	3	2015-01-16 50,000
+wide-map	veh.fli.sum	amount	1640000	4	2015-10-02 25,000
+wide-map	veh.fli.sum	amount	1640000	5	2016-03-10 50,000
+wide-map	veh.fli.sum	amount	1640000	6	2016-12-30 50,000
+wide-map	veh.fli.sum	amount	1640000	7	2017-10-27 100,000
+wide-map	veh.fli.sum	amount	1640000	8	2017-10-27 50,000
+wide-map	veh.fli.sum	amount	1640000	9	2018-04-10 300,000
+wide-map	veh.fli.sum	amount	1640000	10	2019-04-22 50,000
+wide-map	veh.fli.sum	amount	1640000	11	2019-09-05 130,000
+wide-map	veh.fli.sum	amount	1640000	12	2020-06-09 100,000
+wide-map	veh.fli.sum	amount	1640000	13	2020-07-23 30,000
+wide-map	veh.fli.sum	amount	1640000	14	2020-07-30 35,000
+wide-map	veh.fli.sum	amount	1640000	15	2021-01-12 347,000
+wide-map	veh.fli.sum	amount	1640000	16	2021-03-24 200,000
+wide-map	veh.fli.sum	amount	1640000	17	2021-11-08 23,000
+wide-map	hudson.fiscal	quote	Hudson Institute is the Commission's fiscal sponsor.	1	Hudson Institute is the Commission's fiscal sponsor. | Hudson Institute is the Commission's fiscal sponsor.
+wide-map	hudson.support	quote	New Venture Fund, the Commission's fiscal sponsor	1	Tax receipts will be provided by New Venture Fund, the Commission's fiscal sponsor.
+wide-map	hudson.nvf	amount	2000000	1	NEW VENTURE FUND | BIPARTISAN COMMISSION ON BIODEFENSE
+wide-map	pipe.sff.fai.2024	pipe_not_drawn	518000	1	Foundation for American Innovation $388,000 $66,000 $0 $64,000 $518,000 ($25,000) Lincoln Network, Inc. General support of Foundation for American Innovation Jaan Tallinn
+wide-map	pipe.sff.fai.2025	pipe_not_drawn	777000	1	Foundation for American Innovation (FAI) Main: $402,000 Freedom: $355,000 Fairness: $0 Mean: $21,000 $777,000 Speculation: ($130,000)
+wide-map	pipe.sff.govai.2025	pipe_not_drawn	756000	1	Centre for the Governance of AI (GovAI) Main: $0 Freedom: $7,000 Fairness: $318,000 Mean: $431,000 $756,000 Speculation: ($60,000)† Matching: {$696,000}‡
+wide-map	pipe.opaf.ari	pipe_not_added	2948728	1	AMERICANS FOR RESPONSIBLE INNOVATION 2948728 GENERAL SUPPORT
+wide-map	pipe.opaf.govai	pipe_not_added	400000	1	CENTRE FOR THE GOVERNANCE OF AI INC 400000 GENERAL SUPPORT
+wide-map	pipe.schmidt.cais	pipe_not_drawn	298000	1	2024 CENTER FOR ARTIFICIAL INTELLIGENCE SAFETY INC 298000 SAFEBENCH: LLM SAFETY BENCHMARKING COMPETITION
+wide-map	total.main	total	171688127	1	47055325 + 46705815 + 34207471 + 21456660 + 14626356 + 3690000 + 3446500 + 500000
+wide-map	pipe.anth.pfa	pipe_announced	40000000	1	Published Feb 12, 2026: Anthropic is contributing $20 million to Public First Action, a new bipartisan 501(c)(4) that will support public education about AI, promote safeguards, and ensure America leads the AI race. | Published Jul 21, 2026: We're contributing an additional $20 million to Public First Action, bringing our total support to $40 million. Both of our donations were made exclusively to support Public First Action's public education and policy mission, and cannot be used to influence the election of any candidate for federal, state, or local office.
+wide-map	pipe.cg.k80	pipe	47055325	1	grants-2617-0 2017-03-17 1125000
+wide-map	pipe.cg.k80	pipe	47055325	2	grants-2265-0 2018-02-06 510000
+wide-map	pipe.cg.k80	pipe	47055325	3	grants-1960-0 2019-02-22 4795803
+wide-map	pipe.cg.k80	pipe	47055325	4	grants-1554-0 2020-02-14 3457284
+wide-map	pipe.cg.k80	pipe	47055325	5	grants-10640-0 2022-06-08 3000000
+wide-map	pipe.cg.k80	pipe	47055325	6	grants-10638-0 2022-05-26 1250000
+wide-map	pipe.cg.k80	pipe	47055325	7	grants-18848-0 2023-10-27 2400000
+wide-map	pipe.cg.k80	pipe	47055325	8	grants-21640-0 2023-10-10 4250000
+wide-map	pipe.cg.k80	pipe	47055325	9	grants-14920-0 2023-05-04 5575238
+wide-map	pipe.cg.k80	pipe	47055325	10	grants-14737-0 2023-04-27 2492000
+wide-map	pipe.cg.k80	pipe	47055325	11	grants-13553-0 2023-01-30 1200000
+wide-map	pipe.cg.k80	pipe	47055325	12	grants-24043-0 2024-10-27 6600000
+wide-map	pipe.cg.k80	pipe	47055325	13	grants-37821-0 2025-09-11 7700000
+wide-map	pipe.cg.k80	pipe	47055325	14	grants-26105-0 2025-02-20 2700000
+wide-map	pipe.cg.govai	pipe	46705815	1	grants-1381-0 2020-05-29 450000 General Support
+wide-map	pipe.cg.govai	pipe	46705815	2	grants-8418-0 2021-12-31 2537600 AI Field Building
+wide-map	pipe.cg.govai	pipe	46705815	3	grants-11929-0 2022-09-20 19200 Research Assistant
+wide-map	pipe.cg.govai	pipe	46705815	4	grants-12040-0 2022-09-11 50532 Compute Strategy Workshop
+wide-map	pipe.cg.govai	pipe	46705815	5	grants-15414-0 2023-05-12 3000000 General Support
+wide-map	pipe.cg.govai	pipe	46705815	6	grants-24909-0 2024-11-27 600000 General Support
+wide-map	pipe.cg.govai	pipe	46705815	7	grants-24907-0 2024-11-27 400000 General Support
+wide-map	pipe.cg.govai	pipe	46705815	8	grants-23374-0 2024-10-04 2500000 General Support
+wide-map	pipe.cg.govai	pipe	46705815	9	grants-38506-0 2025-08-19 10900000 General Support
+wide-map	pipe.cg.govai	pipe	46705815	10	grants-28980-0 2025-06-15 2800000 General Support
+wide-map	pipe.cg.govai	pipe	46705815	11	grants-28982-0 2025-05-18 1000000 General Support
+wide-map	pipe.cg.govai	pipe	46705815	12	grants-26020-0 2025-02-27 2995207 General Support
+wide-map	pipe.cg.govai	pipe	46705815	13	grants-26103-0 2025-02-13 441613 AI Governance Field-building
+wide-map	pipe.cg.govai	pipe	46705815	14	grants-39725-0 2026-03-12 10691663 General Support
+wide-map	pipe.cg.govai	pipe	46705815	15	grants-39553-0 2026-02-12 8320000 General Support
+wide-map	pipe.cg.iaps	pipe	34207471	1	grants-19986-0 2024-04-22 828049
+wide-map	pipe.cg.iaps	pipe	34207471	2	grants-19335-0 2024-01-10 3011895
+wide-map	pipe.cg.iaps	pipe	34207471	3	grants-28740-0 2025-04-13 11510081
+wide-map	pipe.cg.iaps	pipe	34207471	4	grants-39721-0 2026-05-27 18857446
+wide-map	pipe.cg.ifp	pipe	21456660	1	grants-8212-0 2021-10-19 1615000 Policy Research (Predates Fund)
+wide-map	pipe.cg.ifp	pipe	21456660	2	grants-14329-0 2023-03-15 9341660 General Support (Predates Fund)
+wide-map	pipe.cg.ifp	pipe	21456660	3	grants-39794-0 2026-07-13 10500000 General Support
+wide-map	pipe.cg.cnas	pipe	14626356	1	grants-2458-0 2017-08-30 260000
+wide-map	pipe.cg.cnas	pipe	14626356	2	grants-2075-0 2018-09-25 400352
+wide-map	pipe.cg.cnas	pipe	14626356	3	grants-1284-0 2020-10-12 116744
+wide-map	pipe.cg.cnas	pipe	14626356	4	grants-1293-0 2020-10-02 24350
+wide-map	pipe.cg.cnas	pipe	14626356	5	grants-12691-0 2021-09-13 101187
+wide-map	pipe.cg.cnas	pipe	14626356	6	grants-1106-0 2021-03-19 250000
+wide-map	pipe.cg.cnas	pipe	14626356	7	grants-10947-0 2022-07-07 5149398
+wide-map	pipe.cg.cnas	pipe	14626356	8	grants-28730-0 2025-06-15 8324325
+wide-map	pipe.cg.fai	pipe	3690000	1	grants-16796-0 2023-06-28 552500 AI Safety Policy Advocacy
+wide-map	pipe.cg.fai	pipe	3690000	2	grants-24073-0 2024-07-29 423500 AI Safety Policy Research and Advocacy (Exit Grant)
+wide-map	pipe.cg.fai	pipe	3690000	3	grants-39457-0 2026-04-28 2714000 Energy Permitting Reforms
+wide-map	pipe.cg.ari	pipe	3446500	1	grants-23085-0 2024-08-20 3000000 General Support
+wide-map	pipe.cg.ari	pipe	3446500	2	grants-36548-0 2025-05-27 446500 Biosecurity Policy
+wide-map	pipe.cg.cfr	pipe	500000	1	grants-36875-0 2025-12-11 500000 Global Health Series
+wide-map	pipe.cg.cais	pipe	12485288	1	grants-12940-0 2022-11-16 5160000 General Support
+wide-map	pipe.cg.cais	pipe	12485288	2	grants-13593-0 2023-02-02 1433000 Philosophy Fellowship and NeurIPS Prizes
+wide-map	pipe.cg.cais	pipe	12485288	3	grants-15417-0 2023-04-18 4025729 General Support
+wide-map	pipe.cg.cais	pipe	12485288	4	grants-23700-0 2023-10-04 1866559 General Support (Exit Grant)
+wide-map	pipe.gv.hudson	pipe	7200000	1	2020-07-01 to 2021-06-30 350000 BIPARTISAN COMMISSION ON BIODEFENSE
+wide-map	pipe.gv.hudson	pipe	7200000	2	2021-07-01 to 2022-06-30 1350000 BIPARTISAN COMMISSION ON BIODEFENSE
+wide-map	pipe.gv.hudson	pipe	7200000	3	2022-07-01 to 2023-06-30 2600000 BIPARTISAN COMMISSION ON BIODEFENSE
+wide-map	pipe.gv.hudson	pipe	7200000	4	2023-07-01 to 2024-06-30 2600000 BIPARTISAN COMMISSION ON BIODEFENSE
+wide-map	pipe.gv.hudson	pipe	7200000	5	2024-07-01 to 2025-06-30 300000 BIPARTISAN COMMISSION ON BIODEFENSE
+wide-map	pipe.ledger.caisaf	pipe	3221000	1	2023-08-22 SFC 600,000 General support
+wide-map	pipe.ledger.caisaf	pipe	3221000	2	2024-04-18 SFC 720,000 General support
+wide-map	pipe.ledger.caisaf	pipe	3221000	3	2024-04-24 SFC 1,000,000 Unconditional gift
+wide-map	pipe.ledger.caisaf	pipe	3221000	4	2024-06-05 SFC 400,000 General support
+wide-map	pipe.ledger.caisaf	pipe	3221000	5	2024-11-15 SFC 501,000 General support
+wide-map	pipe.ledger.govai	pipe	911000	1	2024-02-29 FP-UK 5,000 Centre for the Governance of AI General support for GovAI
+wide-map	pipe.ledger.govai	pipe	911000	2	2021-12-08 FP-US 591,000 Centre for Effective Altruism General support for Centre for the Governance of AI
+wide-map	pipe.ledger.govai	pipe	911000	3	2023-02-28 SFF-spec 315,000 Effective Ventures Foundation General support for Centre for the Governance of AI
+wide-map	pipe.ledger.fai	pipe	707000	1	2023-12-27 FP-US 189,000 The Foundation for American Innovation General support
+wide-map	pipe.ledger.fai	pipe	707000	2	2024-11-21 FP-US 493,000 The Foundation for American Innovation General support
+wide-map	pipe.ledger.fai	pipe	707000	3	2024-07-12 SFF-spec 25,000 Lincoln Network For general operating support
+wide-map	pipe.sff.encode	pipe	50000+516000	1	Encode Justice $0 $21,000 $0 $29,000 $50,000 ($10,000)† March On Foundation General support of Encode Justice Jaan Tallinn
+wide-map	pipe.sff.encode	pipe	50000+516000	2	Encode AI Corporation Main: $12,000 Freedom: $504,000 Fairness: $0 Mean: $0 $516,000 Speculation: ($234,000)† Encode AI Corporation General support Jaan Tallinn
+wide-map	pipe.fli.encode	pipe	250000	1	Encode Amount recommended $250,000.00
+wide-map	pipe.schmidt.fdd	pipe	300000	1	2022 100000 SUPPORT FOR THE CENTER FOR CYBER TECHNOLOGY AND INNOVATION'S CYBERSPACE SOLARIUM COMMISSION 2.0
+wide-map	pipe.schmidt.fdd	pipe	300000	2	2023 100000 SUPPORT FOR FDD CENTER CYBER TECHNOLOGY AND INNOVATIONS CYBERSPACE SOLARIUM COMMISSION 2.0 (CSC 2.0)
+wide-map	pipe.schmidt.fdd	pipe	300000	3	2024 100000 CYBERSPACE SOLARIUM COMMISSION 2.0 SUPPORT 2024-2025

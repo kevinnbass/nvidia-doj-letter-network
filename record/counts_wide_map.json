@@ -1,0 +1,232 @@
+{
+ "counts": {
+  "total": 15,
+  "list_only": 6,
+  "list_groups": 5,
+  "money_core": 9,
+  "money_core_groups": 8,
+  "role_only": 1,
+  "core": 10,
+  "with_commission": 11,
+  "commission_groups": [
+   "hudson"
+  ],
+  "other_core": 3,
+  "tallinn_groups": [
+   "caisaf",
+   "encode"
+  ],
+  "schmidt_groups": [
+   "fdd"
+  ],
+  "former": 3,
+  "former_untied": 2,
+  "none_groups": [
+   "dp",
+   "tip"
+  ],
+  "none_signers": 2,
+  "not_tied": 4,
+  "nos_core": 9,
+  "nos_with": 10,
+  "signers_list": [
+   "4",
+   "6",
+   "7",
+   "11",
+   "12",
+   "14"
+  ],
+  "signers_core": [
+   "1",
+   "4",
+   "6",
+   "7",
+   "8",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15"
+  ],
+  "signers_with": [
+   "1",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15"
+  ],
+  "signers_role": [
+   "4",
+   "15"
+  ],
+  "signers_role_only": [
+   "15"
+  ],
+  "signers_former": [
+   "2",
+   "9",
+   "15"
+  ],
+  "signers_none": [
+   "3",
+   "10"
+  ],
+  "signers_not_tied": [
+   "2",
+   "3",
+   "9",
+   "10"
+  ],
+  "switch_a": false,
+  "switch_b": true,
+  "bodies_with_money": [
+   "ari",
+   "caisaf",
+   "cfr",
+   "cnas",
+   "encode",
+   "fai",
+   "fdd",
+   "govai",
+   "hudson",
+   "iaps",
+   "ifp",
+   "k80"
+  ],
+  "investors": [
+   "moskovitz",
+   "schmidt",
+   "tallinn"
+  ]
+ },
+ "tiles": {
+  "k80": [
+   "act.k80.1"
+  ],
+  "govai": [
+   "act.govai.1"
+  ],
+  "iaps": [
+   "act.iaps.4",
+   "act.iaps.3",
+   "act.iaps.2"
+  ],
+  "ifp": [
+   "act.ifp.7",
+   "act.ifp.6",
+   "act.ifp.5"
+  ],
+  "cnas": [
+   "act.cnas.6",
+   "act.cnas.5",
+   "act.cnas.4"
+  ],
+  "fai": [
+   "act.fai.1"
+  ],
+  "ari": [
+   "act.ari.7",
+   "act.ari.6",
+   "act.ari.5"
+  ],
+  "cfr": [
+   "act.cfr.4",
+   "act.cfr.5",
+   "act.cfr.3"
+  ]
+ },
+ "other": {
+  "cnas": [
+   "c0976",
+   "c0833"
+  ],
+  "govai": [
+   "c1236",
+   "c1234"
+  ],
+  "k80": [
+   "c1370"
+  ]
+ },
+ "order": [
+  "k80",
+  "govai",
+  "iaps",
+  "ifp",
+  "cnas",
+  "fai",
+  "ari",
+  "cfr",
+  "hudson",
+  "caisaf",
+  "encode",
+  "fdd",
+  "dp",
+  "tip"
+ ],
+ "searched": [
+  "ari",
+  "cfr",
+  "cnas",
+  "fai",
+  "govai",
+  "iaps",
+  "ifp",
+  "k80"
+ ],
+ "signer_group": {
+  "1": "encode",
+  "2": null,
+  "3": "tip",
+  "4": "ari",
+  "5": "hudson",
+  "6": "ifp",
+  "7": "fai",
+  "8": "caisaf",
+  "9": null,
+  "10": "dp",
+  "11": "cfr",
+  "12": "ari",
+  "13": "fdd",
+  "14": "govai",
+  "15": null
+ },
+ "acts": {
+  "total": 71,
+  "since": 17,
+  "reposts": 9,
+  "weaker": 10,
+  "gain": 6,
+  "first": "2023-10-04",
+  "last": "2026-12-05"
+ },
+ "pfa": {
+  "body": "Public First Action",
+  "amount": 40000000,
+  "parts": [
+   20000000,
+   20000000
+  ],
+  "verb": "announced",
+  "dates": "Feb. 12 and July 21, 2026",
+  "limit": "cannot be used to influence the election of any candidate for federal, state, or local office",
+  "founded": "Public First Action was founded by former Rep. Brad Carson (D-OK) and former Rep. Chris Stewart (R-UT)",
+  "roles": {
+   "4": "co-founder",
+   "15": "co-founder"
+  }
+ },
+ "schmidt_cais": {
+  "amount": 298000,
+  "verb": "paid",
+  "years": "2024",
+  "purpose": "SAFEBENCH: LLM SAFETY BENCHMARKING COMPETITION"
+ }
+}

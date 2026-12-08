@@ -1,0 +1,18 @@
+NOTICE
+
+The data in this repository are public records compiled from the sources named in sources/SOURCE_FILES.tsv and
+sources/SOURCES.tsv: Anthropic's own pages, Coefficient Giving's published grant list and pages, IRS Form 990 and 990-PF
+filings (held whole in sources/irs/, as the IRS publishes them), Jaan Tallinn's published ledger, the Survival and
+Flourishing Fund's and the Future of Life Institute's published tables, the letter of Nov. 18, 2026 as posted, and the
+named bodies' own pages. Public-record names, titles and amounts are given as filed or printed.
+
+Saved third-party pages are not reproduced: sources/SOURCES.tsv gives each page's address, the date it was saved, the
+sha256 of the copy that was read and the exact words the record rests on.
+
+The record files name each source by its source_id (SRC:<source_id>); sources/SOURCE_FILES.tsv gives each one's public
+address, the date it was saved and the sha256 of the copy that was read.
+
+The code, the records and the figures are by the repository's author. Their licence is to be stated by him; until then,
+no licence is granted beyond what the law allows without one.
+
+No font is included. The figures use Inter (Rasmus Andersson; SIL Open Font License 1.1), installed on the system.

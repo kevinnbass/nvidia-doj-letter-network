@@ -1,0 +1,4 @@
+pack_file	ported_from	sha256 of the original	changed
+build/signers_map.py	the signers map's build script as it stood when the posted figure was made (its first round)	1ba6f9dd17befd21af2b3860e1ad21935dfbd492313a84cd3e09e837ea84da77	paths, arguments, browser choice
+build/rulecount.py	the signers map's counting script as it stood when the posted figure was made (its first round)	51142caa769c432ebd5cf35ff0aad390fecb0c212b68c9890827a1b56d0d9820	paths
+build/wide_map.py	the wide flow map's build script (version 1, the posted figure)	38c65dd9843dcb604318afcfaaa1a5bc3ec540e61eed4c9b31b4f442209cd9a9	paths, arguments, browser choice

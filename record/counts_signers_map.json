@@ -1,0 +1,126 @@
+{
+ "by_the_rule": {
+  "former": 3,
+  "former_n": [
+   "2",
+   "9",
+   "15"
+  ],
+  "investor_keys": [
+   "moskovitz",
+   "schmidt",
+   "tallinn"
+  ],
+  "investors": 3,
+  "list_groups": 5,
+  "list_only": 6,
+  "none_group_keys": [
+   "dp",
+   "tip"
+  ],
+  "none_groups": 2,
+  "none_n": [
+   "3",
+   "10"
+  ],
+  "none_signers": 2,
+  "rule_w": 10,
+  "rule_w_groups": 9,
+  "rule_wo": 9,
+  "rule_wo_groups": 8,
+  "signers_list": [
+   "4",
+   "6",
+   "7",
+   "11",
+   "12",
+   "14"
+  ],
+  "signers_w": [
+   "1",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "11",
+   "12",
+   "13",
+   "14"
+  ],
+  "signers_wo": [
+   "1",
+   "4",
+   "6",
+   "7",
+   "8",
+   "11",
+   "12",
+   "13",
+   "14"
+  ],
+  "total": 15
+ },
+ "note": "build/rulecount.py on record/record_signers_map.tsv; (i) list_only, (ii) rule_wo, (iii) rule_w",
+ "without_the_schmidt_fund": {
+  "former": 3,
+  "former_n": [
+   "2",
+   "9",
+   "15"
+  ],
+  "investor_keys": [
+   "moskovitz",
+   "tallinn"
+  ],
+  "investors": 2,
+  "list_groups": 5,
+  "list_only": 6,
+  "none_group_keys": [
+   "dp",
+   "fdd",
+   "tip"
+  ],
+  "none_groups": 3,
+  "none_n": [
+   "3",
+   "10",
+   "13"
+  ],
+  "none_signers": 3,
+  "rule_w": 9,
+  "rule_w_groups": 8,
+  "rule_wo": 8,
+  "rule_wo_groups": 7,
+  "signers_list": [
+   "4",
+   "6",
+   "7",
+   "11",
+   "12",
+   "14"
+  ],
+  "signers_w": [
+   "1",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "11",
+   "12",
+   "14"
+  ],
+  "signers_wo": [
+   "1",
+   "4",
+   "6",
+   "7",
+   "8",
+   "11",
+   "12",
+   "14"
+  ],
+  "total": 15
+ }
+}
