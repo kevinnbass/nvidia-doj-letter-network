@@ -46,11 +46,11 @@ Placed, not yet posted. Its page: [`figures/frontier-act-praisers-funders/README
 
 Placed, not yet posted. A card of the parties' own words: Dario Amodei's posts, Anthropic's Advanced AI Framework, H.R. 9925 as introduced, and David Sacks's post. It stands on its own in [`figures/DB1-two-lines-card/`](figures/DB1-two-lines-card/): what cuts against it is in its `LIMITS.md`, and its `REPRODUCE.md` gives every step to rebuild it.
 
-## Same-day gifts by employer, against a shuffle of the days
+## Same-day gifts by employer, against the average shuffle of the days
 
 ![Same-day gifts by employer](figures/employer-same-day-bars/figure.png)
 
-**Gifts from Anthropic's and OpenAI's employees land on the same member of Congress on the same day about twice as often as a shuffle of the days gives. The 19 other employers: 0.53 to 1.28.**
+**Gifts from OpenAI's and Anthropic's employees land on the same member of Congress on the same day about twice as often as the average shuffle of the days gives. The other 19 employers stand between 0.5 and 1.3.**
 
 Placed, not yet posted. Its page: [`figures/employer-same-day-bars/README.md`](figures/employer-same-day-bars/README.md). It stands on its own: the table behind every bar, the build and what cuts against it (`LIMITS.md`) are in its folder; its input is the public line tables of the gifts study, named in its `REPRODUCE.md`.
 
