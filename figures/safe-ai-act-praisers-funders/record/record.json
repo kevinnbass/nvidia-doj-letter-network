@@ -1,0 +1,179 @@
+{
+ "groups": [
+  {
+   "group": "ari",
+   "org": "Americans for Responsible Innovation",
+   "who": "Brad Carson, President",
+   "words": "This is a gold standard proposal with bipartisan support ...",
+   "families": [
+    "cg"
+   ]
+  },
+  {
+   "group": "fli",
+   "org": "Future of Life Institute",
+   "who": "Hamza Chaudhry, AI and National Security Lead",
+   "words": "... proud to support this effort.",
+   "families": [
+    "cg",
+    "tl"
+   ]
+  },
+  {
+   "group": "secureai",
+   "org": "Alliance for Secure AI",
+   "who": "Brendan Steinhauser, CEO",
+   "words": "... Congress should turn this blueprint into law.",
+   "families": []
+  },
+  {
+   "group": "encode",
+   "org": "Encode",
+   "who": "Sunny Gandhi, Co-Executive Director",
+   "words": "The SAFE AI Act is the strongest frontier AI safety proposal that has been introduced in Congress.",
+   "families": [
+    "tl",
+    "sff",
+    "fli"
+   ]
+  },
+  {
+   "group": "aipn",
+   "org": "AI Policy Network",
+   "who": "Mark Beall, President",
+   "words": "That's how we make sure humans stay firmly in charge as these systems get more powerful.",
+   "families": []
+  },
+  {
+   "group": "dp",
+   "org": "Demand Progress",
+   "who": "Colin McGlynn, AI Policy Advisor",
+   "words": "Every member who says they want a national AI standard should cosponsor this bill.",
+   "families": []
+  }
+ ],
+ "tags": {
+  "ari.cg": {
+   "family": "cg",
+   "sum": 3446500,
+   "n": 2,
+   "rows": [
+    "R009",
+    "R014"
+   ],
+   "text": "$3,446,500 · 2 grants, 2024-2025"
+  },
+  "fli.cg": {
+   "family": "cg",
+   "sum": 1912000,
+   "n": 6,
+   "rows": [
+    "N01",
+    "N02",
+    "N03",
+    "N04",
+    "N05",
+    "N06"
+   ],
+   "text": "$1,912,000 · 6 grants, 2015-2020"
+  },
+  "fli.tl": {
+   "family": "tl",
+   "sum": 1640000,
+   "n": 17,
+   "rows": [
+    "N11",
+    "N12",
+    "N13",
+    "N14",
+    "N15",
+    "N16",
+    "N17",
+    "N18",
+    "N19",
+    "N20",
+    "N21",
+    "N22",
+    "N23",
+    "N24",
+    "N25",
+    "N26",
+    "N27"
+   ],
+   "text": "$1,640,000 · 17 rows, 2014-2021"
+  },
+  "encode.tl": {
+   "family": "tl",
+   "sum": 234000,
+   "n": 1,
+   "rows": [
+    "R029"
+   ],
+   "text": "$234,000 · 2025 · to Encode AI Corporation"
+  },
+  "encode.sff": {
+   "family": "sff",
+   "sum": 516000,
+   "n": 1,
+   "rows": [
+    "R033"
+   ],
+   "text": "$516,000 recommended · 2025"
+  },
+  "encode.fli": {
+   "family": "fli",
+   "sum": 250000,
+   "n": 1,
+   "rows": [
+    "R035"
+   ],
+   "text": "$250,000 recommended · 2024"
+  }
+ },
+ "values": {
+  "groups_n": "6",
+  "groups_word": "SIX",
+  "listed_n": "3",
+  "listed_sum": 7232500,
+  "listed_y0": "2014",
+  "listed_y1": "2025",
+  "none_n": "3",
+  "none_names": "Alliance for Secure AI, AI Policy Network, Demand Progress",
+  "fli_y0": "2014",
+  "fli_y1": "2021",
+  "listed_sum_m": "$7.2 million"
+ },
+ "listed_groups": [
+  "ari",
+  "fli",
+  "encode"
+ ],
+ "listed_rows": [
+  "R009",
+  "R014",
+  "N01",
+  "N02",
+  "N03",
+  "N04",
+  "N05",
+  "N06",
+  "N11",
+  "N12",
+  "N13",
+  "N14",
+  "N15",
+  "N16",
+  "N17",
+  "N18",
+  "N19",
+  "N20",
+  "N21",
+  "N22",
+  "N23",
+  "N24",
+  "N25",
+  "N26",
+  "N27",
+  "R029"
+ ]
+}

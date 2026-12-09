@@ -45,4 +45,10 @@ decimal: OpenAI's is 1.99 in the study's run and 1.96 in this one).
 `first_version_published_lines/` holds this folder's first version, drawn from the study's line tables as published before its
 recount of gifts reported twice (OpenAI 2.01, Anthropic 1.92). The numbers above replace it.
 
+Posted on Dec. 9, 2026 (https://x.com/kevinnbass/status/2130553667119948091); `figure.png` is the picture as posted. The
+gifts study has since published its own entry of this comparison on a later count (Anthropic 1.97 on 465 of 1,339 gifts; OpenAI
+1.99 on 19 of 236), which is the record where the two differ:
+https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/main/figures/SD6-same-day-employer-bars . The two
+study tables in this folder are the study's tables as they stood when the card was drawn; `LIMITS.md` opens with what differs.
+
 What cuts against it: `LIMITS.md`. How to rebuild it: `REPRODUCE.md`. Made by scripts and AI models; not checked by a person.

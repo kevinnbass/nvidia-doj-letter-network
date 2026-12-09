@@ -1,0 +1,5 @@
+claim_id	file	element	sentence	facts
+c01	record/elements.tsv	title	Coefficient Giving's grants index or Jaan Tallinn's ledger lists money to 3 of the 6 groups quoted praising the SAFE AI Act draft: $7.2 million, 2014 to 2025.	listed_n;groups_n;listed_sum_m;listed_y0;listed_y1
+c02	record/elements.tsv	sub	No funder found on the lists read for the other 3: Alliance for Secure AI, AI Policy Network, Demand Progress.	none_n;none_names
+c03	record/elements.tsv	kicker	THE SAFE AI ACT DISCUSSION DRAFT · THE SPONSORS' RELEASE OF DEC. 2, 2026 QUOTES SIX GROUPS	groups_word
+c04	record/elements.tsv	foot.against	Against it: the Future of Life Institute's rows are 2014 to 2021; 3 of the 6 groups have no funder found; a grant goes to a group, not to the person quoted.	fli_y0;fli_y1;none_n;groups_n

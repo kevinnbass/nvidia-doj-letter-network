@@ -1,0 +1,12 @@
+element	kind	template
+kicker	kicker	THE SAFE AI ACT DISCUSSION DRAFT · THE SPONSORS' RELEASE OF DEC. 2, 2026 QUOTES {groups_word} GROUPS
+title	title	Coefficient Giving's grants index or Jaan Tallinn's ledger lists money to {listed_n} of the {groups_n} groups quoted praising the SAFE AI Act draft: {listed_sum_m}, {listed_y0} to {listed_y1}.
+sub	subhead	No funder found on the lists read for the other {none_n}: {none_names}.
+legend.cg	legend	Coefficient Giving's grants index: grants awarded
+legend.tl	legend	Jaan Tallinn's ledger: money disbursed
+legend.sff	legend	Survival and Flourishing Fund 2025: recommended
+legend.fli	legend	Future of Life Institute 2024 grants: recommended
+legend.note	legend	The title's sum adds the first two lists only; the other two lists' amounts are not added to it.
+none	none	No funder found on the lists read
+foot.against	foot	Against it: the Future of Life Institute's rows are {fli_y0} to {fli_y1}; {none_n} of the {groups_n} groups have no funder found; a grant goes to a group, not to the person quoted.
+foot.src	foot	Made by scripts and AI models; not checked by a person. Sources: the sponsors' release of Dec. 2, 2026; the four lists named above. Tables, sources and build: github.com/kevinnbass/nvidia-doj-letter-network, figures/safe-ai-act-praisers-funders

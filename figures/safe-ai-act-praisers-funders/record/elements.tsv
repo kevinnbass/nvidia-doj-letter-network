@@ -1,0 +1,36 @@
+element	kind	text
+kicker	kicker	THE SAFE AI ACT DISCUSSION DRAFT · THE SPONSORS' RELEASE OF DEC. 2, 2026 QUOTES SIX GROUPS
+title	title	Coefficient Giving's grants index or Jaan Tallinn's ledger lists money to 3 of the 6 groups quoted praising the SAFE AI Act draft: $7.2 million, 2014 to 2025.
+sub	subhead	No funder found on the lists read for the other 3: Alliance for Secure AI, AI Policy Network, Demand Progress.
+legend.cg	legend	Coefficient Giving's grants index: grants awarded
+legend.tl	legend	Jaan Tallinn's ledger: money disbursed
+legend.sff	legend	Survival and Flourishing Fund 2025: recommended
+legend.fli	legend	Future of Life Institute 2024 grants: recommended
+legend.note	legend	The title's sum adds the first two lists only; the other two lists' amounts are not added to it.
+none	none	No funder found on the lists read
+foot.against	foot	Against it: the Future of Life Institute's rows are 2014 to 2021; 3 of the 6 groups have no funder found; a grant goes to a group, not to the person quoted.
+foot.src	foot	Made by scripts and AI models; not checked by a person. Sources: the sponsors' release of Dec. 2, 2026; the four lists named above. Tables, sources and build: github.com/kevinnbass/nvidia-doj-letter-network, figures/safe-ai-act-praisers-funders
+ari.org	org	Americans for Responsible Innovation
+ari.who	who	Brad Carson, President
+ari.words	quotation	"This is a gold standard proposal with bipartisan support ..."
+tag.ari.cg	tag	$3,446,500 · 2 grants, 2024-2025
+fli.org	org	Future of Life Institute
+fli.who	who	Hamza Chaudhry, AI and National Security Lead
+fli.words	quotation	"... proud to support this effort."
+tag.fli.cg	tag	$1,912,000 · 6 grants, 2015-2020
+tag.fli.tl	tag	$1,640,000 · 17 rows, 2014-2021
+secureai.org	org	Alliance for Secure AI
+secureai.who	who	Brendan Steinhauser, CEO
+secureai.words	quotation	"... Congress should turn this blueprint into law."
+encode.org	org	Encode
+encode.who	who	Sunny Gandhi, Co-Executive Director
+encode.words	quotation	"The SAFE AI Act is the strongest frontier AI safety proposal that has been introduced in Congress."
+tag.encode.tl	tag	$234,000 · 2025 · to Encode AI Corporation
+tag.encode.sff	tag	$516,000 recommended · 2025
+tag.encode.fli	tag	$250,000 recommended · 2024
+aipn.org	org	AI Policy Network
+aipn.who	who	Mark Beall, President
+aipn.words	quotation	"That's how we make sure humans stay firmly in charge as these systems get more powerful."
+dp.org	org	Demand Progress
+dp.who	who	Colin McGlynn, AI Policy Advisor
+dp.words	quotation	"Every member who says they want a national AI standard should cosponsor this bill."

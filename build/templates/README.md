@@ -36,7 +36,7 @@ Not yet posted. Its page: [`figures/wide-map-v2/README.md`](figures/wide-map-v2/
 
 **Coefficient Giving awarded grants to 4 of the 9 groups quoted praising the FRONTIER Act. Counting Jaan Tallinn's money, 5 of 9.**
 
-Placed, not yet posted. Its page: [`figures/frontier-act-praisers-funders/README.md`](figures/frontier-act-praisers-funders/README.md). It stands on its own: its record, sources, build, checks and limits are in its folder, and its `REPRODUCE.md` gives every step to rebuild it.
+Posted Dec. 9, 2026, 12:09 AM CST (https://x.com/kevinnbass/status/2130545264100331733). Its page: [`figures/frontier-act-praisers-funders/README.md`](figures/frontier-act-praisers-funders/README.md). It stands on its own: its record, sources, build, checks and limits are in its folder, and its `REPRODUCE.md` gives every step to rebuild it.
 
 ## The two lines card: 10^25 against 10^26
 
@@ -52,7 +52,15 @@ Placed, not yet posted. A card of the parties' own words: Dario Amodei's posts, 
 
 **Gifts from OpenAI's and Anthropic's employees land on the same member of Congress on the same day about twice as often as the average shuffle of the days gives. The other 19 employers stand between 0.5 and 1.3.**
 
-Placed, not yet posted. Its page: [`figures/employer-same-day-bars/README.md`](figures/employer-same-day-bars/README.md). It stands on its own: the table behind every bar, the build and what cuts against it (`LIMITS.md`) are in its folder; its input is the public line tables of the gifts study, named in its `REPRODUCE.md`.
+Posted Dec. 9, 2026, 12:42 AM CST (https://x.com/kevinnbass/status/2130553667119948091); `figure.png` is the picture as posted. Its page: [`figures/employer-same-day-bars/README.md`](figures/employer-same-day-bars/README.md). It stands on its own: the table behind every bar, the build and what cuts against it (`LIMITS.md`) are in its folder. The gifts study has since published its own entry of this comparison on a later count (Anthropic 1.97 on 465 of 1,339 gifts; OpenAI 1.99 on 19 of 236), which is the record where the two differ: [figures/SD6-same-day-employer-bars](https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/main/figures/SD6-same-day-employer-bars); the folder's `LIMITS.md` opens with what differs.
+
+## Who funds the groups that praised the SAFE AI Act draft
+
+![Who funds the groups that praised the SAFE AI Act draft](figures/safe-ai-act-praisers-funders/figure.png)
+
+**Coefficient Giving's grants index or Jaan Tallinn's ledger lists money to 3 of the 6 groups quoted praising the SAFE AI Act draft: $7.2 million, 2014 to 2025.**
+
+Placed, not yet posted. Its page: [`figures/safe-ai-act-praisers-funders/README.md`](figures/safe-ai-act-praisers-funders/README.md). It stands on its own: its record, sources, build, checks and limits are in its folder, and its `REPRODUCE.md` gives every step to rebuild it. Three of the six groups have no funder found on the lists read; `LIMITS.md` there comes first.
 
 ## What these maps say and do not say
 
@@ -95,7 +103,8 @@ python -I build/check.py
 | `figures/wide-map-v2/`, `record/wide-map-v2/`, `sources/wide-map-v2/`, `build/wide-map-v2/`, `audit/wide-map-v2/` | version 2 of the wide map, self-contained: its images, elements and claims, its record, sources, build, checks and audit |
 | `figures/frontier-act-praisers-funders/` | the map of who funds the nine groups Rep. Trahan's release quotes praising the FRONTIER Act, self-contained: record, sources, build, checks and limits |
 | `figures/DB1-two-lines-card/` | the two lines card (10^25 against 10^26), self-contained: every quotation with its source, record, build, checks and limits |
-| `figures/employer-same-day-bars/` | same-day gifts by employer against a shuffle of the days (21 employers), self-contained: the table behind every bar, the build, limits |
+| `figures/employer-same-day-bars/` | same-day gifts by employer against the average shuffle of the days (21 employers), as posted, self-contained: the table behind every bar, the build, limits |
+| `figures/safe-ai-act-praisers-funders/` | the six groups the sponsors' release of Dec. 2, 2026 quotes on the SAFE AI Act discussion draft and what four public funders' lists print for each, self-contained: record, sources, build, checks and limits |
 | `POSTED.md`, `READERS.md`, `REPRODUCE.md`, `AGENTS.md`, `llms.txt`, `NOTICE`, `CHANGES.md`, `MANIFEST.sha256` | `CHANGES.md`: what v0.1 held and what v1.0 adds |
 
 ## For AI agents

@@ -181,7 +181,8 @@ def build():
 def dollar_guard(docs):
     pool = ""
     for p in list((PACK / "record").rglob("*")) + list((PACK / "audit").rglob("*")) + list((PACK / "sources").glob("*.tsv")) \
-            + list((PACK / "sources" / "rows").glob("*.tsv")) + [PACK / "figures/signers-map/elements.tsv", PACK / "figures/wide-map/elements.tsv"]:
+            + list((PACK / "sources" / "rows").glob("*.tsv")) + [PACK / "figures/signers-map/elements.tsv", PACK / "figures/wide-map/elements.tsv"] \
+            + sorted((PACK / "figures").glob("*/record/**/*")):  # the records of the self-contained figure folders
         if p.is_file():
             pool += p.read_text(encoding="utf-8", errors="replace") + "\n"
     digits = set(re.sub(r"[,$]", "", x) for x in re.findall(r"\$[\d,]+(?:\.\d+)?", pool)) | set(re.findall(r"\d+", pool))

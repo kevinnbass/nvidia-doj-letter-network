@@ -1,0 +1,38 @@
+element	font_px_on_1500	px_at_560	lines	x	y	w	h	text
+kicker	23	8.59	1	26.0	22.0	1448.0	28.8	THE SAFE AI ACT DISCUSSION DRAFT · THE SPONSORS' RELEASE OF DEC. 2, 2026 QUOTES SIX GROUPS
+title	45	16.80	3	26.0	58.8	1448.0	151.2	Coefficient Giving's grants index or Jaan Tallinn's ledger lists money to 3 of the 6 groups quoted praising the SAFE AI Act draft: $7.2 million, 2014 to 2025.
+sub	27	10.08	1	26.0	219.9	1448.0	33.8	No funder found on the lists read for the other 3: Alliance for Secure AI, AI Policy Network, Demand Progress.
+legend.cg	23	8.59	1	53.0	269.7	536.5	28.8	Coefficient Giving's grants index: grants awarded
+legend.tl	23	8.59	1	789.0	269.7	424.5	28.8	Jaan Tallinn's ledger: money disbursed
+legend.sff	23	8.59	1	53.0	302.4	554.5	28.8	Survival and Flourishing Fund 2025: recommended
+legend.fli	23	8.59	1	789.0	302.4	546.9	28.8	Future of Life Institute 2024 grants: recommended
+legend.note	23	8.59	1	26.0	335.2	1448.0	28.8	The title's sum adds the first two lists only; the other two lists' amounts are not added to it.
+ari.org	28	10.45	2	26.0	392.9	340.0	64.4	Americans for Responsible Innovation
+ari.who	23	8.59	1	26.0	461.3	340.0	28.8	Brad Carson, President
+ari.words	27	10.08	2	388.0	392.9	520.0	67.5	"This is a gold standard proposal with bipartisan support ..."
+tag.ari.cg	23	8.59	1	930.0	392.9	387.2	28.8	$3,446,500 · 2 grants, 2024-2025
+fli.org	28	10.45	1	26.0	547.3	340.0	32.2	Future of Life Institute
+fli.who	23	8.59	2	26.0	583.5	340.0	57.5	Hamza Chaudhry, AI and National Security Lead
+fli.words	27	10.08	1	388.0	547.3	520.0	33.8	"... proud to support this effort."
+tag.fli.cg	23	8.59	1	930.0	547.3	373.3	28.8	$1,912,000 · 6 grants, 2015-2020
+tag.fli.tl	23	8.59	1	930.0	607.0	365.4	28.8	$1,640,000 · 17 rows, 2014-2021
+secureai.org	28	10.45	1	26.0	701.7	340.0	32.2	Alliance for Secure AI
+secureai.who	23	8.59	1	26.0	737.8	340.0	28.8	Brendan Steinhauser, CEO
+secureai.words	27	10.08	2	388.0	701.7	520.0	67.5	"... Congress should turn this blueprint into law."
+none.secureai	23	8.59	1	930.0	701.7	387.6	38.8	No funder found on the lists read
+encode.org	28	10.45	1	26.0	856.0	340.0	32.2	Encode
+encode.who	23	8.59	2	26.0	892.2	340.0	57.5	Sunny Gandhi, Co-Executive Director
+encode.words	27	10.08	3	388.0	856.0	520.0	101.2	"The SAFE AI Act is the strongest frontier AI safety proposal that has been introduced in Congress."
+tag.encode.tl	23	8.59	1	930.0	856.0	487.0	28.8	$234,000 · 2025 · to Encode AI Corporation
+tag.encode.sff	23	8.59	1	930.0	915.8	352.2	28.8	$516,000 recommended · 2025
+tag.encode.fli	23	8.59	1	930.0	975.5	358.3	28.8	$250,000 recommended · 2024
+aipn.org	28	10.45	1	26.0	1052.3	340.0	32.2	AI Policy Network
+aipn.who	23	8.59	1	26.0	1088.5	340.0	28.8	Mark Beall, President
+aipn.words	27	10.08	3	388.0	1052.3	520.0	101.2	"That's how we make sure humans stay firmly in charge as these systems get more powerful."
+none.aipn	23	8.59	1	930.0	1052.3	387.6	38.8	No funder found on the lists read
+dp.org	28	10.45	1	26.0	1206.6	340.0	32.2	Demand Progress
+dp.who	23	8.59	2	26.0	1242.8	340.0	57.5	Colin McGlynn, AI Policy Advisor
+dp.words	27	10.08	3	388.0	1206.6	520.0	101.2	"Every member who says they want a national AI standard should cosponsor this bill."
+none.dp	23	8.59	1	930.0	1206.6	387.6	38.8	No funder found on the lists read
+foot.against	23	8.59	2	26.0	1363.0	1448.0	57.5	Against it: the Future of Life Institute's rows are 2014 to 2021; 3 of the 6 groups have no funder found; a grant goes to a group, not to the person quoted.
+foot.src	23	8.59	2	26.0	1420.5	1448.0	57.5	Made by scripts and AI models; not checked by a person. Sources: the sponsors' release of Dec. 2, 2026; the four lists named above. Tables, sources and build: github.com/kevinnbass/nvidia-doj-letter-network, figures/safe-ai-act-praisers-funders
