@@ -46,6 +46,14 @@ Placed, not yet posted. Its page: [`figures/frontier-act-praisers-funders/README
 
 Placed, not yet posted. A card of the parties' own words: Dario Amodei's posts, Anthropic's Advanced AI Framework, H.R. 9925 as introduced, and David Sacks's post. It stands on its own in [`figures/DB1-two-lines-card/`](figures/DB1-two-lines-card/): what cuts against it is in its `LIMITS.md`, and its `REPRODUCE.md` gives every step to rebuild it.
 
+## Same-day gifts by employer, against a shuffle of the days
+
+![Same-day gifts by employer](figures/employer-same-day-bars/figure.png)
+
+**Gifts from Anthropic's and OpenAI's employees land on the same member of Congress on the same day about twice as often as a shuffle of the days gives. The 19 other employers: 0.53 to 1.28.**
+
+Placed, not yet posted. Its page: [`figures/employer-same-day-bars/README.md`](figures/employer-same-day-bars/README.md). It stands on its own: the table behind every bar, the build and what cuts against it (`LIMITS.md`) are in its folder; its input is the public line tables of the gifts study, named in its `REPRODUCE.md`.
+
 ## What these maps say and do not say
 
 - Each tie runs from a signer, to the group the letter prints beside the name, to a funder, to an investor that Anthropic's own Series A page names. On the wide map one more kind of tie is drawn: two signers co-founded Public First Action, the group Anthropic itself announced money for. That is a role, not money to a person.
@@ -87,6 +95,7 @@ python -I build/check.py
 | `figures/wide-map-v2/`, `record/wide-map-v2/`, `sources/wide-map-v2/`, `build/wide-map-v2/`, `audit/wide-map-v2/` | version 2 of the wide map, self-contained: its images, elements and claims, its record, sources, build, checks and audit |
 | `figures/frontier-act-praisers-funders/` | the map of who funds the nine groups Rep. Trahan's release quotes praising the FRONTIER Act, self-contained: record, sources, build, checks and limits |
 | `figures/DB1-two-lines-card/` | the two lines card (10^25 against 10^26), self-contained: every quotation with its source, record, build, checks and limits |
+| `figures/employer-same-day-bars/` | same-day gifts by employer against a shuffle of the days (21 employers), self-contained: the table behind every bar, the build, limits |
 | `POSTED.md`, `READERS.md`, `REPRODUCE.md`, `AGENTS.md`, `llms.txt`, `NOTICE`, `CHANGES.md`, `MANIFEST.sha256` | `CHANGES.md`: what v0.1 held and what v1.0 adds |
 
 ## For AI agents

@@ -11,3 +11,5 @@ The wide flow map, version 2 (`figures/wide-map-v2/`): placed, not yet posted. I
 Who funds the groups that praised the FRONTIER Act (`figures/frontier-act-praisers-funders/`): placed, not yet posted. Its image as it will be attached: `figures/frontier-act-praisers-funders/figure.png` (sha256 `49e10eb19fddc46789c7703994c1b1ed78fa118b43be9bd3033576aae9128ff2`).
 
 The two lines card (`figures/DB1-two-lines-card/`): placed, not yet posted. Its image as it will be attached: `figures/DB1-two-lines-card/figure.png` (sha256 `d80301390147619adc6e8b443b6aecd5fe18122c2e86f4b6a905737fee506373`).
+
+Same-day gifts by employer (`figures/employer-same-day-bars/`): placed, not yet posted. Its image as it will be attached: `figures/employer-same-day-bars/figure.png` (sha256 `0e5d196cec6ff22047032761c770a94a900644e9fd2c6df321623bf09b6074b7`).
