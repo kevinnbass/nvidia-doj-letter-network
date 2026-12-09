@@ -1,0 +1,61 @@
+element	kind	text	source
+kicker	kicker	REP. TRAHAN'S RELEASE OF JULY 28, 2026: "BROAD COALITION LAUDS BIPARTISAN FRONTIER ACT"	SRC:trahan-release line 4 (title), line 5 (date)
+title	title	Coefficient Giving awarded grants to {cg_n} of the {groups_n} groups quoted praising the FRONTIER Act: {cg_sum_words} since {cg_first_year}. Counting Jaan Tallinn's money, {cgt_n} of {groups_n}.	funder_rows.tsv in_network=yes; the_ten.tsv
+subhead	subhead	The same funder backs a critic: Coefficient Giving's list shows {ari_sum_words} to Americans for Responsible Innovation, which said the bill "Requires Critical Changes". {none_word} of the nine groups name no funder at all.	network.tsv ARI row; own_words.tsv ari; SRC:ari-frontier line 34
+seriesa	tie	Dustin Moskovitz and Jaan Tallinn are both named on Anthropic's 2021 Series A page; the round "was led by Jaan Tallinn".	SRC:anthropic-series-a line 27, published 2021-05-28 (line 5 of text.txt)
+f.cg.name	funder	Coefficient Giving	SRC:cg-rename
+f.cg.sub	funder	formerly Open Philanthropy; staff to Good Ventures, the foundation of Dustin Moskovitz and Cari Tuna	SRC:cg-rename line 86; SRC:cg-about line 120
+v.cg	funder	grants awarded, as its grants index lists them	funder_rows.tsv verb_on_page (index fields award_date, grant_amount)
+f.tl.name	funder	Jaan Tallinn	SRC:jaan-donations
+v.tl	funder	his ledger: disbursed	SRC:jaan-donations; funder_rows.tsv verb_on_page
+v.sff	funder	the Survival and Flourishing Fund: recommended	SRC:sff-2025 line 20 ("for Funder Jaan Tallinn"); SRC:sff-2024
+f.tl.sub	funder	never added together	SRC:jaan-donations; SRC:sff-2024; SRC:sff-2025
+f.fli.name	funder	Future of Life Institute	SRC:fli-2024-grants
+v.fli	funder	recommended	SRC:fli-2024-grants
+q1.org	quote	Institute for Law & AI (LawAI)	the_ten.tsv n=1; SRC:lawai-about (short name LawAI)
+q1.who	quote	Charlie Bullock	the_ten.tsv n=1
+q1.words	quote	by far the best AI safety bill ever introduced	SRC:trahan-release line 14
+q2.org	quote	Fathom	the_ten.tsv n=2
+q2.who	quote	Andrew Freedman	the_ten.tsv n=2
+q2.words	quote	The FRONTIER Act shows we can move fast and still get this right.	SRC:trahan-release
+q3.org	quote	Alliance for a Better Future	the_ten.tsv n=3
+q3.words	quote	a serious step forward	SRC:trahan-release line 15
+q4.org	quote	Alliance for Secure AI	the_ten.tsv n=4
+q4.who	quote	Caleb Knapp	the_ten.tsv n=4
+q4.words	quote	the strongest federal frontier bill to date	SRC:trahan-release
+q5.org	quote	AVERI	the_ten.tsv n=5
+q5.words	quote	undoubtedly a step in the right direction	SRC:trahan-release
+q6.who	quote	Nat Purser	the_ten.tsv n=6
+q6.words	quote	the strongest ai safety proposal to date	SRC:trahan-release line 18
+q7.org	quote	Encode AI	the_ten.tsv n=7
+q7.who	quote	Nathan Calvin	the_ten.tsv n=7
+q7.words	quote	very much a step in the right direction	SRC:trahan-release
+q8.org	quote	Carnegie Endowment	the_ten.tsv n=8
+q8.who	quote	Anton Leicht	the_ten.tsv n=8
+q8.words	quote	It's a good bill	SRC:trahan-release line 20
+q9.org	quote	Foundation for American Innovation (FAI)	the_ten.tsv n=9; SRC:averi-team prints (FAI)
+q9.who	quote	Samuel Hammond	the_ten.tsv n=9
+q9.words	quote	The FRONTIER Act gets the AI regulatory balance right	SRC:trahan-release line 21
+q10.org	quote	Canary Institute for AI Policy	the_ten.tsv n=10
+q10.who	quote	Daniel Parshall	the_ten.tsv n=10
+q10.words	quote	it's astounding	SRC:trahan-release line 22
+none	label	No funder found	counts: groups with no funder row
+ari.label	critic	NOT IN THE RELEASE	the_ten.tsv (ARI is not one of the ten)
+ari.org	critic	Americans for Responsible Innovation (ARI)	SRC:ari-frontier line 1
+ari.words	critic	Requires Critical Changes	SRC:ari-frontier line 34
+ari.date	critic	July 23, 2026	SRC:ari-frontier line 37
+t.fathom_averi	list	Fathom is among AVERI's funders (no amount)	funder_rows.tsv R041; SRC:averi-about line 44
+p.leicht	people	Carnegie's Anton Leicht is also a Senior Advisor at Fathom	SRC:fathom-about lines 89-90; SRC:carnegie-leicht
+foot1	footer	Grants as listed on Coefficient Giving's grants index, saved {cg_saved}; "disbursed" as in Tallinn's ledger; "recommended" as on SFF's and FLI's pages. A grant to a group is not money to the person quoted. Investors in Anthropic's 2021 Series A are not Anthropic.	funder_rows.tsv verb_on_page; sources.tsv
+foot2	footer	Tables, sources and build: github.com/kevinnbass/nvidia-doj-letter-network, figures/frontier-act-praisers-funders	sources.tsv
+tag.cg.lawai	tag	{cg.lawai.sum}	network.tsv; funder_rows.tsv
+tag.cg.averi	tag	{cg.averi.sum}	network.tsv; funder_rows.tsv
+tag.cg.carnegie	tag	{cg.carnegie.sum} ({cg.carnegie.ai_sum} titled AI)	network.tsv; funder_rows.tsv
+tag.cg.fai	tag	{cg.fai.sum}	network.tsv; funder_rows.tsv
+tag.cg.ari	tag	{cg.ari.sum}	network.tsv; funder_rows.tsv
+tag.tl.lawai	tag	{tl.lawai.sum}	network.tsv; funder_rows.tsv
+tag.tl.fai	tag	{tl.fai.sum}	network.tsv; funder_rows.tsv
+tag.tl.encode	tag	{tl.encode.sum}	network.tsv; funder_rows.tsv
+tag.sff.fai	tag	{sff.fai.sum}	network.tsv; funder_rows.tsv
+tag.sff.encode	tag	{sff.encode.sum}	network.tsv; funder_rows.tsv
+tag.fli.encode	tag	{fli.encode.sum}	network.tsv; funder_rows.tsv

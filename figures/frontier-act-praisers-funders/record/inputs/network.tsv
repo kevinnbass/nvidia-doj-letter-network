@@ -1,0 +1,59 @@
+funder	recipient_group	sum_usd_of_rows_read	years	rows	row_ids	verbs
+Coefficient Giving	Carnegie Endowment	8366504	2015,2017,2022,2023,2025,2026	8	R001,R002,R003,R007,R013,R017,R019,R021	grant (index fields award_date, grant_amount)
+Coefficient Giving	Institute for Law & AI	12312054	2023,2024,2025,2026	6	R004,R005,R008,R011,R015,R020	grant (index fields award_date, grant_amount)
+Coefficient Giving	Foundation for American Innovation	3690000	2023,2024,2026	3	R006,R010,R018	grant (index fields award_date, grant_amount)
+Coefficient Giving	Americans for Responsible Innovation (NOT one of the ten: asked for critical changes, SRC:ari-frontier)	3446500	2024,2025	2	R009,R014	grant (index fields award_date, grant_amount)
+Coefficient Giving	AI Verification & Evaluation Research Institute (AVERI)	5000000	2025	1	R012	grant (index fields award_date, grant_amount)
+Jaan Tallinn	Institute for Law & AI	682900	2021,2022,2023	4	R022,R023,R024,R025	disbursed
+Jaan Tallinn	Foundation for American Innovation	707000	2023,2024	3	R026,R027,R028	disbursed
+Jaan Tallinn	Encode AI	234000	2025	1	R029	disbursed
+Survival and Flourishing Fund	Foundation for American Innovation	1295000	2024,2025	2	R031,R034	recommended
+Survival and Flourishing Fund	Encode AI	516000	2025	1	R033	recommended
+Future of Life Institute	Encode AI	250000	2024	1	R035	Amount recommended (the page heads the list "Funds allocated")
+the AI Underwriting Company	AI Verification & Evaluation Research Institute (AVERI)	no amount printed	undated	1	R036	Our funders include
+Craig Falls	AI Verification & Evaluation Research Institute (AVERI)	no amount printed	undated	1	R038	Our funders include
+Geoff Ralston	AI Verification & Evaluation Research Institute (AVERI)	no amount printed	undated	1	R039	Our funders include
+Good Forever Foundation	AI Verification & Evaluation Research Institute (AVERI)	no amount printed	undated	1	R040	Our funders include
+Fathom	AI Verification & Evaluation Research Institute (AVERI)	no amount printed	undated	1	R041	Our funders include
+Halcyon Futures	AI Verification & Evaluation Research Institute (AVERI)	no amount printed	undated	1	R042	Our funders include
+Sympatico Ventures	AI Verification & Evaluation Research Institute (AVERI)	no amount printed	undated	1	R043	Our funders include
+several non-executive employees and alumni of frontier AI companies	AI Verification & Evaluation Research Institute (AVERI)	no amount printed	undated	1	R044	Our funders include
+Responsible Technology Youth Power Fund	Encode AI	no amount printed	undated	1	R051	Our funders include
+Heising-Simons Foundation	Encode AI	no amount printed	undated	1	R052	Our funders include
+Archewell Foundation	Encode AI	no amount printed	undated	1	R054	Our funders include
+We Are Family Foundation	Encode AI	no amount printed	undated	1	R055	Our funders include
+America’s Promise Alliance	Encode AI	no amount printed	undated	1	R057	Our funders include
+private donors including rank-and-file employees at the frontier AI companies	Encode AI	no amount printed	undated	1	R058	Our funders include
+Accenture	Carnegie Endowment	no amount printed	undated	1	R059	have received support from the following funders
+Amazon Web Services	Carnegie Endowment	no amount printed	undated	1	R060	have received support from the following funders
+Bank of America	Carnegie Endowment	no amount printed	undated	1	R061	have received support from the following funders
+Bill & Melinda Gates Foundation	Carnegie Endowment	no amount printed	undated	1	R062	have received support from the following funders
+BSA | The Software Alliance	Carnegie Endowment	no amount printed	undated	1	R063	have received support from the following funders
+Capital One	Carnegie Endowment	no amount printed	undated	1	R064	have received support from the following funders
+Carnegie Corporation of New York	Carnegie Endowment	no amount printed	undated	1	R065	have received support from the following funders
+Charles Koch Institute	Carnegie Endowment	no amount printed	undated	1	R066	have received support from the following funders
+Cisco	Carnegie Endowment	no amount printed	undated	1	R067	have received support from the following funders
+Commonwealth Bank of Australia	Carnegie Endowment	no amount printed	undated	1	R068	have received support from the following funders
+Craig Newmark Philanthropies	Carnegie Endowment	no amount printed	undated	1	R069	have received support from the following funders
+Cyber Security Agency, Singapore	Carnegie Endowment	no amount printed	undated	1	R070	have received support from the following funders
+Facebook	Carnegie Endowment	no amount printed	undated	1	R071	have received support from the following funders
+Frank Caufield	Carnegie Endowment	no amount printed	undated	1	R072	have received support from the following funders
+Irwin Federman	Carnegie Endowment	no amount printed	undated	1	R073	have received support from the following funders
+Kenneth Olivier and Angela Nomellini	Carnegie Endowment	no amount printed	undated	1	R074	have received support from the following funders
+Korea Foundation	Carnegie Endowment	no amount printed	undated	1	R075	have received support from the following funders
+Lynne Poole	Carnegie Endowment	no amount printed	undated	1	R076	have received support from the following funders
+Ministry of Foreign Affairs, Australia	Carnegie Endowment	no amount printed	undated	1	R077	have received support from the following funders
+Ministry of Foreign Affairs, Estonia	Carnegie Endowment	no amount printed	undated	1	R078	have received support from the following funders
+Ministry of Foreign Affairs, Germany	Carnegie Endowment	no amount printed	undated	1	R079	have received support from the following funders
+Ministry of Foreign Affairs, The Netherlands	Carnegie Endowment	no amount printed	undated	1	R080	have received support from the following funders
+Microsoft	Carnegie Endowment	no amount printed	undated	1	R081	have received support from the following funders
+Mozilla	Carnegie Endowment	no amount printed	undated	1	R082	have received support from the following funders
+Robert Muglia	Carnegie Endowment	no amount printed	undated	1	R083	have received support from the following funders
+Omidyar Network	Carnegie Endowment	no amount printed	undated	1	R084	have received support from the following funders
+Ruth Porat	Carnegie Endowment	no amount printed	undated	1	R086	have received support from the following funders
+Standard Chartered	Carnegie Endowment	no amount printed	undated	1	R087	have received support from the following funders
+SWIFT Institute	Carnegie Endowment	no amount printed	undated	1	R088	have received support from the following funders
+Twitter	Carnegie Endowment	no amount printed	undated	1	R089	have received support from the following funders
+WhatsApp	Carnegie Endowment	no amount printed	undated	1	R090	have received support from the following funders
+William and Flora Hewlett Foundation	Carnegie Endowment	no amount printed	undated	1	R091	have received support from the following funders
+William Draper	Carnegie Endowment	no amount printed	undated	1	R092	have received support from the following funders

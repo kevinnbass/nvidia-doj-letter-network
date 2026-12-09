@@ -1,0 +1,15 @@
+# Checks: only what a script of this folder tests
+
+Each line names the script and what it refuses. Run them from this folder's root.
+
+| script | what it tests | a fault it refuses |
+|---|---|---|
+| `build/make_record.py` | every drawn line's sum, number of rows, years and row ids, counted from `record/inputs/funder_rows.tsv`, must equal its row of `record/inputs/network.tsv`; the grants index rows must all have been saved on one day; every number in a drawn string is filled in from these counts | a line whose rows do not add up to its network row; a string naming a value the record does not have |
+| `build/build.py --measure` or `--render` | in the page itself (Chrome): every text at least 8.5 px when the picture is shown 560 px wide; no text wider than its box or outside its box; no two texts' boxes overlapping; nothing in the page's margin; the title at most 3 lines, the sub-head at most 3, the foot at most 4; no break inside a dollar amount, a date, a count such as "4 of the 9", a year span or the address; no drawn line passing over a text; each tie under the tiles ending at least 12 px inside its tile, with a dot at each end; the picture exactly 3000 by 3000 | any of these |
+| `build/check.py` | from `geometry.tsv` (read back from the rendered page): one money line for each funder and group with rows, no other; each line's sum equal to its `network.tsv` row and its rows; each width equal to 3 + 15 x the square root of (sum / 12,312,054), to 0.1 px; each line starting on the foot of its funder's box and ending inside the top edge of its group's tile; its colour its funder's; no line to a group with no funder row; the two ties thin, gray, one dotted (people) and one solid (a group's own funder list); the title's and sub-head's numbers counted again; every drawn quotation held, found, by `quotes.tsv`; straight quotation marks only; no string saying a grant bought a statement, that Anthropic funds or paid anyone, or that a funder asked for the praise | a moved sum, a wrong width, a line to the wrong tile, a curly mark, a refused phrase |
+| `build/check_claims.py --claims claims.tsv --texts .` | every claim in `claims.tsv` stands in `elements.tsv` as written; each fact it names is counted again from `record/inputs/` and `quotes.tsv` and stands in the sentence; every figure in it is one of its facts'; every quotation in it stands in a passage `quotes.tsv` holds | a sum, count, year or date that the tables do not give |
+| `build/reproduce.py --out <new folder>` | runs the three scripts above from this folder's own files and compares `record/record.json`, `elements.tsv`, `figure.png`, `figure.html`, `layout.tsv` and `geometry.tsv` with the files held here, byte for byte | any output that differs |
+
+`quotes.tsv` was made by finding every drawn quotation again in the saved pages: a quotation of the release counts as found only when the
+"said" that ends its statement names its speaker. The saved pages are not held here (`sources.tsv` gives each address, the day saved and
+the sha256 of the text read), so that search is not rerun by a script of this folder.

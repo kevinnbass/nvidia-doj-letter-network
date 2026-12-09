@@ -30,6 +30,22 @@ Posted {{posted:wide-map:posted_central}} ({{posted:wide-map:post}}). Its page: 
 
 Not yet posted. Its page: [`figures/wide-map-v2/README.md`](figures/wide-map-v2/README.md). It stands on its own: its record, sources, build and audit are under `record/wide-map-v2/`, `sources/wide-map-v2/`, `build/wide-map-v2/` and `audit/wide-map-v2/`, and `audit/wide-map-v2/REPRODUCE.md` gives every step to rebuild it.
 
+## Who funds the groups that praised the FRONTIER Act
+
+![Who funds the groups that praised the FRONTIER Act](figures/frontier-act-praisers-funders/figure.png)
+
+**Coefficient Giving awarded grants to 4 of the 9 groups quoted praising the FRONTIER Act. Counting Jaan Tallinn's money, 5 of 9.**
+
+Placed, not yet posted. Its page: [`figures/frontier-act-praisers-funders/README.md`](figures/frontier-act-praisers-funders/README.md). It stands on its own: its record, sources, build, checks and limits are in its folder, and its `REPRODUCE.md` gives every step to rebuild it.
+
+## The two lines card: 10^25 against 10^26
+
+![The two lines card](figures/DB1-two-lines-card/figure.png)
+
+**Dario Amodei says Anthropic tries to make proposals that advantage smaller competitors. Its own framework draws its compute line ten times lower than the House bill does.**
+
+Placed, not yet posted. A card of the parties' own words: Dario Amodei's posts, Anthropic's Advanced AI Framework, H.R. 9925 as introduced, and David Sacks's post. It stands on its own in [`figures/DB1-two-lines-card/`](figures/DB1-two-lines-card/): what cuts against it is in its `LIMITS.md`, and its `REPRODUCE.md` gives every step to rebuild it.
+
 ## What these maps say and do not say
 
 - Each tie runs from a signer, to the group the letter prints beside the name, to a funder, to an investor that Anthropic's own Series A page names. On the wide map one more kind of tie is drawn: two signers co-founded Public First Action, the group Anthropic itself announced money for. That is a role, not money to a person.
@@ -69,6 +85,8 @@ python -I build/check.py
 | `build/` | the build, the checks, the document maker, the expected hashes, the environment |
 | `audit/` | for each map, the independent reader's audit (`AUDIT.md`: what was compared, the verdict, what was false or missing, the planted faults) and its counts |
 | `figures/wide-map-v2/`, `record/wide-map-v2/`, `sources/wide-map-v2/`, `build/wide-map-v2/`, `audit/wide-map-v2/` | version 2 of the wide map, self-contained: its images, elements and claims, its record, sources, build, checks and audit |
+| `figures/frontier-act-praisers-funders/` | the map of who funds the nine groups Rep. Trahan's release quotes praising the FRONTIER Act, self-contained: record, sources, build, checks and limits |
+| `figures/DB1-two-lines-card/` | the two lines card (10^25 against 10^26), self-contained: every quotation with its source, record, build, checks and limits |
 | `POSTED.md`, `READERS.md`, `REPRODUCE.md`, `AGENTS.md`, `llms.txt`, `NOTICE`, `CHANGES.md`, `MANIFEST.sha256` | `CHANGES.md`: what v0.1 held and what v1.0 adds |
 
 ## For AI agents

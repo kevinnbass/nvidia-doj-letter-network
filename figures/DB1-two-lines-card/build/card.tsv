@@ -1,0 +1,29 @@
+element_id	row	kind	size_px_on_1500	text
+h1	top	headline	44	Dario Amodei says Anthropic tries to make proposals that advantage smaller competitors. Its own framework draws its compute line [[RATIO.words]] times lower than the House bill does.
+r1.who	1	label	23	1  WHAT DARIO AMODEI SAYS
+r1.meta	1	label	23	·  his post, [[X1.day]]
+r1.quote	1	quotation	38	"[[A1.claim]]"
+r2.who	2	label	23	2  THE LINE ANTHROPIC WROTE
+r2.meta	2	label	23	·  its Advanced AI Framework, [[FW.date]]
+r2.lead	2	quotation, small	25	"[[FW.leadin]]"
+r2.quote	2	quotation	38	"[[FW.compute]]"
+r2.money	2	quotation, small	25	"[[FW.money]]"
+r2.sem	2	news line, small	24	Semafor, [[SEM.day]]: "[[SEM.line]]"
+mk.a	mark	number	132	10^[[FW.exp]]
+mk.vs	mark	word	34	against
+mk.b	mark	number	132	10^[[B.exp]]
+mk.ratio	mark	words	46	[[RATIO.words]] times lower
+mk.a_lab	mark	label	24	Anthropic's framework (row 2)
+mk.b_lab	mark	label	24	the House bill (row 3)
+r3.who	3	label	23	3  THE LINE IN THE HOUSE BILL
+r3.meta	3	label	23	·  FRONTIER Act, [[B.num]], Sec. 2(12), introduced [[B.introduced]]
+r3.quote	3	quotation	38	"[[B.def12]]"
+r4.who	4	label	23	4  WHAT DAVID SACKS WROTE
+r4.meta	4	label	23	·  his post on the draft bill, [[X3.day]]
+r4.quote	4	quotation	38	"[[SK.charge]]"
+r4.small	4	quotation, small	25	"[[SK.sweep]]"
+st.who	strip	label	23	AND THE CEO, of that draft bill
+st.meta	strip	label	23	·  his post, [[X2.day_utc]]
+st.quote	strip	quotation	46	"[[A2.strip]]"
+foot1	foot	foot	23	Row 2 is Anthropic's framework, not the leaked draft. The bill's "frontier developer" has no money test; a "large frontier developer" has over [[B.rev]] in gross revenues and at least [[B.spend]] in AI-related development spending.
+foot2	foot	sources line	23	Sources: posts on X of Dario Amodei ([[X1.day]]; [[X2.day_utc]]) and David Sacks ([[X3.day]]) · Anthropic's Advanced AI Framework · [[B.num]] (govinfo.gov) · Semafor ([[SEM.day]]). Made by scripts and AI models; not checked by a person.

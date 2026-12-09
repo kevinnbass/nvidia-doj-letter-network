@@ -1,0 +1,29 @@
+element_id	row	kind	size_px_on_1500	text	rests_on
+h1	top	headline	44	Dario Amodei says Anthropic tries to make proposals that advantage smaller competitors. Its own framework draws its compute line ten times lower than the House bill does.	RATIO.words
+r1.who	1	label	23	1  WHAT DARIO AMODEI SAYS	
+r1.meta	1	label	23	·  his post, Aug. 15, 2026	X1.day
+r1.quote	1	quotation	38	"We try very hard to make proposals that disadvantage (slow down) frontier AI companies while *advantaging* smaller competitors."	A1.claim
+r2.who	2	label	23	2  THE LINE ANTHROPIC WROTE	
+r2.meta	2	label	23	·  its Advanced AI Framework, June 2026	FW.date
+r2.lead	2	quotation, small	25	"The proposed obligations apply to AI developers that meet both of the following criteria:"	FW.leadin
+r2.quote	2	quotation	38	"Develop AI models requiring more than 10^25 training FLOP."	FW.compute
+r2.money	2	quotation, small	25	"Earn more than $500 million in annual AI-derived revenue, or spend more than $1 billion per year on AI research and development."	FW.money
+r2.sem	2	news line, small	24	Semafor, Oct. 20, 2026: "That draft bill is a legislative version of an AI safety framework the company has been pitching for months, a company spokesperson told Semafor."	SEM.day; SEM.line
+mk.a	mark	number	132	10^25	FW.exp
+mk.vs	mark	word	34	against	
+mk.b	mark	number	132	10^26	B.exp
+mk.ratio	mark	words	46	ten times lower	RATIO.words
+mk.a_lab	mark	label	24	Anthropic's framework (row 2)	
+mk.b_lab	mark	label	24	the House bill (row 3)	
+r3.who	3	label	23	3  THE LINE IN THE HOUSE BILL	
+r3.meta	3	label	23	·  FRONTIER Act, H.R. 9925, Sec. 2(12), introduced July 23, 2026	B.num; B.introduced
+r3.quote	3	quotation	38	"... a foundation model that was trained using a quantity of computing power greater than 10^26 integer or floating-point operations."	B.def12
+r4.who	4	label	23	4  WHAT DAVID SACKS WROTE	
+r4.meta	4	label	23	·  his post on the draft bill, Oct. 17, 2026	X3.day
+r4.quote	4	quotation	38	"Dario has claimed that Anthropic designs rules to disadvantage frontier companies like his own while advantaging smaller competitors. This definition does the opposite."	SK.charge
+r4.small	4	quotation, small	25	"As written, however, it will eventually sweep in most of Silicon Valley, damaging the startup ecosystem."	SK.sweep
+st.who	strip	label	23	AND THE CEO, of that draft bill	
+st.meta	strip	label	23	·  his post, Dec. 7, 2026	X2.day_utc
+st.quote	strip	quotation	46	"I didn't actually read it myself ..."	A2.strip
+foot1	foot	foot	23	Row 2 is Anthropic's framework, not the leaked draft. The bill's "frontier developer" has no money test; a "large frontier developer" has over $50 million in gross revenues and at least $1 billion in AI-related development spending.	B.rev; B.spend
+foot2	foot	sources line	23	Sources: posts on X of Dario Amodei (Aug. 15, 2026; Dec. 7, 2026) and David Sacks (Oct. 17, 2026) · Anthropic's Advanced AI Framework · H.R. 9925 (govinfo.gov) · Semafor (Oct. 20, 2026). Made by scripts and AI models; not checked by a person.	X1.day; X2.day_utc; X3.day; B.num; SEM.day

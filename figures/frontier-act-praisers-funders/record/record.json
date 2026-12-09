@@ -1,0 +1,229 @@
+{
+ "cg_first_year": 2015,
+ "cg_groups": [
+  "averi",
+  "carnegie",
+  "fai",
+  "lawai"
+ ],
+ "cg_n": 4,
+ "cg_or_tallinn_groups": [
+  "averi",
+  "carnegie",
+  "encode",
+  "fai",
+  "lawai"
+ ],
+ "cg_rows_to_ten": 18,
+ "cg_saved": "Nov. 25, 2026",
+ "cg_sum_to_ten": 29368558,
+ "cgt_n": 5,
+ "groups": [
+  "abf",
+  "averi",
+  "canary",
+  "carnegie",
+  "encode",
+  "fai",
+  "fathom",
+  "lawai",
+  "secureai"
+ ],
+ "groups_n": 9,
+ "groups_no_funder_row": [
+  "abf",
+  "canary",
+  "fathom",
+  "secureai"
+ ],
+ "lines": {
+  "cg.ari": {
+   "ai_sum": 0,
+   "first_year": 2024,
+   "funder": "cg",
+   "group": "ari",
+   "n": 2,
+   "rows": [
+    "R009",
+    "R014"
+   ],
+   "sum": 3446500,
+   "verb": [
+    "grant (index fields award_date, grant_amount)"
+   ],
+   "years": "2024-2025"
+  },
+  "cg.averi": {
+   "ai_sum": 5000000,
+   "first_year": 2025,
+   "funder": "cg",
+   "group": "averi",
+   "n": 1,
+   "rows": [
+    "R012"
+   ],
+   "sum": 5000000,
+   "verb": [
+    "grant (index fields award_date, grant_amount)"
+   ],
+   "years": "2025"
+  },
+  "cg.carnegie": {
+   "ai_sum": 1201449,
+   "first_year": 2015,
+   "funder": "cg",
+   "group": "carnegie",
+   "n": 8,
+   "rows": [
+    "R001",
+    "R002",
+    "R003",
+    "R007",
+    "R013",
+    "R017",
+    "R019",
+    "R021"
+   ],
+   "sum": 8366504,
+   "verb": [
+    "grant (index fields award_date, grant_amount)"
+   ],
+   "years": "2015-2026"
+  },
+  "cg.fai": {
+   "ai_sum": 976000,
+   "first_year": 2023,
+   "funder": "cg",
+   "group": "fai",
+   "n": 3,
+   "rows": [
+    "R006",
+    "R010",
+    "R018"
+   ],
+   "sum": 3690000,
+   "verb": [
+    "grant (index fields award_date, grant_amount)"
+   ],
+   "years": "2023-2026"
+  },
+  "cg.lawai": {
+   "ai_sum": 75000,
+   "first_year": 2023,
+   "funder": "cg",
+   "group": "lawai",
+   "n": 6,
+   "rows": [
+    "R004",
+    "R005",
+    "R008",
+    "R011",
+    "R015",
+    "R020"
+   ],
+   "sum": 12312054,
+   "verb": [
+    "grant (index fields award_date, grant_amount)"
+   ],
+   "years": "2023-2026"
+  },
+  "fli.encode": {
+   "ai_sum": 0,
+   "first_year": 2024,
+   "funder": "fli",
+   "group": "encode",
+   "n": 1,
+   "rows": [
+    "R035"
+   ],
+   "sum": 250000,
+   "verb": [
+    "Amount recommended (the page heads the list \"Funds allocated\")"
+   ],
+   "years": "2024"
+  },
+  "sff.encode": {
+   "ai_sum": 0,
+   "first_year": 2025,
+   "funder": "sff",
+   "group": "encode",
+   "n": 1,
+   "rows": [
+    "R033"
+   ],
+   "sum": 516000,
+   "verb": [
+    "recommended"
+   ],
+   "years": "2025"
+  },
+  "sff.fai": {
+   "ai_sum": 0,
+   "first_year": 2024,
+   "funder": "sff",
+   "group": "fai",
+   "n": 2,
+   "rows": [
+    "R031",
+    "R034"
+   ],
+   "sum": 1295000,
+   "verb": [
+    "recommended"
+   ],
+   "years": "2024-2025"
+  },
+  "tl.encode": {
+   "ai_sum": 0,
+   "first_year": 2025,
+   "funder": "tl",
+   "group": "encode",
+   "n": 1,
+   "rows": [
+    "R029"
+   ],
+   "sum": 234000,
+   "verb": [
+    "disbursed"
+   ],
+   "years": "2025"
+  },
+  "tl.fai": {
+   "ai_sum": 0,
+   "first_year": 2023,
+   "funder": "tl",
+   "group": "fai",
+   "n": 3,
+   "rows": [
+    "R026",
+    "R027",
+    "R028"
+   ],
+   "sum": 707000,
+   "verb": [
+    "disbursed"
+   ],
+   "years": "2023-2024"
+  },
+  "tl.lawai": {
+   "ai_sum": 0,
+   "first_year": 2021,
+   "funder": "tl",
+   "group": "lawai",
+   "n": 4,
+   "rows": [
+    "R022",
+    "R023",
+    "R024",
+    "R025"
+   ],
+   "sum": 682900,
+   "verb": [
+    "disbursed"
+   ],
+   "years": "2021-2023"
+  }
+ },
+ "none_n": 4,
+ "quotations_n": 10
+}

@@ -1,0 +1,21 @@
+claim_id	file	sentence	facts	kind	element
+f01	elements.tsv	Coefficient Giving awarded grants to 4 of the 9 groups quoted praising the FRONTIER Act: $29.4 million since 2015.	cg_n;groups_n;cg_sum;cg_first	fact	title
+f02	elements.tsv	Counting Jaan Tallinn's money, 5 of 9.	cgt_n;groups_n	fact	title
+f03	elements.tsv	The same funder backs a critic: Coefficient Giving's list shows $3.4 million to Americans for Responsible Innovation, which said the bill "Requires Critical Changes".	ari	quotation	subhead
+f04	elements.tsv	Four of the nine groups name no funder at all.	none_n_word;groups_n_word	fact	subhead
+f05	elements.tsv	Dustin Moskovitz and Jaan Tallinn are both named on Anthropic's 2021 Series A page; the round "was led by Jaan Tallinn".	seriesa_year	quotation	seriesa
+f06	elements.tsv	REP. TRAHAN'S RELEASE OF JULY 28, 2026: "BROAD COALITION LAUDS BIPARTISAN FRONTIER ACT"	release_date;release_year	quotation	kicker
+f07	elements.tsv	Grants as listed on Coefficient Giving's grants index, saved Nov. 25, 2026	cg_saved	fact	foot1
+f08	elements.tsv	A grant to a group is not money to the person quoted.		fact	foot1
+f09	elements.tsv	Investors in Anthropic's 2021 Series A are not Anthropic.	seriesa_year	fact	foot1
+g.cg.lawai	elements.tsv	$12.3M	line.cg.lawai	fact	tag.cg.lawai
+g.cg.averi	elements.tsv	$5.0M	line.cg.averi	fact	tag.cg.averi
+g.cg.fai	elements.tsv	$3.7M	line.cg.fai	fact	tag.cg.fai
+g.cg.ari	elements.tsv	$3.4M	line.cg.ari	fact	tag.cg.ari
+g.tl.lawai	elements.tsv	$682,900	line.tl.lawai	fact	tag.tl.lawai
+g.tl.fai	elements.tsv	$707,000	line.tl.fai	fact	tag.tl.fai
+g.tl.encode	elements.tsv	$234,000	line.tl.encode	fact	tag.tl.encode
+g.sff.fai	elements.tsv	$1.3M	line.sff.fai	fact	tag.sff.fai
+g.sff.encode	elements.tsv	$516,000	line.sff.encode	fact	tag.sff.encode
+g.fli.encode	elements.tsv	$250,000	line.fli.encode	fact	tag.fli.encode
+g.cg.carnegie	elements.tsv	$8.4M ($1.2M titled AI)	line.cg.carnegie;carnegie_ai	fact	tag.cg.carnegie
