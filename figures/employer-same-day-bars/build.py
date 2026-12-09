@@ -94,7 +94,7 @@ def write(path, tab):
                         "" if m["ratio"] != m["ratio"] else f"{m['ratio']:.2f}"])
 
 
-def draw(tab, n_left, n_left_givers, fonts, path):
+def draw(tab, n_left, n_left_givers, fonts, path, pcol=False):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
@@ -121,6 +121,8 @@ def draw(tab, n_left, n_left_givers, fonts, path):
         y -= 0.0415
     sub = ["Each bar: the employer's gifts dated the same day as a gift from another of its employees to the same",
            "member, divided by the average of 1,000 shuffles of the days inside each month. 1.0 = the same as a shuffle."]
+    if pcol:
+        sub.append("Test: p is the share of the 1,000 shuffles (and the real count) that reach the real count. One-sided.")
     y -= 0.006
     for line in sub:
         fig.text(L, y, line, fontproperties=bold, fontsize=11.6, color=INK, va="top")
@@ -140,8 +142,15 @@ def draw(tab, n_left, n_left_givers, fonts, path):
         ax.text(m["ratio"] + 0.035, yy, f"{m['ratio']:.2f}", ha="left", va="center", fontproperties=xbold,
                 fontsize=(17 if red else 11.5), color=(REDC if red else INK))
         mean = f"{m['shuffle_mean']:.1f}" if m["shuffle_mean"] < 100 else f"{m['shuffle_mean']:,.0f}"
-        ax.text(xmax + 0.10, yy, f"{m['sharing']:,} of {m['gifts']:,} gifts · shuffle {mean}",
-                ha="left", va="center", fontproperties=reg, fontsize=8.4, color=MUTE)
+        if pcol:
+            ax.text(xmax + 0.08, yy, f"{m['sharing']:,} of {m['gifts']:,} · shuffle {mean}",
+                    ha="left", va="center", fontproperties=reg, fontsize=7.9, color=MUTE)
+            pv = (m["runs_at_or_above"] + 1) / (RUNS + 1)
+            ax.text(xmax + 1.31, yy, "p < 0.001" if m["runs_at_or_above"] == 0 else f"p = {pv:.3f}",
+                    ha="right", va="center", fontproperties=bold, fontsize=8.6, color=(REDC if red else INK))
+        else:
+            ax.text(xmax + 0.10, yy, f"{m['sharing']:,} of {m['gifts']:,} gifts · shuffle {mean}",
+                    ha="left", va="center", fontproperties=reg, fontsize=8.4, color=MUTE)
     ax.axvline(1.0, color=INK, lw=1.3, ls=(0, (4, 3)), zorder=3)
     ax.text(1.0, n - 0.38, "1.0 = the same as a shuffle", ha="center", va="bottom", fontproperties=bold, fontsize=9.6,
             color=INK)
@@ -155,8 +164,13 @@ def draw(tab, n_left, n_left_givers, fonts, path):
     ax.spines["bottom"].set_color(INK)
     ax.tick_params(axis="x", colors=MUTE, length=4)
     ax.set_xlabel("times the average shuffle", fontproperties=reg, fontsize=9.6, color=MUTE, labelpad=2)
-    ax.text(xmax + 0.10, n - 0.38, "same-day gifts of all · the average shuffle", ha="left", va="bottom",
-            fontproperties=bold, fontsize=7.9, color=MUTE)
+    if pcol:
+        ax.text(xmax + 0.08, n - 0.38, "same-day gifts of all · average shuffle", ha="left", va="bottom",
+                fontproperties=bold, fontsize=7.6, color=MUTE)
+        ax.text(xmax + 1.31, n - 0.38, "test", ha="right", va="bottom", fontproperties=bold, fontsize=7.6, color=MUTE)
+    else:
+        ax.text(xmax + 0.10, n - 0.38, "same-day gifts of all · the average shuffle", ha="left", va="bottom",
+                fontproperties=bold, fontsize=7.9, color=MUTE)
     fig.lines.append(plt.Line2D([L, 1 - L], [0.100, 0.100], color="#cfcabd", lw=0.8, transform=fig.transFigure))
     foot1 = ["A record of gifts shows who gave and who received, not why. An event, a joint fundraiser, a shared appeal or",
              "the day a committee enters its receipts can each put several givers on one day."]
@@ -183,6 +197,7 @@ def main():
     ap.add_argument("--fonts", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--no-draw", action="store_true")
+    ap.add_argument("--p-column", action="store_true", help="also draw figure_with_p_values.png: each bar with its shuffle-test p")
     a = ap.parse_args()
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
@@ -202,6 +217,9 @@ def main():
     if not a.no_draw:
         draw(tab, len(left), len({r["giver_id"] for r in left}), a.fonts, out / "figure.png")
         print("drawn", out / "figure.png")
+        if a.p_column:
+            draw(tab, len(left), len({r["giver_id"] for r in left}), a.fonts, out / "figure_with_p_values.png", pcol=True)
+            print("drawn", out / "figure_with_p_values.png")
     return 0
 
 

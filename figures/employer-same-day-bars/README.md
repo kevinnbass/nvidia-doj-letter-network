@@ -37,4 +37,10 @@ count again each time. A bar is the real count divided by the average of the 1,0
 lowest, highest). `left_out.tsv` lists the 28 gifts left out of other employers because the giver also appears under
 Anthropic. `record_1000.tsv` is the same count on gifts of $1,000 or more; it is not drawn.
 
+`figure_with_p_values.png` is the same picture with one more column: each employer's test. p is the share of the 1,000
+shuffles, with the real count added, that reach the real count: (shuffles at or above + 1) / 1,001, one-sided; "p < 0.001"
+where no shuffle reaches it.
+
+![the bars with each employer's test](figure_with_p_values.png)
+
 What cuts against it: `LIMITS.md`. How to rebuild it: `REPRODUCE.md`. Made by scripts and AI models; not checked by a person.

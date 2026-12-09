@@ -18,4 +18,6 @@ The shuffles are seeded (`SEED` and `RUNS` at the top of `build.py`), so the tab
 `figure.png` (sha256 `0e5d196cec6ff22047032761c770a94a900644e9fd2c6df321623bf09b6074b7`, 3000 by 3000) comes out byte for byte the same with the library versions
 above; another matplotlib version may draw text a pixel differently. Every number drawn is a cell of `record.tsv`.
 
+Add `--p-column` to step 2 to draw `figure_with_p_values.png` as well (sha256 `a2ed78355c0de7d3008b732b870f64048470578f75a91bc8885da94fd2c4cbb4`); the tables do not change.
+
 A control: change the dates of some lines in a copy of the input and run again; the counts change.
