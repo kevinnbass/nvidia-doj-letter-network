@@ -189,10 +189,21 @@ def foot_page(pages, pi):
     return int(foot[0][4])
 
 
+def report_page(pages, pi):
+    """Round 3: the page number Anthropic's report prints at the foot of a page: the one word of digits alone on the page's lowest
+    printed line, at its left edge (the section name follows it on that line)."""
+    ws = pages[pi][2]
+    low = max(w[1] for w in ws)
+    foot = [w for w in ws if abs(w[1] - low) < 2 and w[4].isdigit()]
+    assert len(foot) == 1 and foot[0][1] > 0.9 * pages[pi][1], ('no page number at the foot', pi + 1)
+    return int(foot[0][4])
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--scratch', required=True)
     ap.add_argument('--render', action='store_true')
+    ap.add_argument('--sources', help='round 3: the folder sources_kept_outside_the_entry (a company crop is cut only when it is given)')
     a = ap.parse_args()
     os.makedirs(a.scratch, exist_ok=True)
     memo_pdf = os.path.join(H, 'pages', 'new_york_assembly', 'a9449_memo.rendered.pdf')
@@ -201,8 +212,15 @@ def main():
     os.makedirs(os.path.join(H, 'crops'), exist_ok=True)
     cache = {}
     for c in card.CROPS:
-        pdf = os.path.join(H, c['file'])
-        src_sha = sha(os.path.join(H, c['source_file']))
+        if c.get('source') == 'company':  # round 3: a company PDF kept outside the entry; without --sources its crop is kept as cut
+            if not a.sources:
+                print(c['name'], 'kept as cut (no --sources)')
+                continue
+            pdf = os.path.join(a.sources, 'pages', c['file'])
+            src_sha = sha(pdf)
+        else:
+            pdf = os.path.join(H, c['file'])
+            src_sha = sha(os.path.join(H, c['source_file']))
         if pdf not in cache:
             cache[pdf] = card.words_of(pdf)
         im, pi, pages, first, nlines, split, xh = cut(pdf, c['passage'], c.get('mark'), c.get('unmark', ()), cache[pdf], card.CROP_AVAIL)
@@ -215,10 +233,10 @@ def main():
                 'source_sha256': src_sha, 'rendering_sha256': sha(pdf), 'page_of_rendering': pi + 1,
                 'printed_line_of_first_line': line_no,
                 'printed_line_of_last_line': last_no,
-                'line_kind': ('the number printed in the margin' if c.get('lines') == 'margin' else
+                'line_kind': ('none (the report prints no line numbers; its page number is printed at the foot, left, before the section name)' if c.get('lines') == 'report' else 'the number printed in the margin' if c.get('lines') == 'margin' else
                               'none (the transcript prints no line numbers; its page number is printed at the foot)' if c.get('lines') == 'foot'
                               else 'none (the memo prints no line numbers)'),
-                'printed_page_at_foot': foot_page(pages, pi) if c.get('lines') == 'foot' else '',
+                'printed_page_at_foot': (foot_page(pages, pi) if c.get('lines') == 'foot' else report_page(pages, pi) if c.get('lines') == 'report' else ''),
                 'printed_lines': nlines, 'passage': c['passage'], 'marked': c.get('mark') or c['passage'],
                 'long_lines_in_two_parts': split, 'x_height_px_as_cut': xh,
                 'how_cut': c['how'] + ('; ONE rectangle of the rendered page holding the passage\'s printed lines, as printed, on the page\'s own ground'

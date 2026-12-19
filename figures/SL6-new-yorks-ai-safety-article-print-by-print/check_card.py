@@ -9,8 +9,8 @@
 4. every crop: its JSON's source and rendering sha256 equal the files of pages/, its passage found in the claims or the print.
 5. searches.tsv: each absence found again, with its control.
 --plant: plants one fault in each check (a changed claim word, a count off by one, a number on a card, a crop of another file, a
-search term made present, round 2: a planted client and bill on card 2, a wrong printed page on a transcript crop, a changed word in card 2's headline quotation);
-every planted fault must be reported. 4b (round 2) checks card 2: each transcript crop's printed page against its page foot. Prints "check_card: all hold" or the failures."""
+search term made present, round 2: a planted client and bill on card 0 (round 3), another filer on a card (round 3), a wrong printed page on a transcript crop, a changed word in card 2's headline quotation);
+every planted fault must be reported. With --sources the company claims Q-A1, Q-A2, Q-D1 and the report crop are checked on the saved copies (round 3). 4b (round 2) checks card 2: each transcript crop's printed page against its page foot. Prints "check_card: all hold" or the failures."""
 import argparse, csv, hashlib, html, json, os, re, sys
 H = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(H, 'build'))
@@ -57,6 +57,16 @@ def found(path, q):
     return lo(q) in lo(html.unescape(re.sub(r'<[^>]+>', ' ', raw))) or lo(q) in lo(raw)
 
 
+def report_stream(pdf):
+    """Round 3: Anthropic's report, page after page, each page's foot line (page number, section name) left out."""
+    out = []
+    for pw, ph, ws in words(pdf):
+        if ws:
+            low = max(w[1] for w in ws)
+            out += [lo(w[4]) for w in ws if not (abs(w[1] - low) < 2 and low > 0.9 * ph)]
+    return ''.join(out)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--sources')
@@ -86,8 +96,10 @@ def main():
             if not a.sources:
                 notes.append(c['claim'] + ': not checked here (company copy kept outside the entry)')
                 continue
-            p = os.path.join(a.sources, docs['endorsing_sb53']['kept_outside_the_entry_as'])
-            if sha(p) != c['sha256'] or not found(p, c['quoted_passage']):
+            doc = [d for d in docs.values() if c['claim'] in d['claims'].split()][0]  # round 3: three company documents
+            p = os.path.join(a.sources, doc['kept_outside_the_entry_as'])
+            ok = lo(c['quoted_passage']) in report_stream(p) if p.endswith('.pdf') else found(p, c['quoted_passage'])
+            if sha(p) != c['sha256'] or not ok:
                 fails.append('company claim not on its saved copy: ' + c['claim'])
             continue
         if sha(c['page']) != c['sha256']:
@@ -118,6 +130,13 @@ def main():
         lay.append({'card': 'card1', 'kind': 'text', 'x': '0', 'y': '0', 'size': '70', 'text': 'and 64 more'})
     rest = cnt['a2026_total'] - cnt['tw_ca_any']  # round 2, card 2's small bar: the 2026 items not in California's words (126 - 84)
     allowed = {str(v) for v in cnt.values()} | {'53', '90', '20', '50', str(rest), '300'}  # SB 53; the rule's 90%, 20%, half; 300 dpi
+    # round 3, card 0: the search hits of "shall not deploy", the 2025 text's published count against SB 53 (1 of 63), and the top
+    # penalties as the prints give them in words (only where a held claim prints those words)
+    allowed |= {r['hits_S6953-B'] for r in tsv('searches.tsv')} | {r['hits_S8828'] for r in tsv('searches.tsv')}
+    o25 = [r for r in tsv('tables/overlap_ny2025_against_sb53.tsv') if r['part'] == 'ARTICLE']
+    allowed |= {str(sum(r['class'] == 'the same words' for r in o25)), str(len(o25))}
+    dollars = {'thirty million dollars': '30000000', 'three million dollars': '3000000'}
+    allowed |= {v for k, v in dollars.items() if any(k in c['quoted_passage'] for c in claims)}
     for r in tsv('dates.tsv'):
         allowed |= {str(int(x)) for x in re.findall(r'\d+', r['date_iso'])}
     for c in claims:
@@ -126,11 +145,29 @@ def main():
         if f.endswith('.json'):
             m = json.load(open(os.path.join('crops', f), encoding='utf-8'))
             allowed |= {str(m['page_of_rendering']), str(m['printed_line_of_first_line']), str(m['printed_line_of_last_line'])}
+    srch = {r['term']: r for r in tsv('searches.tsv')}['shall not deploy']
+    pen = [r for r in tsv('tables/numbers_side_by_side.tsv') if r['topic'] == 'civil penalties (attorney general)'][0]
+    o26 = [r for r in tsv('tables/overlap_ny2026_against_sb53.tsv') if r['part'] == 'ARTICLE']
+    top = lambda t: max(int(v) for k, v in dollars.items() if k in t)
+    before_after = {'bar_on_deploying': {'2025': int(srch['hits_S6953-B']), '2026': int(srch['hits_S8828'])},
+                    'top_civil_penalty': {'2025': top(pen['S6953-B_as_printed']), '2026': top(pen['S8828_as_printed'])},
+                    'same_words_as_california': {'2025': sum(r['class'] == 'the same words' for r in o25),
+                                                 '2026': sum(float(r['share_pct']) >= 90 for r in o26)}}
+    if P:
+        before_after['top_civil_penalty']['2026'] = 30000000
     for l in lay:
         if l['kind'] == 'text':
-            for n in re.findall(r'(?<![\w.])(\d[\d,]*)(?![\w])', l['text'].replace('§', ' ')):
+            t = re.sub(r'\$(\d+) million', lambda m: str(int(m.group(1)) * 1000000), l['text'])  # card 0's "$30 million"
+            for n in re.findall(r'(?<![\w.$])\$?(\d[\d,]*)(?![\w])', t.replace('§', ' ')):
                 if n.replace(',', '') not in allowed:
                     fails.append(f'number {n} on {l["card"]} not in counts, dates or claims: {l["text"][:60]}')
+        if l['kind'] == 'bar' and l['card'] == 'card0':  # round 3: card 0's before-and-after bars against the entry's own tables
+            key, rest0 = l['text'].split(':', 1)
+            side = rest0.split('=', 1)[0]
+            v = rest0.split('=', 1)[1].split(':')[0]
+            if v != str(before_after[key][side]):
+                fails.append(f'card 0 bar {key} {side} = {v}, the tables give {before_after[key][side]}')
+            continue
         if l['kind'] == 'bar':
             for k, v in re.findall(r'([^:=]+)=(\d+)', l['text']):
                 if int(v) not in cnt.values() and not (k.endswith('not') and int(v) == rest):
@@ -142,6 +179,16 @@ def main():
         m = json.load(open(os.path.join('crops', f), encoding='utf-8'))
         if P and f.startswith('c1_'):
             m['source_file'] = 'pages/new_york/S8828.pdf'
+        if m['source_file'].startswith('sources_kept_outside_the_entry/'):  # round 3: the report crop (a company PDF kept outside)
+            if not a.sources:
+                notes.append(f + ': not checked here (company PDF kept outside the entry)')
+                continue
+            p = os.path.join(a.sources, m['source_file'].split('/', 1)[1])
+            if sha(p) != m['source_sha256'] or sha(p) != m['rendering_sha256']:
+                fails.append('crop source sha256 differs: ' + f)
+            if lo(m['passage']) not in report_stream(p) or ct.find([words(p)[m['page_of_rendering'] - 1]], m['passage']) is None:
+                fails.append('crop passage not on its page: ' + f)
+            continue
         if sha(m['source_file']) != m['source_sha256']:
             fails.append('crop source sha256 differs: ' + f)
         rend = 'pages/new_york_assembly/a9449_memo.rendered.pdf' if m['source_file'].endswith('.html') else m['source_file']
@@ -180,17 +227,23 @@ def main():
     for r in lob:
         if tuple(r.values()) not in keyed:
             fails.append('lobbying row not in the saved answer: ' + r['form_submission_id'])
-    rowtext = ' '.join(l['text'] for l in lay if l['card'] == 'card2' and l['kind'] == 'text')
+    rowtext = ' '.join(l['text'] for l in lay if l['card'] == 'card0' and l['kind'] == 'text')  # round 3: the row is on card 0
     if P:
         rowtext += ' Planted Client Holdings LLC: bill A9999'
+    alltext = ' '.join(l['text'] for l in lay if l['kind'] == 'text')
+    if P:
+        alltext += ' Google'
+    for nm in ('Google', 'a16z', 'American Innovators', 'JENKINS', 'Jenkins'):  # round 3: no other filer on any card
+        if nm in alltext:
+            fails.append('another filer named on a card: ' + nm)
     names = {r['contractual_client_name'] for r in lob} | {'Anthropic PBC'}
     for nm in ['Anthropic PBC', 'Google Client Services LLC', 'a16z Capital Management, L.L.C.', 'American Innovators Network', 'Planted Client Holdings LLC']:
         if nm in rowtext and nm not in names:
-            fails.append('client on card 2 not in the lobbying rows: ' + nm)
+            fails.append('client on card 0 not in the lobbying rows: ' + nm)
     bills = {r['focus_identifying_number'] for r in lob}
     for b in re.findall(r'\b[AS]\d{4}\b', rowtext):
         if b not in bills:
-            fails.append('bill on card 2 not in the lobbying rows: ' + b)
+            fails.append('bill on card 0 not in the lobbying rows: ' + b)
     # 5 searches
     s25, s26 = stream('pages/new_york/S6953B.pdf'), stream('pages/new_york/S8828.pdf')
     for r in tsv('searches.tsv'):

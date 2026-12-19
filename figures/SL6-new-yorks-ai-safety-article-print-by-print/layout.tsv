@@ -1,4 +1,39 @@
 card	kind	x	y	size	text
+card0	text	135	110	70	NEW YORK'S AI SAFETY LAW, PRINT BY PRINT
+card0	text	135	240	104	Anthropic says it "worked with lawmakers to strengthen
+card0	text	135	350	104	and pass" New York's AI safety law. Between the text New
+card0	text	135	460	104	York signed in December 2025 and the text that replaced it
+card0	text	135	570	104	in March 2026, the bar on deploying went out and the top
+card0	text	135	680	104	civil penalty fell from $30 million to $3 million.
+card0	text	135	829	70	Anthropic, 2026 Public Benefit Report, pages 8 to 9: the sentence opens at the foot of
+card0	text	135	904	70	page 8 with "In 2025 and 2026, we"; it ends on page 9, cropped here as printed
+card0	crop	138	988	1888	a0_report_p9|worked with lawmakers to strengthen and pass California's SB|h=634
+card0	text	135	1674	72	THE TEXT SIGNED DEC. 19, 2025
+card0	text	1540	1674	72	THE TEXT SIGNED MARCH 27, 2026
+card0	text	135	1778	76	The bar on deploying ("shall not deploy"), sentences:
+card0	text	255	1864	96	1 sentence
+card0	bar	135	1868	120	bar_on_deploying:2025=1
+card0	text	1540	1864	96	0 sentences
+card0	bar	1540	1868	0	bar_on_deploying:2026=0
+card0	text	135	2027	76	The top civil penalty:
+card0	text	135	2113	96	$30,000,000
+card0	bar	135	2237	1285	top_civil_penalty:2025=30000000
+card0	text	1540	2113	96	$3,000,000
+card0	bar	1540	2237	128	top_civil_penalty:2026=3000000
+card0	text	135	2366	76	Sentences and numbered items in the same words as California's law:
+card0	text	135	2452	96	1 of 63
+card0	bar	135	2576	1285	same_words_as_california:2025=1:total=63
+card0	text	1540	2452	96	62 of 126
+card0	bar	1540	2576	1285	same_words_as_california:2026=62:total=126
+card0	text	135	2709	72	The State's lobbying data (data.ny.gov), one row, typeset:
+card0	text	175	2790	80	Anthropic PBC, lobbying report for January and February 2026: bill
+card0	text	175	2876	80	A9449; party lobbied: Governor Kathy Hochul.
+card0	text	175	2966	80	A report prints no position.
+card0	text	135	3091	76	The prints are the State's (New York Senate). California's is the bill Anthropic
+card0	text	135	3176	76	endorsed on Sept. 8, 2025. The rows count the search "shall not deploy" in each
+card0	text	135	3261	76	print, the penalty as each prints it, and the published count of California's wording.
+card0	text	135	3346	76	Shaded: the words this card is about; the report cropped from Anthropic's PDF at
+card0	text	135	3431	76	300 dpi. Long printed lines shown in two parts.
 card1	text	135	110	70	NEW YORK'S AI SAFETY LAW, PRINT BY PRINT
 card1	text	135	250	118	New York's first AI safety law had 63 sentences and
 card1	text	135	375	118	numbered items. Three months later, 11 stand in the
@@ -60,13 +95,8 @@ card2	text	135	3086	72	same or mostly
 card2	text	2129	2940	76	84
 card2	text	2636	2940	76	42
 card2	bar	2105	2936	760	floor_b:in California's words=84:not=42:total=126
-card2	text	135	3184	70	The State's lobbying reports, Jan. and Feb. 2026 (data.ny.gov rows, typeset):
-card2	text	175	3258	70	Anthropic PBC: bill A9449; party lobbied: Governor Kathy Hochul.
-card2	text	175	3332	70	Google Client Services LLC, a16z Capital Management, L.L.C., American Innovators
-card2	text	175	3404	70	Network, each through one firm: bills A9449 and S8828; parties: Assembly member Alex
-card2	text	175	3476	70	Bores, the Executive Chamber.
-card2	text	135	3550	70	A report prints no position. Shaded: the words this card is about. Transcript cropped from
-card2	text	135	3624	70	the Assembly's PDF at 300 dpi.
+card2	text	135	3184	70	Shaded: the words this card is about. Transcript cropped from the Assembly's PDF at 300
+card2	text	135	3258	70	dpi.
 card3	text	135	110	70	NEW YORK'S AI SAFETY LAW, PRINT BY PRINT
 card3	text	135	240	112	The top civil penalty: thirty million dollars, then three
 card3	text	135	355	112	million.

@@ -1,6 +1,6 @@
 {
  "crop": "c3_memo_purpose",
- "card": 0,
+ "card": null,
  "label": "New York State Assembly, memorandum in support of A9449 (same as S8828), sponsor Bores: PURPOSE",
  "source_file": "pages/new_york_assembly/a9449_summary_actions_memo.html",
  "source_sha256": "0041705fba14f0c67938f3df6c14d081b21897ee999d63d3d7998fc0057bcb04",

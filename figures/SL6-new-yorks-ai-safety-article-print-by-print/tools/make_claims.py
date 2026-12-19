@@ -120,14 +120,37 @@ def foot(pdf, pdf_page):
     return f[0][4]
 
 
-LOBBY = [('L01', '788490', 'Executive Chamber', 'card 2 rows; long and medium texts ("Anthropic\'s own lobbying report ... names the amendment bill and one party lobbied: the Governor")'),
-         ('L02', '792371', 'NYS Assembly', 'card 2 rows; long text (Google Client Services, the sponsor, one firm)'),
-         ('L03', '792358', 'NYS Assembly', 'card 2 rows; long text (a16z Capital Management)'),
-         ('L04', '791882', 'NYS Assembly', 'card 2 rows; long text (American Innovators Network)'),
-         ('L05', '792371', 'Executive Chamber', "card 2 rows; long text (the Governor's office)")]
+LOBBY = [('L01', '788490', 'Executive Chamber', 'card 0 row (round 3); long text ("Anthropic\'s own lobbying report ... names that amendment bill and one party lobbied: the Governor"); first line 3'),
+         ('L02', '792371', 'NYS Assembly', 'NOTES only (round 3: on no card, in no text)'),
+         ('L03', '792358', 'NYS Assembly', 'NOTES only (round 3: on no card, in no text)'),
+         ('L04', '791882', 'NYS Assembly', 'NOTES only (round 3: on no card, in no text)'),
+         ('L05', '792371', 'Executive Chamber', 'NOTES only (round 3: on no card, in no text)')]
 COMPANY = [('Q-A1', 'Anthropic, "Anthropic is endorsing SB 53" (web page; the page prints "Published Sep 8, 2025")',
             'Anthropic is endorsing SB 53, the California bill that governs powerful AI systems built by frontier AI developers like Anthropic.',
-            'https://www.anthropic.com/news/anthropic-is-endorsing-sb-53', 'long text ("the law Anthropic endorsed in September 2025"); short text')]
+            'https://www.anthropic.com/news/anthropic-is-endorsing-sb-53', 'long text ("the bill Anthropic endorsed"); card 0 foot', 'endorsing_sb53'),
+           # round 3 (task FIX E3): Anthropic's own words. (A) its 2026 Public Benefit Report, PDF pages 8 to 9, the sentence as printed
+           # (its own curly apostrophes); (D) its page of Dec. 18, 2026, the whole sentence that holds the words the long text gives
+           ('Q-A2', 'Anthropic, 2026 Public Benefit Report, PDF pages 8 to 9 (the sentence opens at the foot of page 8 and ends on page 9; page numbers printed at each foot)',
+            'In 2025 and 2026, we worked with lawmakers to strengthen and pass California\u2019s SB 53, New York\u2019s RAISE Act, and Illinois\u2019s SB 315.',
+            'https://assets.claude.com/a9ceec76a54d28d27affffcdab6faf7c142cd587.pdf',
+            'card 0 headline and crop; long text (quoted whole), medium text ("worked with lawmakers to strengthen and pass"); CLAIM_280; release claim B; first lines 1 and 3', 'public_benefit_report_2026'),
+           ('Q-D1', 'Anthropic, "Expanding our safeguards on AI research" (web page; the page prints "Published Dec 18, 2026"); the sentence before it: "These steps are voluntary."',
+            'We would prefer them not to be: we support laws that would apply to every frontier developer, including us, with waiting periods of perhaps 60\u201390 days and government power to block training runs or model releases.',
+            'https://www.anthropic.com/news/expanding-safeguards-ai-research',
+            'long text (paraphrase: "this month Anthropic said it supports a government power to block model releases"); NOTES', 'expanding_safeguards_dec18')]
+REPORT_PLANTED = 'In 2025 and 2026, we worked with lawmakers to weaken and pass California\u2019s SB 53, New York\u2019s RAISE Act, and Illinois\u2019s SB 315.'
+
+
+def report_stream(pdf):
+    """Round 3: letters and digits of Anthropic's report, page after page, each page's foot line (its page number and section
+    name, the lowest printed line) left out, so a sentence that runs from one page to the next is found whole."""
+    out = []
+    for pw, ph, ws in ct.words_of(pdf):
+        if not ws:
+            continue
+        low = max(w[1] for w in ws)
+        out += [lo(w[4]) for w in ws if not (abs(w[1] - low) < 2 and low > 0.9 * ph)]
+    return ''.join(out)
 DATES = [('2025-09-08', 'Anthropic page "Anthropic is endorsing SB 53" (a posting date)', 'Published Sep 8, 2025', 'company document: record/company_documents.tsv endorsing_sb53 (not in this entry)'),
          ('2025-09-29', 'California SB 53 approved and chaptered', 'APPROVED 2025-09-29; CHAPTERED 2025-09-29', CA),
          ('2025-12-19', 'S6953-B signed (chapter 699 of 2025); approval memo 76 listed the same day', '12/19/2025 SIGNED CHAP.699 ; 12/19/2025 APPROVAL MEMO.76', H25),
@@ -223,13 +246,14 @@ def main():
         rows.append((cid, f"New York State lobbying row (data.ny.gov t9kf-dqbc), form {fid}, {r[0]['contractual_client_name']}, Jan/Feb 2026, A9449",
                      q, LJ, sha(LJ), '', "read in the State's saved answer; found again by script (a planted client name is not found)", used))
     docs = {r['document']: r for r in ct.tsv(os.path.join(H, 'record', 'company_documents.tsv'))}
-    for cid, what, q, addr, used in COMPANY:
-        d = docs['endorsing_sb53']
+    for cid, what, q, addr, used, doc in COMPANY:
+        d = docs[doc]
         how = 'read on the saved copy kept outside the entry (sha256 beside); not checked here'
         if a.sources:
             p = os.path.join(a.sources, d['kept_outside_the_entry_as'])
-            if sha(p) != d['sha256'] or not find(p, q)[0]:
-                raise SystemExit('company claim not found on its saved copy: ' + cid)
+            ok = (lo(q) in report_stream(p) and lo(REPORT_PLANTED) not in report_stream(p)) if p.endswith('.pdf') else find(p, q)[0]
+            if sha(p) != d['sha256'] or not ok:
+                raise SystemExit('company claim not found on its saved copy (or its planted twin found): ' + cid)
             how = 'read on the saved copy kept outside the entry (sha256 beside); found again by script'
         rows.append((cid, what, q, addr, d['sha256'], '', how, used))
     with open(os.path.join(H, 'claims.tsv'), 'w', encoding='utf-8') as f:

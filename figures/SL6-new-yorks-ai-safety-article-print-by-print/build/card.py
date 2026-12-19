@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""card.py: draws the four cards of this entry from counts.tsv, tables/neither_by_kind.tsv and crops/.
+"""card.py: draws the five cards of this entry (round 3: card 0 leads) from counts.tsv, tables/neither_by_kind.tsv and crops/.
   python3 -I -B build/build_cards.py --out <folder>
 Writes the cards named in CARDS (upload order) and layout.tsv (every text, bar and crop drawn, with its place).
 The drawing and crop tools are build/card_tools.py (the model entry's, unchanged). A crop is set whole, at the scale that
@@ -12,9 +12,9 @@ from card_tools import PAPER, INK, SECOND, MUTED, HAIR, ACCENT, ACCENT_TEXT, LIG
 
 BLUE, TEAL = '#275a82', '#31736b'   # the site's own side colours: California's words; in both texts
 PALE = '#f3dcd0'                    # the palest step of the accent ("partly")
-CARDS = ['card_1_the_count_63_sentences_and_items_11_stand_in_the_new_text.png', 'card_2_the_sponsor_on_the_assembly_floor.png',
+CARDS = ['card_0_anthropics_own_words_and_the_two_prints.png', 'card_1_the_count_63_sentences_and_items_11_stand_in_the_new_text.png', 'card_2_the_sponsor_on_the_assembly_floor.png',
          'card_3_the_top_civil_penalty_and_who_is_covered_as_printed.png', 'card_4_the_harm_line_and_what_stands_in_neither_text.png']
-KICKS = {k: "NEW YORK'S AI SAFETY LAW, PRINT BY PRINT" for k in (1, 2, 3, 4)}  # round 2: "law", not "article" (a reader took "article" for a news article)
+KICKS = {k: "NEW YORK'S AI SAFETY LAW, PRINT BY PRINT" for k in (1, 2, 3, 4, 5)}  # round 3: five pictures, page marks 1 / 5 to 5 / 5  # round 2: "law", not "article" (a reader took "article" for a news article)
 ct.CARDS, ct.KICKS = CARDS, KICKS
 H_MAX = 3750
 
@@ -54,11 +54,11 @@ CROPS = [
     dict(name='c3_disclosure_2026', card=4, **A26, label='2026: S8828, § 1428.1, page {p}, {l} (the sentence opens on line 24: "Except as otherwise provided in this section")',
          passage='provided in this section, no large frontier developer may develop, deploy, or operate a frontier model, in whole or in part in New York state, without having a current disclosure statement filed with the office and paying the required share.',
          mark=['without having a current disclosure statement filed with the', 'office and paying the required share']),
-    dict(name='c3_memo_purpose', card=0, **MEMO,  # round 2: not drawn (round 1's card 4 left the pictures); kept in the pack's tables
+    dict(name='c3_memo_purpose', card=None, **MEMO,  # round 2: not drawn (round 1's card 4 left the pictures); kept in the pack's tables
          label='New York State Assembly, memorandum in support of A9449 (same as S8828), sponsor Bores: PURPOSE',
          passage='PURPOSE OR GENERAL IDEA OF BILL: The purpose of this bill is to effectuate an amendment to Chapter 699 of the laws of 2025 (approval memo 76) relating to implementing a frontier AI framework that establishes safety protocols and discloses potential risks to the State.',
          mark=['effectuate an amendment to Chapter 699 of the laws of 2025 (approval memo 76)']),
-    dict(name='c3_memo_justification', card=0, **MEMO,  # round 2: not drawn
+    dict(name='c3_memo_justification', card=None, **MEMO,  # round 2: not drawn
          label='The same memorandum: JUSTIFICATION',
          passage='This chapter makes amendments to clarify Chapter 699 of the laws of 2025.',
          mark='makes amendments to clarify'),
@@ -70,11 +70,21 @@ CROPS = [
          label="(B) The transcript, page {pp} as printed at its foot; the line above opens \"MR. BORES: Thank you, Madam Speaker. This bill\"; the sentence that begins \"It keeps the intent\" ends on page 12: \"protections for New Yorkers.\"",
          passage="represents the chapter amendments to the RAISE Act as passed by the Legislature last year and has been negotiated with the Governor and the Senate. It keeps the intent of the original legislation while making amendments and restructuring it such that it is more consistent with California's SB 53 and establishes a nationwide standard for how we will regulate Frontier AI, while still maintaining seven or eight places where it goes beyond California's rules and provides real, new",
          mark=['negotiated with the Governor and the Senate', "more consistent with California's SB 53"]),
+    # round 3: Anthropic's own words, its 2026 Public Benefit Report, page 9 (the sentence opens at the foot of page 8). A company
+    # document: its saved copy is kept OUTSIDE the entry (sources_kept_outside_the_entry/pages/anthropic/); only the crop is in the pack
+    dict(name='a0_report_p9', card=0, source='company', file='anthropic/public_benefit_report_2026.pdf',
+         source_file='sources_kept_outside_the_entry/pages/anthropic/public_benefit_report_2026.pdf', lines='report',
+         how="Anthropic's PDF (its saved copy, kept outside the entry) rendered by pdftoppm at 300 dpi",
+         label=('Anthropic, 2026 Public Benefit Report, pages 8 to 9: the sentence opens at the foot of page 8 with "In 2025 and 2026, we"; '
+                'it ends on page {pp}, cropped here as printed'),
+         passage="worked with lawmakers to strengthen and pass California's SB 53, New York's RAISE Act, and Illinois's SB 315.",
+         mark=["strengthen and pass California's SB 53, New York's", 'RAISE Act']),
 ]
-DRAWN = [c for c in CROPS if c['card']]   # the crops on the four cards
+DRAWN = [c for c in CROPS if c['card'] is not None]   # the crops on the five cards (round 3: card 0 is the new lead card)
 
 
 FLOOR_XH = 5.02 * W / 390   # round 2: the transcript crops drawn just over the 5 px floor at 390 wide (room for the lobbying rows)
+REPORT_XH = 9.0 * W / 390   # round 3: the report's lines drawn large on card 0 (its long lines are already in two parts)
 MEMO_XH = 6.0 * W / 390   # the memo's own lines are set tight: drawn larger so its line pitch clears 11 px at 390 wide
 
 
@@ -94,7 +104,7 @@ def put_crop_xh(img, d, card, name, x, y, width, label, xh_target):
 def crop_label(name):
     meta = crop_meta(name)
     lab = meta['label']
-    if '{pp}' in lab:  # round 2: the page number printed at the foot of the transcript page, read from the rendered page's text layer
+    if '{pp}' in lab:  # round 2 (and round 3: the report's page as printed at its foot): the page number printed at the foot of the transcript page, read from the rendered page's text layer
         lab = lab.replace('{pp}', str(meta['printed_page_at_foot']))
     if '{p}' in lab:
         first, last = int(meta['printed_line_of_first_line']), int(meta['printed_line_of_last_line'])
@@ -114,14 +124,14 @@ def C():
 def new(k):
     im = Image.new('RGB', (W, H_MAX + 400), PAPER)
     d = ImageDraw.Draw(im)
-    ct.kicker(d, f'card{k}', k)
+    ct.kicker(d, f'card{k}', k + 1)  # round 3: card k is picture k + 1 of 5 (card 0 leads)
     return im, d, f'card{k}'
 
 
 def finish(im, y, k, out):
     if y + 50 > H_MAX:
         raise SystemExit(f'card {k} runs to {y + 50} px')
-    im.crop((0, 0, W, y + 50)).save(os.path.join(out, CARDS[k - 1]))
+    im.crop((0, 0, W, y + 50)).save(os.path.join(out, CARDS[k]))
 
 
 def hair(d, y):
@@ -158,6 +168,81 @@ def legend(d, cd, y, segs, nsize=88, lsize=80):
 
 
 SUB, FOOT = 80, 76   # round 2: card 1's subline and legends, and every foot, set larger (the check read them at about 7 px at 390)
+
+
+def card0(out):
+    """Round 3: the new lead card. Anthropic's own sentence (a crop of its report), the two prints in three before-and-after rows
+    (the bar on deploying, from searches.tsv; the top civil penalty, from tables/numbers_side_by_side.tsv; the same words as
+    California's law, from the two published overlap tables), and Anthropic's own row of the State's lobbying data, typeset."""
+    c = C()
+    b = BEFORE_AFTER()
+    im, d, cd = new(0)
+    head = ("Anthropic says it \"worked with lawmakers to strengthen and pass\" New York's AI safety law. Between the text New York "
+            "signed in December 2025 and the text that replaced it in March 2026, the bar on deploying went out and the top civil penalty "
+            f"fell from ${b['pen25'] // 1000000} million to ${b['pen26'] // 1000000} million.")
+    y = para(d, MARGIN, 240, head, 'h', 104, W - 2 * MARGIN, INK, 1.06, cd) + 20
+    y = hair(d, y) + 16
+    y = put_crop_xh(im, d, cd, 'a0_report_p9', MARGIN, y, W - 2 * MARGIN, crop_label('a0_report_p9'), REPORT_XH) + 26
+    y = hair(d, y) + 20
+    CW = (W - 2 * MARGIN - 80) // 2
+    XL, XR = MARGIN, MARGIN + CW + 80
+    text(d, (XL, y), 'THE TEXT SIGNED DEC. 19, 2025', 'x', 72, INK, cd)
+    text(d, (XR, y), 'THE TEXT SIGNED MARCH 27, 2026', 'x', 72, INK, cd)
+    y += 104
+    # row 1: the bar on deploying
+    y = para(d, MARGIN, y, 'The bar on deploying ("shall not deploy"), sentences:', 'b', 76, W - 2 * MARGIN, SECOND, 1.08, cd) + 8
+    for x, v in ((XL, b['bar25']), (XR, b['bar26'])):
+        for i in range(v):
+            d.rectangle([x + i * 120, y + 14, x + i * 120 + 90, y + 104], fill=ACCENT)
+        text(d, (x + v * 120, y - 4), f"{v} sentence" + ('' if v == 1 else 's'), 'x', 96, INK, cd)
+        LAYOUT.append([cd, 'bar', x, y, v * 120, f"bar_on_deploying:{'2025' if x == XL else '2026'}={v}"])
+    y += 140
+    y = hair(d, y) + 16
+    # row 2: the top civil penalty, two bars to scale
+    y = para(d, MARGIN, y, 'The top civil penalty:', 'b', 76, W - 2 * MARGIN, SECOND, 1.08, cd) + 8
+    BWMAX = CW - 40
+    for x, v in ((XL, b['pen25']), (XR, b['pen26'])):
+        w = max(8, round(BWMAX * v / b['pen25']))
+        text(d, (x, y - 4), f"${v:,}", 'x', 96, INK, cd)
+        d.rectangle([x, y + 120, x + w, y + 196], fill=ACCENT)
+        LAYOUT.append([cd, 'bar', x, y + 120, w, f"top_civil_penalty:{'2025' if x == XL else '2026'}={v}"])
+    y += 230
+    y = hair(d, y) + 16
+    # row 3: sentences and numbered items in the same words as California's law
+    y = para(d, MARGIN, y, "Sentences and numbered items in the same words as California's law:", 'b', 76, W - 2 * MARGIN, SECOND, 1.08, cd) + 8
+    for x, (v, tot) in ((XL, (b['ca25'], b['tot25'])), (XR, (b['ca26'], b['tot26']))):
+        text(d, (x, y - 4), f'{v} of {tot}', 'x', 96, INK, cd)
+        d.rectangle([x, y + 120, x + BWMAX, y + 196], fill=HAIR)
+        d.rectangle([x, y + 120, x + max(8, round(BWMAX * v / tot)), y + 196], fill=BLUE)
+        LAYOUT.append([cd, 'bar', x, y + 120, BWMAX, f"same_words_as_california:{'2025' if x == XL else '2026'}={v}:total={tot}"])
+    y += 230
+    y = hair(d, y) + 20
+    y = para(d, MARGIN, y, "The State's lobbying data (data.ny.gov), one row, typeset:", 'b', 72, W - 2 * MARGIN, SECOND, 1.08, cd) + 4
+    d.rectangle([MARGIN, y + 30, MARGIN + 22, y + 52], fill=INK)
+    y = para(d, MARGIN + 40, y, LOBBY_ROW[0], 'x', 80, W - 2 * MARGIN - 40, INK, 1.08, cd) + 4
+    y = para(d, MARGIN + 40, y, LOBBY_ROW[1], 'b', 80, W - 2 * MARGIN - 40, INK, 1.08, cd) + 20
+    y = hair(d, y) + 16
+    foot = ("The prints are the State's (New York Senate). California's is the bill Anthropic endorsed on Sept. 8, 2025. "
+            "The rows count the search \"shall not deploy\" in each print, the penalty as each prints it, and the published count of "
+            "California's wording. Shaded: the words this card is about; the report cropped from Anthropic's PDF at 300 dpi." + split_note(('a0_report_p9',)))
+    y = para(d, MARGIN, y, foot, 'r', FOOT, W - 2 * MARGIN, MUTED, 1.12, cd)
+    finish(im, y, 0, out)
+
+
+WORDS_TO_DOLLARS = {'thirty million dollars': 30000000, 'three million dollars': 3000000}
+
+
+def BEFORE_AFTER():
+    """Round 3: card 0's three rows, each read from the entry's own tables (never typed)."""
+    srch = {r['term']: r for r in tsv(here('searches.tsv'))}['shall not deploy']
+    pen = [r for r in tsv(here('tables', 'numbers_side_by_side.tsv')) if r['topic'] == 'civil penalties (attorney general)'][0]
+    top = lambda s: max(v for k, v in WORDS_TO_DOLLARS.items() if k in s)
+    o25 = [r for r in tsv(here('tables', 'overlap_ny2025_against_sb53.tsv')) if r['part'] == 'ARTICLE']
+    o26 = [r for r in tsv(here('tables', 'overlap_ny2026_against_sb53.tsv')) if r['part'] == 'ARTICLE']
+    return {'bar25': int(srch['hits_S6953-B']), 'bar26': int(srch['hits_S8828']),
+            'pen25': top(pen['S6953-B_as_printed']), 'pen26': top(pen['S8828_as_printed']),
+            'ca25': sum(r['class'] == 'the same words' for r in o25), 'tot25': len(o25),
+            'ca26': sum(r['class'] == 'the same words' for r in o26), 'tot26': len(o26)}
 
 
 def card1(out):
@@ -237,20 +322,15 @@ def card2(out):
     count_bar(d, cd, W - MARGIN - BWD, y0 + 4, [(c['tw_ca_any'], BLUE, "in California's words"), (rest, HAIR, 'not')], BWD)
     y = max(y, y0 + 100) + 8
     y = hair(d, y) + 10
-    # round 2 (READ_THIS_2): the State's lobbying rows of January and February 2026, typeset (data rows, not a printed page)
-    y = para(d, MARGIN, y, LOBBY_HEAD, 'b', 70, W - 2 * MARGIN, INK, 1.04, cd) + 2
-    for row in LOBBY_ROWS:
-        d.rectangle([MARGIN, y + 22, MARGIN + 18, y + 40], fill=SECOND)
-        y = para(d, MARGIN + 40, y, row, 'r', 70, W - 2 * MARGIN - 40, INK, 1.04, cd) + 2
-    y = para(d, MARGIN, y, "A report prints no position. Shaded: the words this card is about. Transcript cropped from the Assembly's PDF at 300 dpi.",
+    # round 3: the State's lobbying block is off this card (Anthropic's row is on card 0; no other filer stands on any card)
+    y = para(d, MARGIN, y, "Shaded: the words this card is about. Transcript cropped from the Assembly's PDF at 300 dpi.",
              'r', 70, W - 2 * MARGIN, MUTED, 1.06, cd)
     finish(im, y, 2, out)
 
 
-LOBBY_HEAD = "The State's lobbying reports, Jan. and Feb. 2026 (data.ny.gov rows, typeset):"
-LOBBY_ROWS = ["Anthropic PBC: bill A9449; party lobbied: Governor Kathy Hochul.",
-              "Google Client Services LLC, a16z Capital Management, L.L.C., American Innovators Network, each through one firm: "
-              "bills A9449 and S8828; parties: Assembly member Alex Bores, the Executive Chamber."]
+# round 3: Anthropic's own row of the State's lobbying data (tables/lobbying_rows_jan_feb_2026.tsv, form 788490; claim L01), typeset on card 0
+LOBBY_ROW = ["Anthropic PBC, lobbying report for January and February 2026: bill A9449; party lobbied: Governor Kathy Hochul.",
+             "A report prints no position."]
 
 
 def pair(im, d, cd, y, head, a, b, gap=(12, 8, 12)):
@@ -313,7 +393,7 @@ def card4(out):
 
 def draw_all(out):
     LAYOUT.clear()
-    card1(out); card2(out); card3(out); card4(out)
+    card0(out); card1(out); card2(out); card3(out); card4(out)
     with open(os.path.join(out, 'layout.tsv'), 'w', encoding='utf-8') as f:
         f.write('card\tkind\tx\ty\tsize\ttext\n')
         for r in LAYOUT:
