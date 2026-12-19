@@ -1,0 +1,81 @@
+card	kind	x	y	size	text
+card1	text	135	110	70	THREE STATES, SHARED WORDING
+card1	text	135	250	112	91 of the 163 sentences and numbered items in Illinois'
+card1	text	135	368	112	AI safety law stand in the same words in California's
+card1	text	135	486	112	law, New York's, or both.
+card1	text	175	704	104	California
+card1	text	175	834	76	Sept. 29, 2025
+card1	text	175	926	70	SB 53, approved by the
+card1	text	175	1003	70	Governor
+card1	text	1105	704	104	New York
+card1	text	1105	834	76	March 27, 2026
+card1	text	1105	926	70	new text, S8828, signed
+card1	text	1105	1011	70	62 of its 126 in
+card1	text	1105	1088	70	California's words
+card1	text	2035	704	104	Illinois
+card1	text	2035	834	76	July 6, 2026
+card1	text	2035	926	70	Public Act 104-0538,
+card1	text	2035	1003	70	approved
+card1	text	2035	1088	70	163 sentences and
+card1	text	2035	1165	70	numbered items
+card1	text	135	1334	80	Illinois' 163 sentences and numbered items, each set against both other
+card1	text	135	1422	80	laws:
+card1	bar	135	1534	938	both=56:total=163
+card1	bar	1073	1534	335	ca_only=20:total=163
+card1	bar	1408	1534	251	ny_only=15:total=163
+card1	bar	1659	1534	1206	neither=72:total=163
+card1	text	235	1726	94	56
+card1	text	381	1740	72	in the same words in both
+card1	text	381	1819	72	California's and New York's
+card1	text	235	1912	94	20
+card1	text	381	1926	72	in California's words only
+card1	text	1630	1726	94	15
+card1	text	1776	1740	72	in New York's words only
+card1	text	1630	1844	94	72
+card1	text	1776	1858	72	in neither, at this line
+card1	text	135	2073	70	The line, THE SAME WORDS: 90% or more of a sentence's words stand in runs of six
+card1	text	135	2153	70	or more words, in the same order, in its closest sentence of the other law. Case,
+card1	text	135	2233	70	punctuation and the States' and offices' names are read as equal.
+card1	text	135	2335	70	Units: the sentences and numbered items of each law's text (headings left out), cut by one
+card1	text	135	2413	70	fixed rule. Prints: California Legislature (SB 53, Chapter 138, Statutes of 2025); New York
+card1	text	135	2491	70	Senate (S8828, Chapter 96); Illinois General Assembly (Public Act 104-0538).
+card2	text	135	110	70	THREE STATES, SHARED WORDING
+card2	text	135	245	96	Illinois' Senate sponsor on the floor: joining New York and
+card2	text	135	344	96	California would create "what would effectively become a
+card2	text	135	443	96	national standard for AI safety."
+card2	text	135	550	70	56 of Illinois' 163 in the same words in both; 20 in California's only; 15 in New York's only.
+card2	bar	135	637	938	both=56:total=163
+card2	bar	1073	637	335	ca_only=20:total=163
+card2	bar	1408	637	251	ny_only=15:total=163
+card2	bar	1659	637	1206	neither=72:total=163
+card2	text	135	700	70	(a) NY Assembly, March 11, 2026, p. 14: MR. BORES, New York's Assembly sponsor
+card2	text	135	775	70	(A9449, "SAME AS S08828"). Opens a line above: "I will say that this -- we worked
+card2	text	135	850	70	with"; runs on.
+card2	crop	138	934	2509	c2_a_assembly_bores|California and legislators in a number of other states to ma|h=312
+card2	text	135	1262	70	(b) Illinois Senate, May 21, 2026, p. 35: SENATOR EDLY-ALLEN, chief sponsor.
+card2	crop	138	1346	2117	c2_b1_senate_p35|Together, our states would represent roughly 40 percent of t|h=630
+card2	text	135	1983	70	The same sentence, continued on transcript p. 36; the next sentence runs on.
+card2	crop	138	2067	1949	c2_b2_senate_p36|creating what would effectively become a national standard f|h=634
+card2	text	135	2717	70	(c) Illinois House, May 27, 2026, transcript p. 50: Didech (Rep. Daniel Didech, House
+card2	text	135	2792	70	sponsor of SB 315), after listing the bill's three main duties.
+card2	crop	138	2876	1920	c2_c_house_didech|These provisions closely mirror what is already law in New Y|h=630
+card2	text	135	3526	70	Official transcripts as printed; shaded: the words this card is about. Roles: A9449's page;
+card2	text	135	3603	70	SB 315's status page. Long printed lines shown in two parts.
+card3	text	135	110	70	THREE STATES, SHARED WORDING
+card3	text	135	245	84	New York's new text added a section that California's law does not have: a
+card3	text	135	332	84	disclosure statement every large frontier developer must file. Illinois' law
+card3	text	135	419	84	has one too, Section 18: 4 of its 14 sentences and numbered items stand in
+card3	text	135	506	84	the same words in New York's section 1428. None stands in California's law.
+card3	text	135	601	70	In New York's words (section 1428), at the line THE SAME WORDS
+card3	bar	135	699	14	row0:4_of_14
+card3	text	2553	685	88	4 of 14
+card3	text	135	779	70	In California's law, at any line
+card3	bar	135	877	14	row1:0_of_14
+card3	text	2553	863	88	0 of 14
+card3	text	135	976	70	One of the 4, the public list. Shaded: runs of six or more words in both prints.
+card3	text	135	1059	70	New York S8828, section 1428.6, page 9, lines 14-17; signed March 27, 2026
+card3	crop	138	1143	2458	c3_ny_public_list|The office shall maintain and publish a list of large fronti|h=850
+card3	text	135	2000	70	Illinois Public Act 104-0538 §18(f), PDF page 19 (the print has no page or line numbers)
+card3	crop	138	2084	1979	c3_il_public_list|The Agency shall maintain and publish a list of large fronti|h=1370
+card3	text	135	3472	70	Section 18 first stands in Floor Amendment 2 (filed May 19, 2026), not in Amendment 1.
+card3	text	135	3549	70	New York's underlining is its own. Long printed lines shown in two parts.

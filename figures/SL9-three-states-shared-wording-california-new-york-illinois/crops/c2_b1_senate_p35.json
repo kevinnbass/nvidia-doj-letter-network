@@ -1,0 +1,22 @@
+{
+ "crop": "c2_b1_senate_p35",
+ "card": 2,
+ "label": "(b) Illinois Senate, May 21, 2026, p. {p}: SENATOR EDLY-ALLEN, chief sponsor.",
+ "source_file": "pages/transcripts/il_senate_transcript_20260521.pdf",
+ "source_sha256": "34a18bc7a2ba0d3fd3df95f11ca47dd0257db08b41f2001afb8503edb74d485e",
+ "rendering_sha256": "34a18bc7a2ba0d3fd3df95f11ca47dd0257db08b41f2001afb8503edb74d485e",
+ "page_of_rendering": 35,
+ "printed_page": "35",
+ "printed_line_of_first_line": "",
+ "printed_line_of_last_line": "",
+ "line_kind": "none (the print has no line numbers)",
+ "printed_lines": 2,
+ "passage": "Together, our states would represent roughly 40 percent of the American market,",
+ "marked": "",
+ "long_lines_in_two_parts": true,
+ "x_height_px_as_cut": 21,
+ "how_cut": "the chamber's transcript PDF rendered by pdftoppm at 300 dpi; the passage's printed lines, each cut ONCE in two at the word gap that makes the wider part narrowest (a line too long to read at 390 px), the parts in the order printed; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "c2_b1_senate_p35.png",
+ "width_px": 1122,
+ "height_px": 334
+}

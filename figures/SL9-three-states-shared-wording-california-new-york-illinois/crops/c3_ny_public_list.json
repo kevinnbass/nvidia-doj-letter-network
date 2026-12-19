@@ -1,0 +1,25 @@
+{
+ "crop": "c3_ny_public_list",
+ "card": 3,
+ "label": "New York S8828, section 1428.6, page {p}, {l}; signed March 27, 2026",
+ "source_file": "pages/new_york/S8828.pdf",
+ "source_sha256": "28fd1308dfae93ece389b411fda528871bc0b9aaba3b3c7d94e5aed192bb0a4e",
+ "rendering_sha256": "28fd1308dfae93ece389b411fda528871bc0b9aaba3b3c7d94e5aed192bb0a4e",
+ "page_of_rendering": 9,
+ "printed_page": "",
+ "printed_line_of_first_line": "14",
+ "printed_line_of_last_line": "17",
+ "line_kind": "the number printed in the margin",
+ "printed_lines": 4,
+ "passage": "The office shall maintain and publish a list of large frontier developers who have filed disclosure statements, however such publication shall not include the contact information set forth in paragraph (d) of subdivision three of this section.",
+ "marked": [
+  "shall maintain and publish a list of large frontier developers who have filed disclosure statements",
+  "publication shall not include the contact information set forth in"
+ ],
+ "long_lines_in_two_parts": true,
+ "x_height_px_as_cut": 18,
+ "how_cut": "the Senate's PDF rendered by pdftoppm at 300 dpi; the passage's printed lines, each cut ONCE in two at the word gap that makes the wider part narrowest (a line too long to read at 390 px), the parts in the order printed; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "c3_ny_public_list.png",
+ "width_px": 1117,
+ "height_px": 386
+}

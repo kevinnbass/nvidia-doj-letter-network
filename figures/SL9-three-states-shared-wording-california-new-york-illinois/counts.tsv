@@ -1,0 +1,37 @@
+key	value	unit	source
+il_total	163	Illinois sentences and numbered items	tables/illinois_three_way.tsv
+il_both_90	56	Illinois units at THE SAME WORDS (90%)	tables/illinois_three_way.tsv column three_way_at_THE_SAME_WORDS_90
+il_ca_only_90	20	Illinois units at THE SAME WORDS (90%)	tables/illinois_three_way.tsv column three_way_at_THE_SAME_WORDS_90
+il_ny_only_90	15	Illinois units at THE SAME WORDS (90%)	tables/illinois_three_way.tsv column three_way_at_THE_SAME_WORDS_90
+il_neither_90	72	Illinois units at THE SAME WORDS (90%)	tables/illinois_three_way.tsv column three_way_at_THE_SAME_WORDS_90
+il_in_some_90	91	Illinois units (both + CA only + NY only)	sum of the three rows above
+il_both_50	82	Illinois units at the same words or mostly (50%): LIMITS and NOTES only	tables/illinois_three_way.tsv
+il_ca_only_50	16	Illinois units at the same words or mostly (50%): LIMITS and NOTES only	tables/illinois_three_way.tsv
+il_ny_only_50	18	Illinois units at the same words or mostly (50%): LIMITS and NOTES only	tables/illinois_three_way.tsv
+il_neither_50	47	Illinois units at the same words or mostly (50%): LIMITS and NOTES only	tables/illinois_three_way.tsv
+il_vs_ca_same	76	Illinois units against California (this program)	tables/illinois_three_way.tsv
+il_vs_ca_mostly	22	Illinois units against California (this program)	tables/illinois_three_way.tsv
+il_vs_ca_partly	11	Illinois units against California (this program)	tables/illinois_three_way.tsv
+il_vs_ca_own	54	Illinois units against California (this program)	tables/illinois_three_way.tsv
+il_vs_ca_pub_same	76	Illinois units against California (the SL4 entry, published)	tables/overlap_illinois_against_sb53.tsv
+il_vs_ca_pub_mostly	22	Illinois units against California (the SL4 entry, published)	tables/overlap_illinois_against_sb53.tsv
+il_vs_ca_pub_partly	11	Illinois units against California (the SL4 entry, published)	tables/overlap_illinois_against_sb53.tsv
+il_vs_ca_pub_own	54	Illinois units against California (the SL4 entry, published)	tables/overlap_illinois_against_sb53.tsv
+il_vs_ny_same	71	Illinois units against New York (this program)	tables/illinois_three_way.tsv
+il_vs_ny_mostly	29	Illinois units against New York (this program)	tables/illinois_three_way.tsv
+il_vs_ny_partly	11	Illinois units against New York (this program)	tables/illinois_three_way.tsv
+il_vs_ny_own	52	Illinois units against New York (this program)	tables/illinois_three_way.tsv
+ny2026_total	126	New York S8828 article units	tables/units_ny2026_s8828.tsv (part ARTICLE)
+ny2026_same	62	New York article units against California (this program)	build/measure.py
+ny2026_mostly	22	New York article units against California (this program)	build/measure.py
+ny2026_partly	5	New York article units against California (this program)	build/measure.py
+ny2026_own	37	New York article units against California (this program)	build/measure.py
+s18_total	14	Section 18 units	tables/section_18_against_section_1428.tsv
+s18_ny_only_90	4	Section 18 units in New York's words only at 90%	tables/section_18_against_section_1428.tsv
+s18_ny_mostly	6	Section 18 units mostly in New York words (LIMITS only)	tables/section_18_against_section_1428.tsv
+s18_in_ca_any	0	Section 18 units at 20% or more against California's law	tables/section_18_against_section_1428.tsv
+s18_first_print	Section 18 first stands in Senate Floor Amendment 2 to Senate Bill 315 (filed May 19, 2026), not in Floor Amendment 1.	sentence	tables/searches.tsv
+three_counts_class_disagree	0	Illinois units	tables/three_counts_unit_by_unit.tsv
+three_counts_share_differ	1	Illinois units	tables/three_counts_unit_by_unit.tsv
+ny_own_units	37	New York article units under 20% against California's law	tables/new_yorks_own_units_in_illinois.tsv
+ny_own_in_il_same	10	of them, at THE SAME WORDS in Illinois	tables/new_yorks_own_units_in_illinois.tsv

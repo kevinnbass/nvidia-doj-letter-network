@@ -1,0 +1,22 @@
+{
+ "crop": "c2_c_house_didech",
+ "card": 2,
+ "label": "(c) Illinois House, May 27, 2026, transcript p. {p}: Didech (Rep. Daniel Didech, House sponsor of SB 315), after listing the bill's three main duties.",
+ "source_file": "pages/transcripts/il_house_transcript_20260527.pdf",
+ "source_sha256": "c8436c629b8a6dfaf4930caa89a56882413caffe34e623f4182cee9de56abb76",
+ "rendering_sha256": "c8436c629b8a6dfaf4930caa89a56882413caffe34e623f4182cee9de56abb76",
+ "page_of_rendering": 50,
+ "printed_page": "50",
+ "printed_line_of_first_line": "",
+ "printed_line_of_last_line": "",
+ "line_kind": "none (the print has no line numbers)",
+ "printed_lines": 2,
+ "passage": "These provisions closely mirror what is already law in New York and California.",
+ "marked": "These provisions closely mirror what is already law in New York and California.",
+ "long_lines_in_two_parts": true,
+ "x_height_px_as_cut": 21,
+ "how_cut": "the chamber's transcript PDF rendered by pdftoppm at 300 dpi; the passage's printed lines, each cut ONCE in two at the word gap that makes the wider part narrowest (a line too long to read at 390 px), the parts in the order printed; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "c2_c_house_didech.png",
+ "width_px": 1018,
+ "height_px": 334
+}

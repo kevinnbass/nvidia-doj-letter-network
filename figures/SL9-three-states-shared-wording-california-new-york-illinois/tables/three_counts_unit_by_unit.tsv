@@ -1,0 +1,164 @@
+il_uid	il_section	G1_class_vs_california	G1_class_vs_new_york	G1_ny_share_pct	G1_three_way_at_90	supervisor_class_vs_california	supervisor_class_vs_new_york	supervisor_ny_share_pct	supervisor_three_way_at_90	this_entry_class_vs_california	this_entry_class_vs_new_york	this_entry_ny_share_pct	this_entry_three_way_at_90	three_way_class_agrees_in_all_three	shares_agree_in_all_three	reason_where_they_differ
+IL-0001	Section 1	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0002	Section 5	New York's own	the same words	100.0	in New York's words only	own (<20%)	same	100.0	in New York's words only	its own	the same words	100.0	in New York's words only	yes	yes	
+IL-0003	Section 5	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0004	Section 5	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0005	Section 5	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0006	Section 5	the same words	mostly the same words	85.9	in California's words only	same	mostly	85.9	in California's words only	the same words	mostly the same words	85.9	in California's words only	yes	yes	
+IL-0007	Section 5	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0008	Section 5	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0009	Section 5	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0010	Section 5	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0011	Section 5	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0012	Section 5	mostly the same words	the same words	100.0	in New York's words only	mostly	same	100.0	in New York's words only	mostly the same words	the same words	100.0	in New York's words only	yes	yes	
+IL-0013	Section 5	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0014	Section 5	mostly the same words	its own	0.0	in neither	mostly	own (<20%)	0.0	in neither	mostly the same words	its own	0.0	in neither	yes	yes	
+IL-0015	Section 5	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0016	Section 5	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0017	Section 5	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0018	Section 5	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0019	Section 5	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0020	Section 5	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0021	Section 5	the same words	the same words	96.0	in both	same	same	96.0	in both	the same words	the same words	96.0	in both	yes	yes	
+IL-0022	Section 5	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0023	Section 5	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0024	Section 5	New York's own	the same words	100.0	in New York's words only	own (<20%)	same	100.0	in New York's words only	its own	the same words	100.0	in New York's words only	yes	yes	
+IL-0025	Section 5	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0026	Section 5	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0027	Section 5	partly	partly	38.7	in neither	partly	partly	38.7	in neither	partly	partly	38.7	in neither	yes	yes	
+IL-0028	Section 5	mostly the same words	mostly the same words	77.3	in neither	mostly	mostly	77.3	in neither	mostly the same words	mostly the same words	77.3	in neither	yes	yes	
+IL-0029	Section 5	the same words	the same words	94.4	in both	same	same	94.4	in both	the same words	the same words	94.4	in both	yes	yes	
+IL-0030	Section 5	the same words	mostly the same words	71.4	in California's words only	same	mostly	71.4	in California's words only	the same words	mostly the same words	71.4	in California's words only	yes	yes	
+IL-0031	Section 5	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0032	Section 5	New York's own	the same words	100.0	in New York's words only	own (<20%)	same	100.0	in New York's words only	its own	the same words	100.0	in New York's words only	yes	yes	
+IL-0033	Section 5	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0034	Section 10	the same words	mostly the same words	69.6	in California's words only	same	mostly	69.6	in California's words only	the same words	mostly the same words	69.6	in California's words only	yes	yes	
+IL-0035	Section 10	the same words	the same words	92.9	in both	same	same	92.9	in both	the same words	the same words	92.9	in both	yes	yes	
+IL-0036	Section 10	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0037	Section 10	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0038	Section 10	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0039	Section 10	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0040	Section 10	the same words	the same words	97.1	in both	same	same	97.1	in both	the same words	the same words	97.1	in both	yes	yes	
+IL-0041	Section 10	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0042	Section 10	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0043	Section 10	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0044	Section 10	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0045	Section 10	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0046	Section 10	the same words	mostly the same words	87.5	in California's words only	same	mostly	87.5	in California's words only	the same words	mostly the same words	87.5	in California's words only	yes	yes	
+IL-0047	Section 10	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0048	Section 10	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0049	Section 10	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0050	Section 10	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0051	Section 10	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0052	Section 10	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0053	Section 10	mostly the same words	the same words	100.0	in New York's words only	mostly	same	100.0	in New York's words only	mostly the same words	the same words	100.0	in New York's words only	yes	yes	
+IL-0054	Section 10	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0055	Section 10	the same words	the same words	97.6	in both	same	same	97.6	in both	the same words	the same words	97.6	in both	yes	yes	
+IL-0056	Section 10	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0057	Section 10	New York's own	the same words	100.0	in New York's words only	own (<20%)	same	100.0	in New York's words only	its own	the same words	100.0	in New York's words only	yes	yes	
+IL-0058	Section 10	mostly the same words	the same words	100.0	in New York's words only	mostly	same	100.0	in New York's words only	mostly the same words	the same words	100.0	in New York's words only	yes	yes	
+IL-0059	Section 10	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0060	Section 10	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0061	Section 10	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0062	Section 10	the same words	its own	0.0	in California's words only	same	own (<20%)	0.0	in California's words only	the same words	its own	0.0	in California's words only	yes	yes	
+IL-0063	Section 10	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0064	Section 10	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0065	Section 10	partly	partly	21.4	in neither	partly	partly	21.4	in neither	partly	partly	21.4	in neither	yes	yes	
+IL-0066	Section 10	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0067	Section 10	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0068	Section 10	partly	its own	14.9	in neither	partly	own (<20%)	14.9	in neither	partly	its own	14.9	in neither	yes	yes	
+IL-0069	Section 10	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0070	Section 10	partly	partly	46.2	in neither	partly	partly	46.2	in neither	partly	partly	46.2	in neither	yes	yes	
+IL-0071	Section 10	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0072	Section 10	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0073	Section 10	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0074	Section 10	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0075	Section 10	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0076	Section 10	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0077	Section 10	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0078	Section 10	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0079	Section 10	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0080	Section 10	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0081	Section 10	mostly the same words	mostly the same words	80.6	in neither	mostly	mostly	80.6	in neither	mostly the same words	mostly the same words	80.6	in neither	yes	yes	
+IL-0082	Section 10	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0083	Section 10	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0084	Section 10	the same words	mostly the same words	85.0	in California's words only	same	mostly	85.0	in California's words only	the same words	mostly the same words	85.0	in California's words only	yes	yes	
+IL-0085	Section 10	the same words	mostly the same words	84.9	in California's words only	same	mostly	84.9	in California's words only	the same words	mostly the same words	84.9	in California's words only	yes	yes	
+IL-0086	Section 10	the same words	mostly the same words	88.2	in California's words only	same	mostly	88.2	in California's words only	the same words	mostly the same words	88.2	in California's words only	yes	yes	
+IL-0087	Section 15	mostly the same words	mostly the same words	78.4	in neither	mostly	mostly	78.4	in neither	mostly the same words	mostly the same words	78.4	in neither	yes	yes	
+IL-0088	Section 15	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0089	Section 15	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0090	Section 15	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0091	Section 15	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0092	Section 15	mostly the same words	mostly the same words	80.5	in neither	mostly	mostly	80.5	in neither	mostly the same words	mostly the same words	80.5	in neither	yes	yes	
+IL-0093	Section 15	mostly the same words	mostly the same words	67.4	in neither	mostly	mostly	67.4	in neither	mostly the same words	mostly the same words	67.4	in neither	yes	yes	
+IL-0094	Section 15	partly	mostly the same words	87.2	in neither	partly	mostly	87.2	in neither	partly	mostly the same words	87.2	in neither	yes	yes	
+IL-0095	Section 15	partly	partly	27.8	in neither	partly	partly	27.8	in neither	partly	partly	27.8	in neither	yes	yes	
+IL-0096	Section 15	the same words	the same words	98.3	in both	same	same	98.3	in both	the same words	the same words	98.3	in both	yes	yes	
+IL-0097	Section 15	the same words	the same words	95.0	in both	same	same	95.0	in both	the same words	the same words	95.0	in both	yes	yes	
+IL-0098	Section 15	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0099	Section 15	the same words	its own	0.0	in California's words only	same	own (<20%)	0.0	in California's words only	the same words	its own	0.0	in California's words only	yes	yes	
+IL-0100	Section 15	mostly the same words	mostly the same words	76.9	in neither	mostly	mostly	76.9	in neither	mostly the same words	mostly the same words	76.9	in neither	yes	yes	
+IL-0101	Section 15	mostly the same words	partly	34.6	in neither	mostly	partly	34.6	in neither	mostly the same words	partly	34.6	in neither	yes	yes	
+IL-0102	Section 15	mostly the same words	mostly the same words	67.9	in neither	mostly	mostly	67.9	in neither	mostly the same words	mostly the same words	67.9	in neither	yes	yes	
+IL-0103	Section 15	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0104	Section 15	mostly the same words	mostly the same words	66.7	in neither	mostly	mostly	66.7	in neither	mostly the same words	mostly the same words	66.7	in neither	yes	yes	
+IL-0105	Section 15	partly	partly	37.5	in neither	partly	partly	37.5	in neither	partly	partly	37.5	in neither	yes	yes	
+IL-0106	Section 15	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0107	Section 15	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0108	Section 15	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0109	Section 15	partly	partly	30.8	in neither	partly	partly	30.8	in neither	partly	partly	30.8	in neither	yes	yes	
+IL-0110	Section 15	mostly the same words	mostly the same words	65.2	in neither	mostly	mostly	65.2	in neither	mostly the same words	mostly the same words	65.2	in neither	yes	yes	
+IL-0111	Section 15	New York's own	the same words	100.0	in New York's words only	own (<20%)	same	100.0	in New York's words only	its own	the same words	100.0	in New York's words only	yes	yes	
+IL-0112	Section 15	New York's own	the same words	100.0	in New York's words only	own (<20%)	same	100.0	in New York's words only	its own	the same words	100.0	in New York's words only	yes	yes	
+IL-0113	Section 15	mostly the same words	the same words	100.0	in New York's words only	mostly	same	100.0	in New York's words only	mostly the same words	the same words	100.0	in New York's words only	yes	yes	
+IL-0114	Section 15	the same words	mostly the same words	87.0	in California's words only	same	mostly	87.0	in California's words only	the same words	mostly the same words	87.0	in California's words only	yes	yes	
+IL-0115	Section 15	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0116	Section 17	mostly the same words	mostly the same words	52.6	in neither	mostly	mostly	52.6	in neither	mostly the same words	mostly the same words	52.6	in neither	yes	yes	
+IL-0117	Section 17	the same words	the same words	96.6	in both	same	same	96.6	in both	the same words	the same words	96.6	in both	yes	yes	
+IL-0118	Section 17	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	no	shares differ (94.7/100.0 in G1 and the supervisor's, 95.0/100.0 here): this program reads 20 words in the unit, the first program 19; the class is the same at both lines
+IL-0119	Section 17	mostly the same words	mostly the same words	64.0	in neither	mostly	mostly	64.0	in neither	mostly the same words	mostly the same words	64.0	in neither	yes	yes	
+IL-0120	Section 17	partly	partly	41.5	in neither	partly	partly	41.5	in neither	partly	partly	41.5	in neither	yes	yes	
+IL-0121	Section 17	mostly the same words	mostly the same words	76.0	in neither	mostly	mostly	76.0	in neither	mostly the same words	mostly the same words	76.0	in neither	yes	yes	
+IL-0122	Section 17	the same words	mostly the same words	68.8	in California's words only	same	mostly	68.8	in California's words only	the same words	mostly the same words	68.8	in California's words only	yes	yes	
+IL-0123	Section 17	mostly the same words	mostly the same words	83.3	in neither	mostly	mostly	83.3	in neither	mostly the same words	mostly the same words	83.3	in neither	yes	yes	
+IL-0124	Section 17	the same words	the same words	97.1	in both	same	same	97.1	in both	the same words	the same words	97.1	in both	yes	yes	
+IL-0125	Section 17	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0126	Section 18	New York's own	mostly the same words	84.8	in neither	own (<20%)	mostly	84.8	in neither	its own	mostly the same words	84.8	in neither	yes	yes	
+IL-0127	Section 18	New York's own	mostly the same words	86.7	in neither	own (<20%)	mostly	86.7	in neither	its own	mostly the same words	86.7	in neither	yes	yes	
+IL-0128	Section 18	New York's own	mostly the same words	84.8	in neither	own (<20%)	mostly	84.8	in neither	its own	mostly the same words	84.8	in neither	yes	yes	
+IL-0129	Section 18	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0130	Section 18	New York's own	the same words	100.0	in New York's words only	own (<20%)	same	100.0	in New York's words only	its own	the same words	100.0	in New York's words only	yes	yes	
+IL-0131	Section 18	New York's own	mostly the same words	63.6	in neither	own (<20%)	mostly	63.6	in neither	its own	mostly the same words	63.6	in neither	yes	yes	
+IL-0132	Section 18	New York's own	mostly the same words	58.8	in neither	own (<20%)	mostly	58.8	in neither	its own	mostly the same words	58.8	in neither	yes	yes	
+IL-0133	Section 18	New York's own	partly	47.5	in neither	own (<20%)	partly	47.5	in neither	its own	partly	47.5	in neither	yes	yes	
+IL-0134	Section 18	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0135	Section 18	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0136	Section 18	New York's own	the same words	97.2	in New York's words only	own (<20%)	same	97.2	in New York's words only	its own	the same words	97.2	in New York's words only	yes	yes	
+IL-0137	Section 18	New York's own	mostly the same words	60.7	in neither	own (<20%)	mostly	60.7	in neither	its own	mostly the same words	60.7	in neither	yes	yes	
+IL-0138	Section 18	New York's own	the same words	100.0	in New York's words only	own (<20%)	same	100.0	in New York's words only	its own	the same words	100.0	in New York's words only	yes	yes	
+IL-0139	Section 18	New York's own	the same words	93.3	in New York's words only	own (<20%)	same	93.3	in New York's words only	its own	the same words	93.3	in New York's words only	yes	yes	
+IL-0140	Section 20	the same words	its own	7.7	in California's words only	same	own (<20%)	7.7	in California's words only	the same words	its own	7.7	in California's words only	yes	yes	
+IL-0141	Section 20	the same words	partly	27.3	in California's words only	same	partly	27.3	in California's words only	the same words	partly	27.3	in California's words only	yes	yes	
+IL-0142	Section 20	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0143	Section 20	mostly the same words	its own	0.0	in neither	mostly	own (<20%)	0.0	in neither	mostly the same words	its own	0.0	in neither	yes	yes	
+IL-0144	Section 20	partly	its own	0.0	in neither	partly	own (<20%)	0.0	in neither	partly	its own	0.0	in neither	yes	yes	
+IL-0145	Section 20	the same words	its own	0.0	in California's words only	same	own (<20%)	0.0	in California's words only	the same words	its own	0.0	in California's words only	yes	yes	
+IL-0146	Section 20	the same words	its own	0.0	in California's words only	same	own (<20%)	0.0	in California's words only	the same words	its own	0.0	in California's words only	yes	yes	
+IL-0147	Section 20	the same words	its own	0.0	in California's words only	same	own (<20%)	0.0	in California's words only	the same words	its own	0.0	in California's words only	yes	yes	
+IL-0148	Section 20	the same words	its own	5.8	in California's words only	same	own (<20%)	5.8	in California's words only	the same words	its own	5.8	in California's words only	yes	yes	
+IL-0149	Section 20	the same words	its own	0.0	in California's words only	same	own (<20%)	0.0	in California's words only	the same words	its own	0.0	in California's words only	yes	yes	
+IL-0150	Section 20	the same words	its own	0.0	in California's words only	same	own (<20%)	0.0	in California's words only	the same words	its own	0.0	in California's words only	yes	yes	
+IL-0151	Section 20	the same words	its own	0.0	in California's words only	same	own (<20%)	0.0	in California's words only	the same words	its own	0.0	in California's words only	yes	yes	
+IL-0152	Section 25	mostly the same words	partly	38.0	in neither	mostly	partly	38.0	in neither	mostly the same words	partly	38.0	in neither	yes	yes	
+IL-0153	Section 25	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0154	Section 25	mostly the same words	its own	0.0	in neither	mostly	own (<20%)	0.0	in neither	mostly the same words	its own	0.0	in neither	yes	yes	
+IL-0155	Section 25	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0156	Section 25	the same words	the same words	95.2	in both	same	same	95.2	in both	the same words	the same words	95.2	in both	yes	yes	
+IL-0157	Section 25	New York's own	the same words	100.0	in New York's words only	own (<20%)	same	100.0	in New York's words only	its own	the same words	100.0	in New York's words only	yes	yes	
+IL-0158	Section 30	the same words	the same words	100.0	in both	same	same	100.0	in both	the same words	the same words	100.0	in both	yes	yes	
+IL-0159	Section 35	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0160	Section 35	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0161	Section 95	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	
+IL-0162	Section 97	partly	its own	0.0	in neither	partly	own (<20%)	0.0	in neither	partly	its own	0.0	in neither	yes	yes	
+IL-0163	Section 99	New York's own	its own	0.0	in neither	own (<20%)	own (<20%)	0.0	in neither	its own	its own	0.0	in neither	yes	yes	

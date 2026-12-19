@@ -1,0 +1,9 @@
+# CHECKS (each run by the round's tests/ladder.py; each with a control that must fail)
+- The cut from the prints equals the SL4 entry's published unit tables and its Illinois-against-California table byte for byte (tools/make_tables.py stops otherwise).
+- This entry's own program (build/measure.py) gives against California's law 76 / 22 / 11 / 54 of 163 (published) and New York 62 / 22 / 5 / 37 of 126 (published); three-way at 90%: 56 / 20 / 15 / 72; at 50%: 82 / 16 / 18 / 47. Its controls: Illinois against itself, minimum 100%; a planted made-up sentence against New York, 0%; Illinois units of six or more words reversed, 0 at 90%.
+- The three counts unit by unit (tables/three_counts_unit_by_unit.tsv): the class agrees in all 163.
+- Every passage of claims.tsv and every row of floor_words.tsv and numbers_side_by_side.tsv found again by script in its saved print; a planted sentence (Colorado for New York) is not found.
+- The printed page number on each transcript page cited stands on that PDF page.
+- Every crop: one rectangle, x-height at 390 wide over 5 px; every card at most 1.25 times as tall as wide.
+- check_card.py: every number drawn equals counts.tsv; planted faults fail.
+- check_card.py (round 2): the header THREE STATES, SHARED WORDING on every card; each headline and label line changed in round 2 drawn as written (card 1's count headline, card 2's Senate sponsor headline, "New York's Assembly sponsor (A9449, "SAME AS S08828")", "after listing the bill's three main duties", card 3's headline, "PDF page 19 (the print has no page or line numbers)", "One of the 4, the public list."); no "one wording", "of its own", "on its own", "again in Illinois", "it is Section 18", "same as" in lower case or "Anthropic" on a card; every text on a card at least 70 px of 3000 (9.1 px at 390 wide). Eleven planted faults, each caught.

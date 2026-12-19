@@ -1,0 +1,21 @@
+print	file	sha256	term	kind	hits
+Senate Bill 315 as introduced (filed 1/24/2025)	pages/illinois/il_sb0315_introduced.pdf	53732d2d2ec0f3eb73cddc9b1ad7307ad73ec7b93178a3dff8387151eb3a74e4	Section 18.	the search	0
+Senate Bill 315 as introduced (filed 1/24/2025)	pages/illinois/il_sb0315_introduced.pdf	53732d2d2ec0f3eb73cddc9b1ad7307ad73ec7b93178a3dff8387151eb3a74e4	disclosure statement	the search	0
+Senate Bill 315 as introduced (filed 1/24/2025)	pages/illinois/il_sb0315_introduced.pdf	53732d2d2ec0f3eb73cddc9b1ad7307ad73ec7b93178a3dff8387151eb3a74e4	Predatory Loan Prevention Act	control: the search can see	3
+Senate Bill 315 as introduced (filed 1/24/2025)	pages/illinois/il_sb0315_introduced.pdf	53732d2d2ec0f3eb73cddc9b1ad7307ad73ec7b93178a3dff8387151eb3a74e4	zeppelin registry	planted control: must be 0	0
+Senate Floor Amendment No. 1 (filed 5/11/2026)	pages/illinois/il_sb0315_sfa1.pdf	aebe87660423b365f7d138ad9571d414b30be6b4dd78fde960404ce9c65cc4df	Section 18.	the search	0
+Senate Floor Amendment No. 1 (filed 5/11/2026)	pages/illinois/il_sb0315_sfa1.pdf	aebe87660423b365f7d138ad9571d414b30be6b4dd78fde960404ce9c65cc4df	disclosure statement	the search	0
+Senate Floor Amendment No. 1 (filed 5/11/2026)	pages/illinois/il_sb0315_sfa1.pdf	aebe87660423b365f7d138ad9571d414b30be6b4dd78fde960404ce9c65cc4df	frontier developer	control: the search can see	64
+Senate Floor Amendment No. 1 (filed 5/11/2026)	pages/illinois/il_sb0315_sfa1.pdf	aebe87660423b365f7d138ad9571d414b30be6b4dd78fde960404ce9c65cc4df	zeppelin registry	planted control: must be 0	0
+Senate Floor Amendment No. 2 (filed 5/19/2026)	pages/illinois/il_sb0315_sfa2.pdf	7fcae2f64e8831f6f5a7698def5cc2721d40e8161c52ea3b5b2f1a1dd9ba0e26	Section 18.	the search	1
+Senate Floor Amendment No. 2 (filed 5/19/2026)	pages/illinois/il_sb0315_sfa2.pdf	7fcae2f64e8831f6f5a7698def5cc2721d40e8161c52ea3b5b2f1a1dd9ba0e26	disclosure statement	the search	4
+Senate Floor Amendment No. 2 (filed 5/19/2026)	pages/illinois/il_sb0315_sfa2.pdf	7fcae2f64e8831f6f5a7698def5cc2721d40e8161c52ea3b5b2f1a1dd9ba0e26	frontier developer	control: the search can see	78
+Senate Floor Amendment No. 2 (filed 5/19/2026)	pages/illinois/il_sb0315_sfa2.pdf	7fcae2f64e8831f6f5a7698def5cc2721d40e8161c52ea3b5b2f1a1dd9ba0e26	zeppelin registry	planted control: must be 0	0
+Senate Bill 315 enrolled	pages/illinois/il_sb0315_enrolled.pdf	6b446d0994f1264fcf469963715dde125e0d9988cf2798c2615304abd3676d65	Section 18.	the search	1
+Senate Bill 315 enrolled	pages/illinois/il_sb0315_enrolled.pdf	6b446d0994f1264fcf469963715dde125e0d9988cf2798c2615304abd3676d65	disclosure statement	the search	4
+Senate Bill 315 enrolled	pages/illinois/il_sb0315_enrolled.pdf	6b446d0994f1264fcf469963715dde125e0d9988cf2798c2615304abd3676d65	frontier developer	control: the search can see	78
+Senate Bill 315 enrolled	pages/illinois/il_sb0315_enrolled.pdf	6b446d0994f1264fcf469963715dde125e0d9988cf2798c2615304abd3676d65	zeppelin registry	planted control: must be 0	0
+Public Act 104-0538	pages/illinois/public_act_104-0538.pdf	f10cd7d854d5a6e1ab2c5e982e458d744abbfbdafde97f897ae03d1d8069f71f	Section 18.	the search	1
+Public Act 104-0538	pages/illinois/public_act_104-0538.pdf	f10cd7d854d5a6e1ab2c5e982e458d744abbfbdafde97f897ae03d1d8069f71f	disclosure statement	the search	6
+Public Act 104-0538	pages/illinois/public_act_104-0538.pdf	f10cd7d854d5a6e1ab2c5e982e458d744abbfbdafde97f897ae03d1d8069f71f	frontier developer	control: the search can see	90
+Public Act 104-0538	pages/illinois/public_act_104-0538.pdf	f10cd7d854d5a6e1ab2c5e982e458d744abbfbdafde97f897ae03d1d8069f71f	zeppelin registry	planted control: must be 0	0
