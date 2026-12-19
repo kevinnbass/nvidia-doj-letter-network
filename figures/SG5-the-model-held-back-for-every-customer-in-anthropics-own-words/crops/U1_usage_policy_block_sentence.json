@@ -1,0 +1,22 @@
+{
+ "source": "body.html",
+ "source_sha256": "fe4bac8cc8f6565e9385d2c6cc00ab9b828fc4da6e76301da546547c31ffa0eb",
+ "viewport_css_px": 700,
+ "scale": 3,
+ "serif_css": true,
+ "mark": "encountering a block does not by itself indicate a violation of the Usage Policy",
+ "context": "Our products also include real-time safeguards that may block or limit certain outputs, but encountering a block does not by itself indicate a violation of the Usage Policy.",
+ "marked": "encountering a block does not by itself indicate a violation of the Usage Policy",
+ "clip_css_px": {
+  "x": 18,
+  "y": 1120.9375,
+  "w": 664,
+  "h": 96
+ },
+ "crop_size": [
+  1992,
+  288
+ ],
+ "scripts_removed": true,
+ "network": "refused"
+}

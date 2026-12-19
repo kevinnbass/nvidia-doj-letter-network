@@ -1,0 +1,22 @@
+{
+ "source": "body.html",
+ "source_sha256": "5b305a6c1b8b9bd4e36080be3a810126594ccbc5fd652d19e4c3d766db2fac94",
+ "viewport_css_px": 700,
+ "scale": 3,
+ "serif_css": true,
+ "mark": "targeted changes to how we train publicly released models, in order to slow how quickly each new model improves at LLM research and development",
+ "context": "Since launching Claude Fable 5.2, we’ve also made targeted changes to how we train publicly released models, in order to slow how quickly each new model improves at LLM research and development.",
+ "marked": "targeted changes to how we train publicly released models, in order to slow how quickly each new model improves at LLM research and development",
+ "clip_css_px": {
+  "x": 18,
+  "y": 356.78125,
+  "w": 664,
+  "h": 96
+ },
+ "crop_size": [
+  1992,
+  288
+ ],
+ "scripts_removed": true,
+ "network": "refused"
+}

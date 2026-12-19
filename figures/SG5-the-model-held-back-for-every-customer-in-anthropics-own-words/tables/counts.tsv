@@ -1,0 +1,28 @@
+count	value	computed_from
+steps	3	build/derive.py
+steps_word	Three	build/derive.py
+months	6	build/derive.py
+months_word	six	build/derive.py
+step_months	['June 2026', 'November 2026', 'December 2026']	build/derive.py
+step_days	['not printed for the launch; the visible fallback: "Starting this week" in the post of 2026-06-11', '2026-11-09', '2026-12-18']	build/derive.py
+step_labels	['Weakened without telling users', 'Trained to improve more slowly at AI research', 'Next Opus: work on building LLMs blocked for all users']	build/derive.py
+dec_date	2026-12-18	build/derive.py
+launch_date	2026-11-09	build/derive.py
+x_date	2026-06-11	build/derive.py
+author	Sam McCandlish, Co-Founder and Responsible Scaling Officer	build/derive.py
+customers	40 million	build/derive.py
+customers_100k	11,900	build/derive.py
+versions_searched	25	build/derive.py
+versions_not_live	23	build/derive.py
+live_pages	2	build/derive.py
+reserved_rights_sentences	90	build/derive.py
+reserved_rights_distinct	17	build/derive.py
+versions_with_reserved_right	25	build/derive.py
+services_change_sentences	32	build/derive.py
+versions_with_services_change	8	build/derive.py
+services_change_docs	['Consumer Terms']	build/derive.py
+absent_terms	['internal research model', 'research model', 'pretraining', 'LLM research', 'AI research', 'slow how quickly', 'weaken', 'train publicly released models']	build/derive.py
+present_terms	['capabilities of']	build/derive.py
+block_sentence_versions	3	build/derive.py
+block_sentence_first	effective Nov. 12, 2026	build/derive.py
+block_sentence_doc	Usage Policy	build/derive.py

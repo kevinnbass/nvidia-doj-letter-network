@@ -1,0 +1,22 @@
+{
+ "source": "body.html",
+ "source_sha256": "5b305a6c1b8b9bd4e36080be3a810126594ccbc5fd652d19e4c3d766db2fac94",
+ "viewport_css_px": 700,
+ "scale": 3,
+ "serif_css": true,
+ "mark": "They’re part of the model itself, so they’re always there",
+ "context": "Our training changes aren’t triggered by particular requests. They’re part of the model itself, so they’re always there.",
+ "marked": "They’re part of the model itself, so they’re always there",
+ "clip_css_px": {
+  "x": 18,
+  "y": 3466.84375,
+  "w": 664,
+  "h": 67.5
+ },
+ "crop_size": [
+  1992,
+  203
+ ],
+ "scripts_removed": true,
+ "network": "refused"
+}

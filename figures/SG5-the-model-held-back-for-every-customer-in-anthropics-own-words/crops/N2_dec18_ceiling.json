@@ -1,0 +1,22 @@
+{
+ "source": "body.html",
+ "source_sha256": "5b305a6c1b8b9bd4e36080be3a810126594ccbc5fd652d19e4c3d766db2fac94",
+ "viewport_css_px": 700,
+ "scale": 3,
+ "serif_css": true,
+ "mark": "keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5",
+ "context": "Both measures are designed to keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area.",
+ "marked": "keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5",
+ "clip_css_px": {
+  "x": 18,
+  "y": 413.78125,
+  "w": 664,
+  "h": 96
+ },
+ "crop_size": [
+  1992,
+  288
+ ],
+ "scripts_removed": true,
+ "network": "refused"
+}

@@ -1,0 +1,22 @@
+# SG5: the model held back for every customer, in Anthropic's own words
+
+**In six months Anthropic took three steps to hold back what the model it sells can do in AI research. Its own research models have no such limits.**
+
+This entry is about the product, not about conduct: what Anthropic did to the released model, for every user, whatever the user does.
+It is not about the Usage Policy's rules for customers or about accounts banned under them.
+
+## The cards (cards/, 3000 pixels wide; views at 390 and 430 in views/)
+1. `card_1_the_line_of_time.png`: the line of time. June 2026: weakened without telling users; November 2026: trained to improve more slowly at AI research; December 2026: next Opus: work on building LLMs blocked for all users; each with its marked crop from Anthropic, "Expanding our safeguards on AI research", Dec. 18, 2026; then, set apart, the tier that is exempt: "Our internal research models do not have these limits".
+2. `card_2_what_you_buy_and_what_it_keeps.png`: the model you can buy (the three limits; "Both measures are designed to keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area."; "They're part of the model itself, so they're always there."; "we expect to add more blocks to future models, possibly including on RL work.") beside the models Anthropic keeps ("Our internal research models do not have these limits"; "our research models don't have the limits described above, so people might reasonably object that we're keeping a capability for ourselves.").
+3. `card_3_who_it_covers.png`: "The blocks will apply to all users by default" beside Anthropic's own count of its customers in its prospectus dated Nov. 18, 2026, p. 148: approximately 40 million customers each under $100,000 of revenue, and more than 11,900 at $100,000 or more. One calm band: the Usage Policy itself separates a block from a violation ("Our products also include real-time safeguards that may block or limit certain outputs, but encountering a block does not by itself indicate a violation of the Usage Policy.", version effective Nov. 12, 2026; its marked crop U1 from that saved version); of 23 versions of the Usage Policy and the Terms, 8 (the Consumer Terms) reserve a right to "modify, suspend, or discontinue the Services"; none mentions "internal research model", "research model", "pretraining", "LLM research", "AI research", "slow how quickly", "weaken", "train publicly released models".
+
+## How the counts are made
+- STEPS (tables/steps.tsv): a step is a row that names an action Anthropic took or announced on its RELEASED models, carries a month Anthropic itself prints, and rests on quotations found again in the saved page. Its own research models are a row of their own, marked internal, and are not a step. Steps: 3.
+- MONTHS: from the month of the first step to the month of the last (June 2026 to December 2026): 6.
+- The day of step 2 (2026-11-09) is read from Anthropic's launch page of Claude Fable 5.2; the June step has no day printed for its launch; Anthropic's @ClaudeDevs post of 2026-06-11 says the visible fallback was "Starting this week, flagged requests will visibly fall back to Opus 4.8" "this week".
+- RESERVED RIGHTS (tables/reserved_rights.tsv): every sentence of every saved version of the Usage Policy, the Commercial Terms (with the console Terms before them) and the Consumer Terms in which "we", "Anthropic" or "our products" may or will modify, change, suspend, discontinue, limit, throttle, block, remove, stop offering, decrease, degrade, deprecate or restrict something; each classed by what it acts on. 90 sentences in 25 saved texts.
+- ABSENT TERMS (tables/terms_in_every_version.tsv): a term is called absent only when no saved text holds it AND the same search finds it in the Dec. 18 page.
+
+## Files
+tables/ (steps, reserved_rights, terms_in_every_version, block_sentence, counts), record/ (numbers.json, quotes.tsv with every quotation and its place, third_party_pages.tsv), crops/ (marked crops of the saved pages, each with the .json that records the words marked), pages/ (SEC EDGAR text of prospectus pp. 148-151 only), build/ (derive.py, cards.py, docs.py, ladder.py, manifest.py, fonts), LIMITS.md, REPRODUCE.md, claims.tsv, MANIFEST.sha256.
+Company pages are not in this repository: record/third_party_pages.tsv gives each one's address, saved time, sha256 and the sentence used.

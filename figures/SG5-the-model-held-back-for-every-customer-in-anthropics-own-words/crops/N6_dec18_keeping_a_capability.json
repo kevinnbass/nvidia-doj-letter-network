@@ -1,0 +1,22 @@
+{
+ "source": "body.html",
+ "source_sha256": "5b305a6c1b8b9bd4e36080be3a810126594ccbc5fd652d19e4c3d766db2fac94",
+ "viewport_css_px": 700,
+ "scale": 3,
+ "serif_css": true,
+ "mark": "our research models don’t have the limits described above",
+ "context": "But our research models don’t have the limits described above, so people might reasonably object that we’re keeping a capability for ourselves.",
+ "marked": "our research models don’t have the limits described above",
+ "clip_css_px": {
+  "x": 18,
+  "y": 4086.125,
+  "w": 664,
+  "h": 96
+ },
+ "crop_size": [
+  1992,
+  288
+ ],
+ "scripts_removed": true,
+ "network": "refused"
+}

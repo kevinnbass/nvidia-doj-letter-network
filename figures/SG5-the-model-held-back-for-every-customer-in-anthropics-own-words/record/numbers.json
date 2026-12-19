@@ -1,0 +1,54 @@
+{
+ "steps": 3,
+ "steps_word": "Three",
+ "months": 6,
+ "months_word": "six",
+ "step_months": [
+  "June 2026",
+  "November 2026",
+  "December 2026"
+ ],
+ "step_days": [
+  "not printed for the launch; the visible fallback: \"Starting this week\" in the post of 2026-06-11",
+  "2026-11-09",
+  "2026-12-18"
+ ],
+ "step_labels": [
+  "Weakened without telling users",
+  "Trained to improve more slowly at AI research",
+  "Next Opus: work on building LLMs blocked for all users"
+ ],
+ "dec_date": "2026-12-18",
+ "launch_date": "2026-11-09",
+ "x_date": "2026-06-11",
+ "author": "Sam McCandlish, Co-Founder and Responsible Scaling Officer",
+ "customers": "40 million",
+ "customers_100k": "11,900",
+ "versions_searched": 25,
+ "versions_not_live": 23,
+ "live_pages": 2,
+ "reserved_rights_sentences": 90,
+ "reserved_rights_distinct": 17,
+ "versions_with_reserved_right": 25,
+ "services_change_sentences": 32,
+ "versions_with_services_change": 8,
+ "services_change_docs": [
+  "Consumer Terms"
+ ],
+ "absent_terms": [
+  "internal research model",
+  "research model",
+  "pretraining",
+  "LLM research",
+  "AI research",
+  "slow how quickly",
+  "weaken",
+  "train publicly released models"
+ ],
+ "present_terms": [
+  "capabilities of"
+ ],
+ "block_sentence_versions": 3,
+ "block_sentence_first": "effective Nov. 12, 2026",
+ "block_sentence_doc": "Usage Policy"
+}

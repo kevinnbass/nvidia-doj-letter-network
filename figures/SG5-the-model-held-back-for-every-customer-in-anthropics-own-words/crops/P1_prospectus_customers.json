@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "filing": "body.html",
+ "filing_sha256": "8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696",
+ "page_block_chars": [
+  4558900,
+  4589015
+ ],
+ "page_foot_as_found": "9",
+ "context": "Theremaining26%oftotalrevenuefortheTTMperiodendedSeptember30,2026wasgeneratedbyapproximately40millioncustomers,eachwithlessthan$100,000ofrevenueonaTTMbasis.",
+ "marks": [
+  "approximately40millioncustomers,eachwithlessthan$100,000ofrevenueonaTTMbasis"
+ ],
+ "size": [
+  1949,
+  200
+ ]
+}

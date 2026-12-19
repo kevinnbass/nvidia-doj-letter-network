@@ -1,0 +1,16 @@
+claim_id	sentence	rests_on	how
+C01	In six months Anthropic took three steps to hold back what the model it sells can do in AI research.	tables/steps.tsv; record/numbers.json steps, months	computed by build/derive.py (written rule)
+C02	June 2026: in June, we launched a safeguard that weakened Claude's responses without telling users when it affected their requests.	record/quotes.tsv S1a; crop K5	found by script
+C03	triggering the safeguard invisibly was the wrong choice.	record/quotes.tsv S1b; crop N7	found by script
+C04	November 2026 (launch page dated 2026-11-09): Since launching Claude Fable 5.2, we've also made targeted changes to how we train publicly released models, in order to slow how quickly each new model improves at LLM research and development.	record/quotes.tsv S2a, S2c, S2L; crops N1, N5	found by script
+C05	They're part of the model itself, so they're always there.	record/quotes.tsv S2b; crop N4	found by script
+C06	2026-12-18: Starting with our next Opus model, we'll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes.	record/quotes.tsv S3a; crop K3	found by script
+C07	The blocks will apply to all users by default	record/quotes.tsv S3b; crop K4	found by script
+C08	we expect to add more blocks to future models, possibly including on RL work.	record/quotes.tsv S3c; crop N8	found by script
+C09	Both measures are designed to keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area.	record/quotes.tsv C1; crop N2	found by script
+C10	Our internal research models do not have these limits	record/quotes.tsv T1; crop N3	found by script
+C11	our research models don't have the limits described above, so people might reasonably object that we're keeping a capability for ourselves.	record/quotes.tsv T2; crop N6	found by script
+C12	Anthropic's prospectus dated Nov. 18, 2026 (p. 148) counts approximately 40 million customers each with less than $100,000 of revenue, and more than 11,900 at $100,000 or more, as of Sept. 30, 2026.	pages/sec_424b4_anthropic_pp148-151.txt; record/quotes.tsv P1, P2; crop P1	found by script
+C13	The Usage Policy, version effective Nov. 12, 2026: "Our products also include real-time safeguards that may block or limit certain outputs, but encountering a block does not by itself indicate a violation of the Usage Policy."	tables/block_sentence.tsv	found by script
+C14	Of 23 versions of the Usage Policy and the Terms, 8 (the Consumer Terms) reserve a right to "modify, suspend, or discontinue the Services".	tables/reserved_rights.tsv	computed
+C15	No saved version of the Usage Policy or the Terms mentions "internal research model", "research model", "pretraining", "LLM research", "AI research", "slow how quickly", "weaken", "train publicly released models".	tables/terms_in_every_version.tsv (control: each found in the Dec. 18 page)	computed, with control
