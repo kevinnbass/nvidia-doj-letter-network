@@ -1,0 +1,37 @@
+key	value	unit	what	how
+ny2026_same	62	units (sentences and numbered paragraphs)	New York's 2026 article (S8828 § 2, Article 44-B; signed March 27, 2026): the same words	tables/count_output_COUNTS.tsv, "S8828 Article 44-B (§ 2) vs SB 53", "the same words"
+ny2026_mostly	22	units (sentences and numbered paragraphs)	New York's 2026 article (S8828 § 2, Article 44-B; signed March 27, 2026): mostly the same words	tables/count_output_COUNTS.tsv, "S8828 Article 44-B (§ 2) vs SB 53", "mostly the same words"
+ny2026_partly	5	units (sentences and numbered paragraphs)	New York's 2026 article (S8828 § 2, Article 44-B; signed March 27, 2026): partly	tables/count_output_COUNTS.tsv, "S8828 Article 44-B (§ 2) vs SB 53", "partly"
+ny2026_own	37	units (sentences and numbered paragraphs)	New York's 2026 article (S8828 § 2, Article 44-B; signed March 27, 2026): New York's own (the class is named "New York's own" in the record's script for every text: under 20%)	tables/count_output_COUNTS.tsv, "S8828 Article 44-B (§ 2) vs SB 53", "New York's own"
+ny2026_total	126	units (sentences and numbered paragraphs)	New York's 2026 article (S8828 § 2, Article 44-B; signed March 27, 2026): all units	tables/count_output_COUNTS.tsv, "S8828 Article 44-B (§ 2) vs SB 53", "TOTAL"
+ny2026_50plus	84	units	New York's 2026 article (S8828 § 2, Article 44-B; signed March 27, 2026): half or more of the words	same + mostly
+ny2025_same	1	units (sentences and numbered paragraphs)	New York's 2025 article (S6953-B § 2, Article 44-B; signed Dec. 19, 2025): the same words	tables/count_output_COUNTS.tsv, "S6953-B Article 44-B (§ 2) vs SB 53", "the same words"
+ny2025_mostly	3	units (sentences and numbered paragraphs)	New York's 2025 article (S6953-B § 2, Article 44-B; signed Dec. 19, 2025): mostly the same words	tables/count_output_COUNTS.tsv, "S6953-B Article 44-B (§ 2) vs SB 53", "mostly the same words"
+ny2025_partly	1	units (sentences and numbered paragraphs)	New York's 2025 article (S6953-B § 2, Article 44-B; signed Dec. 19, 2025): partly	tables/count_output_COUNTS.tsv, "S6953-B Article 44-B (§ 2) vs SB 53", "partly"
+ny2025_own	58	units (sentences and numbered paragraphs)	New York's 2025 article (S6953-B § 2, Article 44-B; signed Dec. 19, 2025): New York's own (the class is named "New York's own" in the record's script for every text: under 20%)	tables/count_output_COUNTS.tsv, "S6953-B Article 44-B (§ 2) vs SB 53", "New York's own"
+ny2025_total	63	units (sentences and numbered paragraphs)	New York's 2025 article (S6953-B § 2, Article 44-B; signed Dec. 19, 2025): all units	tables/count_output_COUNTS.tsv, "S6953-B Article 44-B (§ 2) vs SB 53", "TOTAL"
+ny2025_50plus	4	units	New York's 2025 article (S6953-B § 2, Article 44-B; signed Dec. 19, 2025): half or more of the words	same + mostly
+il_same	76	units (sentences and numbered paragraphs)	Illinois' act (Public Act 104-0538, Sections 1-35 and 95-99; approved July 6, 2026): the same words	tables/count_output_COUNTS.tsv, "Illinois PA 104-0538 (Sections 1-35, 95-99) vs SB 53", "the same words"
+il_mostly	22	units (sentences and numbered paragraphs)	Illinois' act (Public Act 104-0538, Sections 1-35 and 95-99; approved July 6, 2026): mostly the same words	tables/count_output_COUNTS.tsv, "Illinois PA 104-0538 (Sections 1-35, 95-99) vs SB 53", "mostly the same words"
+il_partly	11	units (sentences and numbered paragraphs)	Illinois' act (Public Act 104-0538, Sections 1-35 and 95-99; approved July 6, 2026): partly	tables/count_output_COUNTS.tsv, "Illinois PA 104-0538 (Sections 1-35, 95-99) vs SB 53", "partly"
+il_own	54	units (sentences and numbered paragraphs)	Illinois' act (Public Act 104-0538, Sections 1-35 and 95-99; approved July 6, 2026): New York's own (the class is named "New York's own" in the record's script for every text: under 20%)	tables/count_output_COUNTS.tsv, "Illinois PA 104-0538 (Sections 1-35, 95-99) vs SB 53", "New York's own"
+il_total	163	units (sentences and numbered paragraphs)	Illinois' act (Public Act 104-0538, Sections 1-35 and 95-99; approved July 6, 2026): all units	tables/count_output_COUNTS.tsv, "Illinois PA 104-0538 (Sections 1-35, 95-99) vs SB 53", "TOTAL"
+il_50plus	98	units	Illinois' act (Public Act 104-0538, Sections 1-35 and 95-99; approved July 6, 2026): half or more of the words	same + mostly
+s5856_same	5	units (sentences and numbered paragraphs)	the control, S. 5856 as introduced (federal): the same words	tables/count_output_COUNTS.tsv, "CONTROL S. 5856 vs SB 53", "the same words"
+s5856_mostly	11	units (sentences and numbered paragraphs)	the control, S. 5856 as introduced (federal): mostly the same words	tables/count_output_COUNTS.tsv, "CONTROL S. 5856 vs SB 53", "mostly the same words"
+s5856_partly	9	units (sentences and numbered paragraphs)	the control, S. 5856 as introduced (federal): partly	tables/count_output_COUNTS.tsv, "CONTROL S. 5856 vs SB 53", "partly"
+s5856_own	591	units (sentences and numbered paragraphs)	the control, S. 5856 as introduced (federal): New York's own (the class is named "New York's own" in the record's script for every text: under 20%)	tables/count_output_COUNTS.tsv, "CONTROL S. 5856 vs SB 53", "New York's own"
+s5856_total	616	units (sentences and numbered paragraphs)	the control, S. 5856 as introduced (federal): all units	tables/count_output_COUNTS.tsv, "CONTROL S. 5856 vs SB 53", "TOTAL"
+s5856_50plus	16	units	the control, S. 5856 as introduced (federal): half or more of the words	same + mostly
+ny2026_80plus	79	units	New York's 2026 article at 80% or more	tables/count_output_COUNTS.tsv
+ny2026_95plus	53	units	New York's 2026 article at 95% or more	tables/count_output_COUNTS.tsv
+ny2026_findings_same	11	units	S8828's findings (§ 1) in the same words as SB 53	tables/count_output_COUNTS.tsv
+ny2026_findings_total	13	units	S8828's findings (§ 1), all units	tables/count_output_COUNTS.tsv
+sb53_findings_total	19	units	SB 53's findings (SECTION 1), all units	tables/units_sb53.tsv, kind UNIT, part FINDINGS
+sb53_no_twin_in_ny2026	89	units	SB 53 units with no twin in S8828	tables/what_sb53_has_that_new_york_lacks.tsv rows
+sb53_total	207	units	SB 53, all units (findings and operative sections)	tables/count_output_COUNTS.tsv
+eye_read_wrong_class	3	units	units of New York's 2026 article whose class a reader can find wrong by eye (eye_read.md)	eye_read.md: S8828-0035, -0101, -0113
+days_ca_approved_to_il_approved	280	days	Sept. 29, 2025 (SB 53 approved) to July 6, 2026 (Illinois approved)	dates.tsv, by script
+days_ca_approved_to_ny2026_signed	179	days	Sept. 29, 2025 to March 27, 2026	dates.tsv, by script
+days_endorsing_to_ca_approved	21	days	Sep 8, 2025 (Anthropic page) to Sept. 29, 2025 (SB 53 approved): a posting date against an approval date	dates.tsv, by script
+months_ca_approved_to_il_approved	9	whole months	Sept. 29, 2025 to July 6, 2026: 9 whole months and 7 days	by script

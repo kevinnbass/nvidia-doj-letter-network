@@ -1,0 +1,25 @@
+{
+ "crop": "c1_ny_leading",
+ "card": 1,
+ "label": "New York S8828, section 1, page {p}, {l}; signed March 27, 2026",
+ "source_file": "pages/new_york/S8828.pdf",
+ "source_sha256": "28fd1308dfae93ece389b411fda528871bc0b9aaba3b3c7d94e5aed192bb0a4e",
+ "rendering_sha256": "28fd1308dfae93ece389b411fda528871bc0b9aaba3b3c7d94e5aed192bb0a4e",
+ "page_of_rendering": 1,
+ "printed_line_of_first_line": "3",
+ "line_kind": "the number printed in the margin",
+ "printed_lines": 3,
+ "passage": "New York is leading the world in artificial intelligence innovation and research through companies large and small and through the state's remarkable public and private universities.",
+ "marked": "New York is leading the world in artificial intelligence innovation and research through companies large and small and through the state's remarkable public and private universities.",
+ "not_marked": [
+  "New",
+  "York"
+ ],
+ "page_width_of_rendering": "",
+ "long_lines_in_two_parts": true,
+ "x_height_px_as_cut": 18,
+ "how_cut": "the Senate's PDF rendered by pdftoppm at 300 dpi; the passage's printed lines, each cut ONCE in two at the word gap that makes the wider part narrowest (a line too long to read at 390 px), the parts in the order printed; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "c1_ny_leading.png",
+ "width_px": 1065,
+ "height_px": 288
+}

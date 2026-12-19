@@ -1,0 +1,22 @@
+{
+ "crop": "c3_c_policy",
+ "card": 3,
+ "label": "(c) Anthropic, anthropic.com/policy (no date printed; saved Nov. 26, 2026)",
+ "source_file": "https://www.anthropic.com/policy",
+ "source_sha256": "20fb15060e2639493b115fdc9339d2e3617ea618feb0a9b7a83a90ad25c98a19",
+ "rendering_sha256": "1eff14aa29ac7b769d9bb1084b0f1d77df7eaa265c57ca4c34af3535346a11b1",
+ "page_of_rendering": 1,
+ "printed_line_of_first_line": "",
+ "line_kind": "none (no lines in this source)",
+ "printed_lines": 5,
+ "passage": "We publish our own Responsible Scaling Policy and Transparency Hub , and have advocated for laws that require similar transparency, including California's SB 53, New York's RAISE Act, Illinois' SB 315, and the EU Code of Practice .",
+ "marked": "have advocated for laws that require similar transparency",
+ "not_marked": [],
+ "page_width_of_rendering": "3.4 inches (326 CSS px), margins 0.2 inch",
+ "long_lines_in_two_parts": false,
+ "x_height_px_as_cut": 15,
+ "how_cut": "the saved HTML printed to PDF by headless Chrome with every network name blocked, on a page 3.4 inches wide (one CSS rule added to a copy: @page{size:3.4in 30in;margin:0.2in}), so the page's own text wraps in short lines as on a phone; that PDF rendered by pdftoppm at 300 dpi; the sentence stands in the page's closed drawer \"Model safety & oversight\" (under \"Our policy priorities\"), so the same copy also carries [hidden]{display:block !important} to open the drawers; ONE rectangle of the rendered page holding the passage's printed lines, as printed, on the page's own ground; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "c3_c_policy.png",
+ "width_px": 860,
+ "height_px": 203
+}

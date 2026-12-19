@@ -1,0 +1,22 @@
+{
+ "crop": "c2_false_il",
+ "card": 2,
+ "label": "Illinois Public Act 104-0538, Section 10(f)(1), page {p}; approved July 6, 2026",
+ "source_file": "pages/illinois/public_act_104-0538.pdf",
+ "source_sha256": "f10cd7d854d5a6e1ab2c5e982e458d744abbfbdafde97f897ae03d1d8069f71f",
+ "rendering_sha256": "f10cd7d854d5a6e1ab2c5e982e458d744abbfbdafde97f897ae03d1d8069f71f",
+ "page_of_rendering": 11,
+ "printed_line_of_first_line": "9",
+ "line_kind": "counted from the top of the page body, headers left out",
+ "printed_lines": 3,
+ "passage": "A large frontier developer shall not make a materially false or misleading statement about its implementation of, or compliance with, its frontier AI framework.",
+ "marked": "A large frontier developer shall not make a materially false or misleading statement about its implementation of, or compliance with, its frontier AI framework.",
+ "not_marked": [],
+ "page_width_of_rendering": "",
+ "long_lines_in_two_parts": true,
+ "x_height_px_as_cut": 21,
+ "how_cut": "the General Assembly's PDF rendered by pdftoppm at 300 dpi; the passage's printed lines, each cut ONCE in two at the word gap that makes the wider part narrowest (a line too long to read at 390 px), the parts in the order printed; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "c2_false_il.png",
+ "width_px": 982,
+ "height_px": 532
+}

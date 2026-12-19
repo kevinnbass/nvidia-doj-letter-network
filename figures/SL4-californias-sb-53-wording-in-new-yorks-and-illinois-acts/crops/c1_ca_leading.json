@@ -1,0 +1,24 @@
+{
+ "crop": "c1_ca_leading",
+ "card": 1,
+ "label": "California SB 53, SECTION 1, rendered from the Legislature's official XML; approved Sept. 29, 2025",
+ "source_file": "pages/california/CA-SB53-2025-CHP.plain.pdf",
+ "source_sha256": "20c44f4865db314fae2747d998189d47e70bf4cafb4add7be2294d0a73562b3c",
+ "rendering_sha256": "daafad1af0f7771852a06450caf2e74a3185d98f5d8b98680885360ae44e7151",
+ "page_of_rendering": 1,
+ "printed_line_of_first_line": "",
+ "line_kind": "none (no lines in this source)",
+ "printed_lines": 4,
+ "passage": "California is leading the world in artificial intelligence innovation and research through companies large and small and through the state's remarkable public and private universities.",
+ "marked": "California is leading the world in artificial intelligence innovation and research through companies large and small and through the state's remarkable public and private universities.",
+ "not_marked": [
+  "California"
+ ],
+ "page_width_of_rendering": "",
+ "long_lines_in_two_parts": false,
+ "x_height_px_as_cut": 23,
+ "how_cut": "the official XML set as plain HTML on a narrow page (tools/sb53_plain_html.py), printed to PDF by headless Chrome, rendered by pdftoppm at 300 dpi; ONE rectangle of the rendered page holding the passage's printed lines, as printed, on the page's own ground; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "c1_ca_leading.png",
+ "width_px": 1023,
+ "height_px": 304
+}

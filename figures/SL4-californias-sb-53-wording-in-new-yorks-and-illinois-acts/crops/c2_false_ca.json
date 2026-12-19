@@ -1,0 +1,22 @@
+{
+ "crop": "c2_false_ca",
+ "card": 2,
+ "label": "California SB 53, § 22757.12(e)(1)(B), rendered from the Legislature's official XML; approved Sept. 29, 2025",
+ "source_file": "pages/california/CA-SB53-2025-CHP.plain.pdf",
+ "source_sha256": "20c44f4865db314fae2747d998189d47e70bf4cafb4add7be2294d0a73562b3c",
+ "rendering_sha256": "daafad1af0f7771852a06450caf2e74a3185d98f5d8b98680885360ae44e7151",
+ "page_of_rendering": 8,
+ "printed_line_of_first_line": "",
+ "line_kind": "none (no lines in this source)",
+ "printed_lines": 4,
+ "passage": "A large frontier developer shall not make a materially false or misleading statement about its implementation of, or compliance with, its frontier AI framework.",
+ "marked": "A large frontier developer shall not make a materially false or misleading statement about its implementation of, or compliance with, its frontier AI framework.",
+ "not_marked": [],
+ "page_width_of_rendering": "",
+ "long_lines_in_two_parts": false,
+ "x_height_px_as_cut": 23,
+ "how_cut": "the official XML set as plain HTML on a narrow page (tools/sb53_plain_html.py), printed to PDF by headless Chrome, rendered by pdftoppm at 300 dpi; ONE rectangle of the rendered page holding the passage's printed lines, as printed, on the page's own ground; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "c2_false_ca.png",
+ "width_px": 1104,
+ "height_px": 303
+}

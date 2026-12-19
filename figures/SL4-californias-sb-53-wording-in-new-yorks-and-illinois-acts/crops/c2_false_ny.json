@@ -1,0 +1,22 @@
+{
+ "crop": "c2_false_ny",
+ "card": 2,
+ "label": "New York S8828, § 1421(4)(a)(ii), page {p}, {l}; signed March 27, 2026",
+ "source_file": "pages/new_york/S8828.pdf",
+ "source_sha256": "28fd1308dfae93ece389b411fda528871bc0b9aaba3b3c7d94e5aed192bb0a4e",
+ "rendering_sha256": "28fd1308dfae93ece389b411fda528871bc0b9aaba3b3c7d94e5aed192bb0a4e",
+ "page_of_rendering": 5,
+ "printed_line_of_first_line": "26",
+ "line_kind": "the number printed in the margin",
+ "printed_lines": 3,
+ "passage": "A large frontier developer shall not make a materially false or misleading statement about its implementation of, or compliance with, its frontier AI framework.",
+ "marked": "A large frontier developer shall not make a materially false or misleading statement about its implementation of, or compliance with, its frontier AI framework.",
+ "not_marked": [],
+ "page_width_of_rendering": "",
+ "long_lines_in_two_parts": true,
+ "x_height_px_as_cut": 18,
+ "how_cut": "the Senate's PDF rendered by pdftoppm at 300 dpi; the passage's printed lines, each cut ONCE in two at the word gap that makes the wider part narrowest (a line too long to read at 390 px), the parts in the order printed; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "c2_false_ny.png",
+ "width_px": 1117,
+ "height_px": 288
+}

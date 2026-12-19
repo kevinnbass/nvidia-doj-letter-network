@@ -1,0 +1,76 @@
+card	kind	x	y	size	text
+card1	text	135	110	70	CALIFORNIA'S WORDING IN THREE STATES
+card1	text	135	250	112	New York repealed its AI safety article and enacted one
+card1	text	135	368	112	that repeats California's wording in 62 of its 126
+card1	text	135	486	112	sentences and numbered items.
+card1	text	181	646	180	62 of 126
+card1	text	1060	674	70	sentences and numbered items of New York's 2026
+card1	text	1060	751	70	article repeat the wording of California's SB 53
+card1	text	135	890	72	New York's 2025 article, signed Dec. 19, 2025
+card1	bar	135	968	29	ny2025:same=1:mostly=3:total=63
+card1	text	2005	952	84	1 of 63
+card1	text	2281	964	70	+3 mostly
+card1	text	135	1040	72	New York's 2026 article, signed March 27, 2026
+card1	bar	135	1118	900	ny2026:same=62:mostly=22:total=126
+card1	text	2005	1102	84	62 of 126
+card1	text	2381	1114	70	+22 mostly
+card1	text	135	1190	72	Illinois' act, approved July 6, 2026
+card1	bar	135	1268	853	il:same=76:mostly=22:total=163
+card1	text	2005	1252	84	76 of 163
+card1	text	2378	1264	70	+22 mostly
+card1	text	135	1340	72	Control: a federal bill, S. 5856, as introduced
+card1	bar	135	1418	15	s5856:same=5:mostly=11:total=616
+card1	text	2005	1402	84	5 of 616
+card1	text	2331	1414	70	+11 mostly
+card1	text	135	1494	70	Dark: counted when 90% or more of an item's words stand in runs of six or more words, in
+card1	text	135	1574	70	the same order, in its closest SB 53 sentence (an item of four or five words: when it stands
+card1	text	135	1654	70	whole in that sentence); the State's and the office's names treated as equal; case and
+card1	text	135	1734	70	punctuation ignored. Light, "mostly": half or more.
+card1	text	135	1852	74	One sentence, two prints. Shaded: the words they share. Unshaded: the State.
+card1	text	135	1943	70	California SB 53, SECTION 1, rendered from the Legislature's official XML; approved
+card1	text	135	2018	70	Sept. 29, 2025
+card1	crop	138	2102	1762	c1_ca_leading|California is leading the world in artificial intelligence i|h=524
+card1	text	135	2637	70	New York S8828, section 1, page 1, lines 3-5; signed March 27, 2026
+card1	crop	138	2721	2344	c1_ny_leading|New York is leading the world in artificial intelligence inn|h=634
+card1	text	135	3366	70	Prints: California Legislature (SB 53, official XML, Chapter 138); New York Senate
+card1	text	135	3444	70	(S6953-B, Chapter 699; S8828, Chapter 96); Illinois General Assembly (Public Act
+card1	text	135	3522	70	104-0538); govinfo (S. 5856). The 2026 act is a chapter amendment to the 2025 act (the
+card1	text	135	3600	70	Assembly sponsor's memo). Long printed lines shown in two parts.
+card2	text	135	110	70	CALIFORNIA'S WORDING IN THREE STATES
+card2	text	135	250	112	The same sentence, three states.
+card2	text	135	378	70	One duty of the large developers, as each State printed it. Shaded: the words all three
+card2	text	135	456	70	share.
+card2	text	135	572	70	California SB 53, § 22757.12(e)(1)(B), rendered from the Legislature's official XML;
+card2	text	135	647	70	approved Sept. 29, 2025
+card2	crop	138	731	1902	c2_false_ca|A large frontier developer shall not make a materially false|h=522
+card2	text	135	1296	70	New York S8828, § 1421(4)(a)(ii), page 5, lines 26-28; signed March 27, 2026
+card2	crop	138	1380	2458	c2_false_ny|A large frontier developer shall not make a materially false|h=634
+card2	text	135	2057	70	Illinois Public Act 104-0538, Section 10(f)(1), page 11; approved July 6, 2026
+card2	crop	138	2141	1852	c2_false_il|A large frontier developer shall not make a materially false|h=1004
+card2	text	135	3192	70	What differs: New York's article keeps 37 sentences and numbered items of its own (an
+card2	text	135	3270	70	office in the Department of Financial Services, a disclosure statement, a share of the
+card2	text	135	3348	70	office's costs) and gives 72 hours to report a critical safety incident where California gives
+card2	text	135	3426	70	15 days. Green underlining is the New York print's own (it marks new text). Long printed
+card2	text	135	3504	70	lines shown in two parts.
+card3	text	135	110	70	THE THREE LAWS: ANTHROPIC'S OWN ACCOUNT
+card3	text	135	250	112	What Anthropic says it did.
+card3	text	135	378	70	Anthropic's own page and its chief executive's essay, in the order of their dates; (c) and (d)
+card3	text	135	456	70	on the next card.
+card3	text	135	576	70	(a) Anthropic, "Anthropic is endorsing SB 53", anthropic.com, published Sep 8, 2025
+card3	crop	138	660	2358	c3_a_endorsing|Anthropic is endorsing SB 53 , the California bill that gove|h=977
+card3	text	135	1680	70	(b) Dario Amodei, chief executive, "The Adolescence of Technology",
+card3	text	135	1755	70	darioamodei.com, January 2026
+card3	crop	138	1839	1509	c3_b_adolescence|California's SB 53 and New York's RAISE Act are examples of |h=1113
+card3	text	135	2977	70	Cropped from renderings of the saved pages (network blocked). (b) names SB 53 and the
+card3	text	135	3055	70	RAISE Act; it is the chief executive's account. Shaded: the words this card is about.
+card3	text	135	3133	70	Underlines are the pages' own links.
+card4	text	135	110	70	THE THREE LAWS: ANTHROPIC'S OWN ACCOUNT
+card4	text	135	250	112	What Anthropic says it did, continued.
+card4	text	135	378	70	Anthropic's policy page and its Risk Report, after (a) and (b) on the card before.
+card4	text	135	498	70	(c) Anthropic, anthropic.com/policy (no date printed; saved Nov. 26, 2026)
+card4	crop	138	582	2271	c3_c_policy|We publish our own Responsible Scaling Policy and Transparen|h=536
+card4	text	135	1161	70	(d) Anthropic, "Risk Report: August 2026", PDF page 170
+card4	crop	138	1245	1755	c3_d_risk_report|In the past six months, we were the first frontier developer|h=1161
+card4	text	135	2431	70	Cropped from a rendering of the saved page (network blocked) and from the Risk Report's
+card4	text	135	2509	70	PDF. Shaded: the words this card is about. Underlines are the pages' own links. Long
+card4	text	135	2587	70	printed lines shown in two parts.

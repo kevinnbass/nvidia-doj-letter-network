@@ -1,0 +1,22 @@
+{
+ "crop": "c3_b_adolescence",
+ "card": 3,
+ "label": "(b) Dario Amodei, chief executive, \"The Adolescence of Technology\", darioamodei.com, January 2026",
+ "source_file": "https://darioamodei.com/essay/the-adolescence-of-technology",
+ "source_sha256": "3038a4551730b00a62fec78c840dd6000407740d7971b4e1065853515f80a376",
+ "rendering_sha256": "1b4c9f490815861d51481aee5bd1ab864505a647922b2f13970a137c7760fcaa",
+ "page_of_rendering": 9,
+ "printed_line_of_first_line": "",
+ "line_kind": "none (no lines in this source)",
+ "printed_lines": 11,
+ "passage": "California's SB 53 and New York's RAISE Act are examples of this kind of legislation, which Anthropic supported and which have successfully passed. In supporting and helping to craft these laws, we’ve put a particular focus on trying to minimize collateral damage, for example by exempting smaller companies unlikely to produce frontier models from the law. 19 SB 53 and RAISE do not apply at all to companies with under $500M in annual revenue.",
+ "marked": "In supporting and helping to craft these laws",
+ "not_marked": [],
+ "page_width_of_rendering": "3.4 inches (326 CSS px), margins 0.2 inch",
+ "long_lines_in_two_parts": false,
+ "x_height_px_as_cut": 23,
+ "how_cut": "the saved HTML printed to PDF by headless Chrome with every network name blocked, on a page 3.4 inches wide (one CSS rule added to a copy: @page{size:3.4in 30in;margin:0.2in}), so the page's own text wraps in short lines as on a phone; that PDF rendered by pdftoppm at 300 dpi; ONE rectangle of the rendered page holding the passage's printed lines, as printed, on the page's own ground; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "c3_b_adolescence.png",
+ "width_px": 876,
+ "height_px": 646
+}
