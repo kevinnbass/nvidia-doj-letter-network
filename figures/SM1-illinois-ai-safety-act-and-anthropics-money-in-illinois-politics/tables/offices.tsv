@@ -1,0 +1,7 @@
+# the office card 2 prints beside each of the five largest receivers. Senate President and Speaker of the House: the House's transcription debate of 5/27/2026 (pages/il_house_transcript_20260527.pdf), words found again by build/claims.py (C28; control: a planted office is not found); Attorney General and State Representative: the state's Candidates file (tables/committees.tsv)
+committee_id	person	office_on_card	source	pdf_page	words_found
+16283	Don Harmon	Senate President	pages/il_house_transcript_20260527.pdf	21	Speaker Welch, Senate President Don Harmon, Leader Kam Buckner
+19328	Emanuel "Chris" Welch	Speaker of the House	pages/il_house_transcript_20260527.pdf	5	one from the House by the Speaker of the House, and one from the Senate by the President of the Senate
+34241	Daniel Didech	State Representative	tables/committees.tsv (Candidates file)		Daniel Didech, State Representative 59
+34008	Jennifer Gong-Gershowitz	State Representative	tables/committees.tsv (Candidates file)		Jennifer Gong-Gershowitz, State Representative 17
+18261	Kwame Raoul	Attorney General	tables/committees.tsv (Candidates file)		Kwame Raoul, Attorney General Illinois

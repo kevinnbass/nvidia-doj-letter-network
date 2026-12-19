@@ -1,0 +1,9 @@
+# the groups of the witness slips, applied in this order to the organisation (Representation, else Firm) and to the Firm; the first rule that matches wins; a body no rule matches is 'others'. field_rule: the body counts only if tables/field_rule.tsv shows met=yes (a grant to it from Open Philanthropy, now Coefficient Giving, under its focus area Navigating Transformative AI or Potential Risks from Advanced AI, or a purpose naming AI safety, in the shared grants table of the press-data register). Card 3 also marks, apart from the groups: Secure AI Project (the name California's Senate Judiciary analysis of SB 53, March 27, 2025, prints among the sponsors) and Encode AI (that analysis prints "Encode"; no page here shows the two names are one body, so they are kept apart)
+order	group	how	pattern
+1	AI developers	name	^(Anthropic|OpenAI)$
+2	state offices	name	^Office of the (Governor|Illinois Attorney General)$|Illinois Emergency Management Agency
+3	technology trade associations	name	^(TechNet|NetChoice|Computer and Communications Industry Association|Chamber of Progress|Consumer Technology Association)$
+4	business chambers	name	Chamber of Commerce
+5	organisations of the AI-safety field	field_rule	
+6	organisations of the AI-safety field	own_words (tables/own_words.tsv: record/third_party_pages.tsv)	^Secure AI Project$
+7	organisations of the AI-safety field	own_words (tables/own_words.tsv: record/third_party_pages.tsv)	^Encode AI$

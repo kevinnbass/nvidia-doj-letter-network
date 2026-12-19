@@ -1,0 +1,59 @@
+# rows of gifts.tsv with on_cards = yes (the floor) by committee, largest first (dollars_both_prints counts the unproven second print too); in_top = the five largest and every committee tied with the fifth; party as Committees.txt prints it
+rank	committee_id	committee_name	party_affiliation	candidates	gifts	dollars	company_dollars	people_dollars	in_top	possible_duplicate_rows	dollars_both_prints	gifts_both_prints	first_date	last_date
+1	16283	Friends of Don Harmon for State Senate	Democratic	Don Harmon, Committeeman Oak Park | Don Harmon, State Senator 39	2	83000.00	10000.00	73000.00	yes	0	83000.00	2	2026-10-14	2026-11-04
+2	19328	People for Emanuel Chris Welch	Democratic	Emanuel "Chris" Welch, State Representative 7	1	75123.00	0.00	75123.00	yes	0	75123.00	1	2026-10-13	2026-10-13
+3	34241	Daniel Didech Campaign Committee	Democratic	Daniel Didech, State Representative 59	11	66500.00	14600.00	51900.00	yes	0	66500.00	11	2026-02-11	2026-11-09
+4	34008	Friends for Jennifer	Democratic	Jennifer Gong-Gershowitz, State Representative 17	11	58900.00	10000.00	48900.00	yes	0	58900.00	11	2026-03-07	2026-11-08
+5	18261	Raoul for Illinois	Democratic	Kwame Raoul, State Senator 12 | Kwame Raoul, State Senator 13 | Kwame Raoul, Attorney General Illinois	5	56100.00	14600.00	41500.00	yes	2	70700.00	6	2026-07-22	2026-10-20
+6	35941	ISDF, NFP	Democratic		1	29100.00	29100.00	0.00	no	0	29100.00	1	2026-10-23	2026-10-23
+7	36786	Democrats for the Illinois House	Democratic		2	29100.00	29100.00	0.00	no	0	29100.00	2	2026-11-02	2026-11-02
+8	18949	Friends of John Curran	Republican	John Curran, Trustee Woodridge | John Curran, Member DuPage 3 | John Curran, State Senator 41	1	13500.00	0.00	13500.00	no	0	13500.00	1	2026-10-15	2026-10-15
+9	1334	Committee to Elect Jay C Hoffman	Democratic	Jay C Hoffman, State Representative 110 | Jay C Hoffman, State Representative 112 | Jay Hoffman, State Representative 113	2	10000.00	10000.00	0.00	no	0	10000.00	2	2026-11-04	2026-11-04
+10	16502	Friends of Robert "Bob" Rita	Democratic	Robert "Bob" Rita, State Representative 28	2	10000.00	10000.00	0.00	no	0	10000.00	2	2026-12-09	2026-12-09
+11	16776	Citizens for Elizabeth Hernandez	Democratic	Elizabeth Hernandez, State Representative 24 | Elizabeth Hernandez, State Representative 2	2	10000.00	10000.00	0.00	no	0	10000.00	2	2026-10-27	2026-10-27
+12	24116	Citizens for Michael E Hastings	Democratic	Michael E Hastings, State Senator 19	2	10000.00	10000.00	0.00	no	0	10000.00	2	2026-11-10	2026-11-10
+13	25909	Friends of Omar Aquino	Democratic	Omar Aquino, Alderperson Chicago 36 | Omar Aquino, State Senator 2	1	10000.00	10000.00	0.00	no	0	10000.00	1	2026-10-14	2026-10-14
+14	35126	Friends of Kam Buckner	Democratic	Kambium E Buckner, State Representative 26	2	10000.00	10000.00	0.00	no	0	10000.00	2	2026-10-25	2026-10-25
+15	35334	Friends of Barbara Hernandez		Barbara Hernandez, State Representative 83 | Barbara Hernandez, State Representative 50	2	10000.00	10000.00	0.00	no	0	10000.00	2	2026-11-24	2026-11-24
+16	35784	Croke For Illinois	Democratic	Margaret Croke, State Representative 12 | Margaret Croke, Committeewoman 5 | Margaret Croke, Comptroller Illinois	2	10000.00	10000.00	0.00	no	0	10000.00	2	2026-12-09	2026-12-09
+17	35786	Friends for Eva Dina Delgado	Democratic	Eva Dina Delgado, State Representative 3	2	10000.00	10000.00	0.00	no	0	10000.00	2	2026-11-17	2026-11-17
+18	21074	Citizens for Castro	Democratic	Cristina Castro, Member Kane 20 | Cristina Castro, State Senator 22	1	7300.00	0.00	7300.00	no	0	7300.00	1	2026-10-14	2026-10-14
+19	22250	Friends of Sue Rezin	Republican	Sue Rezin, State Representative 75 | Sue Rezin, State Senator 38	2	6000.00	4000.00	2000.00	no	0	6000.00	2	2026-06-29	2026-10-15
+20	32872	Friends of Bob Morgan	Democratic	Bob Morgan, State Representative 58	3	6000.00	4000.00	2000.00	no	0	6000.00	3	2026-07-31	2026-11-16
+21	20086	Friends of Ryan Spain	Nonpartisan	Ryan Spain, Councilman Peoria | Ryan Spain, State Representative 73	1	4000.00	4000.00	0.00	no	0	4000.00	1	2026-10-16	2026-10-16
+22	22260	Friends of Robyn Gabel	Democratic	Robyn Gabel, State Representative 18	1	4000.00	4000.00	0.00	no	0	4000.00	1	2026-10-14	2026-10-14
+23	23663	Citizens for Cassidy	Democratic	Kelly Cassidy, State Representative 14	1	4000.00	4000.00	0.00	no	0	4000.00	1	2026-10-22	2026-10-22
+24	23762	Julie Morrison for State Senate	Democratic	Julie. Morrison, State Senator 29	1	4000.00	4000.00	0.00	no	0	4000.00	1	2026-10-14	2026-10-14
+25	24392	Friends for Larry Walsh Jr	Democratic	Lawrence M Walsh, Jr, State Representative 86	1	4000.00	4000.00	0.00	no	0	4000.00	1	2026-11-02	2026-11-02
+26	25591	Citizens for Laura M Murphy	Democratic	Laura M Murphy, Committeeman Maine | Laura M Murphy, State Senator 28	1	4000.00	4000.00	0.00	no	0	4000.00	1	2026-10-14	2026-10-14
+27	25613	Friends of Suzy Glowiak	Democratic	Suzanne Glowiak, State Senator 24 | Suzanne Glowiak Hilton, State Senator 23	1	4000.00	4000.00	0.00	no	0	4000.00	1	2026-10-29	2026-10-29
+28	31795	Friends of Mike Halpin	Democratic	Michael W Halpin, State Representative 72 | Michael W Halpin, State Senator 36	1	4000.00	4000.00	0.00	no	0	4000.00	1	2026-10-28	2026-10-28
+29	31997	McCombie for Illinois	Republican	Tony McCombie, State Representative 71 | Tony M McCombie, State Representative 89	1	4000.00	4000.00	0.00	no	0	4000.00	1	2026-10-15	2026-10-15
+30	34074	Ellman for IL Senate D21	Democratic	Laura Ellman, State Senator 21	1	4000.00	4000.00	0.00	no	0	4000.00	1	2026-10-23	2026-10-23
+31	34224	Friends of Ram	Democratic	Ram Villivalim, State Senator 8	1	4000.00	4000.00	0.00	no	0	4000.00	1	2026-12-14	2026-12-14
+32	34699	Friends for Celina Villanueva	Democratic	Celina Villanueva, State Representative 21 | Celina Villanueva, State Senator 11 | Celina Villanueva, State Senator 12	1	4000.00	4000.00	0.00	no	0	4000.00	1	2026-11-05	2026-11-05
+33	36882	Senate Republican Victory Fund	Republican		1	4000.00	4000.00	0.00	no	0	4000.00	1	2026-10-27	2026-10-27
+34	39258	Faraci for Senate	Democratic	Paul Faraci, State Senator 52	1	4000.00	4000.00	0.00	no	0	4000.00	1	2026-10-26	2026-10-26
+35	25879	Friends for Anna Moeller	Democratic	Anna Moeller, State Representative 43	3	3500.00	1500.00	1000.00	no	0	3500.00	3	2026-07-02	2026-12-16
+36	13872	Citizens for Lightford	Democratic	Kimberly A Lightford, State Senator 4 | Kimberly A Lightford, Trustee Maywood	2	3000.00	0.00	3000.00	no	0	3000.00	2	2026-05-19	2026-05-19
+37	35804	Friends of Edgar Gonzalez Jr	Democratic	Edgar Gonzalez, State Representative 23 | Edgar Gonzalez, Jr, State Representative 23	2	3000.00	0.00	3000.00	no	0	3000.00	2	2026-02-10	2026-02-10
+38	20309	Friends for State Rep Anthony DeLuca		Anthony DeLuca, State Representative 80	2	2000.00	0.00	2000.00	no	0	2000.00	2	2026-03-29	2026-03-29
+39	22346	Friends of Michelle Mussman	Democratic	Michelle Mussman, State Representative 56	2	2000.00	0.00	2000.00	no	0	2000.00	2	2026-04-02	2026-04-02
+40	25532	Friends of Jaime M Andrade Jr	Democratic	Jaime Jr Andrade, State Representative 40	2	2000.00	0.00	2000.00	no	0	2000.00	2	2026-02-17	2026-02-17
+41	35742	Committee to Elect Meg Loughran Cappel	Democratic	Meg Loughran Cappel, State Senator 49	2	2000.00	0.00	2000.00	no	0	2000.00	2	2026-07-22	2026-07-22
+42	37151	People for Laura Faver Dias	Democratic	Laura Faver Dias, State Representative 62	2	2000.00	0.00	2000.00	no	0	2000.00	2	2026-03-05	2026-03-05
+43	16518	Friends of Robert Martwick	Democratic	Robert Martwick, Member Cook | Robert Martwick, State Representative 19 | Robert Martwick, State Senator 10	1	1500.00	1500.00	0.00	no	0	1500.00	1	2026-11-12	2026-11-12
+44	19230	Friends of Dave Koehler	Democratic	David M Koehler, State Senator 46	1	1500.00	1500.00	0.00	no	0	1500.00	1	2026-11-25	2026-11-25
+45	22767	Friends of Camille Y Lilly	Democratic	Camille Y Lilly, State Representative 78	1	1500.00	1500.00	0.00	no	0	1500.00	1	2026-10-23	2026-10-23
+46	23729	Committee to Elect Will Guzzardi	Democratic	William Spector Guzzardi, State Representative 39	1	1500.00	1500.00	0.00	no	0	1500.00	1	2026-12-01	2026-12-01
+47	24153	Stadelman for State Senate	Democratic	Steven "Steve" Stadelman, State Senator 34	1	1500.00	1500.00	0.00	no	0	1500.00	1	2026-11-05	2026-11-05
+48	35759	Joyce for Senate	Democratic	Patrick Joyce, State Senator 40	1	1500.00	1500.00	0.00	no	0	1500.00	1	2026-10-26	2026-10-26
+49	36278	Friends of Adriane Johnson	Democratic	Adriane Johnson, State Senator 30	1	1500.00	1500.00	0.00	no	0	1500.00	1	2026-10-27	2026-10-27
+50	36915	Mary Beth Canty for Illinois	Democratic	Mary Beth Canty, State Representative 54 | Mary Beth Canty, Committeeman Wheeling	1	1500.00	1500.00	0.00	no	0	1500.00	1	2026-10-30	2026-10-30
+51	37053	Friends of Mike Kelly	Democratic	Michael J Kelly, State Representative 15	1	1500.00	1500.00	0.00	no	0	1500.00	1	2026-10-30	2026-10-30
+52	37283	Porfirio For The People	Democratic	Mike Porfirio, State Senator 11	1	1500.00	1500.00	0.00	no	0	1500.00	1	2026-10-28	2026-10-28
+53	39446	Friends of Tracy Katz Muhl for State Representative	Democratic	Tracy Katz Muhl, State Representative 57 | Tracy Katz Muhl, Committeeperson 10	1	1500.00	1500.00	0.00	no	0	1500.00	1	2026-10-29	2026-10-29
+54	39601	Friends of Marti Deuter	Democratic	Martha "Marti" Deuter, State Representative 45	1	1500.00	1500.00	0.00	no	0	1500.00	1	2026-10-21	2026-10-21
+55	23263	Citizens for Hammond	Republican	Norine Hammond, State Representative 93 | Norine Hammond, State Representative 94	1	1000.00	0.00	1000.00	no	0	1000.00	1	2026-02-27	2026-02-27
+56	24535	Citizens for Patrick Windhorst	Republican	Patrick Windhorst, State's Attorney Massac | Patrick Windhorst, State Representative 118 | Patrick Windhorst, State Representative 117	1	1000.00	1000.00	0.00	no	0	1000.00	1	2026-10-20	2026-10-20
+57	34033	Friends of Jeff Keicher	Republican	Jeff Keicher, State Representative 70	1	1000.00	1000.00	0.00	no	0	1000.00	1	2026-10-19	2026-10-19

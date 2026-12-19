@@ -1,0 +1,22 @@
+{
+ "source": "il_sb315_status.html",
+ "source_sha256": "cf733752caa614dd2f7d5018aeeeb680e2aad3613edc61d15e5787101ff9b200",
+ "viewport_css_px": 760,
+ "scale": 3,
+ "serif_css": true,
+ "mark": "Governor Approved",
+ "context": "Sent to the Governor 7/06/2026 Senate Governor Approved 7/06/2026 Senate Effective Date January 1, 2027 7/06/2026 Senate Public Act . . . . . . . . . 104-0538",
+ "marked": "Governor Approved",
+ "clip_css_px": {
+  "x": 18,
+  "y": 9149.875,
+  "w": 724,
+  "h": 143
+ },
+ "crop_size": [
+  2172,
+  405
+ ],
+ "scripts_removed": true,
+ "network": "refused"
+}

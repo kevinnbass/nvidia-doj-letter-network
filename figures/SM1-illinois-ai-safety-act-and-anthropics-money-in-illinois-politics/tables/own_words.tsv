@@ -1,0 +1,4 @@
+# bodies of the slips that show themselves as AI-safety organisations in their own words: the sentence is found again by script in the saved page when it stands beside the entry (build/third_party.py, build/claims.py, C29; control: a planted sentence is not found). Transparency Coalition: no page of its own saying what it is was saved (pages/tcai_il of the 2026-12-10 folder is its news item on the act), so it stays under others.
+body	page	sentence
+Secure AI Project	record/third_party_pages.tsv: secure_ai_project_home.html	We develop and advocate for pragmatic policies to reduce risks of severe harm from advanced AI.
+Encode AI	record/third_party_pages.tsv: encode_ai_priorities.html	We believe AI could cause catastrophic risks, whether through deliberate misuse or the loss of human control.

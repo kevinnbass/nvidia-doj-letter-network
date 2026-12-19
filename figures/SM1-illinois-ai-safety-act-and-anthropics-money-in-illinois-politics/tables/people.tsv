@@ -1,0 +1,11 @@
+# people who list Anthropic: held to be one person when the last name and the first word of the first name are the same and the employer (or occupation) column names Anthropic; "Ziegler Daniel" and "Ziegler Daniel M" print the same street address on rows of both spellings (address columns in gifts.tsv); a person whose rows print more than one Address1 string is listed with the count
+person_key	names_as_printed	employer_or_occupation_as_printed	distinct_address1_strings	rows
+bills | steven	Bills Steven	Anthropic	2	20
+callahan | andrew	Callahan Andrew	Anthropic / Anthropic, PBC	1	4
+hubinger | evan	Hubinger Evan	Anthropic	1	4
+lin | tao	Lin Tao	Anthropic	2	4
+lofgren | peter	Lofgren Peter	Anthropic	2	4
+markov | todor	Markov Todor	Anthropic	1	4
+maxwell | timothy	Maxwell Timothy	Anthropic	2	3
+saunders | william	Saunders William	Anthropic	2	7
+ziegler | daniel	Ziegler Daniel / Ziegler Daniel M	Anthropic / Anthropic PBC	4	26

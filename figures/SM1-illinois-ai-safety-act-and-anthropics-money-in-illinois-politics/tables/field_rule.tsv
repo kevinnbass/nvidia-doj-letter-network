@@ -1,0 +1,14 @@
+# bodies of the slips looked up in the shared grants table (funders_grants.tsv of the press-data register, read 2026-12-19) by build/field_lookup.py: met=yes when a grant from Open Philanthropy / Coefficient Giving to the body has focus area Navigating Transformative AI or Potential Risks from Advanced AI, or a purpose naming AI safety; first_row = the earliest such row; row_key = the shared table's row key
+body	met	rows_meeting_rule	first_row	row_key
+Future of Life Institute	yes	2	Coefficient Giving (Open Philanthropy) grants index to Future of Life Institute, 2015-08-01, 1186000 dollars, focus area Navigating Transformative AI	T113:grants-2977-0
+Redwood Research	yes	11	Coefficient Giving (Open Philanthropy) grants index to Redwood Research, 2021-11-22, 9420000 dollars, focus area Navigating Transformative AI	T113:grants-8214-0
+Center for Humane Technology	no	0		
+Secure AI Project	no	0		
+Encode AI	no	0		
+Transparency Coalition	no	0		
+AI Verification & Evaluation Research Institute	yes	2	Coefficient Giving (Open Philanthropy) grants index to AI Verification and Evaluation Research Institute (AVERI), 2025-08-12, 5000000 dollars, focus area Navigating Transformative AI	T113:grants-38528-0
+DemystifyAI	no	0		
+Techne AI	no	0		
+Design It For Us	no	0		
+Moms Against Media Addiction	no	0		
+Illinois National Organization for Women	no	0		

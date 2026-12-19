@@ -1,0 +1,26 @@
+# RAW rows of Receipts.txt with RcvDate 2025-01-01 to the file date (double prints NOT removed, for every company alike, Anthropic included); rules, word-bounded, any case, on the contributor name or the Employer: OpenAI open ?ai; Google google|alphabet|deepmind; Microsoft microsoft; Meta a name or employer that is exactly Meta / Meta Platforms (Inc), or holds facebook; Amazon amazon; Nvidia nvidia; xAI xai|x.ai. A company-name row can be a refund or a payment back to a committee (see D2Part in company_rows.tsv); top5 = the five largest receivers of tables/receivers.tsv
+company	giver	rows_statewide	dollars_statewide	rows_to_top5	dollars_to_top5
+Anthropic	the company itself (contributor name)	58	297500.00	7	63800.00
+Anthropic	people listing it as employer	76	443623.00	42	385823.00
+Anthropic	name match that is not the company (PAC, fund, bond)	0	0.00	0	0.00
+OpenAI	the company itself (contributor name)	0	0.00	0	0.00
+OpenAI	people listing it as employer	0	0.00	0	0.00
+OpenAI	name match that is not the company (PAC, fund, bond)	0	0.00	0	0.00
+Google	the company itself (contributor name)	206	833673.42	6	34000.00
+Google	people listing it as employer	34	46439.27	0	0.00
+Google	name match that is not the company (PAC, fund, bond)	0	0.00	0	0.00
+Microsoft	the company itself (contributor name)	2	500.00	0	0.00
+Microsoft	people listing it as employer	20	22940.00	2	2000.00
+Microsoft	name match that is not the company (PAC, fund, bond)	26	46500.00	9	14500.00
+Meta	the company itself (contributor name)	11	1515628.00	1	5000.00
+Meta	people listing it as employer	4	1389.38	0	0.00
+Meta	name match that is not the company (PAC, fund, bond)	0	0.00	0	0.00
+Amazon	the company itself (contributor name)	486	790129.17	16	99303.07
+Amazon	people listing it as employer	12	21233.70	0	0.00
+Amazon	name match that is not the company (PAC, fund, bond)	0	0.00	0	0.00
+Nvidia	the company itself (contributor name)	0	0.00	0	0.00
+Nvidia	people listing it as employer	3	3650.00	0	0.00
+Nvidia	name match that is not the company (PAC, fund, bond)	0	0.00	0	0.00
+xAI	the company itself (contributor name)	0	0.00	0	0.00
+xAI	people listing it as employer	0	0.00	0	0.00
+xAI	name match that is not the company (PAC, fund, bond)	0	0.00	0	0.00

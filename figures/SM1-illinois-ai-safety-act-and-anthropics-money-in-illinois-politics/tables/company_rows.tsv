@@ -1,0 +1,806 @@
+# the rows behind other_companies.tsv (person rows without address columns; the full rows are in Receipts.txt at file_line)
+company	file_line	match_in	ID	CommitteeID	RcvDate	Amount	LastOnlyName	FirstName	Employer	D2Part	Description
+Amazon	6189299	name	6324919	24969	2025-01-02 00:00:00	1000	amazon.com			1A	
+Amazon	6189464	name	6325084	14021	2025-01-02 00:00:00	1000	AMAZON.COM SERVICES LLC			1A	
+Amazon	6190845	name	6326465	38916	2025-01-03 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6190869	name	6326489	20086	2025-01-02 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6192057	name	6327677	39411	2025-01-06 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6192943	name	6328563	22331	2025-01-03 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6193253	name	6328873	26023	2025-01-06 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6197026	name	6332646	35756	2025-01-09 00:00:00	1000	AMAZON			1A	
+Amazon	6200364	name	6335984	35804	2025-01-10 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6202985	name	6338605	35786	2025-01-08 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6203495	name	6339115	15129	2025-01-12 00:00:00	1000	Amazon.Com Services LLC			1A	
+Amazon	6205511	name	6341131	22250	2025-01-13 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6208506	name	6344126	25579	2025-01-14 00:00:00	2000	Amazon.com			2A	
+Amazon	6217764	name	6353384	35742	2025-01-14 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6229662	name	6365282	24136	2025-01-15 00:00:00	1000	Amazon			1A	
+Amazon	6229753	name	6365373	22882	2025-01-16 00:00:00	1000	Amazon			2A	
+Amazon	6230599	name	6366219	34008	2025-01-21 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6230621	name	6366241	37053	2025-01-22 00:00:00	1000	Amazon			2A	
+Amazon	6230800	name	6366420	20034	2025-01-22 00:00:00	1000	Amazon.com			1A	
+Amazon	6231018	name	6366638	20016	2025-01-25 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6231094	name	6366714	35480	2025-01-22 00:00:00	1000	Amazon.com Services, LLC.			1A	
+Amazon	6231115	name	6366735	39258	2025-01-24 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6231165	name	6366785	24116	2025-01-21 00:00:00	2000	Amazon			1A	
+Amazon	6231180	name	6366800	14556	2025-01-27 00:00:00	1000	AMAZON			1A	
+Amazon	6231228	name	6366848	25649	2025-01-27 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6231235	name	6366855	23778	2025-01-22 00:00:00	1000	Amazon			1A	
+Amazon	6233266	name	6368886	19263	2025-02-06 00:00:00	1000	Amazon.com Services, LLC			1A	
+Amazon	6233463	name	6369083	34224	2025-02-07 00:00:00	1000	Amazon.com Services, LLC			1A	
+Amazon	6233872	name	6369492	16392	2025-02-13 00:00:00	1000	Amazon.com Services, LLC			1A	
+Amazon	6234675	name	6370295	34074	2025-02-21 00:00:00	1000	Amazon.com Services, LLC			1A	
+Amazon	6234834	name	6370454	35759	2025-02-21 00:00:00	1000	Amazon			1A	
+Amazon	6234869	name	6370489	35126	2025-02-18 00:00:00	2000	Amazon.com Services, LLC			1A	
+Amazon	6235068	name	6370688	25653	2025-02-25 00:00:00	1000	Amazon.com			1A	
+Amazon	6235695	name	6371315	24535	2025-02-25 00:00:00	1000	Amazon.com Services			1A	
+Amazon	6235756	name	6371376	34223	2025-02-24 00:00:00	1000	Amazon Services LLC			1A	
+Amazon	6237041	name	6372661	25613	2025-03-10 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6239041	name	6374661	35334	2025-03-24 00:00:00	1000	Amazon			1A	
+Amazon	6239337	name	6374957	32782	2025-03-27 00:00:00	2000	Amazon Services, Inc.			1A	
+Amazon	6239463	name	6375083	16892	2025-03-31 00:00:00	1000	amazon.com			1A	
+Amazon	6244685	name	6380305	24535	2025-02-25 00:00:00	1000	Amazon.com Services			1A	
+Amazon	6245032	name	6380652	34008	2025-01-21 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6247641	name	6383261	39411	2025-01-06 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6247792	name	6383412	25579	2025-01-14 00:00:00	2000	Amazon.com			2A	
+Amazon	6249603	name	6385223	37053	2025-01-22 00:00:00	1000	Amazon			2A	
+Amazon	6249749	name	6385369	14021	2025-01-02 00:00:00	1000	AMAZON.COM SERVICES LLC			1A	
+Amazon	6249913	name	6385533	20016	2025-01-25 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6250453	name	6386073	22250	2025-01-13 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6251849	employer	6387469	39870	2025-03-31 00:00:00	10.11	Pois	Jinsky Jean	Amazon Logistics	1A	
+Amazon	6251851	employer	6387471	39870	2025-02-17 00:00:00	24.89	Pois	Jinsky Jean	Amazon Logistics	5A	Dispenser
+Amazon	6251852	employer	6387472	39870	2025-02-11 00:00:00	823.7	Pois	Jinsky Jean	Amazon Logistics	5A	Postage
+Amazon	6252802	name	6388422	40118	2025-01-04 00:00:00	244.01	Amazon			4A	Refund
+Amazon	6252803	name	6388423	40118	2025-01-04 00:00:00	15.99	Amazon			4A	Refund
+Amazon	6252804	name	6388424	40118	2025-01-04 00:00:00	15.99	Amazon			4A	Refund
+Amazon	6253151	name	6388771	24136	2025-01-15 00:00:00	1000	Amazon			1A	
+Amazon	6257099	name	6392719	19040	2025-01-27 00:00:00	1000	Amazon.com Service LLC			1A	
+Amazon	6257237	name	6392857	35480	2025-01-22 00:00:00	1000	Amazon.com Services, LLC.			1A	
+Amazon	6257389	name	6393009	35786	2025-01-08 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6257777	name	6393397	35804	2025-01-10 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6257784	name	6393404	35804	2025-02-18 00:00:00	0.01	Amazon.com Services LLC			4A	Refund
+Amazon	6260058	name	6395678	20086	2025-01-02 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6261109	name	6396729	32782	2025-03-27 00:00:00	2000	Amazon Services, Inc.			1A	
+Amazon	6261182	name	6396802	16892	2025-03-31 00:00:00	1000	amazon.com			1A	
+Amazon	6261782	name	6397402	35334	2025-03-24 00:00:00	1000	Amazon			1A	
+Amazon	6262203	name	6397823	25532	2025-03-31 00:00:00	275.56	Amazon.com			4A	Refund
+Amazon	6262423	name	6398043	39258	2025-01-24 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6262725	name	6398345	35126	2025-02-18 00:00:00	2000	Amazon.com Services, LLC			1A	
+Amazon	6262755	name	6398375	35742	2025-01-14 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6262771	name	6398391	25613	2025-03-10 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6262989	name	6398609	38916	2025-01-03 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6263727	name	6399347	35759	2025-02-21 00:00:00	1000	Amazon			1A	
+Amazon	6264352	name	6399972	22331	2025-01-03 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6265003	name	6400623	34082	2025-01-02 00:00:00	72.93	Amazon			4A	Refund
+Amazon	6265004	name	6400624	34082	2025-01-02 00:00:00	8.9	Amazon			4A	Refund
+Amazon	6265005	name	6400625	34082	2025-01-02 00:00:00	18.35	Amazon			4A	Refund
+Amazon	6265006	name	6400626	34082	2025-01-02 00:00:00	21.44	Amazon			4A	Refund
+Amazon	6265007	name	6400627	34082	2025-01-02 00:00:00	21.45	Amazon			4A	Refund
+Amazon	6265008	name	6400628	34082	2025-01-02 00:00:00	23.99	Amazon			4A	Refund
+Amazon	6265009	name	6400629	34082	2025-01-02 00:00:00	24.96	Amazon			4A	Refund
+Amazon	6265010	name	6400630	34082	2025-01-02 00:00:00	28.13	Amazon			4A	Refund
+Amazon	6265011	name	6400631	34082	2025-01-02 00:00:00	31.19	Amazon			4A	Refund
+Amazon	6265012	name	6400632	34082	2025-01-02 00:00:00	5.75	Amazon			4A	Refund
+Amazon	6265013	name	6400633	34082	2025-01-02 00:00:00	7.55	Amazon			4A	Refund
+Amazon	6265111	name	6400731	14305	2025-03-25 00:00:00	132.27	AMAZON.COM			4A	Refund
+Amazon	6265112	name	6400732	14305	2025-01-24 00:00:00	51.75	AMAZON.COM			4A	Refund
+Amazon	6265113	name	6400733	14305	2025-03-31 00:00:00	315.42	AMAZON.COM			4A	Refund
+Amazon	6265114	name	6400734	14305	2025-02-14 00:00:00	59.98	AMAZON.COM			4A	Refund
+Amazon	6266442	name	6402062	34223	2025-02-24 00:00:00	1000	Amazon Services LLC			1A	
+Amazon	6267383	name	6403003	25649	2025-01-27 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6267887	name	6403507	34074	2025-02-21 00:00:00	1000	Amazon.com Services, LLC			1A	
+Amazon	6268039	name	6403659	19263	2025-02-06 00:00:00	1000	Amazon.com Services, LLC			1A	
+Amazon	6268117	name	6403737	25653	2025-02-25 00:00:00	1000	Amazon.com			1A	
+Amazon	6268935	name	6404555	34224	2025-02-07 00:00:00	1000	Amazon.com Services, LLC			1A	
+Amazon	6269941	name	6405561	22882	2025-01-16 00:00:00	1000	Amazon			2A	
+Amazon	6269989	name	6405609	16392	2025-02-13 00:00:00	1000	Amazon.com Services, LLC			1A	
+Amazon	6270026	name	6405646	14556	2025-01-27 00:00:00	1000	AMAZON			1A	
+Amazon	6270060	name	6405680	24969	2025-01-02 00:00:00	1000	amazon.com			1A	
+Amazon	6271634	name	6407254	20034	2025-01-22 00:00:00	1000	Amazon.com			1A	
+Amazon	6272335	name	6407955	15129	2025-01-12 00:00:00	1000	Amazon.Com Services LLC			1A	
+Amazon	6273097	name	6408717	26023	2025-01-06 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6273676	name	6409296	23778	2025-01-22 00:00:00	1000	Amazon			1A	
+Amazon	6274000	name	6409620	35756	2025-01-09 00:00:00	1000	AMAZON			1A	
+Amazon	6274141	name	6409761	24116	2025-01-21 00:00:00	2000	Amazon			1A	
+Amazon	6276318	name	6411941	404	2025-04-30 00:00:00	5000	Amazon			1A	
+Amazon	6276955	name	6412578	580	2025-05-07 00:00:00	5000	Amazon.com Services LLC			1A	
+Amazon	6277140	name	6412763	1085	2025-05-09 00:00:00	5000	Amazon Corp			2A	
+Amazon	6277155	name	6412778	37249	2025-05-08 00:00:00	5000	Amazon.com Services LLC			1A	
+Amazon	6286269	name	6421892	1085	2025-05-09 00:00:00	5000	Amazon Corp			2A	
+Amazon	6286533	name	6422156	37249	2025-05-08 00:00:00	5000	Amazon.com Services LLC			1A	
+Amazon	6295713	name	6431336	404	2025-04-30 00:00:00	5000	Amazon			1A	
+Amazon	6302721	name	6438344	32297	2025-07-14 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6303109	name	6438732	24116	2025-01-21 00:00:00	2000	Amazon			1A	
+Amazon	6303768	name	6439391	25673	2025-04-02 00:00:00	271.24	Amazon			4A	Refund
+Amazon	6305179	name	6440802	25532	2025-04-07 00:00:00	379.14	Amazon.com Services Inc.			4A	Refund
+Amazon	6305183	name	6440806	580	2025-05-07 00:00:00	5000	Amazon.com Services LLC			1A	
+Amazon	6308646	name	6444269	35759	2025-02-21 00:00:00	1000	Amazon			1A	
+Amazon	6311478	name	6447101	16283	2025-04-17 00:00:00	1303.07	Amazon.com			4A	Refund
+Amazon	6312078	name	6447701	24116	2025-01-21 00:00:00	2000	Amazon			1A	
+Amazon	6315815	name	6451438	25909	2025-07-18 00:00:00	2000	Amazon Services, Inc.			1A	
+Amazon	6316234	employer	6451857	40701	2025-07-21 00:00:00	1000	Srivastav	Meghna	Amazon	1A	
+Amazon	6318780	name	6454403	9783	2025-08-09 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6319142	name	6454765	22807	2025-08-13 00:00:00	5000	Amazon.com Services LLC			1A	
+Amazon	6319378	name	6455001	18118	2025-08-12 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6319699	name	6455322	38699	2025-08-18 00:00:00	1000	Amazon.com Services LLC			1A	
+Google	6322417	employer	6458040	40739	2025-08-21 00:00:00	1035.25	Ferguson	Johanna	Google	1A	
+Amazon	6322448	name	6458071	34569	2025-08-26 00:00:00	1000	Aristotle International FBO Amazon.com Services LLC			1A	
+Amazon	6322787	name	6458410	23775	2025-08-25 00:00:00	1000	Amazon.com Services LLC			1A	
+Microsoft	6323344	employer	6458967	276	2025-09-02 00:00:00	1200	Clements	Paul	Microsoft	1A	
+Microsoft	6323346	employer	6458969	276	2025-09-02 00:00:00	1200	Brokken	Allen	Microsoft	1A	
+Amazon	6324515	employer	6460138	40736	2025-09-05 00:00:00	1000	Trent	Alexandra	Amazon Web Services	1A	
+Amazon	6324585	name	6460208	25591	2025-09-04 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6324640	name	6460263	34699	2025-08-29 00:00:00	2000	Amazon Services Inc.			1A	
+Amazon	6325032	name	6460655	21074	2025-09-05 00:00:00	5000	Amazon.com Services LLC			1A	
+Amazon	6325069	name	6460692	37283	2025-09-05 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6325359	name	6460982	38623	2025-09-04 00:00:00	1000	Amazon.com Services			1A	
+Amazon	6325556	name	6461179	24033	2025-09-12 00:00:00	3000	Amazon.com Services LLC			1A	
+Amazon	6325674	name	6461297	36278	2025-09-08 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6325689	name	6461312	37399	2025-09-12 00:00:00	1000	Amazon			1A	
+Amazon	6325869	name	6461492	15129	2025-09-13 00:00:00	1000	Amazon.Com Services LLC			1A	
+Amazon	6325901	name	6461524	18949	2025-09-15 00:00:00	10000	Amazon.com Services LLC			1A	
+Amazon	6325947	name	6461570	35759	2025-09-11 00:00:00	1000	Amazon			1A	
+Meta	6326278	name	6461901	107	2025-09-16 00:00:00	1561	Meta			1A	
+Amazon	6327050	name	6462673	16518	2025-09-22 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6327055	name	6462678	16518	2025-09-22 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6327227	name	6462850	22250	2025-09-22 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6327458	name	6463081	34074	2025-09-24 00:00:00	1000	Amazon.com Services, LLC			1A	
+Amazon	6327641	name	6463264	22279	2025-09-19 00:00:00	2000	Amazon.com Services, LLC			1A	
+Amazon	6327733	name	6463356	19328	2025-09-24 00:00:00	10000	Amazon			1A	
+Amazon	6327814	name	6463437	34223	2025-09-19 00:00:00	1000	Amazon Services LLC			1A	
+Amazon	6327926	name	6463549	8081	2025-09-25 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6327942	name	6463565	19641	2025-09-22 00:00:00	3000	Amazon.com Services LLC			1A	
+Amazon	6328061	name	6463684	16283	2025-09-23 00:00:00	10000	Amazon.com Services, LLC			1A	
+Amazon	6328187	name	6463810	22261	2025-09-28 00:00:00	1000	Amazon International Inc			1A	
+Amazon	6328197	name	6463820	35553	2025-09-27 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6328304	name	6463927	25496	2025-09-29 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6328356	name	6463979	24969	2025-09-29 00:00:00	1000	amazon.com			1A	
+Amazon	6328430	name	6464053	20086	2025-09-26 00:00:00	2000	Amazon.com Services, LLC			1A	
+Amazon	6328456	name	6464079	23263	2025-09-30 00:00:00	2000	Amazon			1A	
+Amazon	6328680	name	6464303	39411	2025-09-30 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6328690	name	6464313	31997	2025-09-25 00:00:00	7500	Amazon.com Services LLC			1A	
+Amazon	6328713	name	6464336	35685	2025-09-30 00:00:00	1000	Amazon.com Services			1A	
+Amazon	6328720	name	6464343	24535	2025-09-30 00:00:00	1000	Amazon.com Services			1A	
+Amazon	6328722	name	6464345	35786	2025-09-29 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6328753	name	6464376	35784	2025-09-25 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6328796	name	6464419	31703	2025-09-30 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6328939	name	6464562	24116	2025-09-26 00:00:00	2000	Amazon			1A	
+Amazon	6328956	name	6464579	25579	2025-09-30 00:00:00	2000	Amazon.com Services LLC			2A	
+Amazon	6329068	name	6464691	32782	2025-09-23 00:00:00	2000	Amazon Services, Inc.			1A	
+Meta	6329414	name	6465037	107	2025-09-16 00:00:00	1561	Meta			1A	
+Amazon	6329541	name	6465164	25496	2025-09-29 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6329974	name	6465597	13872	2025-09-30 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6330534	name	6466157	19230	2025-09-30 00:00:00	2000	Amazon.com Services LLC			2A	
+Amazon	6330843	name	6466466	39258	2025-10-01 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6331965	name	6467588	32872	2025-09-26 00:00:00	1000	Amazon.com Services LLC			1A	
+Microsoft	6332260	employer	6467883	18261	2025-09-28 00:00:00	1000	Humphries	Frederick	Microsoft	1A	
+Amazon	6332705	name	6468328	35685	2025-09-30 00:00:00	1000	Amazon.com Services			1A	
+Amazon	6332761	name	6468384	24535	2025-09-30 00:00:00	1000	Amazon.com Services			1A	
+Amazon	6333098	name	6468721	16473	2025-09-30 00:00:00	2000	Amazon.com Services Inc.			1A	
+Amazon	6333661	name	6469284	25613	2025-10-06 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6333787	name	6469410	25579	2025-09-30 00:00:00	2000	Amazon.com Services LLC			2A	
+Amazon	6334098	name	6469721	34033	2025-10-03 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6336474	name	6472097	35553	2025-09-27 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6336633	name	6472256	23263	2025-09-30 00:00:00	2000	Amazon			1A	
+Amazon	6337782	name	6473405	32748	2025-07-11 00:00:00	95.03	Amazon			4A	Refund
+Amazon	6337783	name	6473406	32748	2025-07-11 00:00:00	151.19	Amazon			4A	Refund
+Amazon	6337790	name	6473413	32748	2025-07-15 00:00:00	542.49	Amazon			4A	Refund
+Microsoft	6338520	employer	6474143	276	2025-08-28 00:00:00	1200	Brokken	Allen	Microsoft	1A	
+Microsoft	6338522	employer	6474145	276	2025-08-28 00:00:00	1200	Clements	Paul	Microsoft	1A	
+Microsoft	6338523	employer	6474146	276	2025-09-28 00:00:00	1200	Brokken	Allen	Microsoft	1A	
+Amazon	6338529	name	6474152	25659	2025-10-03 00:00:00	2000	Amazon.com Services LLC			1A	
+Google	6338874	employer	6474497	40739	2025-08-21 00:00:00	1035.25	Ferguson	Johanna	Google	1A	
+Amazon	6339007	name	6474630	34241	2025-10-10 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6340167	name	6475790	25649	2025-10-09 00:00:00	2000	Amazon			1A	
+Amazon	6342064	name	6477687	39411	2025-09-30 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6342172	name	6477795	32872	2025-09-26 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6343103	name	6478726	22807	2025-08-13 00:00:00	5000	Amazon.com Services LLC			1A	
+Amazon	6343159	name	6478782	22807	2025-09-17 00:00:00	7.93	Amazon.com Services LLC			4A	Refund
+Amazon	6343521	name	6479144	23775	2025-08-25 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6344593	name	6480216	35784	2025-09-25 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6345222	name	6480845	20086	2025-09-26 00:00:00	2000	Amazon.com Services, LLC			1A	
+Amazon	6345602	name	6481225	22260	2025-10-13 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6345938	name	6481561	8081	2025-09-25 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6346082	name	6481705	22261	2025-09-28 00:00:00	1000	Amazon International Inc			1A	
+Amazon	6346240	name	6481863	18118	2025-08-12 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6346284	name	6481907	34699	2025-08-29 00:00:00	2000	Amazon Services Inc.			1A	
+Microsoft	6346338	employer	6481961	18261	2025-09-28 00:00:00	1000	Humphries	Frederick	Microsoft	1A	
+Amazon	6346471	name	6482094	36278	2025-09-08 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6346790	name	6482413	32297	2025-07-14 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6347066	name	6482689	22250	2025-09-22 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6348712	name	6484335	13872	2025-09-30 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6348757	name	6484380	24969	2025-09-29 00:00:00	1000	amazon.com			1A	
+Amazon	6349344	name	6484967	34224	2025-02-07 00:00:00	1000	Amazon.com Services, LLC			1A	
+Amazon	6349522	name	6485145	24116	2025-09-26 00:00:00	2000	Amazon			1A	
+Amazon	6350608	name	6486231	34569	2025-08-26 00:00:00	1000	Aristotle International FBO Amazon.com Services LLC			1A	
+Amazon	6351282	name	6486905	15129	2025-09-13 00:00:00	1000	Amazon.Com Services LLC			1A	
+Amazon	6352500	name	6488123	31703	2025-09-30 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6353243	name	6488866	34224	2025-08-01 00:00:00	1.8	Amazon.com			4A	Refund
+Amazon	6353249	name	6488872	34224	2025-08-14 00:00:00	240.78	Amazon.com			4A	Refund
+Amazon	6353250	name	6488873	34224	2025-09-29 00:00:00	241.41	Amazon.com			4A	Refund
+Amazon	6353293	name	6488916	23263	2025-09-30 00:00:00	2000	Amazon			1A	
+Amazon	6353348	name	6488971	34074	2025-09-24 00:00:00	1000	Amazon.com Services, LLC			1A	
+Amazon	6353424	name	6489047	38623	2025-09-04 00:00:00	1000	Amazon.com Services			1A	
+Amazon	6353572	name	6489195	16518	2025-09-22 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6354297	name	6489920	24153	2025-10-14 00:00:00	1000	Amazon.com Services Inc.			1A	
+Amazon	6354439	name	6490062	21074	2025-09-05 00:00:00	5000	Amazon.com Services LLC			1A	
+Amazon	6354582	name	6490205	21074	2025-07-21 00:00:00	86.19	Amazon.com Services LLC			4A	Refund
+Amazon	6354583	name	6490206	21074	2025-07-23 00:00:00	86.19	Amazon.com Services LLC			4A	Refund
+Amazon	6354705	name	6490328	37283	2025-09-05 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6354957	name	6490580	34223	2025-09-19 00:00:00	1000	Amazon Services LLC			1A	
+Amazon	6355089	name	6490712	19641	2025-09-22 00:00:00	3000	Amazon.com Services LLC			1A	
+Amazon	6355217	name	6490840	25909	2025-07-18 00:00:00	2000	Amazon Services, Inc.			1A	
+Amazon	6355481	name	6491104	39621	2025-07-08 00:00:00	77.16	Amazon			4A	Refund
+Amazon	6355484	name	6491107	39621	2025-07-22 00:00:00	5.4	Amazon			4A	Refund
+Amazon	6355486	name	6491109	39621	2025-07-29 00:00:00	77.16	Amazon			4A	Refund
+Amazon	6355589	name	6491212	19328	2025-09-24 00:00:00	10000	Amazon			1A	
+Amazon	6356258	name	6491881	34224	2025-10-08 00:00:00	1000	Amazon.com Services, LLC			1A	
+Microsoft	6357094	employer	6492717	276	2025-08-28 00:00:00	1200	Brokken	Allen	Microsoft	1A	
+Microsoft	6357096	employer	6492719	276	2025-08-28 00:00:00	1200	Clements	Paul	Microsoft	1A	
+Microsoft	6357100	employer	6492723	276	2025-09-02 00:00:00	1200	Clements	Paul	Microsoft	1A	
+Microsoft	6357101	employer	6492724	276	2025-09-02 00:00:00	1200	Brokken	Allen	Microsoft	1A	
+Microsoft	6357122	employer	6492745	276	2025-09-23 00:00:00	140	Brokken	Allen	Microsoft	1A	
+Microsoft	6357135	employer	6492758	276	2025-09-28 00:00:00	1200	Brokken	Allen	Microsoft	1A	
+Amazon	6358136	employer	6493759	40736	2025-09-05 00:00:00	1000	Trent	Alexandra	Amazon Web Services	1A	
+Amazon	6358346	name	6493969	16283	2025-09-23 00:00:00	10000	Amazon.com Services, LLC			1A	
+Amazon	6358902	name	6494525	31997	2025-09-25 00:00:00	7500	Amazon.com Services LLC			1A	
+Amazon	6359689	name	6495312	35759	2025-02-21 00:00:00	1000	Amazon			1A	
+Amazon	6359772	name	6495395	35759	2025-09-11 00:00:00	1000	Amazon			1A	
+Amazon	6359964	name	6495587	25591	2025-09-04 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6361110	name	6496733	18949	2025-09-15 00:00:00	10000	Amazon.com Services LLC			1A	
+Amazon	6361247	employer	6496870	40701	2025-07-21 00:00:00	1000	Srivastav	Meghna	Amazon	1A	
+Amazon	6361743	name	6497366	19230	2025-09-30 00:00:00	2000	Amazon.com Services LLC			2A	
+Amazon	6362951	name	6498574	25591	2025-09-04 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6363090	name	6498713	9783	2025-08-09 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6363739	name	6499362	24033	2025-09-12 00:00:00	3000	Amazon.com Services LLC			1A	
+Amazon	6364485	name	6500108	38699	2025-08-18 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6364962	name	6500585	35786	2025-09-29 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6365055	name	6500678	37399	2025-07-15 00:00:00	0.31	Amazon			4A	Refund
+Amazon	6365056	name	6500679	37399	2025-07-28 00:00:00	23.49	Amazon			4A	Refund
+Amazon	6365140	name	6500763	37399	2025-09-12 00:00:00	1000	Amazon			1A	
+Amazon	6365293	name	6500916	16473	2025-09-30 00:00:00	2000	Amazon.com Services Inc.			1A	
+Amazon	6365793	name	6501416	22279	2025-09-19 00:00:00	2000	Amazon.com Services, LLC			1A	
+Amazon	6366721	name	6502344	32782	2025-09-23 00:00:00	2000	Amazon Services, Inc.			1A	
+Amazon	6368061	name	6503684	16776	2025-10-14 00:00:00	3000	Amazon.com Services Inc			1A	
+Amazon	6368321	name	6503944	20034	2025-10-18 00:00:00	1000	Amazon.com			1A	
+Amazon	6368365	name	6503988	39411	2025-09-30 00:00:00	1000	Amazon.com Services LLC			1A	
+Google	6368508	employer	6504131	40876	2025-10-16 00:00:00	2500	Dodson	Aaron	Google	1A	
+Amazon	6368582	name	6504205	31869	2025-10-21 00:00:00	1000	Aristotle International, Inc. FBO Amazon.com Services LLC			1A	
+Amazon	6368658	name	6504281	22331	2025-10-17 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6368734	name	6504357	24116	2025-09-26 00:00:00	2000	Amazon			1A	
+Amazon	6369847	name	6505470	23762	2025-10-23 00:00:00	2000	Amazon.com			1A	
+Amazon	6370167	name	6505790	23263	2025-09-30 00:00:00	2000	Amazon			1A	
+Amazon	6370300	name	6505923	34110	2025-10-23 00:00:00	2000	Amazon.com Services LLC			1A	
+Google	6370344	employer	6505967	40739	2025-08-21 00:00:00	1035.25	Ferguson	Johanna	Google	1A	
+Amazon	6370633	name	6506256	35843	2025-10-27 00:00:00	1000	Amazon			1A	
+Amazon	6370756	name	6506379	22882	2025-10-31 00:00:00	1000	Amazon			2A	
+Amazon	6370869	name	6506492	20886	2025-10-31 00:00:00	2000	Aristotle International,Inc FBO Amazon.com Services LLC			1A	
+Amazon	6370881	name	6506504	19040	2025-10-31 00:00:00	1000	Amazon.com Services			1A	
+Amazon	6371236	name	6506859	23984	2025-11-03 00:00:00	2000	Aristotle International, Inc. FBO-Amazon.com Services, LLC			1A	
+Google	6371338	employer	6506961	40876	2025-10-29 00:00:00	1500	Anselmo	Nicki	Google	1A	
+Amazon	6371378	name	6507001	24392	2025-11-03 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6371758	name	6507381	35761	2025-11-06 00:00:00	1000	Amazon			1A	
+Amazon	6372000	name	6507623	35480	2025-11-03 00:00:00	1000	Amazon.com Services, LLC.			1A	
+Amazon	6372124	name	6507747	35742	2025-11-10 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6372213	name	6507836	24136	2025-11-10 00:00:00	1000	Amazon			1A	
+Google	6372319	name	6507942	36882	2025-11-13 00:00:00	20000	Google Client Services LLC			1A	
+Google	6372630	name	6508253	36786	2025-11-13 00:00:00	20000	Google Client Services LLC			1A	
+Amazon	6372729	name	6508352	37053	2025-11-14 00:00:00	1000	Amazon Services, Inc			2A	
+Amazon	6372859	name	6508482	34008	2025-11-16 00:00:00	2000	Amazon.com Services LLC			1A	
+Google	6372961	name	6508584	35941	2025-11-13 00:00:00	20000	Google			1A	
+Amazon	6373060	name	6508683	24362	2025-11-17 00:00:00	2000	Amazon Services LLC			1A	
+Amazon	6373387	name	6509010	16392	2025-11-17 00:00:00	1000	Aristotle International, Inc. FBO Amazon.com Services LLC			1A	
+Amazon	6373592	name	6509215	25532	2025-11-19 00:00:00	2000	Amazon.com Services Inc.			1A	
+Amazon	6373602	name	6509225	16502	2025-11-20 00:00:00	2000	Amazon.com Services, Inc.			1A	
+Microsoft	6373829	name	6509452	21644	2025-11-18 00:00:00	1500	Microsoft Corporation Stakeholders Voluntary PAC			2A	
+Google	6373864	employer	6509487	40876	2025-11-19 00:00:00	1000	Hester	Lilyn	Google	1A	
+Amazon	6373926	name	6509549	20309	2025-11-23 00:00:00	1000	Amazon.com Services			1A	
+Amazon	6373934	name	6509557	24663	2025-11-23 00:00:00	1000	Amazon			1A	
+Amazon	6374095	name	6509718	37436	2025-11-24 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6374196	name	6509819	38561	2025-11-21 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6374336	name	6509959	31665	2025-11-26 00:00:00	1000	Amazon			1A	
+Amazon	6374379	name	6510002	22982	2025-11-26 00:00:00	1000	Amazon			1A	
+Amazon	6374466	name	6510089	34374	2025-11-24 00:00:00	1000	Amazon.com Services LLC			1A	
+Google	6375137	name	6510760	17952	2025-12-04 00:00:00	20000	Google Client Services			1A	
+Amazon	6375941	name	6511564	22919	2025-12-11 00:00:00	1000	Amazon.com Services LLC			1A	
+Google	6376308	name	6511931	21074	2025-12-12 00:00:00	1000	Google Client Services LLC			1A	
+Amazon	6376378	name	6512001	18583	2025-12-13 00:00:00	1000	Amazon.com Services LLC			1A	
+Google	6376512	name	6512135	19328	2025-12-12 00:00:00	7500	Google Client Services			1A	
+Amazon	6376609	name	6512232	38819	2025-12-15 00:00:00	1000	Aristotle International, Inc. FBO Amazon.com Services LLC			1A	
+Google	6376665	name	6512288	35126	2025-12-10 00:00:00	5000	Google Client Services, LLC			1A	
+Google	6376688	name	6512311	22331	2025-12-13 00:00:00	1000	Google Client Services LLC			1A	
+Google	6376726	name	6512349	22807	2025-12-16 00:00:00	5000	Google			1A	
+Google	6376848	name	6512471	34112	2025-12-16 00:00:00	1000	Google Inc			1A	
+Google	6376868	name	6512491	16283	2025-12-16 00:00:00	7500	Google			1A	
+Google	6377005	name	6512628	24116	2025-12-12 00:00:00	1000	Google Client Services LLC			1A	
+Google	6377152	employer	6512775	40912	2025-12-16 00:00:00	7300	Gupta	Vipul	Google	1A	
+Google	6377445	name	6513068	6239	2025-12-18 00:00:00	10000	Google Client Services LLC			1A	
+Google	6377760	name	6513383	34699	2025-12-18 00:00:00	1000	Google			1A	
+Google	6378934	name	6514557	24362	2025-12-24 00:00:00	1000	Google			1A	
+Amazon	6381100	name	6516723	34008	2025-11-16 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6381452	name	6517075	22210	2025-12-31 00:00:00	5000	Amazon.com Services, Inc			1A	Contribution
+Google	6381469	name	6517092	22210	2025-12-31 00:00:00	1000	Google Client Srvices LLC			1A	Contribution
+Amazon	6382264	name	6517887	22882	2025-10-31 00:00:00	1000	Amazon			2A	
+Google	6383031	employer	6518654	40912	2025-12-16 00:00:00	7300	Gupta	Vipul	Google	1A	
+Amazon	6386531	name	6522154	342	2025-11-07 00:00:00	28.59	Amazon			4A	Event Supply Refund
+Amazon	6386532	name	6522155	342	2025-11-07 00:00:00	17.6	Amazon			4A	Event Supply Refund
+Amazon	6386533	name	6522156	342	2025-11-07 00:00:00	17.59	Amazon			4A	Event Supply Refund
+Amazon	6386541	name	6522164	342	2025-11-10 00:00:00	154.73	Amazon			4A	Event supply refund
+Amazon	6386681	name	6522304	20309	2025-11-23 00:00:00	1000	Amazon.com Services			1A	
+Amazon	6387385	name	6523008	24136	2025-11-10 00:00:00	1000	Amazon			1A	
+Amazon	6387655	name	6523278	37053	2025-01-22 00:00:00	1000	Amazon			2A	
+Amazon	6387762	name	6523385	37053	2025-11-14 00:00:00	1000	Amazon Services, Inc			2A	
+Amazon	6387893	name	6523516	34033	2025-10-03 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6388827	name	6524450	25035	2025-11-17 00:00:00	268.12	Amazon.com			4A	Refund
+Amazon	6389185	name	6524808	31869	2025-10-21 00:00:00	1000	Aristotle International, Inc. FBO Amazon.com Services LLC			1A	
+Amazon	6389892	name	6525515	24392	2025-11-03 00:00:00	2000	Amazon.com Services LLC			1A	
+Google	6393582	name	6529205	22807	2025-12-16 00:00:00	5000	Google			1A	
+Amazon	6393764	name	6529387	38819	2025-12-15 00:00:00	1000	Aristotle International, Inc. FBO Amazon.com Services LLC			1A	
+Amazon	6395589	name	6531212	31665	2025-11-26 00:00:00	1000	Amazon			1A	
+Amazon	6395792	name	6531415	19641	2025-09-22 00:00:00	3000	Amazon.com Services LLC			1A	
+Amazon	6397013	name	6532636	22982	2025-11-26 00:00:00	1000	Amazon			1A	
+Amazon	6398129	name	6533752	23263	2025-09-30 00:00:00	2000	Amazon			1A	
+Amazon	6398235	name	6533858	25649	2025-10-09 00:00:00	2000	Amazon			1A	
+Amazon	6399986	employer	6535609	4288	2025-11-14 00:00:00	750	Infante	Angel	Amazon	1A	
+Amazon	6400815	name	6536438	22260	2025-10-13 00:00:00	2000	Amazon.com Services LLC			1A	
+Google	6401145	name	6536768	35126	2025-12-10 00:00:00	5000	Google Client Services, LLC			1A	
+Amazon	6401235	name	6536858	39258	2025-10-01 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6401490	name	6537113	34110	2025-10-23 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6402490	name	6538113	35480	2025-11-03 00:00:00	1000	Amazon.com Services, LLC.			1A	
+Amazon	6402580	name	6538203	39354	2025-11-21 00:00:00	162.8	Amazon			4A	Refund
+Amazon	6402748	name	6538371	15129	2025-01-12 00:00:00	1000	Amazon.Com Services LLC			1A	
+Amazon	6403056	name	6538679	15129	2025-09-13 00:00:00	1000	Amazon.Com Services LLC			1A	
+Amazon	6403323	name	6538946	25532	2025-11-19 00:00:00	2000	Amazon.com Services Inc.			1A	
+Google	6403472	name	6539095	36786	2025-11-13 00:00:00	20000	Google Client Services LLC			1A	
+Google	6405119	name	6540742	21074	2025-12-12 00:00:00	1000	Google Client Services LLC			1A	
+Amazon	6405186	name	6540809	21074	2025-10-17 00:00:00	155.58	Amazon.com Services LLC			4A	Refund
+Amazon	6405244	name	6540867	22919	2025-12-11 00:00:00	1000	Amazon.com Services LLC			1A	
+Google	6405330	name	6540953	19328	2025-12-12 00:00:00	7500	Google Client Services			1A	
+Amazon	6405680	name	6541303	39411	2025-09-30 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6405905	name	6541528	37436	2025-11-24 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6406185	name	6541808	35843	2025-10-27 00:00:00	1000	Amazon			1A	
+Amazon	6406307	name	6541930	25613	2025-10-06 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6406364	name	6541987	38561	2025-11-21 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6406638	name	6542261	34224	2025-10-08 00:00:00	1000	Amazon.com Services, LLC			1A	
+Amazon	6406959	name	6542582	22331	2025-10-17 00:00:00	1000	Amazon.com Services LLC			1A	
+Google	6406980	name	6542603	22331	2025-12-13 00:00:00	1000	Google Client Services LLC			1A	
+Amazon	6407357	name	6542980	24153	2025-10-14 00:00:00	1000	Amazon.com Services Inc.			1A	
+Google	6407501	name	6543124	6239	2025-12-18 00:00:00	10000	Google Client Services LLC			1A	
+Amazon	6407584	name	6543207	16776	2025-10-14 00:00:00	3000	Amazon.com Services Inc			1A	
+Amazon	6407756	name	6543379	23762	2025-10-23 00:00:00	2000	Amazon.com			1A	
+Google	6408515	name	6544138	24116	2025-12-12 00:00:00	1000	Google Client Services LLC			1A	
+Amazon	6409121	name	6544744	19040	2025-10-31 00:00:00	1000	Amazon.com Services			1A	
+Google	6409258	name	6544881	35941	2025-11-13 00:00:00	20000	Google			1A	
+Google	6409592	name	6545215	16283	2025-12-16 00:00:00	7500	Google			1A	
+Google	6409962	name	6545585	34112	2025-12-16 00:00:00	1000	Google Inc			1A	
+Amazon	6410897	name	6546520	35756	2025-01-09 00:00:00	1000	AMAZON			1A	
+Amazon	6411893	name	6547516	23984	2025-11-03 00:00:00	2000	Aristotle International, Inc. FBO-Amazon.com Services, LLC			1A	
+Google	6412171	name	6547794	17952	2025-12-04 00:00:00	20000	Google Client Services			1A	
+Amazon	6412184	name	6547807	35742	2025-11-10 00:00:00	1000	Amazon.com Services LLC			1A	
+Google	6412424	name	6548049	36882	2025-11-13 00:00:00	20000	Google Client Services LLC			1A	
+Amazon	6414379	name	6550002	35761	2025-11-06 00:00:00	1000	Amazon			1A	
+Google	6414432	employer	6550055	40876	2025-10-16 00:00:00	2500	Dodson	Aaron	Google	1A	
+Google	6414456	employer	6550079	40876	2025-10-29 00:00:00	1500	Anselmo	Nicki	Google	1A	
+Google	6414477	employer	6550100	40876	2025-11-19 00:00:00	1000	Hester	Lilyn	Google	1A	
+Google	6414482	employer	6550105	40876	2025-11-19 00:00:00	750	Cacioppo	Maggie	Google	1A	
+Google	6414486	employer	6550109	40876	2025-11-19 00:00:00	500	Pierce	Jason	Google	1A	
+Google	6414532	employer	6550155	40876	2025-12-24 00:00:00	500	Pierce	Jason	Google	1A	
+Google	6414537	employer	6550160	40876	2025-11-11 00:00:00	990.96	Capaccio	Maggie	Google	5A	Fund raising - food
+Microsoft	6414656	name	6550279	21644	2025-11-18 00:00:00	1500	Microsoft Corporation Stakeholders Voluntary PAC			2A	
+Google	6414704	name	6550327	34699	2025-12-18 00:00:00	1000	Google			1A	
+Amazon	6416713	name	6552336	25659	2025-10-03 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6416814	name	6552437	24663	2025-11-23 00:00:00	1000	Amazon			1A	
+Amazon	6416840	name	6552463	22210	2025-12-31 00:00:00	5000	Amazon.com Services, Inc			1A	Contribution
+Google	6416857	name	6552480	22210	2025-12-31 00:00:00	1000	Google Client Srvices LLC			1A	Contribution
+Amazon	6417055	name	6552678	34241	2025-10-10 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6417582	name	6553205	20034	2025-10-18 00:00:00	1000	Amazon.com			1A	
+Amazon	6417909	name	6553532	20886	2025-10-31 00:00:00	2000	Aristotle International,Inc FBO Amazon.com Services LLC			1A	
+Amazon	6418263	name	6553886	16502	2025-11-20 00:00:00	2000	Amazon.com Services, Inc.			1A	
+Amazon	6418470	name	6554093	34374	2025-11-24 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6418488	name	6554111	24362	2025-11-17 00:00:00	2000	Amazon Services LLC			1A	
+Google	6418526	name	6554149	24362	2025-12-24 00:00:00	1000	Google			1A	
+Amazon	6419898	name	6555521	16392	2025-11-17 00:00:00	1000	Aristotle International, Inc. FBO Amazon.com Services LLC			1A	
+Amazon	6421323	name	6556946	20886	2025-10-31 00:00:00	2000	Aristotle International,Inc FBO Amazon.com Services LLC			1A	
+Amazon	6421775	name	6557398	23762	2025-10-23 00:00:00	2000	Amazon.com			1A	
+Amazon	6421845	name	6557468	342	2025-11-07 00:00:00	28.59	Amazon			4A	Event Supply Refund
+Amazon	6421846	name	6557469	342	2025-11-07 00:00:00	17.6	Amazon			4A	Event Supply Refund
+Amazon	6421847	name	6557470	342	2025-11-07 00:00:00	17.59	Amazon			4A	Event Supply Refund
+Amazon	6421848	name	6557471	342	2025-11-10 00:00:00	154.73	Amazon			4A	Event supply refund
+Microsoft	6423575	name	6559198	16283	2026-02-02 00:00:00	1000	Microsoft Corporation Stakeholders Voluntary PAC			2A	2025 Pledge
+Google	6423718	employer	6559341	40912	2026-02-04 00:00:00	1000	Bass	Derrick	Alphabet	1A	
+Microsoft	6424258	name	6559881	19328	2026-02-05 00:00:00	1000	Microsoft Corporation Stakeholders Voluntary PAC			2A	
+Amazon	6425455	name	6561078	34112	2026-02-13 00:00:00	1000	Amazon.com Svs, LLC.			1A	
+Google	6425996	employer	6561619	40912	2026-02-19 00:00:00	2000	Menon	Vijay S	Google	1A	
+Meta	6426213	name	6561836	41081	2026-02-12 00:00:00	750000	Meta Platforms, Inc.			1A	
+Amazon	6427445	name	6563068	35553	2025-09-27 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6427602	name	6563225	35126	2026-02-27 00:00:00	2000	Amazon.com Services, LLC			1A	
+Amazon	6428359	name	6563982	23778	2025-01-22 00:00:00	1000	Amazon			1A	
+Amazon	6430782	name	6566405	9783	2025-08-09 00:00:00	1000	Amazon.com Services LLC			1A	
+Google	6434681	name	6570304	39821	2026-02-17 00:00:00	149.52	Google			4A	Refund
+Google	6434682	name	6570305	39821	2026-02-17 00:00:00	25.14	Google			4A	Refund
+Amazon	6441531	name	6577154	19797	2026-01-31 00:00:00	168.68	Amazon			4A	Refunds - January
+Google	6445621	employer	6581244	40912	2026-02-04 00:00:00	1000	Bass	Derrick	Alphabet	1A	
+Google	6445627	employer	6581250	40912	2026-02-19 00:00:00	2000	Menon	Vijay S	Google	1A	
+Amazon	6445806	employer	6581429	40654	2026-02-09 00:00:00	1000	Gutfraind	Alexander	Amazon Web Services	1A	
+Microsoft	6446175	name	6581798	22807	2026-01-29 00:00:00	250	Microsoft Corporation Stakeholders Voluntary PAC			2A	
+Google	6446865	employer	6582488	34777	2026-02-18 00:00:00	50	Geiger	Deztinee	Google	1A	
+Google	6446873	employer	6582496	34777	2026-02-27 00:00:00	200	Geiger	Deztinee	Google	5A	Graphic Design
+Google	6446874	employer	6582497	34777	2026-03-02 00:00:00	700	Geiger	Deztinee	Google	5A	Website Design
+Microsoft	6448832	name	6584455	16502	2026-01-28 00:00:00	500	Microsoft Corporation PAC			2A	
+Amazon	6449345	name	6584968	22250	2025-09-22 00:00:00	2000	Amazon.com Services LLC			1A	
+Microsoft	6449468	name	6585091	22250	2026-02-02 00:00:00	250	Microsoft Corporation Stakeholders Voluntary PAC			2A	
+Microsoft	6454659	name	6590282	31997	2026-01-22 00:00:00	500	Microsoft Corporation Stakeholders Voluntary PAC			2A	
+Amazon	6455520	name	6591143	32762	2026-02-26 00:00:00	926.98	Amazon			4A	Refund from Vendor
+Amazon	6455521	name	6591144	32762	2026-03-06 00:00:00	769.54	Amazon			4A	Refund from Vendor
+Microsoft	6456968	name	6592591	25591	2026-01-28 00:00:00	250	Microsoft Corporation Stakeholders Voluntary PAC			2A	
+Amazon	6457823	name	6593446	25532	2026-01-05 00:00:00	103.51	Amazon.com			4A	Refund
+Microsoft	6457837	name	6593460	25532	2026-01-27 00:00:00	250	Microsoft Corp Stakeholders Voluntary PAC			1A	
+Amazon	6457902	name	6593525	25532	2026-03-17 00:00:00	277.31	Amazon.com			4A	Refund
+Amazon	6460190	name	6595813	34112	2026-02-13 00:00:00	1000	Amazon.com Svs, LLC.			1A	
+Microsoft	6460534	name	6596157	18261	2026-02-04 00:00:00	500	Microsoft Corporation Stakeholders Voluntary PAC			2A	
+Amazon	6460682	name	6596305	16201	2026-02-04 00:00:00	0.17	Amazon.com			4A	Refund
+Amazon	6460683	name	6596306	16201	2026-02-05 00:00:00	162.7	Amazon.com			4A	Refund
+Amazon	6461146	name	6596769	39618	2026-01-05 00:00:00	216.07	Amazon			4A	Refund
+Microsoft	6461311	name	6596934	19328	2026-02-05 00:00:00	1000	Microsoft Corporation Stakeholders Voluntary PAC			2A	
+Amazon	6461421	name	6597044	40923	2026-01-12 00:00:00	164.27	Amazon			4A	Refund
+Microsoft	6461514	name	6597137	16283	2026-02-02 00:00:00	1000	Microsoft Corporation Stakeholders Voluntary PAC			2A	2025 Pledge
+Amazon	6465034	employer	6600657	40926	2026-02-07 00:00:00	25	Savarese	Frank	Amazon	1A	
+Microsoft	6466057	name	6601680	34224	2026-03-16 00:00:00	250	Microsoft Corporation Stakeholders Voluntary PAC			2A	
+Microsoft	6466313	name	6601936	25909	2026-03-09 00:00:00	250	Microsoft Corporation PAC			2A	
+Google	6466836	name	6602459	39820	2026-02-17 00:00:00	171.88	Google			4A	Refund
+Google	6466837	name	6602460	39820	2026-02-17 00:00:00	21.79	Google			4A	Refund
+Meta	6467494	name	6603117	41081	2026-02-12 00:00:00	750000	Meta Platforms, Inc.			1A	
+Amazon	6468836	name	6604459	36934	2026-02-24 00:00:00	176.28	Amazon			4A	Refund
+Microsoft	6469268	name	6604891	20086	2026-01-29 00:00:00	250	Microsoft Corporation Stakeholders Voluntary PAC			2A	
+Amazon	6469717	name	6605340	35126	2026-02-27 00:00:00	2000	Amazon.com Services, LLC			1A	
+Microsoft	6471023	name	6606646	22210	2026-02-07 00:00:00	250	Microsoft Corporation Stakeholders Voluntary PAC			1A	Contribution
+Google	6472602	name	6608225	37459	2026-02-27 00:00:00	200	Google			4A	Refund
+Google	6472603	name	6608226	37459	2026-02-27 00:00:00	200	Google			4A	Refund
+Google	6472604	name	6608227	37459	2026-02-27 00:00:00	130	Google			4A	Refund
+Google	6472605	name	6608228	37459	2026-02-27 00:00:00	200	Google			4A	Refund
+Google	6472606	name	6608229	37459	2026-02-27 00:00:00	200	Google			4A	Refund
+Google	6472607	name	6608230	37459	2026-02-27 00:00:00	335.09	Google			4A	Refund
+Google	6472608	name	6608231	37459	2026-02-27 00:00:00	540	Google			4A	Refund
+Microsoft	6472645	name	6608268	18949	2026-01-28 00:00:00	500	Microsoft Corporation Stakeholders Voluntary PAC			2A	
+Amazon	6475967	name	6611590	38729	2025-12-31 00:00:00	1000	Amazon			1A	
+Amazon	6476935	employer	6612558	41029	2026-04-21 00:00:00	7300	McGill	Richard	Amazon Web Services	1A	
+Meta	6477974	name	6613597	40827	2026-03-19 00:00:00	240	Facebook			4A	Refund
+Meta	6477975	name	6613598	40827	2026-03-19 00:00:00	266	Facebook			4A	Refund
+Amazon	6478969	name	6614603	34569	2026-05-01 00:00:00	1000	Aristotle International FBO Amazon.com Services LLC			2A	
+Amazon	6479354	name	6614988	24663	2026-05-08 00:00:00	1000	Amazon			1A	
+Amazon	6479726	name	6615360	1085	2026-05-13 00:00:00	7500	Amazon Corp			2A	
+Amazon	6480126	name	6615760	34374	2026-05-14 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6480195	name	6615829	18583	2025-12-13 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6480461	name	6616095	580	2026-05-21 00:00:00	15000	Amazon.com Services LLC			1A	
+Microsoft	6480581	name	6616215	20086	2026-01-29 00:00:00	250	Microsoft Corporation Stakeholders Voluntary PAC			2A	
+Amazon	6481215	name	6616849	404	2026-05-28 00:00:00	7500	Amazon			1A	
+Amazon	6484885	name	6620519	19263	2026-06-29 00:00:00	1000	Amazon.com Services, LLC			1A	
+Amazon	6485542	name	6621176	1085	2026-05-13 00:00:00	7500	Amazon Corp			2A	
+Amazon	6492539	name	6628173	580	2026-05-21 00:00:00	15000	Amazon.com Services LLC			1A	
+Amazon	6494578	name	6630212	404	2026-05-28 00:00:00	7500	Amazon			1A	
+Microsoft	6495819	employer	6631453	13639	2026-06-25 00:00:00	1000	Kelch	Ryan	Microsoft	1A	
+Amazon	6497313	name	6632947	34569	2026-05-01 00:00:00	1000	Aristotle International FBO Amazon.com Services LLC			2A	
+Amazon	6500123	employer	6635757	41029	2026-04-21 00:00:00	7300	McGill	Richard	Amazon Web Services	1A	
+Meta	6500444	employer	6636078	41150	2026-04-21 00:00:00	500	Yarber-King	Panya	Meta	1A	
+Meta	6500445	employer	6636079	41150	2026-04-21 00:00:00	119.38	Yarber-King	Panya	Meta	1A	
+Meta	6500461	employer	6636095	41150	2026-05-27 00:00:00	250	Yarber-King	Panya	Meta	1A	
+Amazon	6500508	name	6636142	34569	2026-05-01 00:00:00	1000	Aristotle International FBO Amazon.com Services LLC			2A	
+Amazon	6503161	name	6638795	19263	2026-06-29 00:00:00	1000	Amazon.com Services, LLC			1A	
+Amazon	6503278	name	6638912	18308	2026-05-26 00:00:00	13.22	Amazon.com HQ			4A	Refund
+Amazon	6503304	name	6638938	18308	2026-06-01 00:00:00	264.56	Amazon.com HQ			4A	Refund
+Microsoft	6508393	name	6644027	21074	2026-06-15 00:00:00	250	Microsoft Corporation Stakeholders Voluntary PAC			2A	
+Amazon	6510954	name	6646588	31795	2026-04-24 00:00:00	271.24	Amazon.com			4A	Refund
+Google	6511453	employer	6647087	34777	2026-06-25 00:00:00	75	Geiger	Deztinee	Google	5A	Dj- Campaign Event
+Google	6511454	employer	6647088	34777	2026-06-22 00:00:00	500	Geiger	Deztinee	Google	5A	Supplies- Campaign Event
+Google	6511455	employer	6647089	34777	2026-06-24 00:00:00	750	Geiger	Deztinee	Google	5A	Printing
+Google	6511459	employer	6647093	34777	2026-06-22 00:00:00	750	Geiger	Deztinee	Google	5A	Printing
+Amazon	6511532	name	6647166	34082	2026-04-06 00:00:00	176.67	Amazon			4A	Refund
+Amazon	6511533	name	6647167	34082	2026-05-08 00:00:00	2.53	Amazon			4A	Refund
+Meta	6514750	employer	6650384	33897	2026-04-02 00:00:00	520	Song	Angela	Facebook	1A	
+Amazon	6515260	name	6650894	34699	2026-06-01 00:00:00	123.22	Amazon			4A	Refund
+Amazon	6515261	name	6650895	34699	2026-06-01 00:00:00	27.49	Amazon			4A	Refund
+Microsoft	6515699	name	6651333	24362	2026-02-05 00:00:00	250	Microsoft Corportation			2A	
+Amazon	6516143	name	6651777	24663	2026-05-08 00:00:00	1000	Amazon			1A	
+Amazon	6516178	name	6651812	32762	2026-04-06 00:00:00	36.65	Amazon			4A	Refund from Vendor
+Amazon	6516179	name	6651813	32762	2026-04-06 00:00:00	183.25	Amazon			4A	Refund from Vendor
+Amazon	6516180	name	6651814	32762	2026-05-05 00:00:00	293.2	Amazon			4A	Refund from Vendor
+Amazon	6516181	name	6651815	32762	2026-05-05 00:00:00	30.86	Amazon			4A	Refund from Vendor
+Amazon	6516182	name	6651816	32762	2026-06-15 00:00:00	295.85	Amazon			4A	Refund from Vendor
+Amazon	6516183	name	6651817	32762	2026-06-15 00:00:00	665.7	Amazon			4A	Refund from Vendor
+Amazon	6516184	name	6651818	32762	2026-06-15 00:00:00	47.38	Amazon			4A	Refund from Vendor
+Microsoft	6517654	name	6653288	24362	2026-02-05 00:00:00	250	Microsoft Corportation			2A	
+Amazon	6519000	name	6654634	34374	2026-05-14 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6519461	name	6655095	22919	2026-07-16 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6519769	name	6655403	38596	2026-07-10 00:00:00	1000	Amazon			1A	
+Amazon	6520443	name	6656077	37399	2026-07-23 00:00:00	1000	Amazon.com Services LLC			1A	
+Google	6521471	name	6657105	580	2026-07-30 00:00:00	5000	Google Client Services LLC			1A	
+Amazon	6522915	name	6658549	20016	2026-08-07 00:00:00	1000	Aristotle International, Inc FBO Amazon.com Services LLC			1A	
+Google	6524556	name	6660190	34241	2026-08-18 00:00:00	2000	Google Client Services LLC			1A	
+Google	6524647	name	6660281	34074	2026-08-20 00:00:00	1000	Google Client Services, LLC			1A	
+Amazon	6524866	name	6660500	20016	2025-01-25 00:00:00	1000	Amazon.com Services LLC			1A	
+Google	6524935	name	6660569	19230	2026-08-20 00:00:00	1000	Google Client Services			2A	
+Google	6525379	name	6661013	35786	2026-08-21 00:00:00	1000	Google			1A	
+Google	6525439	name	6661073	32872	2026-08-24 00:00:00	2000	Google Client Services			1A	
+Google	6525454	name	6661088	35742	2026-08-24 00:00:00	1000	Google Client Services			1A	
+Google	6525530	name	6661164	31869	2026-08-25 00:00:00	1000	Google Client Services LLC			1A	
+Google	6525603	name	6661237	37053	2026-08-26 00:00:00	1000	Google			2A	
+Google	6525634	name	6661268	25613	2026-08-26 00:00:00	1000	Google Client Services, LLC			1A	
+Google	6525736	name	6661370	24033	2026-08-25 00:00:00	5000	Google Client Services LLC			1A	
+Microsoft	6525770	name	6661404	16283	2026-08-26 00:00:00	2500	Microsoft Corporation Stakeholders Voluntary PAC			2A	
+Google	6525807	name	6661441	39618	2026-08-26 00:00:00	2500	Google Client Services LLC			1A	
+Google	6525831	name	6661465	37283	2026-08-26 00:00:00	1000	Google Client Services LLC			1A	
+Google	6525995	name	6661629	39258	2026-08-28 00:00:00	1000	Google Client Services LLC			1A	
+Microsoft	6526052	name	6661686	19328	2026-08-26 00:00:00	2500	Microsoft Corporation Stakeholders Voluntary PAC			2A	
+Google	6526086	name	6661720	25591	2026-08-27 00:00:00	2000	Google Client Services			1A	
+Google	6526211	name	6661845	23762	2026-08-26 00:00:00	2000	Google Client Services LLC			1A	
+Google	6526213	name	6661847	19641	2026-08-27 00:00:00	1000	Google Client Services LLC			1A	
+Google	6526510	name	6662144	34112	2026-08-31 00:00:00	6000	Google Inc			1A	
+Google	6526844	name	6662478	16518	2026-08-31 00:00:00	1000	Google Client Services			1A	
+Google	6526896	name	6662530	24362	2026-08-31 00:00:00	2000	Google			1A	
+Google	6526931	name	6662565	39621	2026-09-01 00:00:00	2000	Google Client Services LLC			1A	
+Google	6527210	name	6662844	24392	2026-09-02 00:00:00	1000	Google Client Services, LLC			1A	
+Google	6527215	name	6662849	9783	2026-09-03 00:00:00	1000	Google			1A	
+Google	6527318	name	6662952	16776	2026-09-03 00:00:00	1000	Google Client Services LLC			1A	
+Google	6527404	name	6663038	24049	2026-09-04 00:00:00	1000	Google Client Services, LLC			1A	
+Nvidia	6527470	employer	6663104	393	2026-09-04 00:00:00	1750	Smith	Nancy	NVIDIA Corporation	1A	
+Google	6527598	name	6663232	36629	2026-09-06 00:00:00	1000	Google Client Services LLC			1A	
+Google	6527781	name	6663415	25522	2026-09-08 00:00:00	1000	Google Client Service			1A	
+Microsoft	6527787	employer	6663421	38592	2026-09-02 00:00:00	1500	Jaeger	Jeffrey	Microsoft	1A	
+Google	6527855	name	6663489	35480	2026-09-08 00:00:00	1000	Google Client Services LLC			1A	
+Google	6527903	name	6663537	39609	2026-09-08 00:00:00	1000	Google Client Services LLC			1A	
+Google	6527917	name	6663551	25649	2026-09-03 00:00:00	1000	Google			1A	
+Google	6528294	name	6663928	35678	2026-09-10 00:00:00	5000	Google Client Services LLC			1A	
+Google	6528479	name	6664113	40496	2026-09-08 00:00:00	1000	Google Client Services LLC			1A	
+Google	6528492	name	6664126	22250	2026-09-10 00:00:00	1000	Google Client Services LLC			1A	
+Google	6528510	employer	6664144	41238	2026-09-08 00:00:00	2500	Seifu	Rahael	Google LLC	1A	
+Google	6528651	name	6664285	22279	2026-09-09 00:00:00	1000	Google			1A	
+Google	6528659	name	6664293	34068	2026-09-09 00:00:00	1000	Google Client Services, LLC			1A	
+Amazon	6528660	name	6664294	35126	2026-02-27 00:00:00	2000	Amazon.com Services, LLC			1A	
+Google	6528804	name	6664438	31972	2026-09-09 00:00:00	1000	Google Client Services LLC			1A	
+Google	6528863	name	6664497	13872	2026-09-04 00:00:00	5000	Google			1A	
+Google	6528871	name	6664505	8081	2026-09-11 00:00:00	1000	Google Client Services LLC			1A	
+Google	6529113	name	6664747	32297	2026-09-15 00:00:00	1000	Google Client Services LLC			1A	
+Google	6529513	name	6665147	35462	2026-09-17 00:00:00	2000	Google Client Services			1A	
+Google	6529652	name	6665286	18949	2026-09-17 00:00:00	2000	Google Client Services LLC			1A	
+Amazon	6529687	name	6665321	26217	2026-09-18 00:00:00	1000	Aristotle International, Inc FBO Amazon.com services LLc			2A	
+Google	6529744	name	6665378	35759	2026-09-17 00:00:00	5000	Google Client Services LLC			1A	
+Google	6529955	name	6665589	35126	2026-09-16 00:00:00	4000	Google Client Services, LLC			1A	
+Google	6530474	name	6666108	24116	2026-09-21 00:00:00	5000	Google Client Services LLC			1A	
+Google	6530679	name	6666313	1334	2026-09-23 00:00:00	4000	Google Client Services LLC			1A	
+Google	6530956	name	6666590	15129	2026-09-25 00:00:00	1000	Google Suites			1A	
+Google	6530965	name	6666599	25909	2026-09-22 00:00:00	5000	Google Client Services LLC			1A	
+Google	6531016	name	6666650	31795	2026-09-25 00:00:00	2000	Google			1A	
+Google	6531480	name	6667114	34699	2026-09-21 00:00:00	5000	Google			1A	
+Amazon	6531592	name	6667226	16283	2026-09-25 00:00:00	15000	Amazon.com Services LLC			1A	
+Google	6531672	name	6667306	35941	2026-09-25 00:00:00	29100	Google Client Services LLC			1A	
+Google	6531733	name	6667367	34223	2026-09-28 00:00:00	2000	Google			1A	
+Microsoft	6531989	employer	6667623	276	2026-09-25 00:00:00	1200	Brokken	Allen	Microsoft	1A	
+Microsoft	6531991	employer	6667625	276	2026-09-25 00:00:00	1200	Clements	Paul	Microsoft	1A	
+Google	6532076	name	6667710	31703	2026-09-30 00:00:00	1000	Google Client Services LLC			1A	
+Google	6532256	name	6667890	20309	2026-09-30 00:00:00	1000	Google Client Services LLC			1A	
+Google	6532274	name	6667908	36786	2026-09-24 00:00:00	29100	Google Client Services LLC			1A	
+Google	6532635	name	6668269	21074	2026-09-30 00:00:00	5000	Google Client Services LLC			1A	
+Google	6534329	name	6669963	24049	2026-09-04 00:00:00	1000	Google Client Services, LLC			1A	
+Google	6534620	name	6670254	23778	2026-09-29 00:00:00	1000	Google Client Services LLC			1A	
+Google	6534961	name	6670595	34110	2026-09-25 00:00:00	1000	Google Client Services LLC			1A	
+Amazon	6536261	name	6671895	23775	2026-10-02 00:00:00	1000	Amazon.com Services LLC			1A	
+Google	6537629	name	6673263	34639	2026-10-03 00:00:00	1000	Google Client Services			1A	
+Amazon	6538128	name	6673762	18118	2026-10-02 00:00:00	1000	Amazon.com Services LLC			1A	
+Google	6539628	name	6675262	20886	2026-10-06 00:00:00	2500	Google Client Services LLC			1A	
+Google	6539645	name	6675279	32782	2026-09-29 00:00:00	2000	Google LLC			1A	
+Google	6540485	name	6676119	580	2026-07-30 00:00:00	5000	Google Client Services LLC			1A	
+Google	6541322	name	6676956	22210	2026-09-30 00:00:00	5000	Google Client Srvices LLC			1A	
+Google	6542559	name	6678193	34068	2026-09-09 00:00:00	1000	Google Client Services, LLC			1A	
+Google	6542962	name	6678596	34288	2026-10-01 00:00:00	1000	Google			1A	
+Google	6542973	name	6678607	25649	2026-09-03 00:00:00	1000	Google			1A	
+Microsoft	6543206	name	6678840	25736	2026-08-08 00:00:00	10000	Microsoft Corp 2.40% 8/8/26			4A	Investment sale, Microsoft Corp 2.40% 8/8/26
+Microsoft	6543323	name	6678957	37495	2026-08-08 00:00:00	15000	Microsoft Corp 2.4% 8/8/26			4A	Investment sale, Microsoft Corp 2.4% 8/8/26
+Google	6544888	name	6680522	31795	2026-09-25 00:00:00	2000	Google			1A	
+Microsoft	6546407	employer	6682041	276	2026-09-25 00:00:00	1200	Clements	Paul	Microsoft	1A	
+Microsoft	6546409	employer	6682043	276	2026-09-25 00:00:00	1200	Brokken	Allen	Microsoft	1A	
+Google	6546627	name	6682261	31703	2026-09-30 00:00:00	1000	Google Client Services LLC			1A	
+Google	6546647	name	6682281	36278	2026-10-12 00:00:00	1000	Google Client Services LLC			1A	
+Amazon	6546968	name	6682602	33987	2026-08-31 00:00:00	40.52	Amazon			4A	Refund
+Amazon	6546969	name	6682603	33987	2026-09-03 00:00:00	108.72	Amazon			4A	Refund
+Amazon	6546970	name	6682604	33987	2026-09-08 00:00:00	361.5	Amazon			4A	Refund
+Amazon	6546971	name	6682605	33987	2026-09-25 00:00:00	54.34	Amazon			4A	Refund
+Google	6547881	name	6683515	24392	2026-09-02 00:00:00	1000	Google Client Services, LLC			1A	
+Amazon	6548569	name	6684203	25653	2026-10-09 00:00:00	1000	Amazon.com Services			1A	
+Amazon	6549668	name	6685302	19328	2026-10-13 00:00:00	15000	Amazon			1A	
+Google	6550105	name	6685739	22279	2026-09-09 00:00:00	1000	Google			1A	
+Google	6550169	name	6685803	34241	2026-08-18 00:00:00	2000	Google Client Services LLC			1A	
+Amazon	6550345	name	6685979	20016	2026-08-07 00:00:00	1000	Aristotle International, Inc FBO Amazon.com Services LLC			1A	
+Google	6552131	name	6687765	32872	2026-08-24 00:00:00	2000	Google Client Services			1A	
+Amazon	6552246	name	6687880	26217	2026-09-18 00:00:00	1000	Aristotle International, Inc FBO Amazon.com services LLc			2A	
+Amazon	6552493	name	6688127	24969	2025-01-02 00:00:00	1000	amazon.com			1A	
+Amazon	6552552	name	6688186	24969	2025-09-29 00:00:00	1000	amazon.com			1A	
+Google	6553716	name	6689350	37053	2026-08-26 00:00:00	1000	Google			2A	
+Google	6557211	name	6692845	20309	2026-09-30 00:00:00	1000	Google Client Services LLC			1A	
+Microsoft	6557419	employer	6693053	38592	2026-09-02 00:00:00	1500	Jaeger	Jeffrey	Microsoft	1A	
+Amazon	6557491	name	6693125	39411	2025-09-30 00:00:00	1000	Amazon.com Services LLC			1A	
+Google	6557890	name	6693524	35462	2026-09-17 00:00:00	2000	Google Client Services			1A	
+Google	6558575	name	6694209	21074	2026-09-30 00:00:00	5000	Google Client Services LLC			1A	
+Google	6558742	name	6694376	35678	2026-09-10 00:00:00	5000	Google Client Services LLC			1A	
+Google	6559032	name	6694666	39258	2026-08-28 00:00:00	1000	Google Client Services LLC			1A	
+Google	6559103	name	6694737	37283	2026-08-26 00:00:00	1000	Google Client Services LLC			1A	
+Google	6559536	name	6695170	35480	2026-09-08 00:00:00	1000	Google Client Services LLC			1A	
+Google	6559664	name	6695298	39609	2026-09-08 00:00:00	1000	Google Client Services LLC			1A	
+Google	6560087	name	6695721	35742	2026-08-24 00:00:00	1000	Google Client Services			1A	
+Google	6561261	name	6696895	23762	2026-08-26 00:00:00	2000	Google Client Services LLC			1A	
+Google	6561363	name	6696997	19641	2026-08-27 00:00:00	1000	Google Client Services LLC			1A	
+Google	6561420	name	6697054	37053	2026-08-26 00:00:00	1000	Google			2A	
+Google	6561455	name	6697089	25909	2026-09-22 00:00:00	5000	Google Client Services LLC			1A	
+Microsoft	6561885	name	6697519	19328	2026-08-26 00:00:00	2500	Microsoft Corporation Stakeholders Voluntary PAC			2A	
+Google	6561951	name	6697585	25613	2026-08-26 00:00:00	1000	Google Client Services, LLC			1A	
+Google	6561995	name	6697629	25591	2026-08-27 00:00:00	2000	Google Client Services			1A	
+Google	6562081	name	6697715	16518	2026-08-31 00:00:00	1000	Google Client Services			1A	
+Google	6562205	name	6697839	34112	2026-08-31 00:00:00	6000	Google Inc			1A	
+Google	6562343	name	6697977	35759	2026-09-17 00:00:00	5000	Google Client Services LLC			1A	
+Google	6562698	name	6698332	31869	2026-08-25 00:00:00	1000	Google Client Services LLC			1A	
+Google	6562789	name	6698423	39621	2026-09-01 00:00:00	2000	Google Client Services LLC			1A	
+Google	6562946	name	6698580	34074	2026-08-20 00:00:00	1000	Google Client Services, LLC			1A	
+Google	6563158	name	6698792	36786	2026-09-24 00:00:00	29100	Google Client Services LLC			1A	
+Google	6563229	name	6698863	36629	2026-09-06 00:00:00	1000	Google Client Services LLC			1A	
+Google	6563584	name	6699218	16776	2026-09-03 00:00:00	1000	Google Client Services LLC			1A	
+Google	6564146	name	6699780	31972	2026-09-09 00:00:00	1000	Google Client Services LLC			1A	
+Google	6564669	name	6700303	35941	2026-09-25 00:00:00	29100	Google Client Services LLC			1A	
+Amazon	6564807	name	6700441	16283	2026-09-25 00:00:00	15000	Amazon.com Services LLC			1A	
+Microsoft	6565064	name	6700698	16283	2026-08-26 00:00:00	2500	Microsoft Corporation Stakeholders Voluntary PAC			2A	
+Google	6565124	name	6700758	8081	2026-09-11 00:00:00	1000	Google Client Services LLC			1A	
+Google	6565296	name	6700930	39618	2026-08-26 00:00:00	2500	Google Client Services LLC			1A	
+Google	6565523	name	6701157	22250	2026-09-10 00:00:00	1000	Google Client Services LLC			1A	
+Amazon	6565819	name	6701453	22919	2026-07-16 00:00:00	1000	Amazon.com Services LLC			1A	
+Google	6565968	name	6701602	40496	2026-09-08 00:00:00	1000	Google Client Services LLC			1A	
+Google	6566982	name	6702616	24033	2026-08-25 00:00:00	5000	Google Client Services LLC			1A	
+Google	6567231	name	6702865	35126	2026-09-16 00:00:00	4000	Google Client Services, LLC			1A	
+Google	6567497	name	6703131	35786	2026-08-21 00:00:00	1000	Google			1A	
+Google	6567627	name	6703261	9783	2026-09-03 00:00:00	1000	Google			1A	
+Google	6569101	name	6704735	24116	2026-09-21 00:00:00	5000	Google Client Services LLC			1A	
+Google	6569281	name	6704915	1334	2026-09-23 00:00:00	4000	Google Client Services LLC			1A	
+Google	6569612	name	6705246	25522	2026-09-08 00:00:00	1000	Google Client Service			1A	
+Google	6569885	name	6705519	32297	2026-09-15 00:00:00	1000	Google Client Services LLC			1A	
+Google	6574989	name	6710623	13872	2026-09-04 00:00:00	5000	Google			1A	
+Google	6575103	name	6710737	34110	2026-09-25 00:00:00	1000	Google Client Services LLC			1A	
+Google	6575158	name	6710792	19230	2026-08-20 00:00:00	1000	Google Client Services			2A	
+Amazon	6575229	name	6710863	38596	2026-07-10 00:00:00	1000	Amazon			1A	
+Amazon	6575548	name	6711182	23079	2026-10-15 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6576088	name	6711722	19323	2026-07-08 00:00:00	33.06	Amazon			4A	Refund
+Amazon	6576089	name	6711723	19323	2026-07-10 00:00:00	143.25	Amazon			4A	Refund
+Amazon	6576090	name	6711724	19323	2026-07-15 00:00:00	143.25	Amazon			4A	Refund
+Amazon	6576091	name	6711725	19323	2026-09-16 00:00:00	0.42	Amazon			4A	Refund
+Amazon	6576092	name	6711726	19323	2026-09-30 00:00:00	18.84	Amazon			4A	refund
+Amazon	6576110	name	6711744	32762	2026-07-10 00:00:00	84.89	Amazon			4A	Refund from Vendor
+Amazon	6576111	name	6711745	32762	2026-08-11 00:00:00	13.77	Amazon			4A	Refund from Vendor
+Amazon	6576112	name	6711746	32762	2026-08-28 00:00:00	33.13	Amazon			4A	Refund from Vendor
+Amazon	6576113	name	6711747	32762	2026-09-24 00:00:00	119.34	Amazon			4A	Refund from Vendor
+Google	6576213	name	6711847	23778	2026-09-29 00:00:00	1000	Google Client Services LLC			1A	
+Google	6576227	name	6711861	23778	2026-09-29 00:00:00	1000	Google Client Services LLC			1A	
+Google	6576961	employer	6712595	34777	2026-09-02 00:00:00	500	Geiger	Deztinee	Google	1A	
+Google	6576995	employer	6712629	34777	2026-07-13 00:00:00	250	Geiger	Deztinee	Google	5A	Graphic Design
+Google	6576996	employer	6712630	34777	2026-07-14 00:00:00	167.56	Geiger	Deztinee	Google	5A	Campaign T-Shirts
+Google	6576997	employer	6712631	34777	2026-07-27 00:00:00	150	Geiger	Deztinee	Google	5A	Graphic Design
+Google	6576998	employer	6712632	34777	2026-07-27 00:00:00	750	Geiger	Deztinee	Google	5A	Graphic Design
+Google	6576999	employer	6712633	34777	2026-08-03 00:00:00	150	Geiger	Deztinee	Google	5A	Graphic Design
+Google	6577118	name	6712752	18949	2026-09-17 00:00:00	2000	Google Client Services LLC			1A	
+Google	6577398	name	6713032	34223	2026-09-28 00:00:00	2000	Google			1A	
+Amazon	6577720	name	6713354	37399	2026-07-23 00:00:00	1000	Amazon.com Services LLC			1A	
+Nvidia	6577938	employer	6713572	393	2026-07-23 00:00:00	150	Smith	Nancy	NVIDIA Corporation	1A	
+Nvidia	6578065	employer	6713699	393	2026-09-04 00:00:00	1750	Smith	Nancy	NVIDIA Corporation	1A	
+Google	6578095	name	6713729	21361	2026-10-15 00:00:00	5000	Google LLC			1A	
+Google	6578207	name	6713841	34699	2026-09-21 00:00:00	5000	Google			1A	
+Amazon	6578693	name	6714327	34345	2026-07-09 00:00:00	165.36	Amazon			4A	Refund
+Google	6579132	name	6714766	24362	2026-08-31 00:00:00	2000	Google			1A	
+Amazon	6579820	name	6715454	38883	2026-08-24 00:00:00	422.33	Amazon			4A	Refund
+Google	6580128	name	6715762	32782	2026-09-29 00:00:00	2000	Google LLC			1A	
+Google	6580457	name	6716091	22210	2026-09-30 00:00:00	5000	Google Client Srvices LLC			1A	
+Google	6580698	employer	6716332	41238	2026-09-08 00:00:00	2500	Seifu	Rahael	Google LLC	1A	
+Google	6581246	name	6716880	15129	2026-09-25 00:00:00	1000	Google Suites			1A	
+Google	6581647	name	6717281	24362	2026-08-31 00:00:00	2000	Google			1A	
+Google	6581948	name	6717582	24153	2026-10-16 00:00:00	2000	Google Client Services LLC			1A	
+Google	6582217	name	6717851	22882	2026-10-17 00:00:00	1000	Google Client Services LLC			2A	
+Amazon	6582350	name	6717984	22816	2026-10-16 00:00:00	1000	Aristotle Int'l, Inc FBO Amazon.com Services			1A	
+Google	6583160	name	6718794	25579	2026-10-20 00:00:00	1000	Google Client Services LLC			2A	
+Google	6584096	name	6719730	35804	2026-10-22 00:00:00	2000	Google			1A	
+Google	6584303	name	6719937	16392	2026-10-22 00:00:00	1000	Google Client Services, LLC			1A	
+Google	6584328	name	6719962	28444	2026-10-21 00:00:00	1000	Google Client Services LLC			1A	
+Google	6584538	name	6720172	37249	2026-10-21 00:00:00	5000	Google Client Services LLC			1A	
+Amazon	6584554	name	6720188	25937	2026-10-23 00:00:00	1000	Aristotle International Inc. FBO Amazon.com			1A	
+Google	6584983	name	6720617	34224	2026-10-23 00:00:00	5000	Google Inc.			1A	
+Google	6585514	name	6721148	15129	2026-10-26 00:00:00	13600	Google Suites			1A	
+Google	6585789	name	6721423	39503	2026-10-28 00:00:00	1000	Google Client Services LLC			1A	
+Google	6585966	name	6721600	25613	2026-10-29 00:00:00	13600	Google Client Services, LLC			1A	
+Google	6586410	name	6722044	34074	2026-10-30 00:00:00	13600	Google Client Services, LLC			1A	
+Google	6586648	name	6722282	24362	2026-08-31 00:00:00	2000	Google			1A	
+Google	6587377	name	6723011	17218	2026-11-02 00:00:00	10000	Google Client Services LLC			1A	
+Google	6587389	name	6723023	22260	2026-11-02 00:00:00	1000	Google Client Services LLC			1A	
+Google	6587512	name	6723146	35759	2026-11-03 00:00:00	9600	Google Client Services LLC			1A	
+Google	6587583	name	6723217	24362	2026-11-02 00:00:00	11600	Google			1A	
+Google	6587598	name	6723232	16502	2026-11-03 00:00:00	1000	Google Client Services LLC			1A	
+Amazon	6587746	name	6723380	37249	2026-11-03 00:00:00	5000	Amazon.com Services LLC			1A	
+Google	6587832	name	6723466	36454	2026-11-02 00:00:00	11600	Google Client Service LLC			2A	
+Amazon	6587884	name	6723518	34241	2026-11-05 00:00:00	1000	Amazon.com Services LLC			1A	
+Google	6587927	name	6723561	39411	2026-11-05 00:00:00	1000	Google Client Services LLC			1A	
+Amazon	6587939	name	6723573	35756	2026-11-05 00:00:00	1000	Aristotle International Inc, FBO Amazon.com services LLC			1A	
+Google	6587952	name	6723586	40760	2026-11-05 00:00:00	1000	Google Client Services LLC			1A	
+Google	6588078	name	6723712	41276	2026-11-06 00:00:00	11600	Google Client Services LLC			1A	
+Google	6588209	name	6723843	17385	2026-11-06 00:00:00	3000	Google Client Services LLC			1A	
+Amazon	6588284	name	6723918	35786	2026-11-09 00:00:00	2500	Amazon.com Services LLC			1A	
+Amazon	6588285	name	6723919	35786	2026-11-09 00:00:00	1500	Amazon.com Services LLC			1A	
+Google	6588425	name	6724059	35126	2026-11-05 00:00:00	10600	Google Client Services, LLC			1A	
+Meta	6588428	name	6724062	35126	2026-11-05 00:00:00	2000	Meta Platforms, Inc			1A	
+Amazon	6588611	name	6724245	36278	2026-11-10 00:00:00	1000	Amazon.com Services LLC			1A	
+Google	6588859	name	6724493	23955	2026-11-12 00:00:00	1000	Google Client Services LLC			1A	
+Amazon	6588880	name	6724514	21074	2026-11-12 00:00:00	5000	Amazon.com Services LLC			1A	
+Google	6588886	name	6724520	21074	2026-11-12 00:00:00	8600	Google Client Services LLC			1A	
+Google	6588960	name	6724594	22767	2026-11-12 00:00:00	1000	Google Client Services LLC			1A	
+Meta	6589084	name	6724718	16283	2026-11-12 00:00:00	5000	Meta Platforms, Inc.			1A	
+Amazon	6589119	name	6724753	39258	2026-11-13 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6589125	name	6724759	23984	2026-11-10 00:00:00	2000	Aristotle International, Inc. FBO-Amazon.com Services, LLC			1A	
+Amazon	6589132	name	6724766	31869	2026-11-13 00:00:00	1000	Aristotle International, Inc. FBO Amazon.com Services LLC			1A	
+Amazon	6589167	name	6724801	14556	2026-11-13 00:00:00	1000	AMAZON.COM			1A	
+Amazon	6589183	name	6724817	34008	2026-11-14 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6589222	name	6724856	18583	2026-11-16 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6589865	name	6725499	22279	2026-11-16 00:00:00	2000	Amazon.com Services, LLC			1A	
+Meta	6589878	name	6725512	35678	2026-11-16 00:00:00	1000	Meta Platforms, Inc.			1A	
+Amazon	6589948	name	6725582	39411	2026-11-17 00:00:00	1000	Amazon, Aristotle International, INC			1A	
+Amazon	6589953	name	6725587	22807	2026-11-17 00:00:00	5000	Amazon, Aristotle International, INC			1A	
+Amazon	6589961	name	6725595	24116	2026-11-13 00:00:00	3000	Amazon Services LLC			1A	
+Amazon	6589982	name	6725616	37053	2026-11-17 00:00:00	1000	Amazon Services, Inc			2A	
+Google	6590069	name	6725703	36882	2026-11-13 00:00:00	10000	Google Client Services LLC			1A	
+Amazon	6590075	name	6725709	18949	2026-11-13 00:00:00	7500	Aristotle International, Inc. FBO Amazon.com Services LLC			1A	
+Google	6590094	name	6725728	34779	2026-11-17 00:00:00	1000	Google Client Services LLC			1A	
+Google	6590210	name	6725844	35761	2026-11-16 00:00:00	1000	Google Client Service LLC			1A	
+Amazon	6590211	name	6725845	24136	2026-11-18 00:00:00	1000	Amazon			1A	
+Google	6590221	name	6725855	24887	2026-11-16 00:00:00	1000	Google			1A	
+Amazon	6590222	name	6725856	24887	2026-11-16 00:00:00	1000	Amazon			1A	
+Amazon	6590299	name	6725933	31665	2026-11-19 00:00:00	1000	Amazon			1A	
+Amazon	6590310	name	6725944	28444	2026-11-17 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6590323	name	6725957	35685	2026-11-19 00:00:00	1000	Amazon.com Services			1A	
+Amazon	6590422	name	6726056	37283	2026-11-20 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6590444	name	6726078	35843	2026-11-20 00:00:00	1000	Amazon			1A	
+Meta	6590457	name	6726091	31997	2026-11-19 00:00:00	3000	Meta Platforms Inc			1A	
+Amazon	6590469	name	6726103	34110	2026-11-16 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6590538	name	6726172	35553	2026-11-19 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6590554	name	6726188	32872	2026-11-16 00:00:00	1000	Amazon.com Services LLC			1A	
+Google	6590602	name	6726236	6239	2026-11-18 00:00:00	29100	Google			1A	
+Amazon	6590611	name	6726245	25496	2026-11-23 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6590626	name	6726260	35759	2026-11-23 00:00:00	1000	Amazon			1A	
+Amazon	6590642	name	6726276	24392	2026-11-23 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6590711	name	6726345	22260	2026-11-23 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6590767	name	6726401	22331	2026-11-23 00:00:00	1000	Amazon.com Services LLC			1A	
+Google	6590768	name	6726402	22331	2026-11-23 00:00:00	2000	Google Client Services LLC			1A	
+Amazon	6590806	name	6726440	25613	2026-11-23 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6591028	name	6726662	24535	2026-11-27 00:00:00	1000	Amazon.com Services			1A	
+Amazon	6591043	name	6726677	25909	2026-11-25 00:00:00	2000	Amazon Services, Inc.			1A	
+Amazon	6591045	name	6726679	25591	2026-11-24 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6591065	name	6726699	25649	2026-11-23 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6591070	name	6726704	31997	2026-11-23 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6591116	name	6726750	22882	2026-11-23 00:00:00	1000	Amazon			2A	
+Amazon	6591117	name	6726751	31703	2026-11-25 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6591165	name	6726799	34033	2026-11-30 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6591191	name	6726825	19040	2026-11-27 00:00:00	1000	Amazon.com Services			1A	
+Amazon	6591360	name	6726994	25579	2026-12-01 00:00:00	2000	Amazon.com Services LLC			2A	
+Amazon	6591442	name	6727076	15129	2026-12-02 00:00:00	1000	Amazon.Com Services LLC			1A	
+Amazon	6591481	name	6727115	34699	2026-11-28 00:00:00	2000	Amazon Services Inc.			1A	
+Amazon	6591522	name	6727156	35786	2026-12-01 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6591541	name	6727175	20086	2026-11-30 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6591601	name	6727235	16776	2026-11-30 00:00:00	3000	Amazon.com Services Inc			1A	
+Amazon	6591609	name	6727243	31997	2026-12-03 00:00:00	7500	Amazon.com Services LLC			1A	
+Amazon	6591682	name	6727316	25659	2026-11-04 00:00:00	2000	Amazon.com Services LLC			1A	
+Meta	6591687	name	6727321	25659	2026-11-04 00:00:00	1000	Meta Platforms Inc.			1A	
+Google	6591919	name	6727553	16473	2026-11-30 00:00:00	1000	Google Client Services LLC			1A	
+Amazon	6591940	name	6727574	19230	2026-12-04 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6591994	name	6727628	24033	2026-12-07 00:00:00	3000	Amazon.com Services LLC			1A	
+Amazon	6592000	name	6727634	35742	2026-12-07 00:00:00	1000	Amazon.com Services LLC			1A	
+Amazon	6592505	name	6728139	22250	2026-12-07 00:00:00	2000	Aristotle Int'l Inc. FBO Amazon.com Services LLC			1A	
+Amazon	6592552	name	6728186	34074	2026-12-08 00:00:00	1000	Amazon.com Services, LLC			1A	
+Amazon	6592564	name	6728198	16502	2026-12-08 00:00:00	2000	Amazon International, Inc.			1A	
+Amazon	6592628	name	6728262	24969	2026-12-08 00:00:00	1000	amazon.com			1A	
+Amazon	6592670	name	6728304	20309	2026-12-09 00:00:00	1000	Amazon.com Services			1A	
+Amazon	6593064	name	6728698	23762	2026-12-10 00:00:00	2000	Amazon.com Services LLC			1A	
+Amazon	6593233	name	6728867	16518	2026-12-09 00:00:00	1000	Amazon.com Services LLC			1A	
+Google	6593601	name	6729235	40957	2026-12-16 00:00:00	1000	Google Client Services LLC			1A	
+Amazon	6593611	name	6729245	22261	2026-12-16 00:00:00	1000	Amazon International Inc			1A	
+Amazon	6593638	name	6729272	38561	2026-12-16 00:00:00	1000	Amazon.com Services LLC			1A	
+Google	6594144	name	6729778	39258	2026-12-17 00:00:00	1000	Google Client Services LLC			1A	
+Google	6594163	name	6729797	580	2026-12-17 00:00:00	24100	Google Client Services LLC			1A	

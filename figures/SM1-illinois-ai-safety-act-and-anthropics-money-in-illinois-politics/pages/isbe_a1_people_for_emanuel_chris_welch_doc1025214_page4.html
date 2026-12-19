@@ -1,0 +1,464 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+
+
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+
+    <head><title>
+	A1 Report List
+</title><meta name="viewport" content="width=device-width,initial-scale=1" /><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><meta http-equiv="Page-Enter" content="blendTrans(Duration=0)" /><meta http-equiv="Page-Exit" content="blendTrans(Duration=0)" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" /><meta http-equiv="Pragma" content="no-cache" /><meta http-equiv="Expires" content="-1" /><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2.0, user-scalable=yes" />
+
+        
+        
+        
+        
+        <!-- COMMENT OUT TO DISABLE MOBILE -->
+        
+
+        <!-- ### F A V I C O N   S T U F F -->
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" /><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" /><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" /><link rel="manifest" href="/site.webmanifest" /><link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5" /><meta name="msapplication-TileColor" content="#2d89ef" /><meta name="theme-color" content="#ffffff" />
+
+        <!-- ### J Q U E R Y -->
+        <script type="text/javascript" language="javascript" src="/Scripts/jquery/jquery-4.0.0.min.js"></script>
+        <link rel="stylesheet" type="text/css" href="https://www.elections.il.gov/CSS/Fonts.css?refresh=25" /><link rel="stylesheet" type="text/css" href="https://www.elections.il.gov/CSS/Colors.css?refresh=25" /><link rel="stylesheet" type="text/css" href="https://www.elections.il.gov/CSS/Default.css?refresh=25" /><link rel="stylesheet" type="text/css" media="print" href="https://www.elections.il.gov/CSS/print.css?refresh=25" /><link rel="stylesheet" type="text/css" media="print" href="https://www.elections.il.gov/CSS/tabstyleprint.css?refresh=25" /><link href="/WebResource.axd?d=DSgCKnaJlQjfnXvLWZApACsCJhm7T1QWgKYQmpdExZHjmP90Tr3M1RVqewPNe0hrJzXSzLmLTxn92EhS1-kMuxS7zyJwsxtJDcAeCKO7N_YF1C3bfelLEidT00d-_cj8eltX8Q2&amp;t=639264668334041906" type="text/css" rel="stylesheet" /><link href="/WebResource.axd?d=hcXDZhXiidgsQUtEo5iT37pH9m_g-kughUrOrTn58FB3NzMq5IgzzKPygoomQm6PePxM1X8zQnGKM86YfTdxFfimRkU_i6RqFxW2sIPL3G38HrjuDxqhQAN3KNn4qPKivdmCrwR-HHTp6967hoJlg4UYUZE1&amp;t=639264668334041906" type="text/css" rel="stylesheet" /></head>
+
+    <body>
+
+        <form method="post" action="./A1List.aspx?ContributionType=wOGh3QTPfKqV2YWjeRmjTeStk426RfVK&amp;Archived=Gl5sibpnFrQ%3d&amp;FiledDocID=4U6HVoq%2bn%2fyrj9HNe7tnuQ%3d%3d" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="MenuTabContainer_ClientState" id="MenuTabContainer_ClientState" value="{&quot;ActiveTabIndex&quot;:0,&quot;TabEnabledState&quot;:[true,true,true,true,true,true,true],&quot;TabWasLoadedOnceState&quot;:[false,false,false,false,false,false,false]}" />
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZN7L_AMWiq8d8SQxUG-4xCNZgiRYKSRt45lVeVNyI8s9-byhhA2&amp;t=639319351518729781" type="text/javascript"></script>
+
+
+<script src="../Scripts/WebForms/MsAjax/MicrosoftAjax.js" type="text/javascript"></script>
+<script src="../Scripts/WebForms/MsAjax/MicrosoftAjaxWebForms.js" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=eE6V8nDbUVn0gtG6hKNX_DEDu3sk1hVN0exGZHX2nVEydPcEuxFjXrHwKhjtEgnrIypDlb33-UZMBFq4KI-Sbeu2JWMkr-BuV3ei55Sr0aCbIF2F0&amp;t=7d5986a" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=mcAASOSteirJeuV-3by3UQkZnH4mZiaMR16QqHc5gRV4ooU-Viy_91svB6zq11GaiEzQy6xTnP8Tw4-KzTLSxBO8uO01&amp;t=7d5986a" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=jwf4VSQi7LeShc44FJ-gAXEQKkDDHs6FlEwGamixx7nNN-nMGkyQQkGBE8DFdccC0sBAoQDM9I2H0rc4A8JcT241SR3sK0DiVikp6zRXmv6NtAU40&amp;t=7d5986a" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=HEFpVKbnoeQjkjHkFKu3MHbrgoCA879G9IBzcbHUgZmixBMzLbIonX4_r3_96X2bOlbqwctnhjrvtkw61A_fSzxfdK4irBS0gga74px6HlW6cGxK0&amp;t=7d5986a" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=ItGmCSWFnDZZrlIg2XvePwDzpxgQqYUsriuLuRs6qFPpLhA7O6Ag-Q3P8Rlm9oFCx_av1cUSzQ20zCWJMBVyAv2tlag1&amp;t=7d5986a" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=hOeJu0xhC-uW6Gf8ooKdXg0c7B1GgVk5RWnIP1QOERsJjb3KcTEuWrIYTU9X_Rvv-v47a0I0EVKwnBXg1qjYiS1tdnIMzlalMqlxzWgdDxkRjcyj0&amp;t=7d5986a" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="F7865A4C" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="1XbxQ6NkurJuqfcdkS/ZDCfjPVEO6EkC2twR0SonL2spgZKGesW1n69PPC3X4+QJG1yXflbPtIaLIsd6JaeVGBzgD1wx/vqylror2Z/PFZQOGO62xKpxWwoh801ApBi9OHuvqRjFg8GYlnxo4NwFfO+jEq1837foCW2jg1IbkXxZP7NMfR58TcKLIROpLG4r48ELvB4vc5IVp0crxauVvduW3SLJ+Jk17Q90smyvIYjDVgBuDb2dtp/Vs434we60TgJZWdqKU0aR56MjBIUkRGli1wLuOya0RNbZM/9wBCDhDvz6Y91F0BK6HAlF8aSkC3I+MMu0WMapGpYkBwWSSV1jsqBgZi5OdPirgxmGqwD6EJGOP7zuO6Uj1t/PhUez22VE0W8VtP1gbDWgOgG2oin3sTZiFNflq92xDTaR+OKuMYTarNiJxS/k/LBVyikv2PuM/HnMjipn6WyGu9rUN/Whw+8YGfCfxtY4zg3x8bLTD/U45Ka6cDKOe1Igbpn76h6x3ntXxGfCYSr1u2rv6mKS6C4StzZvmeywykyiquEe7Hb7cYuz+DBOJ1r8NoscMKG+Jv0v9dCx7iJRWt5IV8VfnFQ=" />
+</div>
+
+            <a href="#content" rel="noopener noreferrer" class="skipnavigation">
+                Skip to Content
+            </a>
+
+            <div id="divDEBUG" style="position: absolute; top: 65px; left: 90px; width: 44%; padding: 0px; margin: 0px; vertical-align: top; z-index: 9999;"></div>
+
+            <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ctl00$StylinScriptManager', 'form1', [], [], [], 90, 'ctl00');
+//]]>
+</script>
+
+
+            <div class="body-container">
+
+                <div id="divDebugDimensions" class="script-container" style="visibility: hidden;">
+                    <div>Width: <span id="scrWidth"></span></div>
+                    <div>Height: <span id="scrHeight"></span></div>
+                    <div>
+                        System Name:<br />
+                        <span id="lblSystemName">PSV-SBEWEB2</span>
+                    </div>
+                    <div>
+                        User Agent:<br />
+                        <span id="lblUserAgent"></span>
+                    </div>
+                </div>
+
+                <header>
+
+                    <div class="site-header">
+
+                        <button id="hamburger-menu" class="hamburger-menu hamburger-menu-open" type="button" aria-label="Menu"></button>
+
+                        <div class="site-header-right">
+
+                            <!-- @@@  M E N U   T O P -->
+                            <div class="site-header-right-title">
+
+                                <div class="title-text">
+                                    <a href="/Default.aspx" rel="noopener noreferrer">Illinois State Board of Elections
+                                    </a>
+                                </div>
+
+                                <!-- @@@  M E N U   S E A R C H -->
+                                <div id="pnlSiteSearchContainer" class="site-header-right-search-container">
+	
+
+                                    <span id="lblServerNumber">P2</span>
+
+                                    <div class="header-buttons">
+                                        <a href="/Default.aspx" rel="noopener noreferrer">Home</a>
+                                        <a id="hypPublicationsHeader" rel="noopener noreferrer" href="/Main/Publications.aspx">Publications</a>
+                                        <a id="hypFeedbackHeader" rel="noopener noreferrer" href="/Main/Feedback.aspx">Feedback</a>                
+                                    </div>
+
+                                    
+
+                                
+</div>
+
+                            </div>
+
+                            <!-- @@@  M E N U   M O B I L E -->
+                            
+
+                            <!-- @@@  M E N U   N A V I G A T I O N -->
+                            <nav class="site-header-right-menu site-header-right-menu-close">
+
+                                <!-- 10/19/2022 - JW - This is the new menu. -->
+                                <div class="main-menu-container">
+                                    <span id="lblNewMenu"><a href='/InformationForVoters.aspx?MID=I0cuvBFuZRw%3d' rel='noopener noreferrer'>Information For Voters</a><a href='/CampaignDisclosure.aspx?MID=rfZ%2buidMSDY%3d' rel='noopener noreferrer'>Campaign Disclosure</a><a href='/VotingSystems.aspx?MID=RDsPmNG6UtQ%3d' rel='noopener noreferrer'>Voting Systems</a><a href='/RunningForOffice.aspx?MID=rOlNCTNZd9A%3d' rel='noopener noreferrer'>Running for Office</a><a href='/CandidateFilingAndResults.aspx?MID=kvB0px3%2bckA%3d' rel='noopener noreferrer'>Candidate Filing and Results</a><a href='/BEREP.aspx?MID=5kJmo5Vlmig%3d' rel='noopener noreferrer'>Business Registration</a><a href='/PressRoom.aspx?MID=7gaOXOhipwU%3d' rel='noopener noreferrer'>Press Room</a><a href='/Forms.aspx?MID=F1cqdrOu5Po%3d' rel='noopener noreferrer'>Forms</a><a href='/AboutTheBoard.aspx?MID=cmHrvo7CZrE%3d' rel='noopener noreferrer'>About The Board</a></span>
+                                </div>
+
+                                
+
+                                <!-- ### B E G I N N I N G   O F   O L D   M E N U -->
+                                <div id="MenuTabContainer" class="HoverMenuPanelHeader hide" style="width:100%;visibility:hidden;">
+	<div id="MenuTabContainer_header" class="ajax__tab_header">
+		<span id="MenuTabContainer_MenuTabPanel0_tab" class="ajax__tab"><span class="ajax__tab_outer"><span class="ajax__tab_inner"><a class="ajax__tab_tab" id="__tab_MenuTabContainer_MenuTabPanel0" href="#" style="text-decoration:none;"><span>
+                                            <div id="MenuTabContainer_MenuTabPanel0_MenuTabPanelHeader0">Tab0</div>
+                                        </span></a></span></span></span><span id="MenuTabContainer_MenuTabPanel1_tab" class="ajax__tab"><span class="ajax__tab_outer"><span class="ajax__tab_inner"><a class="ajax__tab_tab" id="__tab_MenuTabContainer_MenuTabPanel1" href="#" style="text-decoration:none;"><span>
+                                            <div id="MenuTabContainer_MenuTabPanel1_MenuTabPanelHeader1">Tab1</div>
+                                        </span></a></span></span></span><span id="MenuTabContainer_MenuTabPanel2_tab" class="ajax__tab"><span class="ajax__tab_outer"><span class="ajax__tab_inner"><a class="ajax__tab_tab" id="__tab_MenuTabContainer_MenuTabPanel2" href="#" style="text-decoration:none;"><span>
+                                            <div id="MenuTabContainer_MenuTabPanel2_MenuTabPanelHeader2">Tab2</div>
+                                        </span></a></span></span></span><span id="MenuTabContainer_MenuTabPanel3_tab" class="ajax__tab"><span class="ajax__tab_outer"><span class="ajax__tab_inner"><a class="ajax__tab_tab" id="__tab_MenuTabContainer_MenuTabPanel3" href="#" style="text-decoration:none;"><span>
+                                            <div id="MenuTabContainer_MenuTabPanel3_MenuTabPanelHeader3">Tab3</div>
+                                        </span></a></span></span></span><span id="MenuTabContainer_MenuTabPanel4_tab" class="ajax__tab"><span class="ajax__tab_outer"><span class="ajax__tab_inner"><a class="ajax__tab_tab" id="__tab_MenuTabContainer_MenuTabPanel4" href="#" style="text-decoration:none;"><span>
+                                            <div id="MenuTabContainer_MenuTabPanel4_MenuTabPanelHeader4">Tab4</div>
+                                        </span></a></span></span></span><span id="MenuTabContainer_MenuTabPanel5_tab" class="ajax__tab"><span class="ajax__tab_outer"><span class="ajax__tab_inner"><a class="ajax__tab_tab" id="__tab_MenuTabContainer_MenuTabPanel5" href="#" style="text-decoration:none;"><span>
+                                            <div id="MenuTabContainer_MenuTabPanel5_MenuTabPanelHeader5">Tab5</div>
+                                        </span></a></span></span></span><span id="MenuTabContainer_MenuTabPanel6_tab" class="ajax__tab"><span class="ajax__tab_outer"><span class="ajax__tab_inner"><a class="ajax__tab_tab" id="__tab_MenuTabContainer_MenuTabPanel6" href="#" style="text-decoration:none;"><span>
+                                            <div id="MenuTabContainer_MenuTabPanel6_MenuTabPanelHeader6">Tab6</div>
+                                        </span></a></span></span></span>
+	</div><div id="MenuTabContainer_body" class="ajax__tab_body" style="display:block;">
+		<div id="MenuTabContainer_MenuTabPanel0" class="ajax__tab_panel">
+
+		</div><div id="MenuTabContainer_MenuTabPanel1" class="ajax__tab_panel" style="display:none;visibility:hidden;">
+
+		</div><div id="MenuTabContainer_MenuTabPanel2" class="ajax__tab_panel" style="display:none;visibility:hidden;">
+
+		</div><div id="MenuTabContainer_MenuTabPanel3" class="ajax__tab_panel" style="display:none;visibility:hidden;">
+
+		</div><div id="MenuTabContainer_MenuTabPanel4" class="ajax__tab_panel" style="display:none;visibility:hidden;">
+
+		</div><div id="MenuTabContainer_MenuTabPanel5" class="ajax__tab_panel" style="display:none;visibility:hidden;">
+
+		</div><div id="MenuTabContainer_MenuTabPanel6" class="ajax__tab_panel" style="display:none;visibility:hidden;">
+
+		</div>
+	</div>
+</div>
+                                <!-- ### E N D   O F   O L D   M E N U -->
+
+                            </nav>
+
+                        </div>
+
+                    </div>
+
+                </header>
+
+                
+
+                <!-- ### MAINTENANCE MESSAGE -->
+                
+
+                <!-- ###  C O N T E N T -->
+                <a id="content" tabindex="-1"></a>
+                <main class="content-container">
+                    
+
+    <div id="ContentPlaceHolder1_pageTitle" class="sbePageHeader">
+        A-1 List
+    </div>
+
+    <div id="ContentPlaceHolder1_pnlSearch" class="infoContainers width-33">
+	
+        <div class="infoContent">
+            <div class="textCenter">
+                <span id="ContentPlaceHolder1_lblName" class="subHeader">People for Emanuel Chris Welch</span>
+                <br />
+                <span id="ContentPlaceHolder1_lblReportType">A-1 ($1000+ Year Round)</span>
+                <br />
+                <span id="ContentPlaceHolder1_lblReportPeriod">10/1/2026 to 12/31/2026<br/>       </span>
+            </div>
+        </div>
+    
+</div>
+
+    <br />
+    <div class="top-button-container">
+        <div class="left">
+            <a id="ContentPlaceHolder1_lnkDownloadList" class="floating-link" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$lnkDownloadList&#39;,&#39;&#39;)">Download This List</a>
+        </div>
+        <div class="right">
+            <a id="ContentPlaceHolder1_lnkPrintList" class="floating-link text-Center" rel="noopener noreferrer" href="CDPDFViewer.aspx?FiledDocID=4U6HVoq%2bn%2fyrj9HNe7tnuQ%3d%3d&amp;DocType=PDYoQBkZYxA%3d" target="_blank">Printable A-1</a>
+        </div>
+    </div>
+
+
+    <div class="margin-Auto">
+        
+    </div>
+
+    <div class="gridview-container">
+        <div>
+	<table cellspacing="0" cellpadding="0" rules="all" class="SearchListTable" border="1" id="ContentPlaceHolder1_gvA1List" style="background-color:White;width:100%;border-collapse:collapse;">
+		<tr class="SearchListTableHeaderRow">
+			<th class="GridViewSortHeaderAscending" scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$gvA1List&#39;,&#39;Sort$ContributedBy&#39;)">Contributed By</a></th><th class="GridViewSortHeader" scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$gvA1List&#39;,&#39;Sort$Address1&#39;)">Address</a></th><th class="GridViewSortHeader" scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$gvA1List&#39;,&#39;Sort$Amount&#39;)">Amount</a></th><th class="GridViewSortHeader" scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$gvA1List&#39;,&#39;Sort$CommitteeName&#39;)">Received By</a></th><th class="GridViewSortHeader" scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$gvA1List&#39;,&#39;Sort$Description&#39;)">Description</a></th><th class="GridViewSortHeader" scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$gvA1List&#39;,&#39;Sort$VendorName&#39;)">Vendor Name</a></th><th class="GridViewSortHeader" scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$gvA1List&#39;,&#39;Sort$VendorAddress1&#39;)">Vendor Address</a></th>
+		</tr><tr>
+			<td align="center" valign="middle" style="width:20%;">Lofgren, Peter<br/>Occupation: Technical Staff<br/>Employer: Anthropic</td><td align="center" valign="middle" style="width:18%;">1912 Easton Dr<br/>Burlingame, CA  94010-4814</td><td align="center" valign="middle" style="width:10%;">$75,123.00<br/>10/13/2026</td><td align="center" valign="middle" style="width:15%;">Individual Contribution<br/><a href="CommitteeDetail.aspx?ID=8n0Z%2fhFZyvg7NIfETkWE2A%3d%3d" rel="noopener noreferrer">People for Emanuel Chris Welch</a></td><td align="center" valign="middle" style="width:10%;"></td><td align="center" valign="middle" style="width:10%;">&nbsp;</td><td align="center" valign="middle" style="width:17%;">&nbsp;</td>
+		</tr><tr class="SearchListTableRowAlternating">
+			<td align="center" valign="middle" style="width:20%;">Manufacturers Political Action Committee</td><td align="center" valign="middle" style="width:18%;">220 E Adams St<br/>Springfield, IL  62701-1123</td><td align="center" valign="middle" style="width:10%;">$5,000.00<br/>10/13/2026</td><td align="center" valign="middle" style="width:15%;">Transfer In<br/><a href="CommitteeDetail.aspx?ID=8n0Z%2fhFZyvg7NIfETkWE2A%3d%3d" rel="noopener noreferrer">People for Emanuel Chris Welch</a></td><td align="center" valign="middle" style="width:10%;"></td><td align="center" valign="middle" style="width:10%;">&nbsp;</td><td align="center" valign="middle" style="width:17%;">&nbsp;</td>
+		</tr><tr>
+			<td align="center" valign="middle" style="width:20%;">NARCISI, JEFFREY<br/>Occupation: CPA<br/>Employer: Self</td><td align="center" valign="middle" style="width:18%;">514 S Rex Blvd<br/>Elmhurst, IL  60126-3739</td><td align="center" valign="middle" style="width:10%;">$3,000.00<br/>10/13/2026</td><td align="center" valign="middle" style="width:15%;">Individual Contribution<br/><a href="CommitteeDetail.aspx?ID=8n0Z%2fhFZyvg7NIfETkWE2A%3d%3d" rel="noopener noreferrer">People for Emanuel Chris Welch</a></td><td align="center" valign="middle" style="width:10%;"></td><td align="center" valign="middle" style="width:10%;">&nbsp;</td><td align="center" valign="middle" style="width:17%;">&nbsp;</td>
+		</tr><tr class="SearchListTableRowAlternating">
+			<td align="center" valign="middle" style="width:20%;">NextEra Energy Resources LLC</td><td align="center" valign="middle" style="width:18%;">700 Universe Blvd<br/>Juno Beach, FL  33408-2657</td><td align="center" valign="middle" style="width:10%;">$7,500.00<br/>10/13/2026</td><td align="center" valign="middle" style="width:15%;">Individual Contribution<br/><a href="CommitteeDetail.aspx?ID=8n0Z%2fhFZyvg7NIfETkWE2A%3d%3d" rel="noopener noreferrer">People for Emanuel Chris Welch</a></td><td align="center" valign="middle" style="width:10%;"></td><td align="center" valign="middle" style="width:10%;">&nbsp;</td><td align="center" valign="middle" style="width:17%;">&nbsp;</td>
+		</tr><tr>
+			<td align="center" valign="middle" style="width:20%;">Nicolay, John<br/>Occupation: Attorney<br/>Employer: Nicolay & Dart LLC</td><td align="center" valign="middle" style="width:18%;">121 W Wacker Dr<br/>Ste 1108<br/>Chicago, IL  60601-1781</td><td align="center" valign="middle" style="width:10%;">$1,000.00<br/>10/13/2026</td><td align="center" valign="middle" style="width:15%;">Individual Contribution<br/><a href="CommitteeDetail.aspx?ID=8n0Z%2fhFZyvg7NIfETkWE2A%3d%3d" rel="noopener noreferrer">People for Emanuel Chris Welch</a></td><td align="center" valign="middle" style="width:10%;"></td><td align="center" valign="middle" style="width:10%;">&nbsp;</td><td align="center" valign="middle" style="width:17%;">&nbsp;</td>
+		</tr><tr class="SearchListTableRowAlternating">
+			<td align="center" valign="middle" style="width:20%;">Pattern Energy Group Services LP</td><td align="center" valign="middle" style="width:18%;">1088 Sansome St<br/>San Francisco, CA  94111-1308</td><td align="center" valign="middle" style="width:10%;">$7,500.00<br/>10/13/2026</td><td align="center" valign="middle" style="width:15%;">Individual Contribution<br/><a href="CommitteeDetail.aspx?ID=8n0Z%2fhFZyvg7NIfETkWE2A%3d%3d" rel="noopener noreferrer">People for Emanuel Chris Welch</a></td><td align="center" valign="middle" style="width:10%;"></td><td align="center" valign="middle" style="width:10%;">&nbsp;</td><td align="center" valign="middle" style="width:17%;">&nbsp;</td>
+		</tr><tr>
+			<td align="center" valign="middle" style="width:20%;">Peoples Gas Light & Coke</td><td align="center" valign="middle" style="width:18%;">PO Box 2179<br/>Milwaukee, WI  53201-2179</td><td align="center" valign="middle" style="width:10%;">$3,000.00<br/>10/13/2026</td><td align="center" valign="middle" style="width:15%;">Individual Contribution<br/><a href="CommitteeDetail.aspx?ID=8n0Z%2fhFZyvg7NIfETkWE2A%3d%3d" rel="noopener noreferrer">People for Emanuel Chris Welch</a></td><td align="center" valign="middle" style="width:10%;"></td><td align="center" valign="middle" style="width:10%;">&nbsp;</td><td align="center" valign="middle" style="width:17%;">&nbsp;</td>
+		</tr><tr class="SearchListTableRowAlternating">
+			<td align="center" valign="middle" style="width:20%;">Ranger Power</td><td align="center" valign="middle" style="width:18%;">320 N Sangamon St<br/># 1025<br/>Chicago, IL  60607-1313</td><td align="center" valign="middle" style="width:10%;">$7,500.00<br/>10/13/2026</td><td align="center" valign="middle" style="width:15%;">Individual Contribution<br/><a href="CommitteeDetail.aspx?ID=8n0Z%2fhFZyvg7NIfETkWE2A%3d%3d" rel="noopener noreferrer">People for Emanuel Chris Welch</a></td><td align="center" valign="middle" style="width:10%;"></td><td align="center" valign="middle" style="width:10%;">&nbsp;</td><td align="center" valign="middle" style="width:17%;">&nbsp;</td>
+		</tr><tr>
+			<td align="center" valign="middle" style="width:20%;">Robinson, Claude<br/>Occupation: Strategic Business Consulting<br/>Employer: Onyx Strategic Partners</td><td align="center" valign="middle" style="width:18%;">8401 S Kimbark Ave<br/>Chicago, IL  60619-6442</td><td align="center" valign="middle" style="width:10%;">$1,000.00<br/>10/13/2026</td><td align="center" valign="middle" style="width:15%;">Individual Contribution<br/><a href="CommitteeDetail.aspx?ID=8n0Z%2fhFZyvg7NIfETkWE2A%3d%3d" rel="noopener noreferrer">People for Emanuel Chris Welch</a></td><td align="center" valign="middle" style="width:10%;"></td><td align="center" valign="middle" style="width:10%;">&nbsp;</td><td align="center" valign="middle" style="width:17%;">&nbsp;</td>
+		</tr><tr class="SearchListTableRowAlternating">
+			<td align="center" valign="middle" style="width:20%;">SMART Local 265 PAC Fund</td><td align="center" valign="middle" style="width:18%;">205 Alexandra Way<br/>Carol Stream, IL  60188-2080</td><td align="center" valign="middle" style="width:10%;">$150,000.00<br/>10/13/2026</td><td align="center" valign="middle" style="width:15%;">Transfer In<br/><a href="CommitteeDetail.aspx?ID=8n0Z%2fhFZyvg7NIfETkWE2A%3d%3d" rel="noopener noreferrer">People for Emanuel Chris Welch</a></td><td align="center" valign="middle" style="width:10%;"></td><td align="center" valign="middle" style="width:10%;">&nbsp;</td><td align="center" valign="middle" style="width:17%;">&nbsp;</td>
+		</tr><tr class="GridViewPagerTemplate GridViewPagerBackground" align="left" valign="middle" style="white-space:nowrap;">
+			<td colspan="7">
+                <table id="ContentPlaceHolder1_gvA1List_GridViewPagerTemplate" width="100%">
+				<tr>
+					<td>
+                            <div id="ContentPlaceHolder1_gvA1List_pnlLeft_phPagerTemplate_gvA1List" style="float: left;">
+						<a id="ContentPlaceHolder1_gvA1List_phPagerTemplate_gvA1List_PageFirst" title="Click to display page 1" class="GridViewPagerPageNumberLinkEnabled" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$gvA1List$ctl13$phPagerTemplate_gvA1List_PageFirst&#39;,&#39;&#39;)">First</a><span>  </span><a id="ContentPlaceHolder1_gvA1List_phPagerTemplate_gvA1List_PagePrev" title="Click to display previous page" class="GridViewPagerPageNumberLinkEnabled" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$gvA1List$ctl13$phPagerTemplate_gvA1List_PagePrev&#39;,&#39;&#39;)">Prev</a><span>  </span><a id="ContentPlaceHolder1_gvA1List_phPagerTemplate_gvA1List_PageChange1" title="Click to display page 1" class="GridViewPagerPageNumberLinkEnabled" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$gvA1List$ctl13$phPagerTemplate_gvA1List_PageChange1&#39;,&#39;&#39;)">1</a><span>  </span><a id="ContentPlaceHolder1_gvA1List_phPagerTemplate_gvA1List_PageChange2" title="Click to display page 2" class="GridViewPagerPageNumberLinkEnabled" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$gvA1List$ctl13$phPagerTemplate_gvA1List_PageChange2&#39;,&#39;&#39;)">2</a><span>  </span><a id="ContentPlaceHolder1_gvA1List_phPagerTemplate_gvA1List_PageChange3" title="Click to display page 3" class="GridViewPagerPageNumberLinkEnabled" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$gvA1List$ctl13$phPagerTemplate_gvA1List_PageChange3&#39;,&#39;&#39;)">3</a><span>  </span><span class="GridViewPagerPageNumberCurrent">4</span><span>  </span><a id="ContentPlaceHolder1_gvA1List_phPagerTemplate_gvA1List_PageChange5" title="Click to display page 5" class="GridViewPagerPageNumberLinkEnabled" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$gvA1List$ctl13$phPagerTemplate_gvA1List_PageChange5&#39;,&#39;&#39;)">5</a><span>  </span><a id="ContentPlaceHolder1_gvA1List_phPagerTemplate_gvA1List_PageChange6" title="Click to display page 6" class="GridViewPagerPageNumberLinkEnabled" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$gvA1List$ctl13$phPagerTemplate_gvA1List_PageChange6&#39;,&#39;&#39;)">6</a><span>  </span><a id="ContentPlaceHolder1_gvA1List_phPagerTemplate_gvA1List_PageNext" title="Click to display next page" class="GridViewPagerPageNumberLinkEnabled" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$gvA1List$ctl13$phPagerTemplate_gvA1List_PageNext&#39;,&#39;&#39;)">Next</a><span>  </span><a id="ContentPlaceHolder1_gvA1List_phPagerTemplate_gvA1List_PageLast" title="Click to display page 6" class="GridViewPagerPageNumberLinkEnabled" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$gvA1List$ctl13$phPagerTemplate_gvA1List_PageLast&#39;,&#39;&#39;)">Last</a><span>&nbsp;&nbsp;&nbsp;</span><span>Page Size</span><span>&nbsp;&nbsp;&nbsp;</span><select name="ctl00$ContentPlaceHolder1$gvA1List$ctl13$pnlLeft_phPagerTemplate_gvA1List_PageSize" onchange="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$ContentPlaceHolder1$gvA1List$ctl13$pnlLeft_phPagerTemplate_gvA1List_PageSize\&#39;,\&#39;\&#39;)&#39;, 0)" id="ContentPlaceHolder1_gvA1List_pnlLeft_phPagerTemplate_gvA1List_PageSize" title="Select number of items to view">
+							<option value="5">5</option>
+							<option selected="selected" value="10">10</option>
+							<option value="20">20</option>
+							<option value="30">30</option>
+							<option value="50">50</option>
+							<option value="32767">All</option>
+
+						</select>
+					</div><div id="ContentPlaceHolder1_gvA1List_pnlTotalRecords_phPagerTemplate_gvA1List" style="float: right;">
+						<span style="width: 100%; float: right;">51 Total Records</span>
+					</div>
+                        </td>
+				</tr>
+			</table>
+			
+            </td>
+		</tr>
+	</table>
+</div>
+    </div>
+
+
+
+                </main>
+
+                <!-- ###  F O O T E R -->
+                <footer id="divMasterPageFooter" class="footer">
+
+                    <div class="footer-container">
+
+                        <!-- ### L E F T -->
+                        <div class="footer-column">
+
+                            <div class="footer-address">
+
+                                <div class="footer-content">
+                                    <p>Springfield Office</p>
+
+                                    <div>
+                                        2329 S. MacArthur Blvd.
+                                                <br />
+                                        Springfield, IL 62704
+                                                <br />
+                                        Phone: 217-782-4141
+                                                <br />
+                                        Fax: 217-782-5959
+                                                <br />
+                                        TTY: 800-964-3013
+                                    </div>
+                                </div>
+
+                                <div class="footer-content">
+                                    <p>Chicago Office</p>
+
+                                    <div>
+                                        69 W. Washington Suite LL08
+                                                <br />
+                                        Chicago, IL 60602
+                                                <br />
+                                        Phone: 312-814-6440
+                                                <br />
+                                        Fax: 312-814-6485
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- ### C E N T E R -->
+                        <div class="footer-column">
+
+                            <div class="footer-content">
+
+                                <p>External Links</p>
+
+                                <nav>
+
+                                    <a id="hypIllinoisAmberAlert" rel="noopener noreferrer" href="http://www.amberillinois.org/" target="_blank">Illinois Amber Alert</a>
+                                        <br />
+                                    <a id="hypNationalCenterForMissingAndExploitedChildren" rel="noopener noreferrer" href="http://www.missingkids.org/home" target="_blank">National Center for Missing and Exploited Children</a>
+                                        <br />
+                                    <a id="hypIllinoisElectionStatutes" rel="noopener noreferrer" href="https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ChapterID=3&amp;ActID=170" target="_blank">Illinois Election Statutes</a>
+                                        <br />
+                                    <a id="hypFederalElectionCommission" rel="noopener noreferrer" href="https://www.fec.gov/" target="_blank">Federal Election Commission</a>
+                                        <br />
+                                    <a id="hypStateOfIllinoisHomepage" rel="noopener noreferrer" href="https://www2.illinois.gov/" target="_blank">State of Illinois Homepage</a>
+                                        <br />
+                                    <a id="hypElectionAssistanceCommission" rel="noopener noreferrer" href="https://www.eac.gov/" target="_blank">Election Assistance Commission</a>
+
+                                </nav>
+
+                            </div>
+
+                        </div>
+
+                        <!-- ### R I G H T -->
+                        <div class="footer-column">
+
+                            <div class="footer-content">
+
+                                <nav>                            
+
+                                    <a id="hypContactUsFooter" rel="noopener noreferrer" href="/Main/ContactUs.aspx">Contact Us</a>
+
+                                    <br />
+                                
+                                    <a id="hypEmploymentOpportunitiesFooter" rel="noopener noreferrer" href="/AboutTheBoard/EmploymentOpportunities.aspx">Employment Opportunities</a>
+
+                                    <br />
+
+                                   <a id="hypFeedbackFooter" rel="noopener noreferrer" href="/Main/Feedback.aspx">Feedback</a>
+
+                                    <br />
+                               
+                                    <a id="hypPublicationsFooter" rel="noopener noreferrer" href="/Main/Publications.aspx">Publications</a>
+
+                                    <br />
+
+                                    <a id="hypGlossaryFooter" rel="noopener noreferrer" href="/Main/Glossary.aspx">Glossary</a>
+
+                                    <br />
+
+                                    <a id="hypFAQFooter" rel="noopener noreferrer" href="/Main/FAQ.aspx">Frequently Asked Questions</a>
+
+                                </nav>
+
+                                <nav class="footer-social">
+                                    <a id="hypFacebook" rel="noopener noreferrer" href="https://facebook.com/illinoissbe" target="_blank"><img src="/Images/Redesign/Social Media/social-facebook.png" alt="Facebook" /></a>
+                                        &nbsp;
+                                    <a id="hypTwitter" rel="noopener noreferrer" href="https://twitter.com/illinoissbe" target="_blank"><img src="/Images/Redesign/Social Media/social-twitter.png" alt="Twitter" /></a>
+                                        &nbsp;
+                                    <a id="hypYoutube" rel="noopener noreferrer" href="https://www.youtube.com/channel/UCtUHF1XFzIvPGmMOp0ohOCQ" target="_blank"><img src="/Images/Redesign/Social Media/social-youtube.png" alt="YouTube" /></a>
+                                </nav>
+
+                            </div>
+
+                        </div>
+
+                    </div> <!-- // F O O T E R - C O N T A I N E R -->
+                    
+
+                </footer> <!-- // F O O T E R -->
+                
+
+            </div> <!-- // B O D Y   C O N T A I N E R -->
+
+        
+
+<script type="text/javascript">
+//<![CDATA[
+var SBEIsMobileDevice = false;
+var SBEIsRobot = false;
+var SBEIsDEBUGMobile = false;
+function IsMobileUserAgent() {
+    var mobileWidth = 600;
+    var blnIsMobileUserAgent = SBEIsMobileDevice;
+    if ((!(SBEIsMobileDevice)) && (window.innerWidth != undefined)) {
+        blnIsMobileUserAgent = (window.innerWidth <= mobileWidth);
+    };
+    return blnIsMobileUserAgent;
+};Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.TabPanel, {"headerTab":$get("__tab_MenuTabContainer_MenuTabPanel0"),"ownerID":"MenuTabContainer","wasLoadedOnce":false}, null, {"owner":"MenuTabContainer"}, $get("MenuTabContainer_MenuTabPanel0"));
+});
+Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.TabPanel, {"headerTab":$get("__tab_MenuTabContainer_MenuTabPanel1"),"ownerID":"MenuTabContainer","wasLoadedOnce":false}, null, {"owner":"MenuTabContainer"}, $get("MenuTabContainer_MenuTabPanel1"));
+});
+Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.TabPanel, {"headerTab":$get("__tab_MenuTabContainer_MenuTabPanel2"),"ownerID":"MenuTabContainer","wasLoadedOnce":false}, null, {"owner":"MenuTabContainer"}, $get("MenuTabContainer_MenuTabPanel2"));
+});
+Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.TabPanel, {"headerTab":$get("__tab_MenuTabContainer_MenuTabPanel3"),"ownerID":"MenuTabContainer","wasLoadedOnce":false}, null, {"owner":"MenuTabContainer"}, $get("MenuTabContainer_MenuTabPanel3"));
+});
+Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.TabPanel, {"headerTab":$get("__tab_MenuTabContainer_MenuTabPanel4"),"ownerID":"MenuTabContainer","wasLoadedOnce":false}, null, {"owner":"MenuTabContainer"}, $get("MenuTabContainer_MenuTabPanel4"));
+});
+Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.TabPanel, {"headerTab":$get("__tab_MenuTabContainer_MenuTabPanel5"),"ownerID":"MenuTabContainer","wasLoadedOnce":false}, null, {"owner":"MenuTabContainer"}, $get("MenuTabContainer_MenuTabPanel5"));
+});
+Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.TabPanel, {"headerTab":$get("__tab_MenuTabContainer_MenuTabPanel6"),"ownerID":"MenuTabContainer","wasLoadedOnce":false}, null, {"owner":"MenuTabContainer"}, $get("MenuTabContainer_MenuTabPanel6"));
+});
+Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.TabContainer, {"activeTabIndex":0,"clientStateField":$get("MenuTabContainer_ClientState"),"onDemand":false,"tabStripPlacement":0,"useVerticalStripPlacement":false}, null, null, $get("MenuTabContainer"));
+});
+//]]>
+</script>
+</form>
+
+        <script type="text/javascript" src="/Scripts/MasterPage.js" defer></script>
+
+    <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6c8efaa1e0a74e4',t:'MTc5NzcwOTgyNQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6c8efaa1e0a74e4',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1cdae0e753ef4dcba41ba8115a569972","spa":2}' crossorigin="anonymous"></script>
+</body>
+
+</html>

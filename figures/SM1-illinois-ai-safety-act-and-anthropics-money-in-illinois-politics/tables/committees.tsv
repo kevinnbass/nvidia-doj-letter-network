@@ -1,0 +1,61 @@
+# each committee in gifts.tsv and the two committees of the senator who filed the AI text: Committees.txt (ID, Name, TypeOfCommittee, PartyAffiliation, Status) and CmteCandidateLinks.txt rows (ID) to Candidates.txt (FirstName LastName, Office District)
+committee_id	committee_name	type_of_committee	party_affiliation	status	link_row_ids	candidate_ids	candidates
+1334	Committee to Elect Jay C Hoffman	Candidate	Democratic	A	268 4221 26679	237 353 26338	Jay C Hoffman, State Representative 110 | Jay C Hoffman, State Representative 112 | Jay Hoffman, State Representative 113
+13872	Citizens for Lightford	Candidate	Democratic	A	12425 12426	13548 12034	Kimberly A Lightford, State Senator 4 | Kimberly A Lightford, Trustee Maywood
+16283	Friends of Don Harmon for State Senate	Candidate	Democratic	A	15830 15831	16939 16940	Don Harmon, Committeeman Oak Park | Don Harmon, State Senator 39
+16502	Friends of Robert "Bob" Rita	Candidate	Democratic	A	16213	17270	Robert "Bob" Rita, State Representative 28
+16518	Friends of Robert Martwick	Candidate	Democratic	A	16234 26464 45688	17288 26138 43200	Robert Martwick, Member Cook | Robert Martwick, State Representative 19 | Robert Martwick, State Senator 10
+16776	Citizens for Elizabeth Hernandez	Candidate	Democratic	A	16523 48771	17552 45938	Elizabeth Hernandez, State Representative 24 | Elizabeth Hernandez, State Representative 2
+18261	Raoul for Illinois	Candidate	Democratic	A	18262 20237 42858	10385 20593 40590	Kwame Raoul, State Senator 12 | Kwame Raoul, State Senator 13 | Kwame Raoul, Attorney General Illinois
+18949	Friends of John Curran	Candidate	Republican	A	19628 22200 43040	20101 22264 40761	John Curran, Trustee Woodridge | John Curran, Member DuPage 3 | John Curran, State Senator 41
+19230	Friends of Dave Koehler	Candidate	Democratic	A	20112	20481	David M Koehler, State Senator 46
+19328	People for Emanuel Chris Welch	Candidate	Democratic	A	20221	20580	Emanuel "Chris" Welch, State Representative 7
+20086	Friends of Ryan Spain	Candidate	Nonpartisan	A	21028 34167	21258 33200	Ryan Spain, Councilman Peoria | Ryan Spain, State Representative 73
+20309	Friends for State Rep Anthony DeLuca	Candidate		A	26645	23804	Anthony DeLuca, State Representative 80
+21074	Citizens for Castro	Candidate	Democratic	A	22301 34078	22358 33115	Cristina Castro, Member Kane 20 | Cristina Castro, State Senator 22
+22250	Friends of Sue Rezin	Candidate	Republican	A	24396 26637	21987 26303	Sue Rezin, State Representative 75 | Sue Rezin, State Senator 38
+22260	Friends of Robyn Gabel	Candidate	Democratic	A	24406	23990	Robyn Gabel, State Representative 18
+22346	Friends of Michelle Mussman	Candidate	Democratic	A	24498	24073	Michelle Mussman, State Representative 56
+22767	Friends of Camille Y Lilly	Candidate	Democratic	A	24960	24923	Camille Y Lilly, State Representative 78
+23263	Citizens for Hammond	Candidate	Republican	A	25666 48819	25462 45988	Norine Hammond, State Representative 93 | Norine Hammond, State Representative 94
+23663	Citizens for Cassidy	Candidate	Democratic	A	26221	25918	Kelly Cassidy, State Representative 14
+23729	Committee to Elect Will Guzzardi	Candidate	Democratic	A	26291	25979	William Spector Guzzardi, State Representative 39
+23762	Julie Morrison for State Senate	Candidate	Democratic	A	26323	26009	Julie. Morrison, State Senator 29
+24116	Citizens for Michael E Hastings	Candidate	Democratic	A	26769	26419	Michael E Hastings, State Senator 19
+24153	Stadelman for State Senate	Candidate	Democratic	A	26803	26451	Steven "Steve" Stadelman, State Senator 34
+24392	Friends for Larry Walsh Jr	Candidate	Democratic	A	27023	26637	Lawrence M Walsh, Jr, State Representative 86
+24535	Citizens for Patrick Windhorst	Candidate	Republican	A	27184 43049 48801	18810 40771 45913	Patrick Windhorst, State's Attorney Massac | Patrick Windhorst, State Representative 118 | Patrick Windhorst, State Representative 117
+25532	Friends of Jaime M Andrade Jr	Candidate	Democratic	A	28831	28041	Jaime Jr Andrade, State Representative 40
+25591	Citizens for Laura M Murphy	Candidate	Democratic	A	28895 34228	28097 13267	Laura M Murphy, Committeeman Maine | Laura M Murphy, State Senator 28
+25613	Friends of Suzy Glowiak	Candidate	Democratic	A	28921 49189	28123 46346	Suzanne Glowiak, State Senator 24 | Suzanne Glowiak Hilton, State Senator 23
+25879	Friends for Anna Moeller	Candidate	Democratic	A	29175	28349	Anna Moeller, State Representative 43
+25909	Friends of Omar Aquino	Candidate	Democratic	A	29206 35241	28375 34269	Omar Aquino, Alderperson Chicago 36 | Omar Aquino, State Senator 2
+31795	Friends of Mike Halpin	Candidate	Democratic	A	34183 48571	33217 45758	Michael W Halpin, State Representative 72 | Michael W Halpin, State Senator 36
+31997	McCombie for Illinois	Candidate	Republican	A	35419 48792	34424 45960	Tony McCombie, State Representative 71 | Tony M McCombie, State Representative 89
+32872	Friends of Bob Morgan	Candidate	Democratic	A	43047	40769	Bob Morgan, State Representative 58
+34008	Friends for Jennifer	Candidate	Democratic	A	42761	40498	Jennifer Gong-Gershowitz, State Representative 17
+34033	Friends of Jeff Keicher	Candidate	Republican	A	42786	40522	Jeff Keicher, State Representative 70
+34074	Ellman for IL Senate D21	Candidate	Democratic	A	42828	40561	Laura Ellman, State Senator 21
+34224	Friends of Ram	Candidate	Democratic	A	42980	40700	Ram Villivalim, State Senator 8
+34241	Daniel Didech Campaign Committee	Candidate	Democratic	A	42991	40709	Daniel Didech, State Representative 59
+34639	Mary for Illinois	Candidate	Democratic	A	44391 48518	42090 45706	Mary Edly-Allen, State Representative 51 | Mary Edly-Allen, State Senator 31
+34699	Friends for Celina Villanueva	Candidate	Democratic	A	44439 45783 48817	42126 43291 45986	Celina Villanueva, State Representative 21 | Celina Villanueva, State Senator 11 | Celina Villanueva, State Senator 12
+35126	Friends of Kam Buckner	Candidate	Democratic	A	44905	42508	Kambium E Buckner, State Representative 26
+35334	Friends of Barbara Hernandez	Candidate		A	45225 48783	42740 45950	Barbara Hernandez, State Representative 83 | Barbara Hernandez, State Representative 50
+35742	Committee to Elect Meg Loughran Cappel	Candidate	Democratic	A	45629	43141	Meg Loughran Cappel, State Senator 49
+35759	Joyce for Senate	Candidate	Democratic	A	45646	43156	Patrick Joyce, State Senator 40
+35784	Croke For Illinois	Candidate	Democratic	A	45675 49054 56912	43187 46220 53651	Margaret Croke, State Representative 12 | Margaret Croke, Committeewoman 5 | Margaret Croke, Comptroller Illinois
+35786	Friends for Eva Dina Delgado	Candidate	Democratic	A	45676	43188	Eva Dina Delgado, State Representative 3
+35804	Friends of Edgar Gonzalez Jr	Candidate	Democratic	A	45708 48773	43220 45940	Edgar Gonzalez, State Representative 23 | Edgar Gonzalez, Jr, State Representative 23
+35941	ISDF, NFP	Political Party	Democratic	A			
+36278	Friends of Adriane Johnson	Candidate	Democratic	A	46241	43631	Adriane Johnson, State Senator 30
+36786	Democrats for the Illinois House	Political Party	Democratic	A			
+36882	Senate Republican Victory Fund	Political Action	Republican	A			
+36915	Mary Beth Canty for Illinois	Candidate	Democratic	A	48374 56939	45576 53681	Mary Beth Canty, State Representative 54 | Mary Beth Canty, Committeeman Wheeling
+37053	Friends of Mike Kelly	Candidate	Democratic	A	48502	45689	Michael J Kelly, State Representative 15
+37151	People for Laura Faver Dias	Candidate	Democratic	A	48611	45798	Laura Faver Dias, State Representative 62
+37283	Porfirio For The People	Candidate	Democratic	A	48816	45985	Mike Porfirio, State Senator 11
+39258	Faraci for Senate	Candidate	Democratic	A	49967	46987	Paul Faraci, State Senator 52
+39446	Friends of Tracy Katz Muhl for State Representative	Candidate	Democratic	A	50182 56913	47168 53656	Tracy Katz Muhl, State Representative 57 | Tracy Katz Muhl, Committeeperson 10
+39601	Friends of Marti Deuter	Candidate	Democratic	A	50371	47344	Martha "Marti" Deuter, State Representative 45
+40822	Mary for 10th Central Committee	Candidate	Democratic	F	56997	53735	Mary Edly-Allen, Committeewoman 10

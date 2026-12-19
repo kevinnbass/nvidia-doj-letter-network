@@ -1,0 +1,10 @@
+# SB 315 actions as pages/ilga_sb315_status.html prints them (line = tables/status_lines.tsv); the first action matching each event
+event	date	chamber	action	line
+filed	1/24/2025	Senate	Filed with Secretary by Sen. Don Harmon	391
+amendment_1_filed	5/11/2026	Senate	Senate Floor Amendment No. 1 Filed with Secretary by Sen. Mary Edly-Allen	434
+senate_passed	5/21/2026	Senate	Third Reading - Passed; 052-005-000	549
+house_passed	5/27/2026	House	Third Reading - Short Debate - Passed 110-000-000	834
+sent_to_governor	6/26/2026	Senate	Sent to the Governor	969
+governor_approved	7/06/2026	Senate	Governor Approved	972
+effective	7/06/2026	Senate	Effective Date January 1, 2027	975
+public_act	7/06/2026	Senate	Public Act . . . . . . . . . 104-0538	978

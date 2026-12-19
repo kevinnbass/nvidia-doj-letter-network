@@ -1,0 +1,14 @@
+# every SB 315 action on the status page whose text names the person (by last name; amendments 2-4 adopted lines left out), and the lines of the sponsor lists naming them; person from tables/committees.tsv (Candidates.txt)
+committee_id	person	role_as_printed	date	line	in_sponsor_list_lines
+16283	Don Harmon	Filed with Secretary by Sen. Don Harmon	1/24/2025	391	none
+19328	Emanuel "Chris" Welch	Chief House Sponsor Rep. Emanuel "Chris" Welch	5/21/2026	556	243
+19328	Emanuel "Chris" Welch	Added Alternate Chief Co-Sponsor Rep. Emanuel "Chris" Welch	5/27/2026	624	243
+34241	Daniel Didech	Alternate Chief Sponsor Changed to Rep. Daniel Didech	5/21/2026	587	241
+34241	Daniel Didech	Motion Filed to Reconsider Vote Rep. Daniel Didech	5/27/2026	838	241
+34241	Daniel Didech	Motion to Reconsider Vote - Withdrawn Rep. Daniel Didech	5/29/2026	922	241
+34008	Jennifer Gong-Gershowitz	Added Alternate Chief Co-Sponsor Rep. Jennifer Gong-Gershowitz	5/27/2026	636	249
+18261	Kwame Raoul	no role printed			none
+34639	Mary Edly-Allen	Chief Sponsor Changed to Sen. Mary Edly-Allen	1/23/2025	387	176
+34639	Mary Edly-Allen	Senate Floor Amendment No. 1 Filed with Secretary by Sen. Mary Edly-Allen	5/11/2026	434	176
+34639	Mary Edly-Allen	Chief Sponsor Changed to Sen. Mary Edly-Allen	5/12/2026	446	176
+34639	Mary Edly-Allen	Senate Floor Amendment No. 1 Adopted; Edly-Allen	5/21/2026	534	176

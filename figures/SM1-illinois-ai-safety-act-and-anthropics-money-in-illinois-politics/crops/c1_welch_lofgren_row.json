@@ -1,0 +1,28 @@
+{
+ "texts": [
+  "Lofgren, Peter Occupation: Technical Staff Employer: Anthropic",
+  "[address not shown]",
+  "$75,123.00 10/13/2026",
+  "Individual Contribution People for Emanuel Chris Welch",
+  "",
+  "",
+  ""
+ ],
+ "masked": [
+  1
+ ],
+ "box": {
+  "x": 14,
+  "y": 452,
+  "w": 1072,
+  "h": 139
+ },
+ "head": "Contributed By Address Amount Received By Description Vendor Name Vendor Address",
+ "source": "a1_19328_doc1025214_p4.html",
+ "source_sha256": "9aaabbf18662dc34119bec2771188d7dc43484807050e4ee5558e32f52dde64d",
+ "row": "Lofgren, Peter",
+ "mark": "75,123.00",
+ "scripts_removed": true,
+ "network": "refused",
+ "note": "cells holding a street, city or zip are replaced by a grey bar; nothing else of the row is changed"
+}

@@ -1,0 +1,13 @@
+{
+ "pdf": "ilga_public_act_104_0538_pdf_page_22.pdf",
+ "dpi": 400,
+ "box_px": [
+  463,
+  2907,
+  2984,
+  3266
+ ],
+ "words_marked": "(b) A civil penalty described in this Section shall be recovered in a civil action brought exclusively by the Attorney General.",
+ "first_word_index": 160,
+ "digit_tokens_skipped": true
+}

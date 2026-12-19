@@ -1,0 +1,52 @@
+# Receipts.txt rows whose contributor name holds "Secure AI Project" (word-bounded, any case), all years, with the filed document; equal_rows_on_record = how many rows share committee, date, amount and description. No pair is proven one gift by the rule of tables/duplicates.tsv (no A-1 row, no amended report); NOT part of tables/gifts.tsv
+ID	file_line	CommitteeID	RcvDate	Amount	LastOnlyName	D2Part	Description	FiledDocID	doc_DocName	doc_Amend	doc_period	Archived	equal_rows_on_record
+6679691	6544057	34008	2026-07-15	15	Secure AI Project, Incorporated	5A	Fund raising	1024240	Quarterly	False	2026-07-01 to 2026-09-30	False	2
+6679692	6544058	34008	2026-07-15	45.68	Secure AI Project, Incorporated	5A	Fund raising	1024240	Quarterly	False	2026-07-01 to 2026-09-30	False	2
+6679693	6544059	34008	2026-07-15	15	Secure AI Project, Incorporated	5A	Fund raising	1024240	Quarterly	False	2026-07-01 to 2026-09-30	False	2
+6679694	6544060	34008	2026-07-15	45.68	Secure AI Project, Incorporated	5A	Fund raising	1024240	Quarterly	False	2026-07-01 to 2026-09-30	False	2
+6679695	6544061	34008	2026-07-15	26.25	Secure AI Project, Incorporated	5A	Fund raising	1024240	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6679696	6544062	34008	2026-07-15	56.88	Secure AI Project, Incorporated	5A	Fund raising	1024240	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6679697	6544063	34008	2026-07-15	63.88	Secure AI Project, Incorporated	5A	Fund raising	1024240	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6679698	6544064	34008	2026-07-20	228	Secure AI Project, Incorporated	5A	Fund raising	1024240	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6679699	6544065	34008	2026-07-20	175.5	Secure AI Project, Incorporated	5A	Fund raising	1024240	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6679700	6544066	34008	2026-07-20	22.81	Secure AI Project, Incorporated	5A	Fund raising	1024240	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6679701	6544067	34008	2026-07-20	45.68	Secure AI Project, Incorporated	5A	Fund raising	1024240	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6679702	6544068	34008	2026-07-20	7	Secure AI Project, Incorporated	5A	Fund raising	1024240	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6679703	6544069	34008	2026-07-20	17.5	Secure AI Project, Incorporated	5A	Fund raising	1024240	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6679704	6544070	34008	2026-07-20	43	Secure AI Project, Incorporated	5A	Fund raising	1024240	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6679705	6544071	34008	2026-07-27	33.75	Secure AI Project, Incorporated	5A	Fund raising	1024240	Quarterly	False	2026-07-01 to 2026-09-30	False	3
+6679706	6544072	34008	2026-07-27	33.75	Secure AI Project, Incorporated	5A	Fund raising	1024240	Quarterly	False	2026-07-01 to 2026-09-30	False	3
+6679707	6544073	34008	2026-07-27	33.75	Secure AI Project, Incorporated	5A	Fund raising	1024240	Quarterly	False	2026-07-01 to 2026-09-30	False	3
+6679708	6544074	34008	2026-07-27	16.88	Secure AI Project, Incorporated	5A	Fund raising	1024240	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6679709	6544075	34008	2026-07-27	67.5	Secure AI Project, Incorporated	5A	Fund raising	1024240	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6685867	6550233	34241	2026-07-14	45.68	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	3
+6685868	6550234	34241	2026-07-14	26.25	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6685869	6550235	34241	2026-07-14	45.68	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	3
+6685870	6550236	34241	2026-07-14	63.88	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6685871	6550237	34241	2026-07-14	56.88	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6685872	6550238	34241	2026-07-14	15	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	2
+6685873	6550239	34241	2026-07-14	15	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	2
+6685874	6550240	34241	2026-07-14	45.68	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	3
+6685875	6550241	34241	2026-07-20	43	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6685876	6550242	34241	2026-07-20	22.81	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6685877	6550243	34241	2026-07-20	7	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6685878	6550244	34241	2026-07-20	17.5	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6685879	6550245	34241	2026-07-20	175.5	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6685880	6550246	34241	2026-07-20	228	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6685881	6550247	34241	2026-07-27	67.5	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6685882	6550248	34241	2026-07-27	16.88	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6685883	6550249	34241	2026-07-27	33.75	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	3
+6685884	6550250	34241	2026-07-27	33.75	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	3
+6685885	6550251	34241	2026-07-27	33.75	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	3
+6685886	6550252	34241	2026-07-30	152	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6685887	6550253	34241	2026-07-30	67.5	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6685888	6550254	34241	2026-07-30	17.5	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6685889	6550255	34241	2026-07-30	17	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6685890	6550256	34241	2026-08-05	359.5	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6685891	6550257	34241	2026-08-05	65.5	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6685892	6550258	34241	2026-08-05	225.04	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6685893	6550259	34241	2026-08-05	137.03	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6685894	6550260	34241	2026-08-05	170.5	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6685895	6550261	34241	2026-08-05	67.5	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6685896	6550262	34241	2026-08-05	405	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	1
+6685897	6550263	34241	2026-08-05	16	Secure AI Project	5A	Fundraising	1025269	Quarterly	False	2026-07-01 to 2026-09-30	False	1

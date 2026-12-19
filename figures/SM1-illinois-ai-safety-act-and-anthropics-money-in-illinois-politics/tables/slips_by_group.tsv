@@ -1,0 +1,23 @@
+# slips.tsv counted by hearing date, position and group
+hearing_date	position	group	slips	organisations
+2026-05-13	Opponent	business chambers	2	Chicagoland Chamber of Commerce; Illinois Chamber of Commerce
+2026-05-13	Opponent	others	1	Illinois Health and Hospital Association
+2026-05-13	Opponent	technology trade associations	4	Chamber of Progress; Computer and Communications Industry Association; NetChoice; TechNet
+2026-05-13	Proponent	AI developers	2	Anthropic; OpenAI
+2026-05-13	Proponent	organisations of the AI-safety field	2	Encode AI; Secure AI Project
+2026-05-13	Proponent	state offices	1	Office of the Illinois Attorney General
+2026-05-20	No Position On Merits	organisations of the AI-safety field	1	Secure AI Project
+2026-05-20	No Position On Merits	others	1	ILLINOIS CPA SOCIETY
+2026-05-20	Opponent	business chambers	1	Illinois Chamber of Commerce
+2026-05-20	Opponent	others	1	Illinois Health and Hospital Association
+2026-05-20	Opponent	state offices	1	Illinois Emergency Management Agency and Office of Homeland Security (IEMA-OHS)
+2026-05-20	Opponent	technology trade associations	1	TechNet
+2026-05-20	Proponent	others	1	Transparency Coalition
+2026-05-26	Opponent	business chambers	1	Illinois Chamber of Commerce
+2026-05-26	Opponent	technology trade associations	2	Consumer Technology Association; TechNet
+2026-05-26	Proponent	AI developers	1	Anthropic
+2026-05-26	Proponent	organisations of the AI-safety field	5	AI Verification & Evaluation Research Institute; Encode AI; Future of Life Institute; Redwood Research; Secure AI Project
+2026-05-26	Proponent	others	7	Center for Humane Technology; DemystifyAI; Design It For Us; Illinois National Organization for Women; Moms Against Media Addiction; Techne AI; Transparency Coalition
+2026-05-26	Proponent	state offices	1	Office of the Governor
+2026-05-27	Opponent	others	1	self
+2026-05-27	Opponent	technology trade associations	2	Computer and Communications Industry Association; NetChoice

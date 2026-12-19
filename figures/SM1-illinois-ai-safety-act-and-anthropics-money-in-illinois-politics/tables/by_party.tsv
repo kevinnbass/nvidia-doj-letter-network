@@ -1,0 +1,6 @@
+# receivers.tsv by the party affiliation Committees.txt prints for each committee
+party_affiliation	committees	gifts	dollars
+Democratic	47	90	570623.00
+Republican	7	8	30500.00
+(blank)	2	4	12000.00
+Nonpartisan	1	1	4000.00

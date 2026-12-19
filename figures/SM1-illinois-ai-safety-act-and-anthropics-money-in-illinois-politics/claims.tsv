@@ -1,0 +1,73 @@
+claim_id	sentence	rests_on	how
+C01	Anthropic and its people gave $617,123 to Illinois political committees in 2026 (103 gifts, 57 committees).	tables/gifts.tsv, counted = yes (sum of Amount); record/numbers.json total	computed by build/derive.py
+C02	$591,123 of it (83 gifts) is dated after the Governor approved SB 315 on 7/06/2026.	tables/gifts.tsv RcvDate > 2026-07-06; tables/act_dates.tsv governor_approved (status page line 972)	computed
+C03	Counting the unproven second A-1 print of $14,600 as a gift too: $631,723 in 104 gifts, $605,723 (84 gifts) after July 6.	tables/possible_duplicates.tsv; gifts.tsv on_cards	computed
+C04	Anthropic PBC itself: 57 gifts, $282,900, the first dated 2026-10-14.	tables/gifts.tsv match_in = name	computed
+C05	9 people who list Anthropic as their employer: 46 gifts, $334,223; 46 of the 46 print a state other than Illinois.	tables/gifts.tsv match_in = employer or occupation; tables/people.tsv	computed; one person per person_key
+C06	Before the AI text was filed on May 11, 2026: $19,000 in 15 gifts; from May 11 to July 6: $7,000.	tables/gifts.tsv RcvDate	computed
+C07.01	2026-01: Anthropic PBC $0 in 0 gifts; people $0 in 0.	tables/by_month.tsv	computed
+C07.02	2026-02: Anthropic PBC $0 in 0 gifts; people $11,000 in 7.	tables/by_month.tsv	computed
+C07.03	2026-03: Anthropic PBC $0 in 0 gifts; people $6,000 in 6.	tables/by_month.tsv	computed
+C07.04	2026-04: Anthropic PBC $0 in 0 gifts; people $2,000 in 2.	tables/by_month.tsv	computed
+C07.05	2026-05: Anthropic PBC $0 in 0 gifts; people $3,000 in 2.	tables/by_month.tsv	computed
+C07.06	2026-06: Anthropic PBC $0 in 0 gifts; people $2,000 in 1.	tables/by_month.tsv	computed
+C07.07	2026-07: Anthropic PBC $0 in 0 gifts; people $69,400 in 16.	tables/by_month.tsv	computed
+C07.08	2026-08: Anthropic PBC $0 in 0 gifts; people $35,400 in 6.	tables/by_month.tsv	computed
+C07.09	2026-09: Anthropic PBC $0 in 0 gifts; people $0 in 0.	tables/by_month.tsv	computed
+C07.10	2026-10: Anthropic PBC $143,000 in 30 gifts; people $205,423 in 6.	tables/by_month.tsv	computed
+C07.11	2026-11: Anthropic PBC $112,900 in 20 gifts; people $0 in 0.	tables/by_month.tsv	computed
+C07.12	2026-12: Anthropic PBC $27,000 in 7 gifts; people $0 in 0.	tables/by_month.tsv	computed
+C08.filed	1/24/2025 Senate: Filed with Secretary by Sen. Don Harmon	pages/ilga_sb315_status.html, tables/status_lines.tsv line 391	as printed
+C08.amendment_1_filed	5/11/2026 Senate: Senate Floor Amendment No. 1 Filed with Secretary by Sen. Mary Edly-Allen	pages/ilga_sb315_status.html, tables/status_lines.tsv line 434	as printed
+C08.senate_passed	5/21/2026 Senate: Third Reading - Passed; 052-005-000	pages/ilga_sb315_status.html, tables/status_lines.tsv line 549	as printed
+C08.house_passed	5/27/2026 House: Third Reading - Short Debate - Passed 110-000-000	pages/ilga_sb315_status.html, tables/status_lines.tsv line 834	as printed
+C08.sent_to_governor	6/26/2026 Senate: Sent to the Governor	pages/ilga_sb315_status.html, tables/status_lines.tsv line 969	as printed
+C08.governor_approved	7/06/2026 Senate: Governor Approved	pages/ilga_sb315_status.html, tables/status_lines.tsv line 972	as printed
+C08.effective	7/06/2026 Senate: Effective Date January 1, 2027	pages/ilga_sb315_status.html, tables/status_lines.tsv line 975	as printed
+C08.public_act	7/06/2026 Senate: Public Act . . . . . . . . . 104-0538	pages/ilga_sb315_status.html, tables/status_lines.tsv line 978	as printed
+C09.2026-05-26	Witness slip: James Hartmann, Anthropic, for Anthropic, Proponent, Executive, 2026-05-26 08:00.	pages/il_sb315_slips_export_197587.dat line 7	as printed
+C09.2026-05-13	Witness slip: James Hartmann, Anthropic, for Anthropic, Proponent, Executive, 2026-05-13 14:00.	pages/il_sb315_slips_export_210927.dat line 3	as printed
+C10	Witness slip: Caitlin Niedermeyer, OpenAI, for OpenAI, Proponent, Executive, 2026-05-13 14:00.	pages/il_sb315_slips_export_210927.dat line 2	as printed
+C11	Witness slip: Steve Walsh, Office of the Illinois Attorney General, for Office of the Illinois Attorney General, Proponent, Executive, 2026-05-13 14:00.	pages/il_sb315_slips_export_210927.dat line 5	as printed
+C12.1	Friends of Don Harmon for State Senate (Don Harmon, State Senator 39): $83,000 in 2 gifts.	tables/receivers.tsv rank 1; tables/committees.tsv 16283	computed; candidate and office as the Candidates file prints them
+C12.2	People for Emanuel Chris Welch (Emanuel "Chris" Welch, State Representative 7): $75,123 in 1 gift.	tables/receivers.tsv rank 2; tables/committees.tsv 19328	computed; candidate and office as the Candidates file prints them
+C12.3	Daniel Didech Campaign Committee (Daniel Didech, State Representative 59): $66,500 in 11 gifts.	tables/receivers.tsv rank 3; tables/committees.tsv 34241	computed; candidate and office as the Candidates file prints them
+C12.4	Friends for Jennifer (Jennifer Gong-Gershowitz, State Representative 17): $58,900 in 11 gifts.	tables/receivers.tsv rank 4; tables/committees.tsv 34008	computed; candidate and office as the Candidates file prints them
+C12.5	Raoul for Illinois (Kwame Raoul, Attorney General Illinois): $56,100 in 5 gifts.	tables/receivers.tsv rank 5; tables/committees.tsv 18261	computed; candidate and office as the Candidates file prints them
+C13.16283	Don Harmon: Filed with Secretary by Sen. Don Harmon 1/24/2025	tables/roles.tsv; status_lines.tsv line 391	as printed
+C13.19328	Emanuel "Chris" Welch: Chief House Sponsor Rep. Emanuel "Chris" Welch 5/21/2026	tables/roles.tsv; status_lines.tsv line 556	as printed
+C13.19328	Emanuel "Chris" Welch: Added Alternate Chief Co-Sponsor Rep. Emanuel "Chris" Welch 5/27/2026	tables/roles.tsv; status_lines.tsv line 624	as printed
+C13.34241	Daniel Didech: Alternate Chief Sponsor Changed to Rep. Daniel Didech 5/21/2026	tables/roles.tsv; status_lines.tsv line 587	as printed
+C13.34241	Daniel Didech: Motion Filed to Reconsider Vote Rep. Daniel Didech 5/27/2026	tables/roles.tsv; status_lines.tsv line 838	as printed
+C13.34241	Daniel Didech: Motion to Reconsider Vote - Withdrawn Rep. Daniel Didech 5/29/2026	tables/roles.tsv; status_lines.tsv line 922	as printed
+C13.34008	Jennifer Gong-Gershowitz: Added Alternate Chief Co-Sponsor Rep. Jennifer Gong-Gershowitz 5/27/2026	tables/roles.tsv; status_lines.tsv line 636	as printed
+C13.18261	Kwame Raoul: no role printed	tables/roles.tsv; status_lines.tsv line (none: no role printed)	as printed
+C13.34639	Mary Edly-Allen: Chief Sponsor Changed to Sen. Mary Edly-Allen 1/23/2025	tables/roles.tsv; status_lines.tsv line 387	as printed
+C13.34639	Mary Edly-Allen: Senate Floor Amendment No. 1 Filed with Secretary by Sen. Mary Edly-Allen 5/11/2026	tables/roles.tsv; status_lines.tsv line 434	as printed
+C13.34639	Mary Edly-Allen: Chief Sponsor Changed to Sen. Mary Edly-Allen 5/12/2026	tables/roles.tsv; status_lines.tsv line 446	as printed
+C13.34639	Mary Edly-Allen: Senate Floor Amendment No. 1 Adopted; Edly-Allen 5/21/2026	tables/roles.tsv; status_lines.tsv line 534	as printed
+C14	The other 52 committees: $277,500 in 73 gifts.	tables/receivers.tsv in_top = no	computed
+C15	Sen. Mary Edly-Allen's two committees (34639, 40822): $0 from these givers.	tables/gifts.tsv; tables/senator_committees_control.tsv (control: the same rows print other employers)	computed
+C16	At the hearings, 20 slips were filed in favour and 17 against; 2 with no position on the merits.	tables/slips.tsv	computed
+C17	The 2026 General Election is to be held on November 3, 2026.	pages/isbe_2026_abbreviated_election_calendar.pdf (text: "The following dates are for the 2026 General Election to be held on November 3, 2026.")	found by script
+C18	In the past six months, we were the first frontier developer to endorse Illinois’s SB 315, signed in July.	record/third_party_pages.tsv row anthropic_risk_report_aug2026_pdf_page_170.pdf (Anthropic, Risk Report, August 2026, PDF page 170; address and sha256, the page not in this repository); its marked crop crops/b_risk_report_p170.png (card 4)	found by script in the saved page when it stands beside the entry (build/third_party.py); Anthropic's own account
+C19	Same file, same rule, Jan. 1, 2025 on, raw rows from the companies themselves: Meta $1,515,628 in 11 rows; Google $833,673 in 206 rows; Amazon $790,129 in 486 rows; Anthropic $297,500 in 58 rows; Microsoft $500 in 2 rows; OpenAI $0 in 0 rows; Nvidia $0 in 0 rows; xAI $0 in 0 rows.	tables/other_companies.tsv	computed (raw rows: double prints not removed for any company)
+C21	The bill is sponsored by Encode, Secure AI Project, and Economic Security California Action.	pages/ca_sb53_analysis_2025-03-27_senate_judiciary.docx (California Senate Judiciary analysis of SB 53, print of March 27, 2025)	found by script (build/docx_find.py); control: the sentence with Anthropic planted for Encode is not found
+C22	Public Act 104-0538, Section 25(b): A civil penalty described in this Section shall be recovered in a civil action brought exclusively by the Attorney General.	pages/ilga_public_act_104_0538_pdf_page_22.pdf	found by script (line numbers of the print skipped)
+C23	Public Act 104-0538, Section 25(a): For a subsequent violation, the civil penalty may not exceed $3,000,000 per violation.	pages/ilga_public_act_104_0538_pdf_page_22.pdf	found by script (line numbers of the print skipped)
+C24.197587.6	Witness slip: Emily Miller, Office of the Governor, for Office of the Governor, Proponent, on SB0315, Executive, 2026-05-26 08:00.	pages/il_sb315_slips_export_197587.dat line 6; document label: pages/ilga_sb315_witness_slips_index.html	as printed
+C24.210927.5	Witness slip: Steve Walsh, Office of the Illinois Attorney General, for Office of the Illinois Attorney General, Proponent, on Senate Amendment 001, Executive, 2026-05-13 14:00.	pages/il_sb315_slips_export_210927.dat line 5; document label: pages/ilga_sb315_witness_slips_index.html	as printed
+C24.211128.6	Witness slip: Victor M Zepeda, Legislative Liaison, for Illinois Emergency Management Agency and Office of Homeland Security (IEMA-OHS), Opponent, on Senate Amendment 002, Executive, 2026-05-20 14:30.	pages/il_sb315_slips_export_211128.dat line 6; document label: pages/ilga_sb315_witness_slips_index.html	as printed
+C25.34008	Secure AI Project, rows to committee 34008: 19 rows, $993 (2026-07-15 to 2026-07-27, Quarterly); 15 rows, $865 if equal rows were one item (not proven). Not part of the gift count.	tables/secure_ai_project_in_kind.tsv, secure_ai_project_totals.tsv	computed
+C25.34241	Secure AI Project, rows to committee 34241: 31 rows, $2,694 (2026-07-14 to 2026-08-05, Quarterly); 26 rows, $2,520 if equal rows were one item (not proven). Not part of the gift count.	tables/secure_ai_project_in_kind.tsv, secure_ai_project_totals.tsv	computed
+C26	The Board's limits sheet (Effective 1/1/25), Candidate Political Committee: $7,300 from an individual; $14,600 from a corporation, labor organization or association.	pages/isbe_contribution_limits_effective_2025-01-01.pdf	found by script
+C27	The Board's Contribution Limits Off list, 2026 General Election, prints: Don Harmon Senate State Senator 39 Limits Off for Race; Emanuel "Chris" Welch Representative State Representative 7 Limits Off for Race; Kwame Raoul Statewide Attorney General Illinois IE Committee Disclosure.	pages/isbe_limits_off_list_2026_general_election.html	found by script (visible text)
+C28.16283	Don Harmon: Senate President. The House transcript of 5/27/2026, PDF page 21, prints: "Speaker Welch, Senate President Don Harmon, Leader Kam Buckner"	pages/il_house_transcript_20260527.pdf page 21	found by script; control: a planted office is not found
+C28.19328	Emanuel "Chris" Welch: Speaker of the House. The House transcript of 5/27/2026, PDF page 5, prints: "one from the House by the Speaker of the House, and one from the Senate by the President of the Senate"	pages/il_house_transcript_20260527.pdf page 5	found by script; control: a planted office is not found
+C28.34241	Daniel Didech: State Representative (the Candidates file prints "Daniel Didech, State Representative 59").	tables/committees.tsv	as printed
+C28.34008	Jennifer Gong-Gershowitz: State Representative (the Candidates file prints "Jennifer Gong-Gershowitz, State Representative 17").	tables/committees.tsv	as printed
+C28.18261	Kwame Raoul: Attorney General (the Candidates file prints "Kwame Raoul, Attorney General Illinois").	tables/committees.tsv	as printed
+C28.p1	The House transcript of 5/27/2026, PDF page 1, prints: Speaker Welch: "The House will be in order.	pages/il_house_transcript_20260527.pdf page 1	found by script
+C28.p3	The House transcript of 5/27/2026, PDF page 3, prints: President Harmon: "Thank you, Mr. Speaker.	pages/il_house_transcript_20260527.pdf page 3	found by script
+C29.Secure_AI_Project	Secure AI Project, in its own words: "We develop and advocate for pragmatic policies to reduce risks of severe harm from advanced AI."	record/third_party_pages.tsv: secure_ai_project_home.html (its own site; address and sha256, the page not in this repository)	found by script in the saved page when it stands beside the entry (build/third_party.py); control: a planted sentence is not found
+C29.Encode_AI	Encode AI, in its own words: "We believe AI could cause catastrophic risks, whether through deliberate misuse or the loss of human control."	record/third_party_pages.tsv: encode_ai_priorities.html (its own site; address and sha256, the page not in this repository)	found by script in the saved page when it stands beside the entry (build/third_party.py); control: a planted sentence is not found

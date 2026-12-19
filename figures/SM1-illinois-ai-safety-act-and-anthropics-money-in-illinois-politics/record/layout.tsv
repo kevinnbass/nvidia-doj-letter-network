@@ -1,0 +1,316 @@
+card	x	y	size	text
+card_1	135	105	70	ILLINOIS' AI SAFETY ACT AND THE MONEY
+card_1	2865	105	70	1 / 5
+card_1	135	260	128	Anthropic and its people gave at least $617,123
+card_1	135	398	128	to Illinois political committees in 2026.
+card_1	135	560	104	$591,123 of it is dated after the Governor signed the
+card_1	135	672	104	state's AI safety act.
+card_1	205	820	70	Anthropic PBC
+card_1	833	820	70	nine people who list Anthropic as their employer
+card_1	297	1746	70	$11K
+card_1	297	1810	70	Feb.
+card_1	541	1757	70	$6K
+card_1	541	1810	70	March
+card_1	786	1765	70	$2K
+card_1	786	1810	70	April
+card_1	1030	1763	70	$3K
+card_1	1030	1810	70	May
+card_1	1275	1765	70	$2K
+card_1	1275	1810	70	June
+card_1	1520	1624	70	$69,400
+card_1	1520	1810	70	July
+card_1	1764	1695	70	$35,400
+card_1	1764	1810	70	Aug.
+card_1	2009	1770	70	none
+card_1	2009	1810	70	Sept.
+card_1	2253	1040	76	$348,423
+card_1	2253	1810	70	Oct.
+card_1	2498	1533	76	$112,900
+card_1	2498	1810	70	Nov.
+card_1	2742	1713	70	$27K
+card_1	2742	1810	70	Dec.
+card_1	991	1938	52	1
+card_1	1007	2024	52	2
+card_1	1070	2110	52	3
+card_1	1117	2196	52	4
+card_1	1441	1938	52	5
+card_1	2396	1938	52	6
+card_1	165	2304	46	1
+card_1	220	2266	70	May 11: the AI text is filed
+card_1	1530	2304	46	2
+card_1	1585	2266	70	May 13: Anthropic files in favour
+card_1	165	2390	46	3
+card_1	220	2352	70	May 21: Senate passes it
+card_1	1530	2390	46	4
+card_1	1585	2352	70	May 27: House passes it
+card_1	165	2476	46	5
+card_1	220	2438	70	July 6: Governor approves it
+card_1	1530	2476	46	6
+card_1	1585	2438	70	Nov. 3: general election
+card_1	135	2554	70	Anthropic PBC: 57 gifts, $282,900, the first dated Oct. 14
+card_1	135	2642	70	9 people who list Anthropic as their employer: 46 gifts, $334,223; 46 of the 46 print a
+card_1	135	2724	70	state other than Illinois
+card_1	135	2812	70	57 committees received them. Before the AI text was filed (May 11): $19,000.
+card_1	135	2950	70	A floor: the sums the state prints where it printed the word Anthropic, by received
+card_1	135	3037	70	date.
+card_1	135	3136	70	Illinois State Board of Elections, bulk file Receipts.txt, file of Dec. 18, 2026. A gift's date is
+card_1	135	3223	70	the date the committee reports it received it. Rows printed twice (on an A-1 report and
+card_1	135	3310	70	again on the quarterly report) are counted once. The split is by the contributor's name (the
+card_1	135	3397	70	state labels the company's gifts Individual Contribution too). One $14,600 gift from
+card_1	135	3484	70	Anthropic PBC on Oct. 19 is printed on two A-1 reports and counted once; counted twice
+card_1	135	3571	70	the total is $631,723.
+card_2	135	105	70	ILLINOIS' AI SAFETY ACT AND THE MONEY
+card_2	2865	105	70	2 / 5
+card_2	135	260	128	The largest sums went to the Senate President,
+card_2	135	398	128	the Speaker, the bill's House sponsor and the
+card_2	135	536	128	Attorney General.
+card_2	135	698	104	Five committees received $339,623 of the $617,123.
+card_2	135	838	84	Don Harmon
+card_2	650	850	70	Senate President
+card_2	135	924	70	Filed the bill, Jan. 24, 2025 (then a one-line change to a loan law)
+card_2	2135	1002	80	$83,000
+card_2	2865	1010	70	2 gifts
+card_2	135	1088	84	Emanuel "Chris" Welch
+card_2	1064	1100	70	Speaker of the House
+card_2	135	1174	70	Chief House Sponsor, May 21, 2026; Alternate Chief Co-Sponsor, May 27
+card_2	2135	1252	80	$75,123
+card_2	2865	1260	70	1 gift
+card_2	135	1338	84	Daniel Didech
+card_2	698	1350	70	State Representative
+card_2	135	1424	70	Alternate Chief Sponsor from May 21, 2026
+card_2	2135	1502	80	$66,500
+card_2	2865	1510	70	11 gifts
+card_2	135	1588	84	Jennifer Gong-Gershowitz
+card_2	1198	1600	70	State Representative
+card_2	135	1674	70	Alternate Chief Co-Sponsor, May 27, 2026
+card_2	2135	1752	80	$58,900
+card_2	2865	1760	70	11 gifts
+card_2	135	1838	84	Kwame Raoul
+card_2	689	1850	70	Attorney General
+card_2	135	1924	70	His office filed in favour (May 13, 2026). The act, Section 25(b): its civil penalty is
+card_2	135	2004	70	"recovered in a civil action brought exclusively by the Attorney General". Gifts dated July
+card_2	135	2084	70	22 to Oct. 20, 2026.
+card_2	2135	2162	80	$56,100
+card_2	2865	2170	70	5 gifts
+card_2	135	2252	70	$70,700 if a $14,600 gift printed on two A-1 reports is counted twice
+card_2	135	2344	84	The other 52 committees
+card_2	2135	2453	80	$277,500
+card_2	2865	2461	70	73 gifts
+card_2	135	2593	74	Sen. Mary Edly-Allen, who filed the AI text on May 11 (Senate Floor Amendment 1):
+card_2	135	2683	74	$0 from these givers in her two committees.
+card_2	135	2831	70	Under their own names, same file, 2025 on, raw rows: Meta $1,515,628, Google
+card_2	135	2912	70	$833,673, Amazon $790,129, Anthropic $297,500, OpenAI $0.
+card_2	135	3005	70	People who list the company as their employer, same file, same dates, raw rows: Anthropic
+card_2	135	3086	70	$443,623, Google $46,439, Microsoft $22,940, Amazon $21,234, OpenAI $0.
+card_2	135	3179	70	The Board's limits (Effective 1/1/25): "$7,300 from an individual", "$14,600 from a
+card_2	135	3260	70	corporation" to a candidate committee; its 2026 general-election list prints "Limits Off for
+card_2	135	3341	70	Race" for Don Harmon and Emanuel "Chris" Welch and "IE Committee Disclosure" for
+card_2	135	3422	70	Kwame Raoul. Source: Illinois State Board of Elections (Receipts.txt of Dec. 18, 2026; limits
+card_2	135	3503	70	pages; Candidates file); Senate President and Speaker: the House transcript of May 27,
+card_2	135	3584	70	2026; roles: the SB 315 status page.
+card_3	135	105	70	SB 315: WHO FILED FOR IT AND WHO FILED AGAINST
+card_3	2865	105	70	3 / 5
+card_3	135	260	128	At the hearings on SB 315, 20 witness slips
+card_3	135	398	128	were filed in favour and 17 against.
+card_3	135	560	104	Anthropic filed 2 of those in favour; OpenAI filed 1.
+card_3	1635	696	70	in favour
+card_3	2250	696	70	against
+card_3	135	796	70	AI developers
+card_3	1808	796	70	3
+card_3	2268	796	70	0
+card_3	135	886	70	Organisations of the AI-safety field
+card_3	2014	886	70	7
+card_3	2268	886	70	0
+card_3	135	976	70	State offices
+card_3	1756	976	70	2
+card_3	2319	976	70	1
+card_3	135	1066	70	Technology trade associations
+card_3	1653	1066	70	0
+card_3	2733	1066	70	9
+card_3	135	1156	70	Business chambers
+card_3	1653	1156	70	0
+card_3	2474	1156	70	4
+card_3	135	1246	70	Others
+card_3	2066	1246	70	8
+card_3	2423	1246	70	3
+card_3	135	1386	74	In favour, every organisation
+card_3	135	1486	70	AI DEVELOPERS
+card_3	135	1570	70	Anthropic
+card_3	472	1570	70	(2
+card_3	552	1570	70	slips)
+card_3	739	1570	70	·
+card_3	771	1570	70	OpenAI
+card_3	135	1672	70	ORGANISATIONS OF THE AI-SAFETY
+card_3	135	1752	70	FIELD
+card_3	135	1836	70	Future
+card_3	346	1836	70	of
+card_3	424	1836	70	Life
+card_3	551	1836	70	Institute
+card_3	813	1836	70	·
+card_3	846	1836	70	Redwood
+card_3	1151	1836	70	Research
+card_3	135	1914	70	·
+card_3	167	1914	70	AI
+card_3	247	1914	70	Verification
+card_3	602	1914	70	&
+card_3	662	1914	70	Evaluation
+card_3	993	1914	70	Research
+card_3	135	1992	70	Institute
+card_3	396	1992	70	·
+card_3	429	1992	70	Secure
+card_3	661	1992	70	AI
+card_3	741	1992	70	Project
+card_3	971	1992	70	(2
+card_3	1049	1992	70	slips)
+card_3	1222	1992	70	†
+card_3	1271	1992	70	·
+card_3	135	2070	70	Encode
+card_3	383	2070	70	AI
+card_3	463	2070	70	(2
+card_3	540	2070	70	slips)
+card_3	713	2070	70	‡
+card_3	135	2172	70	STATE OFFICES
+card_3	135	2256	70	Office
+card_3	334	2256	70	of
+card_3	411	2256	70	the
+card_3	526	2256	70	Governor
+card_3	826	2256	70	(on
+card_3	940	2256	70	SB0315,
+card_3	1209	2256	70	May
+card_3	1357	2256	70	26)
+card_3	135	2334	70	·
+card_3	167	2334	70	Office
+card_3	367	2334	70	of
+card_3	444	2334	70	the
+card_3	559	2334	70	Illinois
+card_3	761	2334	70	Attorney
+card_3	1033	2334	70	General
+card_3	1287	2334	70	(on
+card_3	135	2412	70	Senate
+card_3	366	2412	70	Amendment
+card_3	759	2412	70	1,
+card_3	818	2412	70	May
+card_3	965	2412	70	13)
+card_3	135	2514	70	OTHERS
+card_3	135	2598	70	Center
+card_3	360	2598	70	for
+card_3	459	2598	70	Humane
+card_3	735	2598	70	Technology
+card_3	1104	2598	70	·
+card_3	1137	2598	70	Moms
+card_3	135	2676	70	Against
+card_3	381	2676	70	Media
+card_3	586	2676	70	Addiction
+card_3	891	2676	70	·
+card_3	924	2676	70	Techne
+card_3	1164	2676	70	AI
+card_3	1243	2676	70	·
+card_3	135	2754	70	DemystifyAI
+card_3	515	2754	70	·
+card_3	548	2754	70	Transparency
+card_3	976	2754	70	Coalition
+card_3	1261	2754	70	(2
+card_3	135	2832	70	slips)
+card_3	308	2832	70	·
+card_3	341	2832	70	Illinois
+card_3	542	2832	70	National
+card_3	809	2832	70	Organization
+card_3	1212	2832	70	for
+card_3	135	2910	70	Women
+card_3	388	2910	70	·
+card_3	421	2910	70	Design
+card_3	650	2910	70	It
+card_3	705	2910	70	For
+card_3	822	2910	70	Us
+card_3	1540	1386	74	Against, every organisation
+card_3	1540	1486	70	STATE OFFICES
+card_3	1540	1570	70	Illinois
+card_3	1741	1570	70	Emergency
+card_3	2104	1570	70	Management
+card_3	2525	1570	70	Agency
+card_3	1540	1648	70	and
+card_3	1671	1648	70	Office
+card_3	1870	1648	70	of
+card_3	1948	1648	70	Homeland
+card_3	2278	1648	70	Security
+card_3	1540	1726	70	(IEMA-OHS)
+card_3	1934	1726	70	(on
+card_3	2048	1726	70	Senate
+card_3	2280	1726	70	Amendment
+card_3	2673	1726	70	2,
+card_3	1540	1804	70	May
+card_3	1687	1804	70	20)
+card_3	1540	1906	70	TECHNOLOGY TRADE ASSOCIATIONS
+card_3	1540	1990	70	Computer
+card_3	1864	1990	70	and
+card_3	1995	1990	70	Communications
+card_3	2530	1990	70	Industry
+card_3	1540	2068	70	Association
+card_3	1908	2068	70	(2
+card_3	1985	2068	70	slips)
+card_3	2159	2068	70	·
+card_3	2192	2068	70	NetChoice
+card_3	2534	2068	70	(2
+card_3	2612	2068	70	slips)
+card_3	2785	2068	70	·
+card_3	1540	2146	70	Consumer
+card_3	1875	2146	70	Technology
+card_3	2244	2146	70	Association
+card_3	2612	2146	70	·
+card_3	1540	2224	70	TechNet
+card_3	1813	2224	70	(3
+card_3	1893	2224	70	slips)
+card_3	2067	2224	70	·
+card_3	2099	2224	70	Chamber
+card_3	2400	2224	70	of
+card_3	2478	2224	70	Progress
+card_3	1540	2326	70	BUSINESS CHAMBERS
+card_3	1540	2410	70	Illinois
+card_3	1741	2410	70	Chamber
+card_3	2042	2410	70	of
+card_3	2119	2410	70	Commerce
+card_3	2477	2410	70	(3
+card_3	2557	2410	70	slips)
+card_3	2730	2410	70	·
+card_3	1540	2488	70	Chicagoland
+card_3	1940	2488	70	Chamber
+card_3	2241	2488	70	of
+card_3	2318	2488	70	Commerce
+card_3	1540	2590	70	OTHERS
+card_3	1540	2674	70	self
+card_3	1664	2674	70	·
+card_3	1696	2674	70	Illinois
+card_3	1898	2674	70	Health
+card_3	2114	2674	70	and
+card_3	2245	2674	70	Hospital
+card_3	2512	2674	70	Association
+card_3	1540	2752	70	(2
+card_3	1617	2752	70	slips)
+card_3	135	3062	70	† named by California's Legislature as a sponsor of SB 53; ‡ California's analysis
+card_3	135	3149	70	names "Encode" (Senate Judiciary analysis of SB 53, print of March 27, 2025: "The bill
+card_3	135	3236	70	is sponsored by Encode, Secure AI Project, and Economic Security California Action.").
+card_3	135	3335	70	Every row of the General Assembly's SB 315 slip exports (hearings of May 13, May 20,
+card_3	135	3422	70	May 26, May 27, 2026; "no position on merits": 2). A slip is a filed position, not testimony.
+card_3	135	3509	70	Groups by the written rule of tables/slip_groups_rule.tsv.
+card_4	135	105	70	THE PAGES
+card_4	2865	105	70	4 / 5
+card_4	135	260	128	The record behind the cards, in its own print.
+card_4	135	422	70	(a) Illinois General Assembly, bill status of SB 315, Actions (the last rows; set in a serif
+card_4	135	507	70	because the page's own stylesheets are not saved)
+card_4	135	1171	70	(b) Anthropic, Risk Report, August 2026, PDF page 170 (Anthropic's own account)
+card_4	135	1797	70	Each document labelled beside its crop; the marks are ours, the words are the
+card_4	135	1884	70	documents'.
+card_4	135	1983	70	ilga.gov bill status page saved Dec. 19, 2026; Anthropic Risk Report, August 2026, PDF
+card_4	135	2070	70	page 170. Addresses and sha256 in pages/INDEX.tsv.
+card_5	135	105	70	THE PAGES, CONTINUED
+card_5	2865	105	70	5 / 5
+card_5	135	260	128	The two largest single gifts as filed, and the act's
+card_5	135	398	128	Section 25(b).
+card_5	135	560	70	(c) Illinois State Board of Elections, Schedule A-1 of People for Emanuel Chris Welch,
+card_5	135	645	70	as filed (address cell masked)
+card_5	135	1165	70	(c) Illinois State Board of Elections, Schedule A-1 of Friends of Don Harmon for State
+card_5	135	1250	70	Senate, as filed (address cell masked)
+card_5	135	1815	70	(d) Public Act 104-0538 as the General Assembly prints it, PDF page 22, Section 25(b)
+card_5	135	2398	70	Each document labelled beside its crop; no street, city or zip of a person is shown.
+card_5	135	2497	70	elections.il.gov Schedule A-1 lists saved Dec. 19, 2026; ilga.gov Public Act 104-0538.
+card_5	135	2584	70	Addresses and sha256 in pages/INDEX.tsv.

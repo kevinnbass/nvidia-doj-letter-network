@@ -1,0 +1,4 @@
+# rows equal in committee, date, giver and amount that the file does not prove to be one gift: BOTH stay in the count; LIMITS.md gives the total both ways
+committee_id	rcv_date	giver	amount	row_id	filed_doc	doc_name	doc_amend	doc_received	row_archived	group
+18261	2026-10-19	pbc anthropic	14600	6718160	1027859	A-1	False	2026-10-19 13:53:30	False	18261 2026-10-19 pbc anthropic 14600
+18261	2026-10-19	pbc anthropic	14600	6719225	1028213	A-1	False	2026-10-21 13:37:01	False	18261 2026-10-19 pbc anthropic 14600

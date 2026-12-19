@@ -1,0 +1,4 @@
+# per committee: every row counted (no duplicate proven), and, beside it, the count if each set of equal rows were one item (not proven)
+committee_id	rows	dollars	rows_if_equal_rows_were_one	dollars_if_equal_rows_were_one	first_date	last_date	doc
+34008	19	993.49	15	865.31	2026-07-15	2026-07-27	Quarterly
+34241	31	2693.56	26	2519.70	2026-07-14	2026-08-05	Quarterly

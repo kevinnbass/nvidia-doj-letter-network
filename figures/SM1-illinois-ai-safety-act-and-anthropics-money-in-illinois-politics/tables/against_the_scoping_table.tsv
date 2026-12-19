@@ -1,0 +1,106 @@
+# tables/gifts.tsv (counted rows) against the scoping round's isbe_anthropic_gifts_unique.tsv, row by row
+scoping_row_id	my_row_id	difference	amount
+6577660	6577660	none	1500.00
+6577661	6577661	none	1500.00
+6560494	6591495	same gift; I count the quarterly row 6591495 of the proven pair	2500.00
+6560495	6591496	same gift; I count the quarterly row 6591496 of the proven pair	2500.00
+6593476	6593476	none	1000.00
+6593479	6593479	none	1000.00
+6563192	6603240	same gift; I count the quarterly row 6603240 of the proven pair	1000.00
+6564647	6607024	same gift; I count the quarterly row 6607024 of the proven pair	1000.00
+6564648	6607023	same gift; I count the quarterly row 6607023 of the proven pair	1000.00
+6564446	6569894	same gift; I count the quarterly row 6569894 of the proven pair	1000.00
+6564447	6569895	same gift; I count the quarterly row 6569895 of the proven pair	1000.00
+6583710	6583710	none	1000.00
+6583711	6583711	none	1000.00
+6647456	6647456	none	1000.00
+6647457	6647457	none	1000.00
+6616025	6647592	same gift; I count the quarterly row 6647592 of the proven pair	1500.00
+6616026	6647593	same gift; I count the quarterly row 6647593 of the proven pair	1500.00
+6622801	6645231	same gift; I count the quarterly row 6645231 of the proven pair	2000.00
+6623343	6703053	same gift; I count the quarterly row 6703053 of the proven pair	1000.00
+6644750	6685779	same gift; I count the quarterly row 6685779 of the proven pair	7300.00
+6644751	6685778	same gift; I count the quarterly row 6685778 of the proven pair	7300.00
+6685780	6685780	none	7300.00
+6644754	6685782	same gift; I count the quarterly row 6685782 of the proven pair	7300.00
+6656107	6695692	same gift; I count the quarterly row 6695692 of the proven pair	1000.00
+6656108	6695693	same gift; I count the quarterly row 6695693 of the proven pair	1000.00
+6656394	6704090	same gift; I count the quarterly row 6704090 of the proven pair	2500.00
+6656400	6704163	same gift; I count the quarterly row 6704163 of the proven pair	2500.00
+6656436	6679654	same gift; I count the quarterly row 6679654 of the proven pair	7300.00
+6656438	6679656	same gift; I count the quarterly row 6679656 of the proven pair	7300.00
+6656439	6679657	same gift; I count the quarterly row 6679657 of the proven pair	7300.00
+6656491	6679659	same gift; I count the quarterly row 6679659 of the proven pair	7300.00
+6658024	6687744	same gift; I count the quarterly row 6687744 of the proven pair	1000.00
+6658028	6687811	same gift; I count the quarterly row 6687811 of the proven pair	1000.00
+6658585	6685794	same gift; I count the quarterly row 6685794 of the proven pair	7300.00
+6685795	6685795	none	3100.00
+6659288	6685802	same gift; I count the quarterly row 6685802 of the proven pair	7300.00
+6661952	6679670	same gift; I count the quarterly row 6679670 of the proven pair	3100.00
+6661953	6679671	same gift; I count the quarterly row 6679671 of the proven pair	7300.00
+6661954	6679669	same gift; I count the quarterly row 6679669 of the proven pair	7300.00
+6685321	6685321	none	75123.00
+6687718	6687718	none	7300.00
+6696798	6696798	none	4000.00
+6696799	6696799	none	10000.00
+6696856	6696856	none	4000.00
+6697620	6697620	none	73000.00
+6698622	6698622	none	4000.00
+6702634	6702634	none	4000.00
+6703100	6703100	none	4000.00
+6703611	6703611	none	13500.00
+6718161	6718161	none	16500.00
+6717887	6717887	none	4000.00
+6718160	6718160	none	14600.00
+6718321	6718321	none	1000.00
+6718784	6718784	none	1000.00
+6719219	6719219	none	7300.00
+6719226	6719226	none	20000.00
+6719276	6719276	none	1500.00
+6720183	6720183	none	4000.00
+6720448	6720448	none	1500.00
+6720719	6720719	none	4000.00
+6720819	6720819	none	29100.00
+6720565	6720565	none	7300.00
+6720566	6720566	none	2700.00
+6720754	6720754	none	4000.00
+6721253	6721253	none	1500.00
+6721117	6721117	none	1500.00
+6721236	6721236	none	7300.00
+6721237	6721237	none	2700.00
+6721396	6721396	none	4000.00
+6721428	6721428	none	1500.00
+6721522	6721522	none	4000.00
+6721604	6721604	none	4000.00
+6721889	6721889	none	1500.00
+6721998	6721998	none	1500.00
+6722012	6722012	none	1500.00
+6722593	6722593	none	4000.00
+6722662	6722662	none	14500.00
+6722663	6722663	none	14600.00
+6723375	6723375	none	10000.00
+6723451	6723451	none	2700.00
+6723452	6723452	none	7300.00
+6723523	6723523	none	1500.00
+6724244	6724244	none	4000.00
+6723872	6723872	none	2700.00
+6723873	6723873	none	7300.00
+6724024	6724024	none	7300.00
+6724431	6724431	none	7300.00
+6724432	6724432	none	2700.00
+6724459	6724459	none	1500.00
+6726189	6726189	none	4000.00
+6725934	6725934	none	2700.00
+6725935	6725935	none	7300.00
+6726777	6726777	none	7300.00
+6726778	6726778	none	2700.00
+6726676	6726676	none	1500.00
+6728123	6728123	none	1500.00
+6728281	6728281	none	2700.00
+6728282	6728282	none	7300.00
+6729116	6729116	none	2700.00
+6729117	6729117	none	7300.00
+6729180	6729180	none	4000.00
+6729752	6729752	none	1500.00
+	6703052	in my table, not in the scoping table (Friends for Anna Moeller, 2026-07-02, Ziegler Daniel; match_in occupation; on_cards yes)	1000
+	6719225	in my table, not in the scoping table (Raoul for Illinois, 2026-10-19, PBC Anthropic; match_in name; on_cards no)	14600

@@ -1,0 +1,41 @@
+# every row of the five witness-slip exports as printed (export file and line; document = the label the witness-slip index page prints beside the export's LegDocId), with the organisation (Representation, else Firm) and its group by tables/slip_groups_rule.tsv
+export	document	line	legislation	name	firm	representation	position	committee	scheduled	organisation	group
+il_sb315_slips_export_197587.dat	SB0315	2	SB0315	Anthony Aguirre	Future of Life Institute	Future of Life Institute	Proponent	Executive	2026-05-26 08:00	Future of Life Institute	organisations of the AI-safety field
+il_sb315_slips_export_197587.dat	SB0315	3	SB0315	Buck Shlegeris	Redwood Research	Redwood Research	Proponent	Executive	2026-05-26 08:00	Redwood Research	organisations of the AI-safety field
+il_sb315_slips_export_197587.dat	SB0315	4	SB0315	Camille Carlton	Center for Humane Technology	Center for Humane Technology	Proponent	Executive	2026-05-26 08:00	Center for Humane Technology	others
+il_sb315_slips_export_197587.dat	SB0315	5	SB0315	Christina Reis	Moms Agains Media Addiction, Illinois Chapter	Moms Against Media Addiction	Proponent	Executive	2026-05-26 08:00	Moms Against Media Addiction	others
+il_sb315_slips_export_197587.dat	SB0315	6	SB0315	Emily Miller	Office of the Governor	Office of the Governor	Proponent	Executive	2026-05-26 08:00	Office of the Governor	state offices
+il_sb315_slips_export_197587.dat	SB0315	7	SB0315	James Hartmann	Anthropic	Anthropic	Proponent	Executive	2026-05-26 08:00	Anthropic	AI developers
+il_sb315_slips_export_197587.dat	SB0315	8	SB0315	Khullani M. Abdullahi	Techne AI	Techne AI	Proponent	Executive	2026-05-26 08:00	Techne AI	others
+il_sb315_slips_export_197587.dat	SB0315	9	SB0315	Michelle Du	DemystifyAI	DemystifyAI	Proponent	Executive	2026-05-26 08:00	DemystifyAI	others
+il_sb315_slips_export_197587.dat	SB0315	10	SB0315	Miles Brundage	AI Verification & Evaluation Research Institute	AI Verification & Evaluation Research Institute	Proponent	Executive	2026-05-26 08:00	AI Verification & Evaluation Research Institute	organisations of the AI-safety field
+il_sb315_slips_export_197587.dat	SB0315	11	SB0315	Scott Wisor	Secure AI Project	Secure AI Project	Proponent	Executive	2026-05-26 08:00	Secure AI Project	organisations of the AI-safety field
+il_sb315_slips_export_197587.dat	SB0315	12	SB0315	STEVE WIMMER	Transparency Coalition		Proponent	Executive	2026-05-26 08:00	Transparency Coalition	others
+il_sb315_slips_export_197587.dat	SB0315	13	SB0315	Sunny Gandhi	Encode AI	Encode AI	Proponent	Executive	2026-05-26 08:00	Encode AI	organisations of the AI-safety field
+il_sb315_slips_export_197587.dat	SB0315	14	SB0315	Susan Bramlet Lavin	Illinois National Organization for Women	Illinois National Organization for Women	Proponent	Executive	2026-05-26 08:00	Illinois National Organization for Women	others
+il_sb315_slips_export_197587.dat	SB0315	15	SB0315	Zamaan Qureshi	Design It For Us	Design It For Us	Proponent	Executive	2026-05-26 08:00	Design It For Us	others
+il_sb315_slips_export_197587.dat	SB0315	16	SB0315	Craig Bakalich	self	self	Opponent	Executive	2026-05-27 10:00	self	others
+il_sb315_slips_export_197587.dat	SB0315	17	SB0315	Megan Stokes	Computer and Communications Industry Association	Computer and Communications Industry Association	Opponent	Executive	2026-05-27 10:00	Computer and Communications Industry Association	technology trade associations
+il_sb315_slips_export_197587.dat	SB0315	18	SB0315	Patrick Hedger	NetChoice	NetChoice	Opponent	Executive	2026-05-27 10:00	NetChoice	technology trade associations
+il_sb315_slips_export_197587.dat	SB0315	19	SB0315	Andrew Cunningham	Illinois Chamber of Commerce	Illinois Chamber of Commerce	Opponent	Executive	2026-05-26 08:00	Illinois Chamber of Commerce	business chambers
+il_sb315_slips_export_197587.dat	SB0315	20	SB0315	Nabil Mai	Consumer Technology Association	Consumer Technology Association	Opponent	Executive	2026-05-26 08:00	Consumer Technology Association	technology trade associations
+il_sb315_slips_export_197587.dat	SB0315	21	SB0315	Taylor Anderson	Anderson Legislative Consulting Ltd.	TechNet	Opponent	Executive	2026-05-26 08:00	TechNet	technology trade associations
+il_sb315_slips_export_210927.dat	Senate Amendment 001	2	SB0315	Caitlin Niedermeyer	OpenAI	OpenAI	Proponent	Executive	2026-05-13 14:00	OpenAI	AI developers
+il_sb315_slips_export_210927.dat	Senate Amendment 001	3	SB0315	James Hartmann	Anthropic	Anthropic	Proponent	Executive	2026-05-13 14:00	Anthropic	AI developers
+il_sb315_slips_export_210927.dat	Senate Amendment 001	4	SB0315	Scott Wisor	Secure AI Project	Secure AI Project	Proponent	Executive	2026-05-13 14:00	Secure AI Project	organisations of the AI-safety field
+il_sb315_slips_export_210927.dat	Senate Amendment 001	5	SB0315	Steve Walsh	Office of the Illinois Attorney General	Office of the Illinois Attorney General	Proponent	Executive	2026-05-13 14:00	Office of the Illinois Attorney General	state offices
+il_sb315_slips_export_210927.dat	Senate Amendment 001	6	SB0315	Sunny Gandhi	Encode AI	Encode AI	Proponent	Executive	2026-05-13 14:00	Encode AI	organisations of the AI-safety field
+il_sb315_slips_export_210927.dat	Senate Amendment 001	7	SB0315	Aden Hizkias	Chamber of Progress	Chamber of Progress	Opponent	Executive	2026-05-13 14:00	Chamber of Progress	technology trade associations
+il_sb315_slips_export_210927.dat	Senate Amendment 001	8	SB0315	Allison Anderson Richard	Anderson Legislative Consulting Ltd.	TechNet	Opponent	Executive	2026-05-13 14:00	TechNet	technology trade associations
+il_sb315_slips_export_210927.dat	Senate Amendment 001	9	SB0315	Amy Bos	NetChoice	NetChoice	Opponent	Executive	2026-05-13 14:00	NetChoice	technology trade associations
+il_sb315_slips_export_210927.dat	Senate Amendment 001	10	SB0315	Andrew Cunningham	Illinois Chamber of Commerce	Illinois Chamber of Commerce	Opponent	Executive	2026-05-13 14:00	Illinois Chamber of Commerce	business chambers
+il_sb315_slips_export_210927.dat	Senate Amendment 001	11	SB0315	Dave Gross	Illinois Health and Hospital Association	Illinois Health and Hospital Association	Opponent	Executive	2026-05-13 14:00	Illinois Health and Hospital Association	others
+il_sb315_slips_export_210927.dat	Senate Amendment 001	12	SB0315	Megan Broderick	Chicagoland Chamber of Commerce	Chicagoland Chamber of Commerce	Opponent	Executive	2026-05-13 14:00	Chicagoland Chamber of Commerce	business chambers
+il_sb315_slips_export_210927.dat	Senate Amendment 001	13	SB0315	Megan Stokes	Computer and Communications Industry Association	Computer and Communications Industry Association	Opponent	Executive	2026-05-13 14:00	Computer and Communications Industry Association	technology trade associations
+il_sb315_slips_export_211128.dat	Senate Amendment 002	2	SB0315	STEVE WIMMER	Transparency Coalition		Proponent	Executive	2026-05-20 14:30	Transparency Coalition	others
+il_sb315_slips_export_211128.dat	Senate Amendment 002	3	SB0315	Andrew Cunningham	Illinois Chamber of Commerce	Illinois Chamber of Commerce	Opponent	Executive	2026-05-20 14:30	Illinois Chamber of Commerce	business chambers
+il_sb315_slips_export_211128.dat	Senate Amendment 002	4	SB0315	Dave Gross	Illinois Health and Hospital Association	Illinois Health and Hospital Association	Opponent	Executive	2026-05-20 14:30	Illinois Health and Hospital Association	others
+il_sb315_slips_export_211128.dat	Senate Amendment 002	5	SB0315	Ninia Linero	TechNet		Opponent	Executive	2026-05-20 14:30	TechNet	technology trade associations
+il_sb315_slips_export_211128.dat	Senate Amendment 002	6	SB0315	Victor M Zepeda	Legislative Liaison	Illinois Emergency Management Agency and Office of Homeland Security (IEMA-OHS)	Opponent	Executive	2026-05-20 14:30	Illinois Emergency Management Agency and Office of Homeland Security (IEMA-OHS)	state offices
+il_sb315_slips_export_211128.dat	Senate Amendment 002	7	SB0315	Martin  Green	ILLINOIS CPA SOCIETY	ILLINOIS CPA SOCIETY	No Position On Merits	Executive	2026-05-20 14:30	ILLINOIS CPA SOCIETY	others
+il_sb315_slips_export_211128.dat	Senate Amendment 002	8	SB0315	Scott Wisor	Secure AI Project	Secure AI Project	No Position On Merits	Executive	2026-05-20 14:30	Secure AI Project	organisations of the AI-safety field

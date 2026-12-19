@@ -1,0 +1,28 @@
+{
+ "texts": [
+  "Saunders, William Occupation: Artificial Intelligence Researcher Employer: Anthropic",
+  "[address not shown]",
+  "$73,000.00 10/14/2026",
+  "Individual Contribution Friends of Don Harmon for State Senate",
+  "",
+  "",
+  ""
+ ],
+ "masked": [
+  1
+ ],
+ "box": {
+  "x": 14,
+  "y": 452,
+  "w": 1072,
+  "h": 157
+ },
+ "head": "Contributed By Address Amount Received By Description Vendor Name Vendor Address",
+ "source": "a1_16283_doc1026312.html",
+ "source_sha256": "9fdec733a782e1a547a02e1aab4669eedf7e8f57c12d5d9fbfa69a73b4f61dd5",
+ "row": "Saunders, William",
+ "mark": "73,000.00",
+ "scripts_removed": true,
+ "network": "refused",
+ "note": "cells holding a street, city or zip are replaced by a grey bar; nothing else of the row is changed"
+}

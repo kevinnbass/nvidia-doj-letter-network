@@ -1,0 +1,13 @@
+{
+ "pdf": "anthropic_risk_report_aug2026_pdf_page_170.pdf",
+ "dpi": 400,
+ "box_px": [
+  459,
+  3076,
+  2966,
+  3472
+ ],
+ "words_marked": "In the past six months, we were the first frontier developer to endorse Illinois\u2019s SB 315, signed in July.",
+ "first_word_index": 252,
+ "digit_tokens_skipped": false
+}
