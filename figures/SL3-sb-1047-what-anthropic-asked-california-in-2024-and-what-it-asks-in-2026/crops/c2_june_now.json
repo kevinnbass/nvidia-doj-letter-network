@@ -1,0 +1,56 @@
+{
+ "crop": "c2_june_now",
+ "document": "Dario Amodei, \"Policy on the AI Exponential\" (essay)",
+ "address": "https://darioamodei.com/post/policy-on-the-ai-exponential",
+ "date_as_printed": "June 2026",
+ "saved_copy_sha256": "d17b9fd35e621e39070ddacb788b928e8d0ec6dab9fa6d26ff10dd0444efcf96",
+ "cut_from_sha256": "43aa1b25974d0af0c6b33bc05d647692bbbbdfcc29e5edb8bd1c7cab83581b3f",
+ "page": 3,
+ "page_is": "the page of the rendering",
+ "claims_in_the_crop": [
+  "Q22",
+  "Q23"
+ ],
+ "sentences_in_the_crop": "However, now the risks are clearly here. It is time to go beyond transparency to more serious and binding regulation of AI.",
+ "words_marked": [
+  "now the risks are clearly here",
+  "It is time to go beyond transparency to more serious and binding regulation of AI."
+ ],
+ "how_cut": "the PDF page rendered by pdftoppm at 300 dpi; each printed line holding the sentences cut at its word boxes (pdftotext -bbox-layout), the first and the last line at the marked words, every line trimmed to its ink rows; the key words (words_marked) under a translucent highlight multiplied over the pixels, nothing else shaded (build/card.py line_crops_tight and KEY_WORDS); the PDF is a rendering of the saved page: the saved HTML with one print rule added before </head> (<style>@page{size:5.6in 11in;margin:0.3in}</style>: a paper size, no word changed; that file is pages/essays/policy_on_the_ai_exponential.with_print_size_5.6in.html), opened in headless Chrome with the network blocked and printed to PDF",
+ "lines": [
+  {
+   "file": "c2_june_now_1.png",
+   "width_px": 1290,
+   "height_px": 51,
+   "word_gaps_px": [
+    210,
+    309,
+    382,
+    489,
+    563,
+    711,
+    822,
+    865,
+    911,
+    1013,
+    1064,
+    1127
+   ]
+  },
+  {
+   "file": "c2_june_now_2.png",
+   "width_px": 1191,
+   "height_px": 51,
+   "word_gaps_px": [
+    272,
+    323,
+    438,
+    593,
+    677,
+    843,
+    1058,
+    1111
+   ]
+  }
+ ]
+}

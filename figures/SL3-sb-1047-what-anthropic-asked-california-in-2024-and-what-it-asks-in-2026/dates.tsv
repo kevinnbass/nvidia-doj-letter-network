@@ -1,0 +1,14 @@
+what	date_as_printed	iso	kind_of_date	claim_or_page
+the July letter to the chair of the Assembly Appropriations Committee	July 23, 2024	2024-07-23	the letter's own date (a signing date)	Q01
+the letter to Governor Newsom, signed Dario Amodei	August 21, 2024	2024-08-21	the letter's own date (a signing date)	Q14
+SB 1047 as amended in the Assembly	AMENDED_ASSEMBLY 2024-07-03	2024-07-03	the print's own XML history block (caml:History)	pages/california/CA-SB1047-2024-AMD-0703.xml
+SB 1047 as amended in the Assembly	AMENDED_ASSEMBLY 2024-08-19	2024-08-19	the print's own XML history block (caml:History)	pages/california/CA-SB1047-2024-AMD-0819.xml
+SB 1047 as amended in the Assembly	AMENDED_ASSEMBLY 2024-08-22	2024-08-22	the print's own XML history block (caml:History)	pages/california/CA-SB1047-2024-AMD-0822.xml
+SB 1047 enrolled	ENROLLED 2024-09-03	2024-09-03	the enrolled print's own XML history block (caml:History); the history file holds only the veto row	pages/california/CA-SB1047-2024-ENR.xml; G04
+SB 1047 \"Vetoed by the Governor.\"	2024-09-29	2024-09-29	the official history row	G01
+the Senate floor analysis \"UNFINISHED BUSINESS\"	2024-08-28	2024-08-28	the analysis date in the bulk file's analysis table	G03
+Anthropic's SB 53 page	Published Sep 8, 2025	2025-09-08	a posting date printed on the page	Q19
+\"Policy on the AI Exponential\"	June 2026	2026-06	a month printed on the page (no day)	Q23
+\"We Must Pace the Frontier, Part 2\"	November 2026	2026-11	a month printed on the page (no day)	Q29
+Anthropic's page \"Expanding our safeguards on AI research\"	Published Dec 18, 2026	2026-12-18	a posting date printed on the page	Q32
+the window the August letter names: \"perhaps in as little as 2-3 years\" from its date	(computed)	2026-08-21 to 2027-08-21	computed from Aug. 21, 2024 plus 2 and 3 years	Q14

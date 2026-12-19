@@ -1,0 +1,12 @@
+# How to reproduce the pictures from the public pages
+
+1. Government documents (whole in pages/california/, listed in pages/INDEX.tsv): the four prints of SB 1047 (July 3, Aug. 19, Aug. 22, 2024, and enrolled) are members of the Legislature's bulk file https://downloads.leginfo.legislature.ca.gov/pubinfo_2023.zip (BILL_VERSION_TBL_17152, 17908, 18449, 19202); the history row and the veto message are members of the same file (BILL_HISTORY_TBL, VETO_MESSAGE_TBL_295); the Senate floor analysis of Aug. 28, 2024 is member BILL_ANALYSIS_TBL_14252 (a Word file). Compare each sha256 with pages/INDEX.tsv.
+2. Company documents (not in this entry): fetch each address in record/company_documents.tsv and compare its sha256. Save them under the names of the column kept_outside_the_entry_as, in one folder.
+3. Render the two web pages: open each saved HTML in headless Chrome with the network blocked and print to PDF. The Dec. 18, 2026 page as saved (Letter paper). The June 2026 essay with one rule added before </head>: <style>@page{size:5.6in 11in;margin:0.3in}</style> (a paper size; no word changed). Renderings differ by Chrome version: compare yours with record/company_documents.tsv and expect the same text on the same lines, not the same bytes.
+4. Cut the crops: python3 -I -B tools/make_company_crops.py --sources <that folder>  (writes crops/; each JSON says how).
+5. Draw the cards: python3 -I -B build/build_cards.py --out <folder>  (draws from claims.tsv, counts.tsv and crops/; byte for byte the same twice).
+6. Check: python3 -I -B check_card.py --sources <that folder>  (every quotation on its page, the counts recomputed, every card quotation held); python3 -I -B check_card.py --planted --sources <that folder> must print "caught: 5 of 5".
+Needs Python 3 with Pillow and numpy, and poppler-utils (pdftotext, pdftoppm). Fonts and licences are in build/fonts/.
+
+## For an agent
+Start from claims.tsv: each row is one quotation with its document, page and the sha256 of the saved copy. To answer "what did Anthropic ask California in 2024", read july_letter_asks.tsv (one row per ask, the sentence whole, its page). To see what each print of the bill held for each ask, read ask_by_ask_through_the_prints.tsv (the passages side by side; reader_verdict is one reader's reading, being checked). For the dates and month counts read dates.tsv and counts.tsv. Quote only whole sentences from quoted_passage, say whose document it is (signed_or_written_by), and never say who proposed an amendment: no file here records it.

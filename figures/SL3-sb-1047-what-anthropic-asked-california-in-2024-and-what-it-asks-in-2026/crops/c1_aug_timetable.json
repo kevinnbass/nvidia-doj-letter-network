@@ -1,0 +1,81 @@
+{
+ "crop": "c1_aug_timetable",
+ "document": "Anthropic, letter on SB 1047 to Governor Gavin Newsom, \"RE: SB 1047 (Wiener)\" (PDF, 6 pages; the file the June 2026 essay's footnote 2 links to as \"letters\"; Anthropic's host as read from its path)",
+ "address": "https://cdn.sanity.io/files/4zrzovbb/website/6a3b14a98a781a6b69b9a3c5b65da26a44ecddc6.pdf",
+ "date_as_printed": "August 21, 2024",
+ "saved_copy_sha256": "52f1277021d18c15319acd4f2db8746c5bf8e200b248037b8fcd0f056098bacc",
+ "cut_from_sha256": "52f1277021d18c15319acd4f2db8746c5bf8e200b248037b8fcd0f056098bacc",
+ "page": 4,
+ "page_is": "the PDF page",
+ "claims_in_the_crop": [
+  "Q14"
+ ],
+ "sentences_in_the_crop": "Down the road (perhaps in as little as 2-3 years), when best practices are better established, a prescriptive framework could make more sense – prescriptive frameworks often work in mature industries such as aerospace or automobiles.",
+ "words_marked": [
+  "(perhaps in as little as 2-3 years)",
+  "a prescriptive framework could make more sense"
+ ],
+ "how_cut": "the PDF page rendered by pdftoppm at 300 dpi; each printed line holding the sentences cut at its word boxes (pdftotext -bbox-layout), the first and the last line at the marked words, every line trimmed to its ink rows; the key words (words_marked) under a translucent highlight multiplied over the pixels, nothing else shaded (build/card.py line_crops_tight and KEY_WORDS)",
+ "lines": [
+  {
+   "file": "c1_aug_timetable_1.png",
+   "width_px": 586,
+   "height_px": 52,
+   "word_gaps_px": [
+    141,
+    223,
+    332,
+    530
+   ]
+  },
+  {
+   "file": "c1_aug_timetable_2.png",
+   "width_px": 1694,
+   "height_px": 53,
+   "word_gaps_px": [
+    60,
+    172,
+    229,
+    311,
+    461,
+    590,
+    692,
+    899,
+    979,
+    1123,
+    1387,
+    1422
+   ]
+  },
+  {
+   "file": "c1_aug_timetable_3.png",
+   "width_px": 1797,
+   "height_px": 52,
+   "word_gaps_px": [
+    247,
+    377,
+    503,
+    627,
+    759,
+    798,
+    1066,
+    1330,
+    1455,
+    1574,
+    1627
+   ]
+  },
+  {
+   "file": "c1_aug_timetable_4.png",
+   "width_px": 973,
+   "height_px": 53,
+   "word_gaps_px": [
+    229,
+    341,
+    398,
+    626,
+    684
+   ]
+  }
+ ]
+}

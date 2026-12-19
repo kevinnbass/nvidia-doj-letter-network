@@ -1,0 +1,33 @@
+{
+ "crop": "c1_july_fmd",
+ "document": "Anthropic, letter on SB 1047 to the Honorable Buffy Wicks, Chair, California Assembly Appropriations Committee, \"RE: SB 1047 (Wiener) - SUPPORT IF AMENDED\" (PDF, 7 pages; copy hosted by DocumentCloud, a third party; the copy the June 2026 essay's footnote 2 links to as \"public\")",
+ "address": "https://s3.documentcloud.org/documents/25003075/sia-sb-1047-anthropic.pdf",
+ "date_as_printed": "July 23, 2024",
+ "saved_copy_sha256": "51e63bc94b0112be991e95bb06fc68dad2abdfb25c78174aa4cd0e651fcccdae",
+ "cut_from_sha256": "51e63bc94b0112be991e95bb06fc68dad2abdfb25c78174aa4cd0e651fcccdae",
+ "page": 5,
+ "page_is": "the PDF page",
+ "claims_in_the_crop": [
+  "Q01"
+ ],
+ "sentences_in_the_crop": "Eliminate the Frontier Model Division (Section 11547.6).",
+ "words_marked": [
+  "Eliminate the Frontier Model Division (Section 11547.6)."
+ ],
+ "how_cut": "the PDF page rendered by pdftoppm at 300 dpi; each printed line holding the sentences cut at its word boxes (pdftotext -bbox-layout), the first and the last line at the marked words, every line trimmed to its ink rows; the key words (words_marked) under a translucent highlight multiplied over the pixels, nothing else shaded (build/card.py line_crops_tight and KEY_WORDS)",
+ "lines": [
+  {
+   "file": "c1_july_fmd_1.png",
+   "width_px": 1220,
+   "height_px": 53,
+   "word_gaps_px": [
+    227,
+    311,
+    506,
+    653,
+    847,
+    1036
+   ]
+  }
+ ]
+}

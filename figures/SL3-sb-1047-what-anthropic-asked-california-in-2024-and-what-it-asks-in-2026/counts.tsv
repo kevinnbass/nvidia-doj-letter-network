@@ -1,0 +1,30 @@
+what	count	unit	how_counted	recount
+bullets in the July letter's two lists of changes	15	bullets	\"●\" counted in the PDF text between \"Detailed list of changes to the bill\" and \"Support if Amended\" (6 + 9); recount by line start: 15	15
+bullets under \"Detailed list of changes to the bill\"	6	bullets	the same count, first list	6
+bullets under \"We also call for a number of minor changes\"	9	bullets	the same count, second list	9
+two-part bullets	2	bullets	Eliminate the Frontier Model Division + \"In lieu of having an FMD, assign authority to the Government Operations Agency ...\"; \"military or intelligence operations ... excluded\" + \"remove a vague catch-all critical harm provision\"	2
+asks in the July letter, the two two-part bullets split	17	asks	bullets plus one for each two-part bullet	17
+whole calendar months from August 2024 (the August letter) to June 2026 (the essay, which prints no day)	22	months	rule: (2026 - 2024) x 12 + (6 - 8); recount: months after August 2024 up to and including June 2026	22
+whole calendar months from August 2024 to December 2026 (the Dec. 18 page)	28	months	the same rule	28
+whole calendar months from June 2026 (the essay) to August 2026 (two years after the August 2024 letter, the lower end of its \"2-3 years\")	2	months	the same rule: (2026 - 2026) x 12 + (8 - 6); recount: months after June 2026 up to and including August 2026	2
+whole years from Aug. 21, 2024 (the August letter) to Dec. 18, 2026 (the page)	2	years	calendar arithmetic: the last anniversary on or before Dec. 18, 2026 is Aug. 21, 2026; recount by stepping a year at a time	2
+whole months after those years, Aug. 21, 2026 to Dec. 18, 2026	3	months	the last monthly date on or before Dec. 18, 2026 is Nov. 21, 2026; recount by stepping a month at a time	3
+days after those months, Nov. 21, 2026 to Dec. 18, 2026	27	days	date arithmetic; recount by ordinals	27
+Aug. 21, 2024 to Dec. 18, 2026 rounded to the nearest whole month, in months (card 1: \"2 years and 4 months\"; texts: \"two years and four months\")	28	months	rule: 2 years, 3 months and 27 days; 27 days of the 30 from Nov. 21 to Dec. 21, 2026 is past half a month, so it rounds up to 3 + 1 = 4 months after the 2 years (28 months)	28
+days from Aug. 21, 2024 to Dec. 18, 2026	849	days	date arithmetic	849
+whole calendar months from July 2024 to December 2026	29	months	the same rule	29
+\"Frontier Model Division\" in the July 3, 2024 print	31	occurrences	letters only, case-insensitive, in the XML text; recount by regex on words	31
+\"Frontier Model Division\" in the Aug. 19, 2024 print	0	occurrences	the same search (control: 31 in the July 3 print)	0
+\"Frontier Model Division\" in the Aug. 22, 2024 print	0	occurrences	the same search	0
+\"Frontier Model Division\" in the enrolled print	0	occurrences	the same search	0
+planted \"Frontier Ledger Division of Zanzibar 9999\" in the July 3 and Aug. 19 prints	0	occurrences	a made-up name: the search finds nothing that is not there	0
+company names in the veto message	0	occurrences	search: Anthropic, OpenAI, Google, Meta, Microsoft, xAI, Amodei; control: \"Board of Frontier Models\" found 1 time(s) in the same file	0
+\"Anthropic\" in the Senate floor analysis of Aug. 28, 2024	0	occurrences	case-insensitive; control: \"frontier model\" found 2 times in the same file	0
+pictures of the pair	2	pictures	card 1 and card 2	2
+the \"2-3 years\" of the August letter	2	years (lower end)	Q14	2
+the \"2-3 years\" of the August letter	3	years (upper end)	Q14	3
+waiting periods \"of perhaps 60–90 days\" on the Dec. 18 page	60	days (lower end)	Q32	60
+waiting periods \"of perhaps 60–90 days\" on the Dec. 18 page	90	days (upper end)	Q32	90
+SB 1047's number	1047	bill number	the bill	1047
+SB 53's number	53	bill number	Q19	53
+the section the July letter asks out	11547.6	Government Code section	Q01	11547.6

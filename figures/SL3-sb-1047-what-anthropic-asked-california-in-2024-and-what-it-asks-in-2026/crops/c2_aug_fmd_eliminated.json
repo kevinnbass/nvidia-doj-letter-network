@@ -1,0 +1,79 @@
+{
+ "crop": "c2_aug_fmd_eliminated",
+ "document": "Anthropic, letter on SB 1047 to Governor Gavin Newsom, \"RE: SB 1047 (Wiener)\" (PDF, 6 pages; the file the June 2026 essay's footnote 2 links to as \"letters\"; Anthropic's host as read from its path)",
+ "address": "https://cdn.sanity.io/files/4zrzovbb/website/6a3b14a98a781a6b69b9a3c5b65da26a44ecddc6.pdf",
+ "date_as_printed": "August 21, 2024",
+ "saved_copy_sha256": "52f1277021d18c15319acd4f2db8746c5bf8e200b248037b8fcd0f056098bacc",
+ "cut_from_sha256": "52f1277021d18c15319acd4f2db8746c5bf8e200b248037b8fcd0f056098bacc",
+ "page": 3,
+ "page_is": "the PDF page",
+ "claims_in_the_crop": [
+  "Q17"
+ ],
+ "sentences_in_the_crop": "In the amended SB 1047, the FMD is eliminated and pre-harm enforcement is substantially narrowed, but some of the FMD’s powers have been moved to GovOps, and GovOps can now issue binding requirements for private auditors.",
+ "words_marked": [
+  "the FMD is eliminated"
+ ],
+ "how_cut": "the PDF page rendered by pdftoppm at 300 dpi; each printed line holding the sentences cut at its word boxes (pdftotext -bbox-layout), the first and the last line at the marked words, every line trimmed to its ink rows; the key words (words_marked) under a translucent highlight multiplied over the pixels, nothing else shaded (build/card.py line_crops_tight and KEY_WORDS)",
+ "lines": [
+  {
+   "file": "c2_aug_fmd_eliminated_1.png",
+   "width_px": 1319,
+   "height_px": 52,
+   "word_gaps_px": [
+    58,
+    140,
+    349,
+    415,
+    528,
+    610,
+    723,
+    770,
+    1006,
+    1097
+   ]
+  },
+  {
+   "file": "c2_aug_fmd_eliminated_2.png",
+   "width_px": 1730,
+   "height_px": 53,
+   "word_gaps_px": [
+    290,
+    336,
+    616,
+    845,
+    929,
+    1054,
+    1109,
+    1191,
+    1332,
+    1500,
+    1610
+   ]
+  },
+  {
+   "file": "c2_aug_fmd_eliminated_3.png",
+   "width_px": 1701,
+   "height_px": 52,
+   "word_gaps_px": [
+    158,
+    214,
+    408,
+    498,
+    680,
+    768,
+    871,
+    990,
+    1163,
+    1462,
+    1536
+   ]
+  },
+  {
+   "file": "c2_aug_fmd_eliminated_4.png",
+   "width_px": 208,
+   "height_px": 42,
+   "word_gaps_px": []
+  }
+ ]
+}

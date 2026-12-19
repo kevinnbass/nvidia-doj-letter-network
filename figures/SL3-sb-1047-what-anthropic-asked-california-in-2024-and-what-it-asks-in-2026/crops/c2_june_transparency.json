@@ -1,0 +1,41 @@
+{
+ "crop": "c2_june_transparency",
+ "document": "Dario Amodei, \"Policy on the AI Exponential\" (essay)",
+ "address": "https://darioamodei.com/post/policy-on-the-ai-exponential",
+ "date_as_printed": "June 2026",
+ "saved_copy_sha256": "d17b9fd35e621e39070ddacb788b928e8d0ec6dab9fa6d26ff10dd0444efcf96",
+ "cut_from_sha256": "43aa1b25974d0af0c6b33bc05d647692bbbbdfcc29e5edb8bd1c7cab83581b3f",
+ "page": 3,
+ "page_is": "the page of the rendering",
+ "claims_in_the_crop": [
+  "Q21"
+ ],
+ "sentences_in_the_crop": "Ultimately, we concluded that the right approach at that time was transparency.",
+ "words_marked": [],
+ "how_cut": "the PDF page rendered by pdftoppm at 300 dpi; each printed line holding the sentences cut at its word boxes (pdftotext -bbox-layout), the first and the last line at the marked words, every line trimmed to its ink rows; the key words (words_marked) under a translucent highlight multiplied over the pixels, nothing else shaded (build/card.py line_crops_tight and KEY_WORDS); the PDF is a rendering of the saved page: the saved HTML with one print rule added before </head> (<style>@page{size:5.6in 11in;margin:0.3in}</style>: a paper size, no word changed; that file is pages/essays/policy_on_the_ai_exponential.with_print_size_5.6in.html), opened in headless Chrome with the network blocked and printed to PDF",
+ "lines": [
+  {
+   "file": "c2_june_transparency_1.png",
+   "width_px": 1323,
+   "height_px": 51,
+   "word_gaps_px": [
+    239,
+    310,
+    528,
+    616,
+    689,
+    796,
+    992,
+    1041,
+    1128,
+    1229
+   ]
+  },
+  {
+   "file": "c2_june_transparency_2.png",
+   "width_px": 295,
+   "height_px": 44,
+   "word_gaps_px": []
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+card	kind	x	y	size	text
+card1	text	135	110	70	CALIFORNIA, SB 1047, 2024 TO 2026
+card1	text	135	250	87	2024: Anthropic asked California to eliminate the Frontier Model
+card1	text	135	342	87	Division, which its letter called "a new state agency". 2026: Anthropic
+card1	text	135	434	87	supports government power to block training runs or model releases.
+card1	text	135	546	72	Its chief executive, 2024: a prescriptive framework could make more sense
+card1	text	135	628	72	"perhaps in as little as 2-3 years". Anthropic's Dec. 18, 2026 page came 2 years and
+card1	text	135	710	72	4 months later.
+card1	window	1977	1354	862	2026-08-21 to 2027-08-21
+card1	text	583	1376	70	2025
+card1	text	1444	1376	70	2026
+card1	text	305	1376	70	2024
+card1	text	135	909	76	July 23, 2024
+card1	text	135	992	76	Anthropic's letter to the
+card1	text	135	1075	76	Assembly:
+card1	text	135	1158	76	"Eliminate the Frontier
+card1	text	135	1241	76	Model Division"
+card1	text	1060	826	76	Sept. 8, 2025
+card1	text	1060	909	76	Anthropic endorses SB 53:
+card1	text	1060	992	76	"... disclosure requirements
+card1	text	1060	1075	76	rather than the prescriptive
+card1	text	1060	1158	76	technical mandates that
+card1	text	1060	1241	76	plagued last year's efforts."
+card1	text	2025	909	76	Dec. 18, 2026
+card1	text	2025	992	76	Anthropic's page:
+card1	text	2025	1075	76	"government power to
+card1	text	2025	1158	76	block training runs or
+card1	text	2025	1241	76	model releases"
+card1	text	135	1504	76	Aug. 21, 2024
+card1	text	135	1587	76	Its chief executive's letter:
+card1	text	135	1670	76	"perhaps in as little as 2-3
+card1	text	135	1753	76	years"
+card1	text	1110	1504	76	June 2026
+card1	text	1110	1587	76	Its chief executive's essay:
+card1	text	1110	1670	76	"It is time to go beyond
+card1	text	1110	1753	76	transparency"
+card1	text	2288	1504	76	2 to 3 years after
+card1	text	2288	1587	76	the August letter
+card1	mark	186	1414	0	July 23, 2024|Q01
+card1	mark	255	1414	0	Aug. 21, 2024|Q14
+card1	mark	1159	1414	0	Sept. 8, 2025|Q19
+card1	mark	1820	1414	0	June 2026|Q23
+card1	mark	2258	1414	0	Dec. 18, 2026|Q32
+card1	text	135	1896	70	July 23, 2024. Letter signed by Anthropic's State and Local Policy Lead, p. 5
+card1	crop	80	1978	2145	July 23, 2024. Letter signed by Anthropic's State and Local Policy Lead, p. 5|h=116
+card1	text	135	2114	70	Aug. 21, 2024. To Governor Newsom, signed by Dario Amodei, chief executive, p. 4
+card1	crop	80	2196	1761	Aug. 21, 2024. To Governor Newsom, signed by Dario Amodei, chief executive, p. 4|h=596
+card1	text	135	2812	70	Dec. 18, 2026. Anthropic's page; "These steps" are limits on its own work
+card1	crop	80	2894	2008	Dec. 18, 2026. Anthropic's page; "These steps" are limits on its own work|h=465
+card1	text	135	3375	70	Orange: the letter that named the time and the page that came inside it; black: the other
+card1	text	135	3452	70	dated documents. June 2026 (the essay prints no day) is 22 months after August 2024,
+card1	text	135	3529	70	counted from the printed months. The July letter is a copy hosted by DocumentCloud, a
+card1	text	135	3606	70	third party. Web pages rendered from saved copies; long printed lines in two parts.
+card2	text	135	110	70	CALIFORNIA, SB 1047, 2024 TO 2026
+card2	text	135	250	88	Anthropic, August 2024: the amended bill was "halfway between our
+card2	text	135	343	88	suggested version and the original bill".
+card2	text	135	444	88	June 2026: "now the risks are clearly here."
+card2	count	135	557	17	asks in the July 23, 2024 letter
+card2	text	1451	551	76	17 asks in the July 23, 2024 letter
+card2	text	135	649	70	The July letter's 15 listed changes, two of them in two parts. Then the August letter:
+card2	text	135	741	70	Aug. 21, 2024. Letter to Governor Newsom signed by Dario Amodei, p. 1
+card2	crop	80	823	1928	Aug. 21, 2024. Letter to Governor Newsom signed by Dario Amodei, p. 1|h=1170
+card2	text	135	2013	70	The same letter, p. 3
+card2	crop	80	2095	2317	The same letter, p. 3|h=577
+card2	text	135	2692	70	June 2026. Dario Amodei, "Policy on the AI Exponential"
+card2	crop	80	2774	2324	June 2026. Dario Amodei, "Policy on the AI Exponential"|h=192
+card2	text	135	2980	70	The next paragraph opens:
+card2	crop	80	3072	2267	the same essay, the next paragraph|h=204
+card2	text	135	3296	70	Its footnote 2: "My attempts to wrestle with this dilemma can be seen in my two public
+card2	text	135	3373	70	letters about SB 1047, a 2024 California law that attempted to address catastrophic risks
+card2	text	135	3450	70	and about which I had mixed feelings for the reasons above."
+card2	text	135	3533	70	SB 1047 was vetoed on Sept. 29, 2024 (official history). The essay rendered from its saved
+card2	text	135	3611	70	copy; long lines split in two.
