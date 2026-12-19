@@ -1,0 +1,31 @@
+{
+ "crop": "c3_2_backstop.png",
+ "claim": "T04",
+ "document": "Anthropic, \"The case for targeted regulation\" (news page)",
+ "address": "https://www.anthropic.com/news/the-case-for-targeted-regulation",
+ "date_as_printed": "Published Oct 31, 2024",
+ "saved_copy_sha256": "99ea55f660f082764066fa34fe418450e1ff15b2e875e0d22c06c14a34a64dab",
+ "rendering_sha256": "96b825e988194a7a0abd39e94e2a9c0d3b9779076aeadff6235d6ccb88382fe2",
+ "window_width_css_px": 360,
+ "pdf_page": 1,
+ "rectangle_pt": [
+  0.0,
+  4614.45,
+  267.13,
+  4708.95
+ ],
+ "dpi": 600,
+ "passage": "Unfortunately, we are concerned that the federal legislative process will not be fast enough to address risks on the timescale about which we’re concerned. Thus, we believe the right strategy is to push on multiple avenues in parallel, with federal legislation as an ideal first-choice outcome, but state regulation serving as a backstop if necessary.",
+ "words_marked": [
+  "state regulation serving as a backstop if necessary"
+ ],
+ "how_cut": "the saved HTML shown in headless Chrome (network blocked) in a window 360 CSS pixels wide, printed to one PDF page; the page rendered by pdftoppm at 600 dpi; ONE rectangle cut once: the whole printed lines holding the passage (word boxes by pdftotext -bbox-layout), on the page's own ground; the marked words under a translucent band multiplied over the pixels (build/card.py rect_crop)",
+ "lines": [
+  {
+   "file": "c3_2_backstop.png",
+   "width_px": 2226,
+   "height_px": 787,
+   "sha256": "b5b073bbc3b4fb980764ac28c8f03ad83be3312693735f1e44a7fcecb69593ac"
+  }
+ ]
+}

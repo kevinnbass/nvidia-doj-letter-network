@@ -1,0 +1,10 @@
+step	date	what	claims	pages	as_printed
+D1	2024-10-31	Anthropic publishes \"The case for targeted regulation\" (governments should act \"in the next eighteen months\")	T02 T03	kept outside the entry: pages/anthropic/targeted_regulation_20241031.html	Published Oct 31, 2024 | Governments should urgently take action on AI policy in the next eighteen months. The window for proactive risk prevention is closing fast.
+D2	2025-06-12	The sponsor's Memorandum in Support of A6453-B is revised (REVISED 6/12/25); S6953-B passes the Senate and the Assembly that day	M02 A01 A02 A06	pages/new_york/assembly_A06453_summary_actions_memo.html	BILL NUMBER: A6453BREVISED 6/12/25 | 06/12/2025 PASSED SENATE | 06/12/2025 passed assembly | 06/12/2025 substituted by s6953b
+D3	2025-09-29	California SB 53 approved by the Governor; chaptered, Chapter 138, Statutes of 2025	C01 C02	pages/histories/CA-SB53-history.dat	2025-09-29 00:00:00\	`Approved by the Governor.` | `Chaptered by Secretary of State.  Chapter 138, Statutes of 2025.`
+D4	2025-12-09	S6953-B delivered to the Governor	A03	pages/new_york/assembly_A06453_summary_actions_memo.html	12/09/2025 DELIVERED TO GOVERNOR
+D5	2025-12-19	S6953-B (the RAISE Act) signed, Chapter 699; approval memo 76	A04 A05	pages/new_york/assembly_A06453_summary_actions_memo.html	12/19/2025 SIGNED CHAP.699 | 12/19/2025 APPROVAL MEMO.76
+D6	2026-02-25	S8828 substituted for A9449 (the chapter amendment)	N04	pages/new_york/assembly_A09449_summary_actions_memo.html	02/25/2026 substituted for a9449
+D7	2026-03-27	S8828 signed, Chapter 96 (a chapter amendment to Chapter 699)	N05 N03	pages/new_york/assembly_A09449_summary_actions_memo.html	03/27/2026 SIGNED CHAP.96 | This chapter makes amendments to clarify Chapter 699 of the laws of 2025.
+D8	2026-05-29	Illinois SB 315 passed both houses	I01	pages/histories/IL-SB315-history.html	5/29/2026 Senate Passed Both Houses
+D9	2026-07-06	Illinois SB 315 approved by the Governor (Public Act 104-0538)	I02 I03	pages/histories/IL-SB315-history.html	7/06/2026 Senate Governor Approved | Public Act . . . . . . . . . 104-0538

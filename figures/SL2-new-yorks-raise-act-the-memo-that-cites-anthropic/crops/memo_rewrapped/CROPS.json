@@ -1,0 +1,38 @@
+{
+ "saved_page": "pages/new_york/assembly_A06453_summary_actions_memo.html",
+ "saved_page_sha256": "90097c2918ad2601bad29ff2a7aad4596947bbb9fd6980902ef51ee2b5fafc38",
+ "address": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A06453&term=2025&Summary=Y&Actions=Y&Memo=Y",
+ "text": "Another leading lab, Anthropic, warned that \"the window for proactive risk prevention is closing fast\" and that governments must put in place regulation of frontier models by April 2026 at the latest (8).  Given New York's legislative calendar, that requires urgent action in our 2025 session.",
+ "style_rule_changed": "pre {white-space: pre-wrap; width: 50ch}",
+ "how_rendered": "the two sentences as the saved page prints them, line breaks replaced by spaces, in a scratch page in a <pre> (the browser's default fixed-width face, as in the shared rendering) with the one style rule above; headless Chrome print (network blocked); pdftoppm at 600 dpi; one rectangle cut once (build/card.py rect_crop). LINES RE-WRAPPED: the page prints these words in fixed lines of about 72 characters (card 2)",
+ "characters_per_line": [
+  48,
+  47,
+  44,
+  50,
+  40,
+  49,
+  8
+ ],
+ "rectangle_pt": [
+  27.75,
+  31.45,
+  333.25,
+  122.3
+ ],
+ "words_marked": [
+  "by April 2026 at the latest",
+  "urgent action in our 2025 session"
+ ],
+ "crops": [
+  {
+   "name": "memo, first two sentences, re-wrapped",
+   "lines": [
+    {
+     "file": "c1_memo_two_sentences.png",
+     "sha256": "e482bb08c875da5f9947ce76ed39662e9e347c502d1c2a9ad4fbff0eee049752"
+    }
+   ]
+  }
+ ]
+}

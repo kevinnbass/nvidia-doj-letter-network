@@ -1,0 +1,15 @@
+{
+ "name": "8_footnotes_8_and_9__clean_edges",
+ "pages_of_the_rendering": [
+  5
+ ],
+ "text_as_printed_joined_by_spaces": "(8) https://www.anthropic.com/news/the- case-for-targeted-regulation (9) Ibid",
+ "file": "crops/8_footnotes_8_and_9__clean_edges.png",
+ "size": [
+  1789,
+  100
+ ],
+ "sha256": "1042885d91e6e101a98f7e32b2e0fa29efc3ae0affbc97c64098aab8686da97c",
+ "found_word_for_word_in_saved_page": true,
+ "note": "a second cut of crop 7 with tight top and bottom edges; top and bottom pixel rows checked to be page ground"
+}

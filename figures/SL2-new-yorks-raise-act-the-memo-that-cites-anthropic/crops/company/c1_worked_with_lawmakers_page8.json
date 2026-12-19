@@ -1,0 +1,29 @@
+{
+ "crop": "c1_worked_with_lawmakers_page8.png",
+ "claim": "P01",
+ "document": "Anthropic, 2026 Public Benefit Report (PDF)",
+ "address": "https://assets.claude.com/a9ceec76a54d28d27affffcdab6faf7c142cd587.pdf",
+ "date_as_printed": "PDF created Oct 21, 2026 (document information); no date on its page 8 or 9",
+ "saved_copy_sha256": "1b3f5b38489a2f4245a584b62f3be8b05c04545acda0e23a87f73c611ac1ab8c",
+ "rendering_sha256": "",
+ "window_width_css_px": null,
+ "pdf_page": 8,
+ "rectangle_pt": [
+  190.49,
+  698.39,
+  517.93,
+  717.01
+ ],
+ "dpi": 300,
+ "passage": "In 2025 and 2026, we",
+ "words_marked": [],
+ "how_cut": "the PDF as saved; the page rendered by pdftoppm at 300 dpi; ONE rectangle cut once: the whole printed lines holding the passage (word boxes by pdftotext -bbox-layout), on the page's own ground; the marked words under a translucent band multiplied over the pixels (build/card.py rect_crop)",
+ "lines": [
+  {
+   "file": "c1_worked_with_lawmakers_page8.png",
+   "width_px": 1364,
+   "height_px": 77,
+   "sha256": "2e725e20b46b1ef73f188653ca3848d81d135c1ad22638ad4b3f0d0ee01c7366"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+count	value	unit	rule
+state_laws_signed	3	state laws	the three laws Anthropic's 2026 Public Benefit Report names (P01), each counted once at its first signing; New York's law stands in two signed texts (Chapter 699 of 2025 and its chapter amendment, Chapter 96 of 2026) and counts as one law
+months_page_to_last_signing	21	calendar months	the count of calendar months from Oct. 31, 2024 (Anthropic's page) that holds all three signings: Oct. 31, 2024 plus 20 months is June 30, 2026, before Illinois' approval of July 6, 2026; plus 21 months is July 31, 2026, after it
+whole_months_elapsed_page_to_last_signing	20	whole months	whole months elapsed from Oct. 31, 2024 to July 6, 2026 (a month counts once its day of the month is reached): kept beside the count above, not drawn
+months_page_to_memo	7	whole months	whole months elapsed from Oct. 31, 2024 to June 12, 2025, the same rule
+eighteen_months_end	2026-04-30	date	Oct. 31, 2024 plus eighteen months (the end of the shaded span on card 1; the memo prints \"April 2026\")
+laws_signed_inside_eighteen_months	2	state laws	first signings on or before the end of the eighteen months
+signed_texts_inside_eighteen_months	3	signed texts	signed texts on or before the end of the eighteen months: SB 53, Chapter 699, Chapter 96 (Illinois is after)
+months_after_eighteen_to_illinois	2	whole months	whole months elapsed from the end of the eighteen months to July 6, 2026
+rendering_window_css_px	360	CSS pixels	not a count of the record: the width of the browser window in which Anthropic's saved page was rendered for the crops of cards 1 and 3 (tools/make_company_crops.py WINDOW)
+memo_footnotes_to_anthropic_page	2	footnotes	footnotes (8) and (9) of the memo: (8) the address of Anthropic's page, (9) \"Ibid\"
+memo_names_anthropic	3	paragraphs	paragraphs of the memo's justification that print the word Anthropic (M04, M08, M09), found by script
+memo_footnotes	10	footnotes	the numbered notes at the foot of the memo, (1) to the last, read from the saved page (tables/memo_footnotes.tsv)
+memo_footnote_hosts	9	hosts	distinct hosts of the memo's footnotes (\"Ibid\" counted with the note before it; www. dropped)
+memo_footnotes_most_cited_host	anthropic.com 2	host and footnotes	the host cited by the most footnotes, and how many; every other host is cited once: futureoflife.org 1, fortune.com 1, apolloresearch.ai 1, reuters.com 1, nytimes.com 1, arxiv.org 1, cdn.openai.com 1, anthropic.com 2, safe.ai 1
+word_anthropic_in_memo	4	occurrences	the word \"Anthropic\" in the memo's text (from MEMORANDUM IN SUPPORT to the footnotes), counted by script; footnote (8) prints the address in lower case

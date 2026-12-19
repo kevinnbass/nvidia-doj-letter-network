@@ -1,0 +1,31 @@
+{
+ "crop": "c1_worked_with_lawmakers_page9.png",
+ "claim": "P01",
+ "document": "Anthropic, 2026 Public Benefit Report (PDF)",
+ "address": "https://assets.claude.com/a9ceec76a54d28d27affffcdab6faf7c142cd587.pdf",
+ "date_as_printed": "PDF created Oct 21, 2026 (document information); no date on its page 8 or 9",
+ "saved_copy_sha256": "1b3f5b38489a2f4245a584b62f3be8b05c04545acda0e23a87f73c611ac1ab8c",
+ "rendering_sha256": "",
+ "window_width_css_px": null,
+ "pdf_page": 9,
+ "rectangle_pt": [
+  190.46,
+  53.3,
+  525.93,
+  84.92
+ ],
+ "dpi": 300,
+ "passage": "worked with lawmakers to strengthen and pass California’s SB 53, New York’s RAISE Act, and Illinois’s SB 315.",
+ "words_marked": [
+  "worked with lawmakers to strengthen and pass"
+ ],
+ "how_cut": "the PDF as saved; the page rendered by pdftoppm at 300 dpi; ONE rectangle cut once: the whole printed lines holding the passage (word boxes by pdftotext -bbox-layout), on the page's own ground; the marked words under a translucent band multiplied over the pixels (build/card.py rect_crop)",
+ "lines": [
+  {
+   "file": "c1_worked_with_lawmakers_page9.png",
+   "width_px": 1397,
+   "height_px": 131,
+   "sha256": "7959d483535a9e44f589657d2438c48d4433e8bef6373e8081e5a712350bdad9"
+  }
+ ]
+}

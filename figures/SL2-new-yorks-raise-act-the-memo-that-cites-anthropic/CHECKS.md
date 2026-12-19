@@ -1,0 +1,8 @@
+# CHECKS
+
+- `python3 -I -B check_card.py --sources <folder>`: recounts counts.tsv from tables/dates.tsv (whole months, the end of the eighteen months, laws inside it), checks every dated mark drawn on card 1 against the dates and the side of the eighteen months it falls on, every crop file against the sha256 its JSON records, and every company quotation against its saved copy. Without --sources the company quotations are listed as not checked here.
+- `python3 -I -B check_card.py --planted --sources <folder>`: six planted faults (Illinois moved inside the span; the month count changed; a mark removed; a mark drawn on the wrong side; a third source drawn as Anthropic's in card 2's footnote panel; a company quotation changed by two words) must all be caught.
+- `tools/make_claims.py` stops on any quotation not found word for word on its saved page; a changed sentence (the control) is not found.
+- `tools/make_memo_crops.py` stops if a shared crop differs from its SHA256SUMS.txt or a further crop's words are not word for word in the saved page.
+- The round's ladder (tests/ladder.py in the round folder) runs these and the shape, legibility at 390 px, the texts' budgets and wordings, three times on the final bytes.
+- Every crop is ONE rectangle: each crop row of layout.tsv names one crop file, drawn once (the ladder's level 7; control: a crop drawn in pieces is refused). Legibility at 390 px wide: x-height 5 px and line pitch 11 px for every crop, but for one named exception, the memo as printed on card 2 (x-height 4.6 px or more; the page's own line spacing), LIMITS.md 13; control: a crop that is not named, shrunk to about 4.7 px, fails.

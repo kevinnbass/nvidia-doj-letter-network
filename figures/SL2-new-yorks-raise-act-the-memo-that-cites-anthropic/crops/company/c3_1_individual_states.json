@@ -1,0 +1,31 @@
+{
+ "crop": "c3_1_individual_states.png",
+ "claim": "T09, T05",
+ "document": "Anthropic, \"The case for targeted regulation\" (news page)",
+ "address": "https://www.anthropic.com/news/the-case-for-targeted-regulation",
+ "date_as_printed": "Published Oct 31, 2024",
+ "saved_copy_sha256": "99ea55f660f082764066fa34fe418450e1ff15b2e875e0d22c06c14a34a64dab",
+ "rendering_sha256": "96b825e988194a7a0abd39e94e2a9c0d3b9779076aeadff6235d6ccb88382fe2",
+ "window_width_css_px": 360,
+ "pdf_page": 1,
+ "rectangle_pt": [
+  0.0,
+  4082.81,
+  265.24,
+  4196.7
+ ],
+ "dpi": 600,
+ "passage": "It is critical over the next year that policymakers, the AI industry, safety advocates, civil society, and lawmakers work together to develop an effective regulatory framework that meets the conditions above and is agreeable to a wide range of stakeholders. In the US, this will ideally happen at the federal level, though urgency may demand it is instead developed by individual states.",
+ "words_marked": [
+  "urgency may demand it is instead developed by individual states"
+ ],
+ "how_cut": "the saved HTML shown in headless Chrome (network blocked) in a window 360 CSS pixels wide, printed to one PDF page; the page rendered by pdftoppm at 600 dpi; ONE rectangle cut once: the whole printed lines holding the passage (word boxes by pdftotext -bbox-layout), on the page's own ground; the marked words under a translucent band multiplied over the pixels (build/card.py rect_crop)",
+ "lines": [
+  {
+   "file": "c3_1_individual_states.png",
+   "width_px": 2210,
+   "height_px": 949,
+   "sha256": "8c2dcb8f1ab149720516103f943f4dfc06b883de6d4cfd25f76721a3b6e77417"
+  }
+ ]
+}
