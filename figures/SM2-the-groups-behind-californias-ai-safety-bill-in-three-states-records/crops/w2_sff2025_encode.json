@@ -1,0 +1,19 @@
+{
+ "ok": true,
+ "filing": "sff_2025_recommendations.html",
+ "filing_sha256": "dd3ab7e64561576ec6691622c5de45f60a09dc608644ac5b864eea0c060f2db2",
+ "page_block_chars": [
+  0,
+  104942
+ ],
+ "page_foot_as_found": null,
+ "context": "JaanTallinnEncodeAICorporationMain:$12,000Freedom:$504,000Fairness:$0Mean:$0$516,000Speculation:($234,000)\u2020EncodeAICorporationGeneralsupport",
+ "marks": [
+  "$516,000",
+  "JaanTallinn"
+ ],
+ "size": [
+  1262,
+  923
+ ]
+}

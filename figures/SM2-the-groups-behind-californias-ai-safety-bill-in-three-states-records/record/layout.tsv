@@ -1,0 +1,190 @@
+card	x	y	size	text
+card_1	135	110	70	THE NAMED SOURCES OF CALIFORNIA'S AI SAFETY BILL, IN THREE STATES
+card_1	2865	110	70	1 / 5
+card_1	135	290	112	California names three groups as the source of its AI
+card_1	135	408	112	safety bill. Two of them stand in the bill's record in all
+card_1	135	526	112	three States.
+card_1	135	674	80	The source line names Economic Security California Action, Encode and
+card_1	135	771	80	Secure AI Project together in 9 of the 14 analyses of SB 53 held.
+card_1	195	928	300	7
+card_1	449	998	84	organisations stand in a record that names the bill in California,
+card_1	449	1100	84	Illinois and New York
+card_1	1365	1278	72	California
+card_1	1915	1278	72	Illinois
+card_1	2465	1278	72	New York
+card_1	135	1388	70	Economic Security California Action
+card_1	1440	1392	70	source
+card_1	135	1472	70	Encode
+card_1	1440	1476	70	source
+card_1	1990	1476	70	pro
+card_1	2540	1476	70	report
+card_1	135	1556	70	Secure AI Project
+card_1	1440	1560	70	source
+card_1	1990	1560	70	no pos. / pro
+card_1	2540	1560	70	report
+card_1	135	1652	70	Also in all three States
+card_1	135	1740	70	Anthropic
+card_1	1440	1744	70	support
+card_1	1990	1744	70	pro
+card_1	2540	1744	70	report
+card_1	135	1824	70	Chamber of Progress
+card_1	1440	1828	70	opposed
+card_1	1990	1828	70	opp
+card_1	2540	1828	70	report
+card_1	135	1908	70	Future of Life Institute
+card_1	1440	1912	70	support
+card_1	1990	1912	70	pro
+card_1	2540	1912	70	report
+card_1	135	1992	70	OpenAI
+card_1	1440	1996	70	report
+card_1	1990	1996	70	pro
+card_1	2540	1996	70	report
+card_1	135	2076	70	TechNet
+card_1	1440	2080	70	opposed
+card_1	1990	2080	70	opp
+card_1	2540	2080	70	report
+card_1	135	2172	70	In two States
+card_1	135	2260	70	Computer and Communications
+card_1	135	2336	70	Industry Association
+card_1	1440	2264	70	amend asked
+card_1	1990	2264	70	opp
+card_1	135	2420	70	Consumer Technology Association
+card_1	1440	2424	70	opposed
+card_1	1990	2424	70	opp
+card_1	135	2504	70	Design It For Us
+card_1	1440	2508	70	support
+card_1	1990	2508	70	pro
+card_1	135	2588	70	Redwood Research
+card_1	1440	2592	70	support
+card_1	1990	2592	70	pro
+card_1	135	2672	70	Transparency Coalition
+card_1	1440	2676	70	support
+card_1	1990	2676	70	pro
+card_1	135	2756	70	Economic Security Project Action
+card_1	1440	2760	70	report
+card_1	1990	2760	70	registered
+card_1	210	2870	70	a record that names the bill
+card_1	1360	2870	70	a registration with no bill printed
+card_1	135	2975	70	CA: analysis entry or Form 635 report. IL: witness slip or registration. NY: report naming
+card_1	135	3060	70	RAISE or registration. By the rule: 7 in three States, 6 in two, 123 in one.
+card_1	135	3225	72	Presence in a record, as printed. No record read prints who wrote any text.
+card_1	135	3322	70	Sources: California analyses of SB 53 and Cal-Access Form 635; Illinois SB 315 witness
+card_1	135	3407	70	slips and lobbyist register; New York lobbying reports and registrations.
+card_2	135	110	70	THE NAMED SOURCES OF CALIFORNIA'S AI SAFETY BILL, IN THREE STATES
+card_2	2865	110	70	2 / 5
+card_2	135	290	116	10 people are printed on both the Illinois and the
+card_2	135	412	116	New York lobbying registers for the same employer. 9
+card_2	135	534	116	of them work for two of the groups California names
+card_2	135	656	116	as its bill's source.
+card_2	195	838	300	10
+card_2	634	908	84	people, same name and same employer, on both registers
+card_2	634	1010	84	(in-house lobbyists, 2025-26)
+card_2	135	1188	78	Secure AI Project: 6 on both registers, of 6 in-house names in Illinois
+card_2	195	1298	74	Bazelon, Simon
+card_2	995	1300	70	IL lobbyist 13311  ·  NY in-house, contract from 2025-03-01
+card_2	195	1394	74	Beckstead, Nicholas
+card_2	995	1396	70	IL lobbyist 12981  ·  NY in-house, contract from 2025-03-01
+card_2	195	1490	74	Doris, Andrew
+card_2	995	1492	70	IL lobbyist 13272  ·  NY in-house, contract from 2025-03-01
+card_2	195	1586	74	Flynn-Do, Koji
+card_2	995	1588	70	IL lobbyist 12982  ·  NY in-house, contract from 2025-03-01
+card_2	195	1682	74	Wisor, Scott
+card_2	995	1684	70	IL lobbyist 13243  ·  NY in-house, contract from 2025-03-01
+card_2	995	1778	70	Signed SB 315 slips: 2026-05-13 Proponent; 2026-05-20 no
+card_2	995	1863	70	position; 2026-05-26 Proponent
+card_2	195	1954	74	Woodside, Thomas
+card_2	995	1956	70	IL lobbyist 12983  ·  NY in-house, contract from 2025-03-01
+card_2	135	2115	78	Encode: 3 on both registers, of 3 in-house names in Illinois
+card_2	195	2225	74	Billen, Adam
+card_2	995	2227	70	IL lobbyist 13079  ·  NY in-house, contract from 2025-05-09
+card_2	195	2321	74	Calvin, Nathan
+card_2	995	2323	70	IL lobbyist 13080  ·  NY in-house, contract from 2025-05-09
+card_2	195	2417	74	Gandhi, Sunny
+card_2	995	2419	70	IL lobbyist 12996  ·  NY in-house, contract from 2025-05-09
+card_2	995	2513	70	Signed SB 315 slips: 2026-05-13 Proponent; 2026-05-26
+card_2	995	2598	70	Proponent
+card_2	135	2754	78	Anthropic: 1 on both registers, of 2 in-house names in Illinois
+card_2	195	2864	74	Fernandez, Cesar
+card_2	995	2866	70	IL lobbyist 12058  ·  NY in-house, contract from 2025-06-12
+card_2	135	3025	78	The industry side, the same two registers: TechNet 0 on both; OpenAI 0 on
+card_2	135	3120	78	both; Chamber of Progress 0 on both.
+card_2	135	3295	72	Names beside names, as the registers print them.
+card_2	135	3392	70	Sources: Illinois Secretary of State lobbyist register (2025, 2026); New York State
+card_2	135	3477	70	Commission on Ethics and Lobbying in Government, registrations 2025-2026; Illinois
+card_2	135	3562	70	General Assembly, SB 315 witness slips.
+card_3	135	110	70	THE NAMED SOURCES OF CALIFORNIA'S AI SAFETY BILL, IN THREE STATES
+card_3	2865	110	70	3 / 5
+card_3	135	270	98	One fund's page recommends $899,000 for Encode and Secure
+card_3	135	373	98	AI Project in 2025. The page names its funder: Jaan Tallinn.
+card_3	195	506	220	$899,000
+card_3	1269	556	74	Survival and Flourishing Fund, 2025:
+card_3	1269	646	74	recommended (of 82 recommendations,
+card_3	1269	736	74	$32,955,950)
+card_3	135	866	70	Secure AI Project: the fund's 1 row
+card_3	175	962	60	2025, to Secure AI Project, Inc.
+card_3	175	1032	56	General support
+card_3	2395	962	60	$383,000
+card_3	2395	1032	56	recommended
+card_3	175	1102	56	Its return for 2024 prints revenue of $195,025.
+card_3	135	1200	70	Encode: the fund's 2 rows
+card_3	175	1296	60	2025, to Encode AI Corporation
+card_3	175	1366	56	General support
+card_3	2395	1296	60	$516,000
+card_3	2395	1366	56	recommended
+card_3	175	1440	60	2024, to March On Foundation
+card_3	175	1510	56	General support of Encode Justice
+card_3	2395	1440	60	$50,000
+card_3	2395	1510	56	recommended
+card_3	135	1990	64	The fund's sentence above its table (SFF-2025 S-Process Recommendations,
+card_3	135	2068	64	read Dec. 19, 2026).
+card_3	135	3146	64	Encode AI Corporation
+card_3	835	3146	64	Secure AI Project, Inc.
+card_3	1565	2176	56	The fund's two rows of 2025: the row's six cells in the
+card_3	1565	2244	56	page's order (Source, Organization, Track Rec., Total
+card_3	1565	2312	56	Funding Rec., Receiving Charity, Purpose), one to a
+card_3	1565	2380	56	line: the page's style sheets are not saved. A
+card_3	1565	2448	56	recommendation is the page's label; payment is not
+card_3	1565	2516	56	printed.
+card_3	1565	2654	60	The third group California names, Economic
+card_3	1565	2727	60	Security California Action: its parent's printed
+card_3	1565	2800	60	funders are of another kind (Open Society Policy
+card_3	1565	2873	60	Center Inc, Children's Equity Fund and 5 others;
+card_3	1565	2946	60	grants paid).
+card_3	135	3290	62	Encode's other printed funders are in tables/funders.tsv.
+card_3	135	3375	62	Sums beside names, each with its source's own label. Sources: SFF 2024 and 2025 pages; IRS filings,
+card_3	135	3450	62	tax years 2020-2024; Secure AI Project's Form 990-EZ for 2024 (IRS e-file data, object
+card_3	135	3525	62	202513189349205566).
+card_4	135	110	70	THE NAMED SOURCES OF CALIFORNIA'S AI SAFETY BILL, IN THREE STATES
+card_4	2865	110	70	4 / 5
+card_4	135	280	104	In their own words: both groups say they take no corporate
+card_4	135	390	104	funding.
+card_4	185	530	64	Secure AI Project's own page says:
+card_4	185	614	78	"We do not accept corporate funding or funds from foreign governments."
+card_4	185	727	64	Encode's own page says:
+card_4	185	811	78	"Encode has a strict policy against accepting funding from corporations,
+card_4	185	898	78	foreign governments, or executives at frontier AI companies."
+card_4	185	1011	64	The Secure AI Project's own page says:
+card_4	185	1095	78	"Thanks in part to our work and the work of many others, they are now
+card_4	185	1182	78	required to publish such protocols and to follow them if they operate in
+card_4	185	1269	78	California, Illinois, or New York."
+card_4	185	1382	64	Its own team page says:
+card_4	185	1466	78	"the Legislative Director for New York State Senator Andrew Gounardes" ...
+card_4	185	1553	78	"passing the RAISE Act with former Assemblymember Alex Bores in 2025"
+card_4	135	2504	64	Secure AI Project, its own team page for Becky White, read Dec. 19, 2026. The group's own page,
+card_4	135	2582	64	not an official record.
+card_4	135	2730	72	Their words, as their pages print them. A page is its owner's own account, not an
+card_4	135	2817	72	official record.
+card_4	135	2914	70	Sources: secureaiproject.org (About; team page); encodeai.org (Who we are); all read Dec.
+card_4	135	2999	70	19, 2026.
+card_5	135	110	70	THE NAMED SOURCES OF CALIFORNIA'S AI SAFETY BILL, IN THREE STATES
+card_5	2865	110	70	5 / 5
+card_5	135	280	104	Two pages print the same name: the fund's page of 2025
+card_5	135	390	104	and Anthropic's page of May 28, 2021.
+card_5	135	570	70	A NAME BESIDE A NAME
+card_5	135	1139	64	Survival and Flourishing Fund, SFF-2025 S-Process Recommendations Announcement, saved
+card_5	135	1217	64	2026-12-19.
+card_5	135	1757	64	Anthropic, news page "Anthropic raises $124 million Series A", printed May 28, 2021, saved
+card_5	135	1835	64	2026-11-30.
+card_5	135	1983	72	Names beside names, as the two pages print them. Nothing else joins them here.
+card_5	135	2080	70	Sources: survivalandflourishing.fund/2025/recommendations, read Dec. 19, 2026;
+card_5	135	2165	70	anthropic.com/news, printed May 28, 2021, saved 2026-11-30.

@@ -1,0 +1,3 @@
+# Secure AI Project's own return for tax year 2024 (Form 990-EZ, e-file object_id 202513189349205566), read in the lake's copy of the IRS bulk e-file data (lake.irs_990_teos, lake.irs_990_index) with build/q_returns.sql on 2026-12-19; a database copy of the return, the return's own page not read
+ein	name_as_printed	form	tax_year	tax_period_end	total_revenue_usd	efile_object_id	source
+332394289	Secure AI Project	990EZ	2024	2024-12-31	195025	202513189349205566	IRS Tax Exempt Organization Search bulk e-file data (lake.irs_990_teos; object_id from lake.irs_990_index)

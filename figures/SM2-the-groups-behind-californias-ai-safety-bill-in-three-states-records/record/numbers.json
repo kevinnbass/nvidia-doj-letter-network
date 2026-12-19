@@ -1,0 +1,120 @@
+{
+ "ca_analyses": 14,
+ "ca_source_Economic Security California Action": 9,
+ "ca_source_Encode": 9,
+ "ca_source_Secure AI Project": 11,
+ "ca_source_all_three": 9,
+ "ca_list_entries_not_found_in_docx": 1,
+ "il_slip_rows": 39,
+ "orgs_total": 136,
+ "orgs_three_any": 7,
+ "orgs_two_any": 6,
+ "orgs_one_any": 123,
+ "orgs_three_bill": 7,
+ "orgs_two_bill": 5,
+ "orgs_three_bill_names": [
+  "Encode",
+  "Secure AI Project",
+  "Anthropic",
+  "Chamber of Progress",
+  "Future of Life Institute",
+  "OpenAI",
+  "TechNet"
+ ],
+ "orgs_three_any_names": [
+  "Encode",
+  "Secure AI Project",
+  "Anthropic",
+  "Chamber of Progress",
+  "Future of Life Institute",
+  "OpenAI",
+  "TechNet"
+ ],
+ "orgs_two_any_names": [
+  "Computer and Communications Industry Association",
+  "Consumer Technology Association",
+  "Design It For Us",
+  "Redwood Research",
+  "Transparency Coalition",
+  "economic security project action"
+ ],
+ "named_three_bill": [
+  "Encode",
+  "Secure AI Project"
+ ],
+ "named_states": {
+  "Encode": "CA+IL+NY",
+  "Secure AI Project": "CA+IL+NY",
+  "Economic Security California Action": "CA"
+ },
+ "named_bill_states": {
+  "Encode": "CA+IL+NY",
+  "Secure AI Project": "CA+IL+NY",
+  "Economic Security California Action": "CA"
+ },
+ "people_both": 10,
+ "people_by_employer": {
+  "Anthropic": 1,
+  "Encode": 3,
+  "Secure AI Project": 6
+ },
+ "people_with_slips": 2,
+ "sff_named": {
+  "Encode|2024": 50000,
+  "Encode|2025": 516000,
+  "Secure AI Project|2025": 383000
+ },
+ "sff_named_sum": 949000,
+ "sff_named_sum_2025_sap_encode": 899000,
+ "sff_base": {
+  "2024": [
+   71,
+   16993500
+  ],
+  "2025": [
+   82,
+   32955950
+  ]
+ },
+ "fli_base": [
+  6,
+  4153724
+ ],
+ "funders_rows": 19,
+ "own_words_not_found": 0,
+ "nbn_not_found": 0,
+ "ny_periods": {
+  "Secure AI Project|2025": [
+   "Jan/Feb",
+   "July/Aug",
+   "Mar/Apr",
+   "May/June",
+   "Nov/Dec",
+   "Sep/Oct"
+  ],
+  "Encode|2025": [
+   "July/Aug",
+   "May/June",
+   "Nov/Dec",
+   "Sep/Oct"
+  ],
+  "Encode|2026": [
+   "Jan/Feb"
+  ],
+  "Secure AI Project|2026": [
+   "Mar/Apr"
+  ]
+ },
+ "ny_gounardes_named": {
+  "Secure AI Project": true,
+  "Encode": true
+ },
+ "ny_bores_named": {
+  "Secure AI Project": true,
+  "Encode": true
+ },
+ "calaccess_1416323_names": [
+  "ECONOMIC SECURITY CA ACTION",
+  "ECONOMIC SECURITY PROJECT ACTION"
+ ]
+}

@@ -1,0 +1,5 @@
+# the same funders' rows to all bodies in the same pages
+funder	year	rows	sum_usd	what
+Survival and Flourishing Fund	2024	71	16993500	rows with a printed recommendation on the round page; sum of the printed amounts
+Survival and Flourishing Fund	2025	82	32955950	rows with a printed recommendation on the round page; sum of the printed amounts
+Future of Life Institute	2024	6	4153724	"""Amount recommended"" rows on its 2024 grants page; sum of those amounts"

@@ -1,0 +1,10 @@
+# in-house persons per employer on each register (the employers queried in tables/lake_*_register_rows.tsv)
+employer	in_house_names_IL	in_house_names_NY	on_both
+Anthropic	2	9	1
+Chamber of Progress	1	2	0
+Design It For Us	1	0	0
+Encode	3	4	3
+OpenAI	2	3	0
+Secure AI Project	6	8	6
+TechNet	2	1	0
+economic security project action	2	0	0

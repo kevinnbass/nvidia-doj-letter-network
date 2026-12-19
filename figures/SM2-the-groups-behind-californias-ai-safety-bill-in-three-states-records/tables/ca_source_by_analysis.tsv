@@ -1,0 +1,44 @@
+# one row per analysis of SB 53 held (pages/ca/) and named group: does a paragraph name the group with sponsor/source wording, or does a SOURCE: block list it
+analysis	date	group	named_as_source_or_sponsor	where
+ANALYSIS__2025-02-27__Senate_Governmental_Organization__id_382673	2025-02-27	Economic Security California Action	yes	paragraph 128: Economic Security California Action (Co-source)
+ANALYSIS__2025-02-27__Senate_Governmental_Organization__id_382673	2025-02-27	Encode	yes	paragraph 129: Encode (Co-source)
+ANALYSIS__2025-02-27__Senate_Governmental_Organization__id_382673	2025-02-27	Secure AI Project	yes	paragraph 127: Secure AI Project (Co-source)
+ANALYSIS__2025-03-27__Senate_Appropriations__id_384033	2025-03-27	Economic Security California Action	no	
+ANALYSIS__2025-03-27__Senate_Appropriations__id_384033	2025-03-27	Encode	no	
+ANALYSIS__2025-03-27__Senate_Appropriations__id_384033	2025-03-27	Secure AI Project	no	
+ANALYSIS__2025-03-27__Senate_Appropriations__id_387157	2025-03-27	Economic Security California Action	no	
+ANALYSIS__2025-03-27__Senate_Appropriations__id_387157	2025-03-27	Encode	no	
+ANALYSIS__2025-03-27__Senate_Appropriations__id_387157	2025-03-27	Secure AI Project	no	
+ANALYSIS__2025-03-27__Senate_Judiciary__id_383373	2025-03-27	Economic Security California Action	yes	paragraph 27: The bill is sponsored by Encode, Secure AI Project, and Economic Security California Action. It is supported by a number of advocacy organizations, including Oa
+ANALYSIS__2025-03-27__Senate_Judiciary__id_383373	2025-03-27	Encode	yes	paragraph 27: The bill is sponsored by Encode, Secure AI Project, and Economic Security California Action. It is supported by a number of advocacy organizations, including Oa
+ANALYSIS__2025-03-27__Senate_Judiciary__id_383373	2025-03-27	Secure AI Project	yes	paragraph 27: The bill is sponsored by Encode, Secure AI Project, and Economic Security California Action. It is supported by a number of advocacy organizations, including Oa
+ANALYSIS__2025-05-23__Assembly_Judiciary__id_389160	2025-05-23	Economic Security California Action	yes	paragraph 62: ARGUMENTS IN SUPPORT: The co-sponsors – Encode, Economic Security California Action, and Secure AI Project – along with a broad coalition supporting the develop
+ANALYSIS__2025-05-23__Assembly_Judiciary__id_389160	2025-05-23	Encode	yes	paragraph 62: ARGUMENTS IN SUPPORT: The co-sponsors – Encode, Economic Security California Action, and Secure AI Project – along with a broad coalition supporting the develop
+ANALYSIS__2025-05-23__Assembly_Judiciary__id_389160	2025-05-23	Secure AI Project	yes	paragraph 62: ARGUMENTS IN SUPPORT: The co-sponsors – Encode, Economic Security California Action, and Secure AI Project – along with a broad coalition supporting the develop
+ANALYSIS__2025-05-23__Sen_Floor_Analyses__id_387496	2025-05-23	Economic Security California Action	yes	paragraph 23: SOURCE:Economic Security California Action EncodeSecure AI Project
+ANALYSIS__2025-05-23__Sen_Floor_Analyses__id_387496	2025-05-23	Encode	yes	paragraph 105: Economic Security California Action (Co-source)Encode (Co-source)Secure AI Project (Co-source)Ai for AnimalsAI Futures ProjectAI Lab WatchAI Policy TrackerApart
+ANALYSIS__2025-05-23__Sen_Floor_Analyses__id_387496	2025-05-23	Secure AI Project	yes	paragraph 23: SOURCE:Economic Security California Action EncodeSecure AI Project
+ANALYSIS__2025-07-08__Assembly_Privacy_and_Consumer_Protection__id_390544	2025-07-08	Economic Security California Action	yes	paragraph 29: The bill is sponsored by Encode Justice, Secure AI Project, and Economic Security California Action and has received support from a broad coalition of technolog
+ANALYSIS__2025-07-08__Assembly_Privacy_and_Consumer_Protection__id_390544	2025-07-08	Encode	yes	paragraph 29: The bill is sponsored by Encode Justice, Secure AI Project, and Economic Security California Action and has received support from a broad coalition of technolog
+ANALYSIS__2025-07-08__Assembly_Privacy_and_Consumer_Protection__id_390544	2025-07-08	Secure AI Project	yes	paragraph 29: The bill is sponsored by Encode Justice, Secure AI Project, and Economic Security California Action and has received support from a broad coalition of technolog
+ANALYSIS__2025-07-08__Assembly_Privacy_and_Consumer_Protection__id_390563	2025-07-08	Economic Security California Action	yes	paragraph 29: The bill is sponsored by Encode Justice, Secure AI Project, and Economic Security California Action and has received support from a broad coalition of technolog
+ANALYSIS__2025-07-08__Assembly_Privacy_and_Consumer_Protection__id_390563	2025-07-08	Encode	yes	paragraph 29: The bill is sponsored by Encode Justice, Secure AI Project, and Economic Security California Action and has received support from a broad coalition of technolog
+ANALYSIS__2025-07-08__Assembly_Privacy_and_Consumer_Protection__id_390563	2025-07-08	Secure AI Project	yes	paragraph 29: The bill is sponsored by Encode Justice, Secure AI Project, and Economic Security California Action and has received support from a broad coalition of technolog
+ANALYSIS__2025-07-17__Assembly_Appropriations__id_391061	2025-07-17	Economic Security California Action	yes	paragraph 65: This bill integrates recommendations of the working group, modified elements of SB 1047, and input from other stakeholders to create a regulatory regime for fou
+ANALYSIS__2025-07-17__Assembly_Appropriations__id_391061	2025-07-17	Encode	yes	paragraph 65: This bill integrates recommendations of the working group, modified elements of SB 1047, and input from other stakeholders to create a regulatory regime for fou
+ANALYSIS__2025-07-17__Assembly_Appropriations__id_391061	2025-07-17	Secure AI Project	yes	paragraph 65: This bill integrates recommendations of the working group, modified elements of SB 1047, and input from other stakeholders to create a regulatory regime for fou
+ANALYSIS__2025-09-02__ASSEMBLY_FLOOR_ANALYSIS__id_392436	2025-09-02	Economic Security California Action	no	
+ANALYSIS__2025-09-02__ASSEMBLY_FLOOR_ANALYSIS__id_392436	2025-09-02	Encode	no	
+ANALYSIS__2025-09-02__ASSEMBLY_FLOOR_ANALYSIS__id_392436	2025-09-02	Secure AI Project	yes	paragraph 36: Secure AI Project, co-sponsors of the bill, alongside a coalition of technology equity advocacy groups write in support:
+ANALYSIS__2025-09-05__ASSEMBLY_FLOOR_ANALYSIS__id_392761	2025-09-05	Economic Security California Action	no	
+ANALYSIS__2025-09-05__ASSEMBLY_FLOOR_ANALYSIS__id_392761	2025-09-05	Encode	no	
+ANALYSIS__2025-09-05__ASSEMBLY_FLOOR_ANALYSIS__id_392761	2025-09-05	Secure AI Project	yes	paragraph 36: Secure AI Project, co-sponsors of the bill, alongside a coalition of technology equity advocacy groups write in support:
+ANALYSIS__2025-09-05__ASSEMBLY_FLOOR_ANALYSIS__id_393377	2025-09-05	Economic Security California Action	no	
+ANALYSIS__2025-09-05__ASSEMBLY_FLOOR_ANALYSIS__id_393377	2025-09-05	Encode	no	
+ANALYSIS__2025-09-05__ASSEMBLY_FLOOR_ANALYSIS__id_393377	2025-09-05	Secure AI Project	no	
+ANALYSIS__2025-09-05__Assembly_Privacy_and_Consumer_Protection__id_393225	2025-09-05	Economic Security California Action	yes	paragraph 31: The bill is sponsored by Encode Justice, Secure AI Project, and Economic Security California Action. The bill is supported by a large coalition of civil society
+ANALYSIS__2025-09-05__Assembly_Privacy_and_Consumer_Protection__id_393225	2025-09-05	Encode	yes	paragraph 31: The bill is sponsored by Encode Justice, Secure AI Project, and Economic Security California Action. The bill is supported by a large coalition of civil society
+ANALYSIS__2025-09-05__Assembly_Privacy_and_Consumer_Protection__id_393225	2025-09-05	Secure AI Project	yes	paragraph 31: The bill is sponsored by Encode Justice, Secure AI Project, and Economic Security California Action. The bill is supported by a large coalition of civil society
+ANALYSIS__2025-09-29__Sen_Floor_Analyses__id_402127	2025-09-29	Economic Security California Action	yes	paragraph 29: SOURCE:Economic Security California Action
+ANALYSIS__2025-09-29__Sen_Floor_Analyses__id_402127	2025-09-29	Encode	yes	paragraph 29 (SOURCE: block): SOURCE:Economic Security California Action Encode Secure AI Project DIGEST:
+ANALYSIS__2025-09-29__Sen_Floor_Analyses__id_402127	2025-09-29	Secure AI Project	yes	paragraph 29 (SOURCE: block): SOURCE:Economic Security California Action Encode Secure AI Project DIGEST:

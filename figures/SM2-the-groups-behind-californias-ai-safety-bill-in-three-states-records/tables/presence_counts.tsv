@@ -1,0 +1,138 @@
+# counts of tables/presence.tsv by organisation under tables/presence_rule.tsv
+organisation	n_states_naming_the_bill	states_naming_the_bill	n_states_any_record	states_any_record	named_as_source_in_CA	CA_kinds	IL_kinds	NY_kinds
+Encode	3	CA+IL+NY	3	CA+IL+NY	yes	listed in support in a legislative analysis of SB 53; lobbying report (Cal-Access Form 635) naming SB 53; named as source or sponsor in a legislative analysis of SB 53	lobbying registration (no bill printed); witness slip on SB 315: Proponent	lobbying registration (no bill printed); lobbying report (bi-monthly) naming the RAISE Act
+Secure AI Project	3	CA+IL+NY	3	CA+IL+NY	yes	listed in support in a legislative analysis of SB 53; lobbying report (Cal-Access Form 635) naming SB 53; named as source or sponsor in a legislative analysis of SB 53	lobbying registration (no bill printed); witness slip on SB 315: No Position On Merits; witness slip on SB 315: Proponent	lobbying registration (no bill printed); lobbying report (bi-monthly) naming the RAISE Act
+Anthropic	3	CA+IL+NY	3	CA+IL+NY	no	listed in support in a legislative analysis of SB 53; lobbying report (Cal-Access Form 635) naming SB 53	lobbying registration (no bill printed); witness slip on SB 315: Proponent	lobbying registration (no bill printed); lobbying report (bi-monthly) naming the RAISE Act
+Chamber of Progress	3	CA+IL+NY	3	CA+IL+NY	no	listed in opposition in a legislative analysis of SB 53; listed with amendments asked (support if amended / oppose unless amended); lobbying report (Cal-Access Form 635) naming SB 53	lobbying registration (no bill printed); witness slip on SB 315: Opponent	lobbying registration (no bill printed); lobbying report (bi-monthly) naming the RAISE Act
+Future of Life Institute	3	CA+IL+NY	3	CA+IL+NY	no	listed in support in a legislative analysis of SB 53	witness slip on SB 315: Proponent	lobbying report (bi-monthly) naming the RAISE Act
+OpenAI	3	CA+IL+NY	3	CA+IL+NY	no	lobbying report (Cal-Access Form 635) naming SB 53	lobbying registration (no bill printed); witness slip on SB 315: Proponent	lobbying registration (no bill printed); lobbying report (bi-monthly) naming the RAISE Act
+TechNet	3	CA+IL+NY	3	CA+IL+NY	no	listed in opposition in a legislative analysis of SB 53; listed with amendments asked (support if amended / oppose unless amended)	lobbying registration (no bill printed); witness slip on SB 315: Opponent	lobbying registration (no bill printed); lobbying report (bi-monthly) naming the RAISE Act
+Computer and Communications Industry Association	2	CA+IL	2	CA+IL	no	listed with amendments asked (support if amended / oppose unless amended)	witness slip on SB 315: Opponent	
+Consumer Technology Association	2	CA+IL	2	CA+IL	no	listed in opposition in a legislative analysis of SB 53	lobbying registration (no bill printed); witness slip on SB 315: Opponent	
+Design It For Us	2	CA+IL	2	CA+IL	no	listed in support in a legislative analysis of SB 53	lobbying registration (no bill printed); witness slip on SB 315: Proponent	
+Redwood Research	2	CA+IL	2	CA+IL	no	listed in support in a legislative analysis of SB 53	witness slip on SB 315: Proponent	
+Transparency Coalition	2	CA+IL	2	CA+IL	no	listed in support in a legislative analysis of SB 53	witness slip on SB 315: Proponent	
+economic security project action	1	CA	2	CA+IL	no	lobbying report (Cal-Access Form 635) naming SB 53	lobbying registration (no bill printed)	
+Economic Security California Action	1	CA	1	CA	yes	listed in support in a legislative analysis of SB 53; named as source or sponsor in a legislative analysis of SB 53		
+a16z capital management	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+advanced medical technology association	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+ah capital management	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+ai for animals	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+ai futures project	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+ai lab watch	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+ai policy tracker	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+ai verification evaluation research institute	1	IL	1	IL	no		witness slip on SB 315: Proponent	
+all girls allowed	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+amazon com services	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+american innovators network	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+apart research	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+association for long term existence and resilience	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+beri	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+berkeley existential risk initiative	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+brandes lab at nyu	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+business council of new york state	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+business council of westchester	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+business software alliance	1	CA	1	CA	no	listed in opposition in a legislative analysis of SB 53		
+business software association	1	CA	1	CA	no	listed in opposition in a legislative analysis of SB 53		
+california chamber of commerce	1	CA	1	CA	no	listed in opposition in a legislative analysis of SB 53; listed with amendments asked (support if amended / oppose unless amended)		
+california democratic party	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+california federation of labor unions afl cio	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+california initiative for technology democracy	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+capital region chamber of commerce	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+catholic conference	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+center for ai and digital policy	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+center for ai policy	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+center for digital democracy	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+center for human compatible ai	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+center for human compatible artificial intelligence uc berkeley	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+center for humane technology	1	IL	1	IL	no		witness slip on SB 315: Proponent	
+center for youth and ai	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+chamber of digital commerce	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+charter communications operating	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+chicagoland chamber of commerce	1	IL	1	IL	no		witness slip on SB 315: Opponent	
+children s advocacy institute university of san diego school of law	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+common cause ny	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+common sense media	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+compute exchange	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+computer communications industry association	1	CA	1	CA	no	listed in opposition in a legislative analysis of SB 53		
+demystifyai	1	IL	1	IL	no		witness slip on SB 315: Proponent	
+depict ai	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+district council of iron workers of state of california and vicinity	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+earnings stream	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+earningsstream	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+elicit	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+eon systems	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+estee lauder companies	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+existential risk observatory	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+frontlines foundation	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+google client services	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+hippocratic ai	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+hp	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+illinois chamber of commerce	1	IL	1	IL	no		witness slip on SB 315: Opponent	
+illinois cpa society	1	IL	1	IL	no		witness slip on SB 315: No Position On Merits	
+illinois emergency management agency and office of homeland security	1	IL	1	IL	no		witness slip on SB 315: Opponent	
+illinois health and hospital association	1	IL	1	IL	no		witness slip on SB 315: Opponent	
+illinois national organization for women	1	IL	1	IL	no		witness slip on SB 315: Proponent	
+indivisible ca statestrong	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+indivisible california state strong	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+indivisible california statestrong	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+information technology industry council	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+innovateedu	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+insights association	1	CA	1	CA	no	listed in opposition in a legislative analysis of SB 53; listed with amendments asked (support if amended / oppose unless amended)		
+international business machines	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+internet works	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+intuit	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+jpmorgan chase holdings	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+keybank national association	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+legal priorities	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+little hoover commission	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+los angeles county business federation	1	CA	1	CA	no	listed in opposition in a legislative analysis of SB 53		
+meta platforms	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+microsoft	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+midas project	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+momentum	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+moms against media addiction	1	IL	1	IL	no		witness slip on SB 315: Proponent	
+morgan stanley	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+mothers against media addiction	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+multistate associates	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+netchoice	1	IL	1	IL	no		witness slip on SB 315: Opponent	
+new york university	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+news publishers association	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+none on file	1	CA	1	CA	no	listed in opposition in a legislative analysis of SB 53		
+none received	1	CA	1	CA	no	listed in opposition in a legislative analysis of SB 53		
+nonlinear	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+noso november	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+oakland privacy	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+office of governor	1	IL	1	IL	no		witness slip on SB 315: Proponent	
+office of illinois attorney general	1	IL	1	IL	no		witness slip on SB 315: Proponent	
+omidyar network	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+parents television and media council	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+parents together action	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+partnership for new york city	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+porn free colorado	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+public employees federation	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+public interest privacy center	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+real estate board of new york	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+rights4girls	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+safe ai future	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+scorecard	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+screen actors guild american federation of television and radio artists	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+secure ai future	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+seiu califonia	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+self	1	IL	1	IL	no		witness slip on SB 315: Opponent	
+signals network	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+silicon valley leadership group	1	CA	1	CA	no	listed in opposition in a legislative analysis of SB 53		
+tech nyc	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+tech oversight california	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+techequity action	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+techne ai	1	IL	1	IL	no		witness slip on SB 315: Proponent	
+tiktok	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+trevi digital assets fund	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+tusk montgomery philanthropies	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+university of california	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+upstate united	1	NY	1	NY	no			lobbying report (bi-monthly) naming the RAISE Act
+young people s alliance	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+youth leadership institute	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+youth power project	1	CA	1	CA	no	listed in support in a legislative analysis of SB 53		
+economic security project	0		1	NY	no			lobbying registration (no bill printed)
+transparency coalition action fund	0		1	IL	no		lobbying registration (no bill printed)	

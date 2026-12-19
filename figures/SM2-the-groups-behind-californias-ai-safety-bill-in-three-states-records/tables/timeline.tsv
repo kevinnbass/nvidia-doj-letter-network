@@ -1,0 +1,19 @@
+# dated facts in order; a period is dated by its first day; a register year by Jan. 1 of that year
+date	state	what	source
+2025-01-01	IL	Encode: first printed registration (lobbying registration (no bill printed); ENCODE AI CORPORATION (in-house); BILLEN, ADAM)	lake.qd_il_lobby_9xbi_x7x8 lobbyist_id 13079
+2025-01-01	IL	Secure AI Project: first printed registration (lobbying registration (no bill printed); CORNERSTONE GOVERNMENT AFFAIRS for SECURE AI PROJECT; BURKE,)	lake.qd_il_lobby_9xbi_x7x8 lobbyist_id 13254
+2025-01-01	NY	Secure AI Project: first printed record naming the bill (lobbying report (bi-monthly) naming the RAISE Act; A6453; O'Donnell & Associates, LLC)	pages/ny/state_t9kf_2025_bills_grouped.json form_submission_id 715729 (array item 3)
+2025-01-07	CA	SB 53 introduced	SL8 entry dates.tsv (print of 2025-01-07)
+2025-01-24	IL	SB 315 filed in the Illinois Senate	SM1 entry act_dates.tsv
+2025-02-06	NY	Secure AI Project: first printed registration (lobbying registration (no bill printed); O'Donnell & Associates, LLC; AI Safety)	lake.ny_lobby_se5j_cmbb 792104-13-1739307523816-1739307522206-75
+2025-02-27	CA	Economic Security California Action: first printed record naming the bill (named as source or sponsor in a legislative analysis of SB 53; source/sponsor)	pages/ca/ANALYSIS__2025-02-27__Senate_Governmental_Organization__id_382673.docx paragraph 128
+2025-02-27	CA	Encode: first printed record naming the bill (named as source or sponsor in a legislative analysis of SB 53; source/sponsor)	pages/ca/ANALYSIS__2025-02-27__Senate_Governmental_Organization__id_382673.docx paragraph 129
+2025-02-27	CA	Secure AI Project: first printed record naming the bill (named as source or sponsor in a legislative analysis of SB 53; source/sponsor)	pages/ca/ANALYSIS__2025-02-27__Senate_Governmental_Organization__id_382673.docx paragraph 127
+2025-05-01	NY	Encode: first printed record naming the bill (lobbying report (bi-monthly) naming the RAISE Act; A6453; in-house)	pages/ny/state_t9kf_2025_bills_grouped.json form_submission_id 736754 (array item 403)
+2025-05-09	NY	Encode: first printed registration (lobbying registration (no bill printed); Encode AI Corporation; AI Safety)	lake.ny_lobby_se5j_cmbb 806100-2-1746816967675-1746816919715-550
+2025-09-29	CA	SB 53 approved by the Governor (Chapter 138, Statutes of 2025)	SL8 entry dates.tsv
+2026-05-13	IL	Encode: first printed record naming the bill (witness slip on SB 315: Proponent; Sunny Gandhi; Executive)	pages/il/il_sb315_slips_export_210927.dat line 6
+2026-05-13	IL	Secure AI Project: first printed record naming the bill (witness slip on SB 315: Proponent; Scott Wisor; Executive)	pages/il/il_sb315_slips_export_210927.dat line 4
+2026-05-21	IL	SB 315 passed the Senate, 52-5	SM1 entry act_dates.tsv
+2026-05-27	IL	SB 315 passed the House, 110-0	SM1 entry act_dates.tsv
+2026-07-06	IL	SB 315 approved by the Governor (Public Act 104-0538)	SM1 entry act_dates.tsv

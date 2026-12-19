@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "filing": "anthropic_series_a.html",
+ "filing_sha256": "afd8699ba1a43f26370a060b244a6b87a451f861700ba7a351ffd0d37aee1b69",
+ "page_block_chars": [
+  0,
+  136389
+ ],
+ "page_foot_as_found": null,
+ "context": "TheSeriesAroundwasledbyJaanTallinn,technologyinvestorandco-founderofSkype.TheroundincludedparticipationfromJamesMcClave,DustinMoskovitz,theCenterforEmergingRiskResearch,EricSchmidt,andothers.",
+ "marks": [
+  "TheSeriesAroundwasledbyJaanTallinn"
+ ],
+ "size": [
+  2237,
+  326
+ ]
+}

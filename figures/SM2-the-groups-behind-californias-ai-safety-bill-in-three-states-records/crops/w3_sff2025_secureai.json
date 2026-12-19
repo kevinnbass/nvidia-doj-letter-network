@@ -1,0 +1,19 @@
+{
+ "ok": true,
+ "filing": "sff_2025_recommendations.html",
+ "filing_sha256": "dd3ab7e64561576ec6691622c5de45f60a09dc608644ac5b864eea0c060f2db2",
+ "page_block_chars": [
+  0,
+  104942
+ ],
+ "page_foot_as_found": null,
+ "context": "JaanTallinnSecureAIProjectMain:$33,000Freedom:$331,000Fairness:$19,000Mean:$0$383,000Speculation:($520,000)\u2020SecureAIProject,Inc.Generalsupport",
+ "marks": [
+  "$383,000",
+  "JaanTallinn"
+ ],
+ "size": [
+  1262,
+  923
+ ]
+}

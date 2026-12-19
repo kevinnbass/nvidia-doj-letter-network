@@ -1,0 +1,31 @@
+id	sentence	rests_on
+C01	California names three groups as the source of its AI safety bill: Economic Security California Action, Encode and Secure AI Project.	tables/ca_source_by_analysis.tsv (rows marked yes); pages/ca/*.docx
+C02	The three stand together as source or sponsor in 9 of the 14 analyses of SB 53 held.	tables/ca_source_by_analysis.tsv; record/numbers.json ca_source_all_three, ca_analyses
+C03	7 organisations stand in a record that names the bill in California, Illinois and New York: Encode, Secure AI Project, Anthropic, Chamber of Progress, Future of Life Institute, OpenAI, TechNet.	tables/presence_counts.tsv (n_states_naming_the_bill = 3)
+C04	Of the three named sources, 2 are in all three States' records that name the bill: Encode and Secure AI Project.	tables/presence_counts.tsv
+C05	By the rule, 7 organisations are in all three States' records, 6 in two, 123 in one.	tables/presence_rule.tsv; tables/presence_counts.tsv
+C06	Economic Security California Action is in California's record only (CA).	tables/presence_counts.tsv
+C07	Cal-Access files ECONOMIC SECURITY CA ACTION and ECONOMIC SECURITY PROJECT ACTION under one filer number, 1416323.	tables/lake_ca_f635_rows.tsv (filer_id 1416323)
+C08	Secure AI Project's New York reports name the RAISE Act in 6 periods of 2025: Jan/Feb, July/Aug, Mar/Apr, May/June, Nov/Dec, Sep/Oct.	tables/presence.tsv NY rows; pages/ny/state_t9kf_2025_bills_grouped.json
+C09	Those reports list Assemblymember Alex Bores (True) and Senator Andrew Gounardes (True) among the parties lobbied.	pages/ny/*.json party_name
+C10	10 people are printed in-house for the same employer on both the Illinois and the New York registers: Anthropic 1; Encode 3; Secure AI Project 6.	tables/people.tsv
+C11	The industry side on the same registers: TechNet 0 on both; OpenAI 0 on both; Chamber of Progress 0 on both.	tables/people_base_rate.tsv
+C12	Scott Wisor (Secure AI Project) signed SB 315 slips on 2026-05-13 (Proponent), 2026-05-20 (No Position On Merits) and 2026-05-26 (Proponent); Sunny Gandhi (Encode) on 2026-05-13 and 2026-05-26 (Proponent).	tables/people.tsv dated_acts_printed; pages/il/*.dat
+C13	The Survival and Flourishing Fund's 2025 page recommends $516,000 for Encode AI Corporation and $383,000 for Secure AI Project, Inc. (together $899,000).	tables/funders.tsv; page kept outside the entry (record/third_party_pages.tsv)
+C14	SFF's 2025 page prints 82 recommendations totalling $32,955,950.	tables/funders_base_rate.tsv
+C15	SFF's 2024 page recommends $50,000 to March On Foundation for General support of Encode Justice.	tables/funders.tsv
+C17	The Survival and Flourishing Fund's 2025 page names its funder: "the Funder (Jaan Tallinn)".	tables/own_words.tsv; sff_2025_recommendations.html (kept outside the entry); crops/w4_sff2025_funder_line.png
+C18	Anthropic's news page of May 28, 2021 says: "The Series A round was led by Jaan Tallinn, technology investor and co-founder of Skype."	tables/name_beside_name.tsv; anthropic_series_a.html (kept outside the entry); crops/w5b_anthropic_series_a_two_sentences.png
+C19	Secure AI Project's return for 2024 (Form 990-EZ) prints revenue of $195,025.	tables/lake_irs_990ez_secure_ai_project.tsv (IRS bulk e-file data, object_id 202513189349205566; a database copy of the return)
+C16	The funders of Economic Security Project Action printed on IRS returns (tax years 2020-2024) include Open Society Policy Center Inc, Children's Equity Fund and Hopewell Fund.	tables/funders.tsv; lake.irs_990_grants_canonical
+Q20	Secure AI Project: "Thanks in part to our work and the work of many others, they are now required to publish such protocols and to follow them if they operate in California, Illinois, or New York."	tables/own_words.tsv; secureai_about.html text line 27
+Q21	Secure AI Project: "Our work is funded by individual donors and nonprofit institutions who believe in our mission."	tables/own_words.tsv; secureai_about.html text line 29
+Q22	Secure AI Project: "We do not accept corporate funding or funds from foreign governments."	tables/own_words.tsv; secureai_about.html text line 29
+Q23	Encode: "Encode advocates for laws, builds coalitions, and influences leaders to ensure AI is a force for good."	tables/own_words.tsv; encode_home.html text line 23
+Q24	Encode: "Encode has a strict policy against accepting funding from corporations, foreign governments, or executives at frontier AI companies."	tables/own_words.tsv; encode_who.html text line 85
+Q25	Encode: "Our funders include foundations like the Responsible Technology Youth Power Fund, the Heising-Simons Foundation, the Survival and Flourishing Fund, the Archewell Foundation, the We Are Family Foundation, the Future of Life Institute, and America’s Promise Alliance as well as private donors including rank-and-file employees at the frontier AI companies."	tables/own_words.tsv; encode_who.html text line 86
+Q26	Economic Security California Action: "We’re working to build an inclusive and resilient economy so all Californians can thrive."	tables/own_words.tsv; esca_home.html text line 8
+Q27	Secure AI Project (its page for Becky White): "She previously served as the Legislative Director for New York State Senator Andrew Gounardes"	tables/own_words.tsv; becky-white.html text line 26
+Q28	Secure AI Project (its page for Becky White): "passing the RAISE Act with former Assemblymember Alex Bores in 2025"	tables/own_words.tsv; becky-white.html text line 26
+Q29	Survival and Flourishing Fund (its 2025 recommendations page): "Some of the recommendations below might not be finalized as grants if they are logistically difficult or time-consuming for the Funder (Jaan Tallinn) to finalize for some reason."	tables/own_words.tsv; sff_2025_recommendations.html text line 116
+Q30	Anthropic (its news page of May 28, 2021): "The Series A round was led by Jaan Tallinn, technology investor and co-founder of Skype."	tables/own_words.tsv; anthropic_series_a.html text line 45

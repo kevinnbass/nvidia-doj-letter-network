@@ -1,0 +1,14 @@
+# sums of tables/funders.tsv by funder, group and label (only within one label)
+funder	group	label	rows	sum_usd
+OPEN SOCIETY POLICY CENTER INC	Economic Security (Project Action, as printed)	grant paid	2	1300000
+CHILDREN'S EQUITY FUND	Economic Security (Project Action, as printed)	grant paid	4	1000000
+Survival and Flourishing Fund	Encode	recommended	2	566000
+Survival and Flourishing Fund	Secure AI Project	recommended	1	383000
+Hopelab Foundation Inc	Encode	grant paid	3	300000
+Future of Life Institute	Encode	recommended	1	250000
+HOPEWELL FUND	Economic Security (Project Action, as printed)	grant paid	1	178000
+THE HEISING-SIMONS ACTION FUND	Economic Security (Project Action, as printed)	grant paid	1	100000
+THE HEISING-SIMONS ACTION FUND	Encode	grant paid	1	100000
+SIXTEEN THIRTY FUND	Economic Security (Project Action, as printed)	grant paid	1	50000
+CARE IN ACTION INC	Economic Security (Project Action, as printed)	grant paid	1	30000
+THE BATTERY FOUNDATION	Economic Security (Project Action, as printed)	grant paid	1	10000
