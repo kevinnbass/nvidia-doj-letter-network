@@ -1,0 +1,19 @@
+{
+ "source": "BILLS-119s5061is.pdf",
+ "source_sha256": "fa80a93eeebb3c0b19c0bfb93f8ec517f695b54579550e882e411ae61c24db21",
+ "page": 15,
+ "dpi": 400,
+ "mark": "Not later than 21 calendar days before a provider introduces into interstate or foreign commerce a frontier artificial intelligence model, the provider shall make available to the Artificial Intelligence Security Center,",
+ "context": "Not later than 21 calendar days before a provider introduces into interstate or foreign commerce a frontier artificial intelligence model, the provider shall make available to the Artificial Intelligence Security Center,",
+ "marked_words_in_text_layer": ".—Not later than 21 calendar days before a pro- vider introduces into interstate or foreign commerce a frontier artificial intelligence model, the provider shall make available to the Artificial Intelligence Security Cen- ter,",
+ "box_px": [
+  689,
+  829,
+  2750,
+  1522
+ ],
+ "crop_size": [
+  2061,
+  693
+ ]
+}

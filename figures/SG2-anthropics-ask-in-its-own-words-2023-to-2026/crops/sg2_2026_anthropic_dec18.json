@@ -1,0 +1,15 @@
+{
+ "page": "expanding-safeguards-ai-research.html",
+ "page_sha256": "5b305a6c1b8b9bd4e36080be3a810126594ccbc5fd652d19e4c3d766db2fac94",
+ "paragraph_text": "These steps are voluntary. We would prefer them not to be: we support laws that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases.",
+ "marked": "we support laws that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases.",
+ "clip_css_px": {
+  "x": 216.484375,
+  "y": 5586.875,
+  "w": 752,
+  "h": 105.890625
+ },
+ "scale": 2,
+ "viewport_css_px": 1200,
+ "resources_read_live": 0
+}

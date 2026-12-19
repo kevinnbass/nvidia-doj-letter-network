@@ -1,0 +1,22 @@
+{
+ "source": "body.html",
+ "source_sha256": "daab17c69813c726675fb74cf576adcc02501b7c46db742cf23735a9839d9f80",
+ "viewport_css_px": 760,
+ "scale": 3,
+ "serif_css": true,
+ "mark": "Putting a Secure Development Framework transparency requirement into law would not only standardize industry best practices without setting them in stone, it would also ensure that the disclosures (which are now voluntary) could not be withdrawn in the future as models become more powerful.",
+ "context": "Putting a Secure Development Framework transparency requirement into law would not only standardize industry best practices without setting them in stone, it would also ensure that the disclosures (which are now voluntary) could not be withdrawn in the future as models become more powerful.",
+ "marked": "Putting a Secure Development Framework transparency requirement into law would not only standardize industry best practices without setting them in stone, it would also ensure that the disclosures (which are now voluntary) could not be withdrawn in the future as models become more powerful.",
+ "clip_css_px": {
+  "x": 18,
+  "y": 2171.28125,
+  "w": 724,
+  "h": 153
+ },
+ "crop_size": [
+  2172,
+  459
+ ],
+ "scripts_removed": true,
+ "network": "refused"
+}

@@ -1,0 +1,4 @@
+Ladder runs, round 3 (python3 -I build/ladder.py --scratch <empty folder> --pages <the saved pages, held outside the entry>), MANIFEST.sha256 3289db0d44726ef9e0a0916d6ba682e5b3089b5fec809d7fc1bc94b686e0c437
+run 1 2026-12-19T07:12:05Z exit 0 ladder: PASS (38 checks)
+run 2 2026-12-19T07:12:07Z exit 0 ladder: PASS (38 checks)
+run 3 2026-12-19T07:12:08Z exit 0 ladder: PASS (38 checks)

@@ -1,0 +1,4 @@
+measure	value	source
+days from the first sentence (2023-07-25) to the last (2026-12-18)	1242	sg2_steps.tsv date column
+whole years and months from the first sentence to the last	3 years, 4 months	computed from the two dates: 2023-07-25 + 3 years 4 months = 2026-11-25; 23 days more to 2026-12-18
+steps on the card	3	sg2_steps.tsv

@@ -1,0 +1,19 @@
+{
+ "source": "amodei_testimony_2023-07-25.pdf",
+ "source_sha256": "2f76f9360f8dc743aa83bc1e621777bcd7151622cb45fa91f1d90a13b7ca23b0",
+ "page": 5,
+ "dpi": 400,
+ "mark": "legislation could go further by mandating these tests for all models and requiring that they pass according to certain standards before deployment.",
+ "context": "The recent voluntary commitments announced by the White House commit some companies (including Anthropic) to do this type of testing, but legislation could go further by mandating these tests for all models and requiring that they pass according to certain standards before deployment.",
+ "marked_words_in_text_layer": "legislation could go further by mandating these tests for all models and requiring that they pass according to certain standards before deployment.",
+ "box_px": [
+  650,
+  2723,
+  3036,
+  3078
+ ],
+ "crop_size": [
+  2386,
+  355
+ ]
+}

@@ -1,0 +1,534 @@
+bioguide	member_key	name	party	chamber	state
+A000055	aderholt	Robert B. Aderholt	R	House	AL
+A000148	auchincloss	Jake Auchincloss	D	House	MA
+A000369	amodei	Mark E. Amodei	R	House	NV
+A000370	adams	Alma S. Adams	D	House	NC
+A000371	aguilar	Pete Aguilar	D	House	CA
+A000372	allen	Rick W. Allen	R	House	GA
+A000375	arrington	Jodey C. Arrington	R	House	TX
+A000379	alford	Mark Alford	R	House	MO
+A000380	amo	Gabe Amo	D	House	RI
+A000381	ansari	Yassamin Ansari	D	House	AZ
+A000382	alsobrooks	Angela D. Alsobrooks	D	Senate	MD
+A000383	armstrong	Alan Armstrong	R	Senate	OK
+B000490	bishop	Sanford D. Bishop, Jr.	D	House	GA
+B000668	bentz	Cliff Bentz	R	House	OR
+B000740	bice	Stephanie I. Bice	R	House	OK
+B000825	boebert	Lauren Boebert	R	House	CO
+B001230	baldwin	Tammy Baldwin	D	Senate	WI
+B001236	boozman	John Boozman	R	Senate	AR
+B001243	blackburn	Marsha Blackburn	R	Senate	TN
+B001257	bilirakis	Gus M. Bilirakis	R	House	FL
+B001260	buchanan	Vern Buchanan	R	House	FL
+B001261	barrasso	John Barrasso	R	Senate	WY
+B001267	bennet	Michael F. Bennet	D	Senate	CO
+B001277	blumenthal	Richard Blumenthal	D	Senate	CT
+B001278	bonamici	Suzanne Bonamici	D	House	OR
+B001281	beatty	Joyce Beatty	D	House	OH
+B001282	barr	Andy Barr	R	House	KY
+B001285	brownley	Julia Brownley	D	House	CA
+B001287	bera	Ami Bera	D	House	CA
+B001288	booker	Cory A. Booker	D	Senate	NJ
+B001291	babin	Brian Babin	R	House	TX
+B001292	beyer	Donald S. Beyer, Jr.	D	House	VA
+B001295	bost	Mike Bost	R	House	IL
+B001296	boyle	Brendan F. Boyle	D	House	PA
+B001298	bacon	Don Bacon	R	House	NE
+B001299	banks	Jim Banks	R	Senate	IN
+B001300	barragan	Nanette Diaz Barragán	D	House	CA
+B001301	bergman	Jack Bergman	R	House	MI
+B001302	biggs	Andy Biggs	R	House	AZ
+B001303	bluntrochester	Lisa Blunt Rochester	D	Senate	DE
+B001305	budd	Ted Budd	R	Senate	NC
+B001306	balderson	Troy Balderson	R	House	OH
+B001307	baird	James R. Baird	R	House	IN
+B001309	burchett	Tim Burchett	R	House	TN
+B001313	brown	Shontel M. Brown	D	House	OH
+B001314	bean	Aaron Bean	R	House	FL
+B001315	budzinski	Nikki Budzinski	D	House	IL
+B001316	burlison	Eric Burlison	R	House	MO
+B001317	brecheen	Josh Brecheen	R	House	OK
+B001318	balint	Becca Balint	D	House	VT
+B001319	britt	Katie Boyd Britt	R	Senate	AL
+B001321	barrett	Tom Barrett	R	House	MI
+B001322	baumgartner	Michael Baumgartner	R	House	WA
+B001323	begich	Nicholas J. Begich III	R	House	AK
+B001324	bell	Wesley Bell	D	House	MO
+B001325	biggs-sc	Sheri Biggs	R	House	SC
+B001326	bynum	Janelle S. Bynum	D	House	OR
+B001327	bresnahan	Robert P. Bresnahan, Jr.	R	House	PA
+B001328	blair	Everton Blair Jr.	D	House	GA
+C000059	calvert	Ken Calvert	R	House	CA
+C000127	cantwell	Maria Cantwell	D	Senate	WA
+C000537	clyburn	James E. Clyburn	D	House	SC
+C000880	crapo	Mike Crapo	R	Senate	ID
+C001035	collins	Susan M. Collins	R	Senate	ME
+C001039	cammack	Kat Cammack	R	House	FL
+C001047	capito	Shelley Moore Capito	R	Senate	WV
+C001051	carter-tx	John R. Carter	R	House	TX
+C001053	cole	Tom Cole	R	House	OK
+C001055	case	Ed Case	D	House	HI
+C001056	cornyn	John Cornyn	R	Senate	TX
+C001059	costa	Jim Costa	D	House	CA
+C001061	cleaver	Emanuel Cleaver	D	House	MO
+C001063	cuellar	Henry Cuellar	D	House	TX
+C001066	castor	Kathy Castor	D	House	FL
+C001067	clarke	Yvette D. Clarke	D	House	NY
+C001068	cohen	Steve Cohen	D	House	TN
+C001069	courtney	Joe Courtney	D	House	CT
+C001072	carson	André Carson	D	House	IN
+C001075	cassidy	Bill Cassidy	R	Senate	LA
+C001080	chu	Judy Chu	D	House	CA
+C001087	crawford	"Eric A. ""Rick"" Crawford"	R	House	AR
+C001088	coons	Christopher A. Coons	D	Senate	DE
+C001091	castro	Joaquin Castro	D	House	TX
+C001095	cotton	Tom Cotton	R	Senate	AR
+C001096	cramer	Kevin Cramer	R	Senate	ND
+C001098	cruz	Ted Cruz	R	Senate	TX
+C001101	clark	Katherine M. Clark	D	House	MA
+C001103	carter-ga	"Earl L. ""Buddy"" Carter"	R	House	GA
+C001108	comer	James Comer	R	House	KY
+C001110	correa	J. Luis Correa	D	House	CA
+C001112	carbajal	Salud O. Carbajal	D	House	CA
+C001113	masto	Catherine Cortez Masto	D	Senate	NV
+C001114	curtis	John R. Curtis	R	Senate	UT
+C001115	cloud	Michael Cloud	R	House	TX
+C001116	clyde	Andrew S. Clyde	R	House	GA
+C001117	casten	Sean Casten	D	House	IL
+C001118	cline	Ben Cline	R	House	VA
+C001119	craig	Angie Craig	D	House	MN
+C001120	crenshaw	Dan Crenshaw	R	House	TX
+C001121	crow	Jason Crow	D	House	CO
+C001123	cisneros	Gilbert Ray Cisneros, Jr.	D	House	CA
+C001125	carter	Troy A. Carter	D	House	LA
+C001126	carey	Mike Carey	R	House	OH
+C001129	collins-ga	Mike Collins	R	House	GA
+C001130	crockett	Jasmine Crockett	D	House	TX
+C001131	casar	Greg Casar	D	House	TX
+C001132	crane	Elijah Crane	R	House	AZ
+C001133	ciscomani	Juan Ciscomani	R	House	AZ
+C001136	conaway	Herbert C. Conaway, Jr.	D	House	NJ
+C001137	crank	Jeff Crank	R	House	CO
+D000032	donalds	Byron Donalds	R	House	FL
+D000096	davis-il	Danny K. Davis	D	House	IL
+D000197	degette	Diana DeGette	D	House	CO
+D000216	delauro	Rosa L. DeLauro	D	House	CT
+D000230	davis	Donald G. Davis	D	House	NC
+D000399	doggett	Lloyd Doggett	D	House	TX
+D000530	deluzio	Christopher R. Deluzio	D	House	PA
+D000563	durbin	Richard J. Durbin	D	Senate	IL
+D000594	lacruz	Monica De La Cruz	R	House	TX
+D000600	diazbalart	Mario Diaz-Balart	R	House	FL
+D000616	desjarlais	Scott DesJarlais	R	House	TN
+D000617	delbene	Suzan K. DelBene	D	House	WA
+D000618	daines	Steve Daines	R	Senate	MT
+D000622	duckworth	Tammy Duckworth	D	Senate	IL
+D000623	desaulnier	Mark DeSaulnier	D	House	CA
+D000624	dingell	Debbie Dingell	D	House	MI
+D000626	davidson	Warren Davidson	R	House	OH
+D000628	dunn	Neal P. Dunn	R	House	FL
+D000629	davids	Sharice Davids	D	House	KS
+D000631	dean	Madeleine Dean	D	House	PA
+D000634	downing	Troy Downing	R	House	MT
+D000635	dexter	Maxine Dexter	D	House	OR
+E000071	ellzey	Jake Ellzey	R	House	TX
+E000235	ezell	Mike Ezell	R	House	MS
+E000246	edwards	Chuck Edwards	R	House	NC
+E000294	emmer	Tom Emmer	R	House	MN
+E000295	ernst	Joni Ernst	R	Senate	IA
+E000296	evans	Dwight Evans	D	House	PA
+E000297	espaillat	Adriano Espaillat	D	House	NY
+E000298	estes	Ron Estes	R	House	KS
+E000299	escobar	Veronica Escobar	D	House	TX
+E000300	evans-co	Gabe Evans	R	House	CO
+E000301	elfreth	Sarah Elfreth	D	House	MD
+F000110	fields	Cleo Fields	D	House	LA
+F000246	fallon	Pat Fallon	R	House	TX
+F000446	feenstra	Randy Feenstra	R	House	IA
+F000450	foxx	Virginia Foxx	R	House	NC
+F000454	foster	Bill Foster	D	House	IL
+F000459	fleischmann	"Charles J. ""Chuck"" Fleischmann"	R	House	TN
+F000462	frankel	Lois Frankel	D	House	FL
+F000463	fischer	Deb Fischer	R	Senate	NE
+F000466	fitzpatrick	Brian K. Fitzpatrick	R	House	PA
+F000468	fletcher	Lizzie Fletcher	D	House	TX
+F000469	fulcher	Russ Fulcher	R	House	ID
+F000470	fischbach	Michelle Fischbach	R	House	MN
+F000471	fitzgerald	Scott Fitzgerald	R	House	WI
+F000472	franklin	Scott Franklin	R	House	FL
+F000474	flood	Mike Flood	R	House	NE
+F000475	finstad	Brad Finstad	R	House	MN
+F000476	frost	Maxwell Frost	D	House	FL
+F000477	foushee	Valerie P. Foushee	D	House	NC
+F000478	fry	Russell Fry	R	House	SC
+F000479	fetterman	John Fetterman	D	Senate	PA
+F000480	fong	Vince Fong	R	House	CA
+F000481	figures	Shomari Figures	D	House	AL
+F000482	fedorchak	Julie Fedorchak	R	House	ND
+F000483	friedman	Laura Friedman	D	House	CA
+F000484	fine	Randy Fine	R	House	FL
+F000485	fuller	Clay Fuller	R	House	GA
+G000386	grassley	Chuck Grassley	R	Senate	IA
+G000546	graves	Sam Graves	R	House	MO
+G000553	green	Al Green	D	House	TX
+G000555	gillibrand	Kirsten E. Gillibrand	D	Senate	NY
+G000558	guthrie	Brett Guthrie	R	House	KY
+G000559	garamendi	John Garamendi	D	House	CA
+G000565	gosar	Paul A. Gosar	R	House	AZ
+G000568	griffith	H. Morgan Griffith	R	House	VA
+G000574	gallego	Ruben Gallego	D	Senate	AZ
+G000576	grothman	Glenn Grothman	R	House	WI
+G000581	gonzalez	Vicente Gonzalez	D	House	TX
+G000583	gottheimer	Josh Gottheimer	D	House	NJ
+G000585	gomez	Jimmy Gomez	D	House	CA
+G000586	garcia	"Jesús G. ""Chuy"" García"	D	House	IL
+G000587	garcia-tx	Sylvia R. Garcia	D	House	TX
+G000589	gooden	Lance Gooden	R	House	TX
+G000591	guest	Michael Guest	R	House	MS
+G000592	golden	Jared F. Golden	D	House	ME
+G000593	gimenez	Carlos A. Gimenez	R	House	FL
+G000597	garbarino	Andrew R. Garbarino	R	House	NY
+G000598	garcia-ca	Robert Garcia	D	House	CA
+G000599	goldman-ny	Daniel S. Goldman	D	House	NY
+G000600	perez	Marie Gluesenkamp Perez	D	House	WA
+G000601	goldman	Craig A. Goldman	R	House	TX
+G000602	gillen	Laura Gillen	D	House	NY
+G000603	gill	Brandon Gill	R	House	TX
+G000604	goodlander	Maggie Goodlander	D	House	NH
+G000605	gray	Adam Gray	D	House	CA
+G000606	grijalva	Adelita S. Grijalva	D	House	AZ
+G000607	gallagher	James Gallagher	R	House	CA
+G000608	graham	Darline Graham	R	Senate	SC
+H000273	hickenlooper	John W. Hickenlooper	D	Senate	CO
+H000601	hagerty	Bill Hagerty	R	Senate	TN
+H000874	hoyer	Steny H. Hoyer	D	House	MD
+H001042	hirono	Mazie K. Hirono	D	Senate	HI
+H001046	heinrich	Martin Heinrich	D	Senate	NM
+H001047	himes	James A. Himes	D	House	CT
+H001052	harris	Andy Harris	R	House	MD
+H001058	huizenga	Bill Huizenga	R	House	MI
+H001061	hoeven	John Hoeven	R	Senate	ND
+H001066	horsford	Steven Horsford	D	House	NV
+H001067	hudson	Richard Hudson	R	House	NC
+H001068	huffman	Jared Huffman	D	House	CA
+H001072	hill	J. French Hill	R	House	AR
+H001076	hassan	Margaret Wood Hassan	D	Senate	NH
+H001077	higgins	Clay Higgins	R	House	LA
+H001079	hydesmith	Cindy Hyde-Smith	R	Senate	MS
+H001081	hayes	Jahana Hayes	D	House	CT
+H001082	hern	Kevin Hern	R	House	OK
+H001085	houlahan	Chrissy Houlahan	D	House	PA
+H001086	harshbarger	Diana Harshbarger	R	House	TN
+H001089	hawley	Josh Hawley	R	Senate	MO
+H001090	harder	Josh Harder	D	House	CA
+H001091	hinson	Ashley Hinson	R	House	IA
+H001093	houchin	Erin Houchin	R	House	IN
+H001094	hoyle	Val T. Hoyle	D	House	OR
+H001095	hunt	Wesley Hunt	R	House	TX
+H001096	hageman	Harriet M. Hageman	R	House	WY
+H001098	hamadeh	Abraham J. Hamadeh	R	House	AZ
+H001099	haridopolos	Mike Haridopolos	R	House	FL
+H001100	hurd	Jeff Hurd	R	House	CO
+H001101	harrigan	Pat Harrigan	R	House	NC
+H001102	harris-nc	Mark Harris	R	House	NC
+H001104	husted	Jon Husted	R	Senate	OH
+I000056	issa	Darrell Issa	R	House	CA
+I000058	ivey	Glenn Ivey	D	House	MD
+J000288	johnson-ga	"Henry C. ""Hank"" Johnson, Jr."	D	House	GA
+J000289	jordan	Jim Jordan	R	House	OH
+J000293	johnson	Ron Johnson	R	Senate	WI
+J000294	jeffries	Hakeem S. Jeffries	D	House	NY
+J000295	joyce	David P. Joyce	R	House	OH
+J000298	jayapal	Pramila Jayapal	D	House	WA
+J000299	johnson-la	Mike Johnson	R	House	LA
+J000301	johnson-sd	Dusty Johnson	R	House	SD
+J000302	joyce-pa	John Joyce	R	House	PA
+J000304	jackson-tx	Ronny Jackson	R	House	TX
+J000305	jacobs	Sara Jacobs	D	House	CA
+J000307	james	John James	R	House	MI
+J000309	jackson	Jonathan L. Jackson	D	House	IL
+J000310	johnson-tx	Julie Johnson	D	House	TX
+J000311	jack	Brian Jack	R	House	GA
+J000312	justice	James C. Justice	R	Senate	WV
+K000009	kaptur	Marcy Kaptur	D	House	OH
+K000367	klobuchar	Amy Klobuchar	D	Senate	MN
+K000375	keating	William R. Keating	D	House	MA
+K000376	kelly-pa	Mike Kelly	R	House	PA
+K000377	kelly	Mark Kelly	D	Senate	AZ
+K000383	king	Angus S., Jr. King	I	Senate	ME
+K000384	kaine	Tim Kaine	D	Senate	VA
+K000385	kelly-il	Robin L. Kelly	D	House	IL
+K000388	kelly-ms	Trent Kelly	R	House	MS
+K000389	khanna	Ro Khanna	D	House	CA
+K000391	krishnamoorthi	Raja Krishnamoorthi	D	House	IL
+K000392	kustoff	David Kustoff	R	House	TN
+K000393	kennedy	John Kennedy	R	Senate	LA
+K000394	kim	Andy Kim	D	Senate	NJ
+K000397	kim-ca	Young Kim	R	House	CA
+K000398	kean	Thomas H. Kean, Jr.	R	House	NJ
+K000399	kiggans	Jennifer A. Kiggans	R	House	VA
+K000400	kamlagerdove	Sydney Kamlager-Dove	D	House	CA
+K000401	kiley	Kevin Kiley	I	House	CA
+K000402	kennedy-ny	Timothy M. Kennedy	D	House	NY
+K000403	kennedy-ut	Mike Kennedy	R	House	UT
+K000405	knott	Brad Knott	R	House	NC
+L000273	fernandez	Teresa Leger Fernandez	D	House	NM
+L000397	lofgren	Zoe Lofgren	D	House	CA
+L000491	lucas	Frank D. Lucas	R	House	OK
+L000557	larson	John B. Larson	D	House	CT
+L000560	larsen	Rick Larsen	D	House	WA
+L000562	lynch	Stephen F. Lynch	D	House	MA
+L000566	latta	Robert E. Latta	R	House	OH
+L000570	lujan	Ben Ray Luján	D	Senate	NM
+L000571	lummis	Cynthia M. Lummis	R	Senate	WY
+L000575	lankford	James Lankford	R	Senate	OK
+L000577	lee-ut	Mike Lee	R	Senate	UT
+L000582	lieu	Ted Lieu	D	House	CA
+L000583	loudermilk	Barry Loudermilk	R	House	GA
+L000585	lahood	Darin LaHood	R	House	IL
+L000590	lee	Susie Lee	D	House	NV
+L000593	levin	Mike Levin	D	House	CA
+L000595	letlow	Julia Letlow	R	House	LA
+L000596	luna	Anna Paulina Luna	R	House	FL
+L000597	lee-fl	Laurel M. Lee	R	House	FL
+L000598	lalota	Nick LaLota	R	House	NY
+L000599	lawler	Michael Lawler	R	House	NY
+L000600	langworthy	Nicholas A. Langworthy	R	House	NY
+L000601	landsman	Greg Landsman	D	House	OH
+L000602	lee-pa	Summer L. Lee	D	House	PA
+L000603	luttrell	Morgan Luttrell	R	House	TX
+L000606	latimer	George Latimer	D	House	NY
+L000607	liccardo	Sam T. Liccardo	D	House	CA
+M000133	markey	Edward J. Markey	D	Senate	MA
+M000194	mace	Nancy Mace	R	House	SC
+M000312	mcgovern	James P. McGovern	D	House	MA
+M000317	malliotakis	Nicole Malliotakis	R	House	NY
+M000355	mcconnell	Mitch McConnell	R	Senate	KY
+M000687	mfume	Kweisi Mfume	D	House	MD
+M000871	mann	Tracey Mann	R	House	KS
+M000934	moran-ks	Jerry Moran	R	Senate	KS
+M001111	murray	Patty Murray	D	Senate	WA
+M001136	mcclain	Lisa C. McClain	R	House	MI
+M001137	meeks	Gregory W. Meeks	D	House	NY
+M001143	mccollum	Betty McCollum	D	House	MN
+M001153	murkowski	Lisa Murkowski	R	Senate	AK
+M001157	mccaul	Michael T. McCaul	R	House	TX
+M001160	moore-wi	Gwen Moore	D	House	WI
+M001163	matsui	Doris O. Matsui	D	House	CA
+M001169	murphy	Christopher Murphy	D	Senate	CT
+M001176	merkley	Jeff Merkley	D	Senate	OR
+M001177	mcclintock	Tom McClintock	R	House	CA
+M001184	massie	Thomas Massie	R	House	KY
+M001188	meng	Grace Meng	D	House	NY
+M001194	moolenaar	John R. Moolenaar	R	House	MI
+M001196	moulton	Seth Moulton	D	House	MA
+M001198	marshall	Roger Marshall	R	Senate	KS
+M001199	mast	Brian J. Mast	R	House	FL
+M001204	meuser	Daniel Meuser	R	House	PA
+M001205	miller	Carol D. Miller	R	House	WV
+M001206	morelle	Joseph D. Morelle	D	House	NY
+M001208	mcbath	Lucy McBath	D	House	GA
+M001210	murphy-nc	Gregory F. Murphy	R	House	NC
+M001211	miller-il	Mary E. Miller	R	House	IL
+M001212	moore	Barry Moore	R	House	AL
+M001213	moore-ut	Blake D. Moore	R	House	UT
+M001214	mrvan	Frank J. Mrvan	D	House	IN
+M001215	millermeeks	Mariannette Miller-Meeks	R	House	IA
+M001216	mills	Cory Mills	R	House	FL
+M001217	moskowitz	Jared Moskowitz	D	House	FL
+M001218	mccormick-ga	Richard McCormick	R	House	GA
+M001220	mcgarvey	Morgan McGarvey	D	House	KY
+M001222	miller-oh	Max L. Miller	R	House	OH
+M001223	magaziner	Seth Magaziner	D	House	RI
+M001224	moran	Nathaniel Moran	R	House	TX
+M001225	mullin	Kevin Mullin	D	House	CA
+M001226	menendez	Robert Menendez	D	House	NJ
+M001227	mcclellan	Jennifer L. McClellan	D	House	VA
+M001228	maloy	Celeste Maloy	R	House	UT
+M001229	mciver	LaMonica McIver	D	House	NJ
+M001230	mackenzie	Ryan Mackenzie	R	House	PA
+M001231	mannion	John W. Mannion	D	House	NY
+M001232	delaney	April McClain Delaney	D	House	MD
+M001233	messmer	Mark B. Messmer	R	House	IN
+M001234	morrison	Kelly Morrison	D	House	MN
+M001235	moore-wv	Riley M. Moore	R	House	WV
+M001236	moore-nc	Tim Moore	R	House	NC
+M001237	rivet	Kristen McDonald Rivet	D	House	MI
+M001238	mcbride	Sarah McBride	D	House	DE
+M001239	mcguire	John J. McGuire III	R	House	VA
+M001240	mcdowell	Addison P. McDowell	R	House	NC
+M001241	min	Dave Min	D	House	CA
+M001242	moreno	Bernie Moreno	R	Senate	OH
+M001243	mccormick	David McCormick	R	Senate	PA
+M001244	moody	Ashley Moody	R	Senate	FL
+M001245	menefee	Christian D. Menefee	D	House	TX
+M001246	mejia	Analilia Mejia	D	House	NJ
+N000002	nadler	Jerrold Nadler	D	House	NY
+N000015	neal	Richard E. Neal	D	House	MA
+N000026	nehls	Troy E. Nehls	R	House	TX
+N000188	norcross	Donald Norcross	D	House	NJ
+N000189	newhouse	Dan Newhouse	R	House	WA
+N000190	norman	Ralph Norman	R	House	SC
+N000191	neguse	Joe Neguse	D	House	CO
+N000193	nunn	Zachary Nunn	R	House	IA
+O000019	obernolte	Jay Obernolte	R	House	CA
+O000086	owens	Burgess Owens	R	House	UT
+O000172	ocasiocortez	Alexandria Ocasio-Cortez	D	House	NY
+O000173	omar	Ilhan Omar	D	House	MN
+O000174	ossoff	Jon Ossoff	D	Senate	GA
+O000175	ogles	Andrew Ogles	R	House	TN
+O000176	olszewski	Johnny Olszewski, Jr.	D	House	MD
+O000177	onder	Robert F. Onder, Jr.	R	House	MO
+P000034	pallone	Frank Pallone, Jr.	D	House	NJ
+P000048	pfluger	August Pfluger	R	House	TX
+P000145	padilla	Alex Padilla	D	Senate	CA
+P000197	pelosi	Nancy Pelosi	D	House	CA
+P000595	peters-mi	Gary C. Peters	D	Senate	MI
+P000597	pingree	Chellie Pingree	D	House	ME
+P000603	paul	Rand Paul	R	Senate	KY
+P000605	perry	Scott Perry	R	House	PA
+P000607	pocan	Mark Pocan	D	House	WI
+P000608	peters	Scott H. Peters	D	House	CA
+P000609	palmer	Gary J. Palmer	R	House	AL
+P000613	panetta	Jimmy Panetta	D	House	CA
+P000614	pappas	Chris Pappas	D	House	NH
+P000617	pressley	Ayanna Pressley	D	House	MA
+P000620	pettersen	Brittany Pettersen	D	House	CO
+P000621	pou	Nellie Pou	D	House	NJ
+P000622	patronis	Jimmy Patronis	R	House	FL
+Q000023	quigley	Mike Quigley	D	House	IL
+R000122	reed	Jack Reed	D	Senate	RI
+R000305	ross	Deborah K. Ross	D	House	NC
+R000395	rogers-ky	Harold Rogers	R	House	KY
+R000575	rogers	Mike Rogers	R	House	AL
+R000579	ryan	Patrick Ryan	D	House	NY
+R000584	risch	James E. Risch	R	Senate	ID
+R000599	ruiz	Raul Ruiz	D	House	CA
+R000603	rouzer	David Rouzer	R	House	NC
+R000605	rounds	Mike Rounds	R	Senate	SD
+R000606	raskin	Jamie Raskin	D	House	MD
+R000608	rosen	Jacky Rosen	D	Senate	NV
+R000609	rutherford	John H. Rutherford	R	House	FL
+R000610	reschenthaler	Guy Reschenthaler	R	House	PA
+R000612	rose	John W. Rose	R	House	TN
+R000614	roy	Chip Roy	R	House	TX
+R000617	ramirez	Delia C. Ramirez	D	House	IL
+R000618	ricketts	Pete Ricketts	R	Senate	NE
+R000619	rulli	Michael A. Rulli	R	House	OH
+R000620	rivas	Luz M. Rivas	D	House	CA
+R000621	randall	Emily Randall	D	House	WA
+R000622	riley	Josh Riley	D	House	NY
+S000033	sanders	Bernard Sanders	I	Senate	VT
+S000148	schumer	Charles E. Schumer	D	Senate	NY
+S000168	salazar	Maria Elvira Salazar	R	House	FL
+S000185	scott-va	"Robert C. ""Bobby"" Scott"	D	House	VA
+S000250	sessions	Pete Sessions	R	House	TX
+S000344	sherman	Brad Sherman	D	House	CA
+S000510	smith	Adam Smith	D	House	WA
+S000522	smith-nj	Christopher H. Smith	R	House	NJ
+S000929	spartz	Victoria Spartz	R	House	IN
+S001145	schakowsky	Janice D. Schakowsky	D	House	IL
+S001148	simpson	Michael K. Simpson	R	House	ID
+S001150	schiff	Adam B. Schiff	D	Senate	CA
+S001156	sanchez	Linda T. Sánchez	D	House	CA
+S001159	strickland	Marilyn Strickland	D	House	WA
+S001172	smith-ne	Adrian Smith	R	House	NE
+S001176	scalise	Steve Scalise	R	House	LA
+S001181	shaheen	Jeanne Shaheen	D	Senate	NH
+S001183	schweikert	David Schweikert	R	House	AZ
+S001184	scott	Tim Scott	R	Senate	SC
+S001185	sewell	Terri A. Sewell	D	House	AL
+S001188	stutzman	Marlin A. Stutzman	R	House	IN
+S001189	scott-ga	Austin Scott	R	House	GA
+S001190	schneider	Bradley Scott Schneider	D	House	IL
+S001194	schatz	Brian Schatz	D	Senate	HI
+S001195	smith-mo	Jason Smith	R	House	MO
+S001196	stefanik	Elise M. Stefanik	R	House	NY
+S001198	sullivan	Dan Sullivan	R	Senate	AK
+S001199	smucker	Lloyd Smucker	R	House	PA
+S001200	soto	Darren Soto	D	House	FL
+S001201	suozzi	Thomas R. Suozzi	D	House	NY
+S001203	smith-mn	Tina Smith	D	Senate	MN
+S001205	scanlon	Mary Gay Scanlon	D	House	PA
+S001208	slotkin	Elissa Slotkin	D	Senate	MI
+S001211	stanton	Greg Stanton	D	House	AZ
+S001212	stauber	Pete Stauber	R	House	MN
+S001213	steil	Bryan Steil	R	House	WI
+S001214	steube	W. Gregory Steube	R	House	FL
+S001215	stevens	Haley M. Stevens	D	House	MI
+S001216	schrier	Kim Schrier	D	House	WA
+S001217	scott-fl	Rick Scott	R	Senate	FL
+S001218	stansbury	Melanie A. Stansbury	D	House	NM
+S001220	strong	Dale W. Strong	R	House	AL
+S001221	scholten	Hillary J. Scholten	D	House	MI
+S001223	sykes	Emilia Strong Sykes	D	House	OH
+S001224	self	Keith Self	R	House	TX
+S001225	sorensen	Eric Sorensen	D	House	IL
+S001226	salinas	Andrea Salinas	D	House	OR
+S001227	schmitt	Eric Schmitt	R	Senate	MO
+S001228	schmidt	Derek Schmidt	R	House	KS
+S001229	shreve	Jefferson Shreve	R	House	IN
+S001230	subramanyam	Suhas Subramanyam	D	House	VA
+S001231	simon	Lateefah Simon	D	House	CA
+S001232	sheehy	Tim Sheehy	R	Senate	MT
+T000165	tiffany	Thomas P. Tiffany	R	House	WI
+T000193	thompson	Bennie G. Thompson	D	House	MS
+T000250	thune	John Thune	R	Senate	SD
+T000278	tuberville	Tommy Tuberville	R	Senate	AL
+T000460	thompson-ca	Mike Thompson	D	House	CA
+T000463	turner	Michael R. Turner	R	House	OH
+T000467	thompson-pa	Glenn Thompson	R	House	PA
+T000468	titus	Dina Titus	D	House	NV
+T000469	tonko	Paul Tonko	D	House	NY
+T000472	takano	Mark Takano	D	House	CA
+T000474	torres	Norma J. Torres	D	House	CA
+T000476	tillis	Thom Tillis	R	Senate	NC
+T000478	tenney	Claudia Tenney	R	House	NY
+T000480	timmons	William R. Timmons IV	R	House	SC
+T000481	tlaib	Rashida Tlaib	D	House	MI
+T000482	trahan	Lori Trahan	D	House	MA
+T000486	torres-ny	Ritchie Torres	D	House	NY
+T000487	tokuda	Jill N. Tokuda	D	House	HI
+T000488	thanedar	Shri Thanedar	D	House	MI
+T000490	taylor	David J. Taylor	R	House	OH
+T000491	tran	Derek Tran	D	House	CA
+U000040	underwood	Lauren Underwood	D	House	IL
+V000081	velazquez	Nydia M. Velázquez	D	House	NY
+V000128	vanhollen	Chris Van Hollen	D	Senate	MD
+V000129	valadao	David G. Valadao	R	House	CA
+V000130	vargas	Juan Vargas	D	House	CA
+V000131	veasey	Marc A. Veasey	D	House	TX
+V000133	vandrew	Jefferson Van Drew	R	House	NJ
+V000134	vanduyne	Beth Van Duyne	R	House	TX
+V000135	vanorden	Derrick Van Orden	R	House	WI
+V000136	vasquez	Gabe Vasquez	D	House	NM
+V000138	vindman	Eugene Simon Vindman	D	House	VA
+V000139	vanepps	Matt Van Epps	R	House	TN
+W000187	waters	Maxine Waters	D	House	CA
+W000437	wicker	Roger F. Wicker	R	Senate	MS
+W000779	wyden	Ron Wyden	D	Senate	OR
+W000788	williams	Nikema Williams	D	House	GA
+W000790	warnock	Raphael G. Warnock	D	Senate	GA
+W000795	wilson-sc	Joe Wilson	R	House	SC
+W000797	schultz	Debbie Wasserman Schultz	D	House	FL
+W000798	walberg	Tim Walberg	R	House	MI
+W000800	welch	Peter Welch	D	Senate	VT
+W000802	whitehouse	Sheldon Whitehouse	D	Senate	RI
+W000804	wittman	Robert J. Wittman	R	House	VA
+W000805	warner	Mark R. Warner	D	Senate	VA
+W000806	webster	Daniel Webster	R	House	FL
+W000808	wilson	Frederica S. Wilson	D	House	FL
+W000809	womack	Steve Womack	R	House	AR
+W000812	wagner	Ann Wagner	R	House	MO
+W000814	weber	Randy K. Weber, Sr.	R	House	TX
+W000816	williams-tx	Roger Williams	R	House	TX
+W000817	warren	Elizabeth Warren	D	Senate	MA
+W000821	westerman	Bruce Westerman	R	House	AR
+W000822	coleman	Bonnie Watson Coleman	D	House	NJ
+W000829	wied	Tony Wied	R	House	WI
+W000830	whitesides	George Whitesides	D	House	CA
+W000831	walkinshaw	James R. Walkinshaw	D	House	VA
+W000832	wahab	Aisha Wahab	D	House	CA
+Y000064	young	Todd Young	R	Senate	IN
+Y000067	yakym	Rudy Yakym III	R	House	IN
+Z000018	zinke	Ryan K. Zinke	R	House	MT

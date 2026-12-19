@@ -1,0 +1,5 @@
+file	repository_path	sha256	what_it_gives
+employee_gifts.tsv	figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv	51c04345f18d64855807933a39adf72dc45670139dd8ee45ab23f8b71a721ff8	the employees line: gifts from people who name Anthropic, the members table corrected on Dec. 18, 2026 (reports received through Dec. 9, 2026)
+anthropac_gifts.tsv	data/money/anthropac_gifts.tsv	09ec25ca32b28dd71f272e5f94dc1483260969a9c7bc41bf92b8d274108ca37c	Anthropic's PAC line: AnthroPAC's own reports (gifts through Sept. 30, 2026)
+anthropic_lobbyist_gifts.tsv	data/money/anthropic_lobbyist_gifts.tsv	094483200eb018163985e066a89c0ae394ac9e594c1bd9a57388115710c28c77	the lobbyists line: lobbyists on Anthropic's reports (reports through June 30, 2026)
+members.tsv	data/members/members.tsv	0d5968a0f4c92d5fcf0c8488ec67c3f04d985fb862991c5129c43716a2717b2b	the 533 serving members: name, party, chamber, state

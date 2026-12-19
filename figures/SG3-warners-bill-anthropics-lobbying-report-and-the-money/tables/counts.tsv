@@ -1,0 +1,20 @@
+measure	value	source
+bill numbers named in the report (H.R. and S.)	18	filing.tsv bill_numbers (the filing API page)
+the report's spending for the whole quarter, dollars	2110000.00	filing.tsv expenses
+clients whose reports name S. 5061, through the third quarter of 2026	2	the census of lobbying reports filed at lda.gov through the third quarter of 2026, kept with the study (not held here): ANTHROPIC; NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES
+clients whose reports name H.R. 9925 (FRONTIER Act), through the third quarter of 2026	26	the census of lobbying reports filed at lda.gov through the third quarter of 2026, kept with the study (not held here)
+reports of Anthropic (in-house reports) naming S. 5061, through the third quarter of 2026	1	the census of lobbying reports filed at lda.gov through the third quarter of 2026, kept with the study (not held here)
+reports of Anthropic (outside firm reports) naming S. 5061, through the third quarter of 2026	0	the census of lobbying reports filed at lda.gov through the third quarter of 2026, kept with the study (not held here)
+reports of OpenAI naming S. 5061, through the third quarter of 2026	0	the census of lobbying reports filed at lda.gov through the third quarter of 2026, kept with the study (not held here)
+reports of Google (and Alphabet) naming S. 5061, through the third quarter of 2026	0	the census of lobbying reports filed at lda.gov through the third quarter of 2026, kept with the study (not held here)
+reports of Microsoft naming S. 5061, through the third quarter of 2026	0	the census of lobbying reports filed at lda.gov through the third quarter of 2026, kept with the study (not held here)
+reports of Meta naming S. 5061, through the third quarter of 2026	0	the census of lobbying reports filed at lda.gov through the third quarter of 2026, kept with the study (not held here)
+reports of Amazon naming S. 5061, through the third quarter of 2026	0	the census of lobbying reports filed at lda.gov through the third quarter of 2026, kept with the study (not held here)
+reports of Nvidia naming S. 5061, through the third quarter of 2026	0	the census of lobbying reports filed at lda.gov through the third quarter of 2026, kept with the study (not held here)
+reports of xAI (and X Corp.) naming S. 5061, through the third quarter of 2026	0	the census of lobbying reports filed at lda.gov through the third quarter of 2026, kept with the study (not held here)
+reports of Apple naming S. 5061, through the third quarter of 2026	0	the census of lobbying reports filed at lda.gov through the third quarter of 2026, kept with the study (not held here)
+Mark R. Warner's rank by money from Anthropic's side since 2025 among members in the study table	5	inputs/keeper/sg1_mirror.tsv
+members in the study table	533	inputs/keeper/sg1_mirror.tsv
+largest recipient of all members (on none of the six bills)	ricketts 237500.00	inputs/keeper/sg1_mirror.tsv
+of the six bills, introduced in the fourth quarter of 2026, when no filed report could yet name them	2	six_bills.tsv introduced column (S. 5856, H.R. 10981); H.R. 11157 is also of the fourth quarter but not one of the six
+of the six bills, introduced in the last week of the third quarter of 2026	1	six_bills.tsv (S. 5576, Sept. 29)

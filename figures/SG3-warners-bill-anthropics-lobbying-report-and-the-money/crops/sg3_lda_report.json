@@ -1,0 +1,22 @@
+{
+ "source": "lda_d0b9f104_print.html",
+ "source_sha256": "aed1ed64fc012677ec815509b63b0a13734405e5130c70a7ea72815ba1ff1cbe",
+ "viewport_css_px": 560,
+ "scale": 3,
+ "serif_css": false,
+ "mark": "S.5061 - Secure A.I. Development Act of 2026",
+ "context": "S.5061 - Secure A.I. Development Act of 2026; provisions related to Artificial Intelligence",
+ "marked": "S.5061 - Secure A.I. Development Act of 2026",
+ "clip_css_px": {
+  "x": -2,
+  "y": 1294.1875,
+  "w": 564,
+  "h": 62
+ },
+ "crop_size": [
+  1680,
+  186
+ ],
+ "scripts_removed": true,
+ "network": "refused"
+}

@@ -1,0 +1,5 @@
+file	sha256	address	read_utc	what
+originals/BILLS-119s5061is.pdf	fa80a93eeebb3c0b19c0bfb93f8ec517f695b54579550e882e411ae61c24db21	https://www.govinfo.gov/content/pkg/BILLS-119s5061is/pdf/BILLS-119s5061is.pdf	2026-12-19T06:50:08Z	S. 5061 as introduced, printed bill (PDF)
+originals/BILLS-119s5061is.xml	c5525fd857b9944c8ad0d0d6b73273819ce85229b2dfe0878438fb81a3cc9794	https://www.govinfo.gov/content/pkg/BILLS-119s5061is/xml/BILLS-119s5061is.xml	2026-12-19T06:12:23Z	S. 5061 as introduced, bill text (XML)
+originals/lda_d0b9f104_print.html	aed1ed64fc012677ec815509b63b0a13734405e5130c70a7ea72815ba1ff1cbe	https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/	2026-12-09T00:26:24Z	Anthropic's lobbying report, third quarter of 2026: its print page at lda.gov
+originals/lda_d0b9f104_api.json	60aa7fd08bd2b233ec7e164792262ec8e0c9c15d584d92a2f37490dafd5c74df	https://lda.gov/api/v1/filings/d0b9f104-2212-4fcc-8304-5c978c366768/	2026-12-19T06:39:12Z	the same report: its page in the lda.gov API
