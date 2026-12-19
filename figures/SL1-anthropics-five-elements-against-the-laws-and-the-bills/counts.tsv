@@ -1,0 +1,14 @@
+row	label	group	full_marks	half_marks	pending_cells	of
+CA_SB53	California SB 53	state	0	1	0	5
+NY_S6953B	New York RAISE, signed 2025 (S6953-B)	state	0	2	0	5
+NY_RAISE	New York RAISE, as replaced 2026 (S8828)	state	0	1	0	5
+IL_SB315	Illinois SB 315	state	0	1	0	5
+CA_SB1047	California SB 1047 (2024)	earlier	0	2	0	5
+S5856	S. 5856	federal	3	1	0	5
+HR9925	H.R. 9925	federal	0	3	0	5
+S5576	S. 5576	federal	0	2	0	5
+HR10981	H.R. 10981	federal	0	2	0	5
+S2938	S. 2938	federal	0	1	0	5
+S5061	S. 5061	federal	0	0	0	5
+HR9965	H.R. 9965	federal	0	1	0	5
+HR11157	H.R. 11157	federal	0	0	0	5

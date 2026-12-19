@@ -1,0 +1,76 @@
+{
+ "crop": "card4_element_1",
+ "document": "Dario Amodei, \"We Must Pace the Frontier, Part 2\" (essay)",
+ "address": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+ "date_as_printed": "November 2026",
+ "saved_copy_sha256": "e287f9492b6815a088513da5e9543d299f4e59321d626fe38c2c9117cd569222",
+ "rendering_sha256": "63163bc3fe8c28e7749a647647437a08a641e49422b19f8261cd66bd5c1d53a3",
+ "rendered_page": 2,
+ "sentence_marked": "Companies should be required to complete risk assessments (including for alignment, monitoring, and security risks) each time they commence training or internal deployment of a new frontier model, and publicly disclose serious incidents attributed to that model.",
+ "how_cut": "the saved HTML rendered in headless Chrome (network blocked) to PDF; that PDF page rendered by pdftoppm at 300 dpi; each printed line holding the sentence cut at its word boxes (pdftotext -bbox-layout); the marked words under a translucent highlight multiplied over the pixels (build/card.py line_crops)",
+ "lines": [
+  {
+   "file": "card4_element_1_1.png",
+   "width_px": 2046,
+   "height_px": 61,
+   "word_gaps_px": [
+    89,
+    143,
+    272,
+    326,
+    538,
+    715,
+    831,
+    1069,
+    1215,
+    1274,
+    1453,
+    1505,
+    1701,
+    1788
+   ]
+  },
+  {
+   "file": "card4_element_1_2.png",
+   "width_px": 2068,
+   "height_px": 60,
+   "word_gaps_px": [
+    222,
+    293,
+    518,
+    765,
+    850,
+    1020,
+    1144,
+    1248,
+    1349,
+    1448,
+    1677,
+    1845,
+    1899
+   ]
+  },
+  {
+   "file": "card4_element_1_3.png",
+   "width_px": 2162,
+   "height_px": 61,
+   "word_gaps_px": [
+    252,
+    307,
+    341,
+    437,
+    600,
+    749,
+    834,
+    1011,
+    1184,
+    1338,
+    1531,
+    1735,
+    1787,
+    1874,
+    2024
+   ]
+  }
+ ]
+}

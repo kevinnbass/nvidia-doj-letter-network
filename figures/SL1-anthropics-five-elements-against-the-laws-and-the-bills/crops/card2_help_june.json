@@ -1,0 +1,80 @@
+{
+ "crop": "card2_help_june",
+ "document": "Dario Amodei, \"Policy on the AI Exponential\" (essay)",
+ "address": "https://darioamodei.com/post/policy-on-the-ai-exponential",
+ "date_as_printed": "June 2026",
+ "saved_copy_sha256": "d17b9fd35e621e39070ddacb788b928e8d0ec6dab9fa6d26ff10dd0444efcf96",
+ "rendering_sha256": "89fea89319b47d5f3adfb64ec70c6fcfe23788cd10235fd13fd97b0f4e97ea5b",
+ "rendered_page": 3,
+ "sentence_marked": "Thus, in 2025, Anthropic supported transparency legislation, helping to pass SB 53 in California, RAISE in NY, SB 315 in Illinois (in early 2026),",
+ "how_cut": "the saved HTML rendered in headless Chrome (network blocked) to PDF; that PDF page rendered by pdftoppm at 300 dpi; each printed line holding the sentence cut at its word boxes (pdftotext -bbox-layout); the marked words under a translucent highlight multiplied over the pixels (build/card.py line_crops)",
+ "lines": [
+  {
+   "file": "card2_help_june_1.png",
+   "width_px": 2184,
+   "height_px": 61,
+   "word_gaps_px": [
+    272,
+    395,
+    455,
+    559,
+    611,
+    754,
+    877,
+    1098,
+    1149,
+    1342,
+    1468,
+    1541,
+    1651,
+    1886,
+    2005,
+    2129
+   ]
+  },
+  {
+   "file": "card2_help_june_2.png",
+   "width_px": 2244,
+   "height_px": 60,
+   "word_gaps_px": [
+    127,
+    341,
+    551,
+    819,
+    1052,
+    1215,
+    1266,
+    1365,
+    1438,
+    1501,
+    1552,
+    1780,
+    1937,
+    1988,
+    2079,
+    2153
+   ]
+  },
+  {
+   "file": "card2_help_june_3.png",
+   "width_px": 1803,
+   "height_px": 60,
+   "word_gaps_px": [
+    55,
+    209,
+    277,
+    390,
+    532,
+    616,
+    848,
+    919,
+    954,
+    1222,
+    1403,
+    1452,
+    1526,
+    1677
+   ]
+  }
+ ]
+}

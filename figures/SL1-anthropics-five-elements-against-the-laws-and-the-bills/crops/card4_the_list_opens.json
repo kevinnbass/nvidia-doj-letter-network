@@ -1,0 +1,33 @@
+{
+ "crop": "card4_the_list_opens",
+ "document": "Dario Amodei, \"We Must Pace the Frontier, Part 2\" (essay)",
+ "address": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+ "date_as_printed": "November 2026",
+ "saved_copy_sha256": "e287f9492b6815a088513da5e9543d299f4e59321d626fe38c2c9117cd569222",
+ "rendering_sha256": "63163bc3fe8c28e7749a647647437a08a641e49422b19f8261cd66bd5c1d53a3",
+ "rendered_page": 2,
+ "sentence_marked": "I believe that effective AI safety legislation should have at least 5 central elements:",
+ "how_cut": "the saved HTML rendered in headless Chrome (network blocked) to PDF; that PDF page rendered by pdftoppm at 300 dpi; each printed line holding the sentence cut at its word boxes (pdftotext -bbox-layout); the marked words under a translucent highlight multiplied over the pixels (build/card.py line_crops)",
+ "lines": [
+  {
+   "file": "card4_the_list_opens_1.png",
+   "width_px": 1678,
+   "height_px": 61,
+   "word_gaps_px": [
+    33,
+    190,
+    277,
+    462,
+    526,
+    658,
+    879,
+    1025,
+    1132,
+    1180,
+    1284,
+    1322,
+    1470
+   ]
+  }
+ ]
+}

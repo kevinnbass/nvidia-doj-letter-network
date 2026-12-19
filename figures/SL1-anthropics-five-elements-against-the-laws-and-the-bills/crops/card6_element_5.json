@@ -1,0 +1,79 @@
+{
+ "crop": "card6_element_5",
+ "document": "Dario Amodei, \"We Must Pace the Frontier, Part 2\" (essay)",
+ "address": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+ "date_as_printed": "November 2026",
+ "saved_copy_sha256": "e287f9492b6815a088513da5e9543d299f4e59321d626fe38c2c9117cd569222",
+ "rendering_sha256": "63163bc3fe8c28e7749a647647437a08a641e49422b19f8261cd66bd5c1d53a3",
+ "rendered_page": 3,
+ "sentence_marked": "To implement (b), legislation could direct a qualified agency (such as CAISSI) to implement a set of capability thresholds and safety/security requirements, and block the training or deployment of models which don’t meet these requirements.",
+ "how_cut": "the saved HTML rendered in headless Chrome (network blocked) to PDF; that PDF page rendered by pdftoppm at 300 dpi; each printed line holding the sentence cut at its word boxes (pdftotext -bbox-layout); the marked words under a translucent highlight multiplied over the pixels (build/card.py line_crops)",
+ "lines": [
+  {
+   "file": "card6_element_5_1.png",
+   "width_px": 1986,
+   "height_px": 61,
+   "word_gaps_px": [
+    91,
+    190,
+    244,
+    343,
+    419,
+    479,
+    584,
+    648,
+    874,
+    958,
+    1178,
+    1302,
+    1428,
+    1463,
+    1653,
+    1807,
+    1928
+   ]
+  },
+  {
+   "file": "card6_element_5_2.png",
+   "width_px": 2014,
+   "height_px": 60,
+   "word_gaps_px": [
+    191,
+    243,
+    469,
+    504,
+    572,
+    626,
+    836,
+    1054,
+    1138,
+    1442,
+    1728,
+    1813,
+    1937
+   ]
+  },
+  {
+   "file": "card6_element_5_3.png",
+   "width_px": 2162,
+   "height_px": 60,
+   "word_gaps_px": [
+    172,
+    226,
+    475,
+    529,
+    686,
+    820,
+    938,
+    1047,
+    1162,
+    1448,
+    1549,
+    1711,
+    1835,
+    1895,
+    1954
+   ]
+  }
+ ]
+}

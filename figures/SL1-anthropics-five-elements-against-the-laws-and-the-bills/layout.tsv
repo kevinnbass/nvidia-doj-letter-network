@@ -1,0 +1,238 @@
+card	kind	x	y	size	text
+card1	text	135	110	70	SAFEGUARDS, BY LAW
+card1	text	135	256	90	Dario Amodei, Anthropic's chief executive, lists five things an AI
+card1	text	135	351	90	safety law should do. The three state laws Amodei says Anthropic
+card1	text	135	446	90	helped pass do none in full. A bill in Congress would do three.
+card1	text	181	551	160	0 of 5
+card1	text	648.265625	581	70	in each of the three state
+card1	text	648.265625	655	70	laws
+card1	text	1560	551	160	3 of 5
+card1	text	2027.265625	581	70	S. 5856, the MONITOR Act
+card1	text	2027.265625	655	70	(+1 in part)
+card1	text	135	789	70	Columns: 1 Risk assessment · 2 Testing, with power to block · 3 Embedded evaluators ·
+card1	text	135	866	70	4 Waiting period before self-improvement · 5 Pacing the frontier
+card1	text	209	955	70	its text does it
+card1	text	809	955	70	part of it ("+" in the count)
+card1	text	1889	955	70	neither
+card1	text	1039	1051	76	1
+card1	text	1159	1051	76	2
+card1	text	1279	1051	76	3
+card1	text	1399	1051	76	4
+card1	text	1519	1051	76	5
+card1	text	1619	1051	70	Of 5
+card1	text	1769	1051	70	Anthropic, by document
+card1	text	135	1163	70	STATE LAWS ITS CHIEF EXECUTIVE SAYS ANTHROPIC HELPED PASS
+card1	text	135	1251	70	California SB 53
+card1	mark	1059	1319	0	CA_SB53:E1:half
+card1	mark	1179	1319	0	CA_SB53:E2:empty
+card1	mark	1299	1319	0	CA_SB53:E3:empty
+card1	mark	1419	1319	0	CA_SB53:E4:empty
+card1	mark	1539	1319	0	CA_SB53:E5:empty
+card1	text	1619	1275	76	0
+card1	text	1669	1283	70	+1
+card1	text	1769	1251	70	Amodei: "helping to pass";
+card1	text	1769	1325	70	Anthropic: "endorsing"
+card1	text	135	1419	70	New York RAISE, signed
+card1	text	135	1493	70	2025 (S6953-B)
+card1	mark	1059	1487	0	NY_S6953B:E1:half
+card1	mark	1179	1487	0	NY_S6953B:E2:half
+card1	mark	1299	1487	0	NY_S6953B:E3:empty
+card1	mark	1419	1487	0	NY_S6953B:E4:empty
+card1	mark	1539	1487	0	NY_S6953B:E5:empty
+card1	text	1619	1443	76	0
+card1	text	1669	1451	70	+2
+card1	text	1769	1419	70	Amodei: "helping to pass" RAISE
+card1	text	1769	1493	70	(no version named)
+card1	text	135	1587	70	New York RAISE, as
+card1	text	135	1661	70	replaced 2026 (S8828)
+card1	mark	1059	1655	0	NY_RAISE:E1:half
+card1	mark	1179	1655	0	NY_RAISE:E2:empty
+card1	mark	1299	1655	0	NY_RAISE:E3:empty
+card1	mark	1419	1655	0	NY_RAISE:E4:empty
+card1	mark	1539	1655	0	NY_RAISE:E5:empty
+card1	text	1619	1611	76	0
+card1	text	1669	1619	70	+1
+card1	text	1769	1587	70	Amodei: "helping to pass" RAISE
+card1	text	1769	1661	70	(no version named)
+card1	text	135	1755	70	Illinois SB 315
+card1	mark	1059	1786	0	IL_SB315:E1:half
+card1	mark	1179	1786	0	IL_SB315:E2:empty
+card1	mark	1299	1786	0	IL_SB315:E3:empty
+card1	mark	1419	1786	0	IL_SB315:E4:empty
+card1	mark	1539	1786	0	IL_SB315:E5:empty
+card1	text	1619	1742	76	0
+card1	text	1669	1750	70	+1
+card1	text	1769	1755	70	Amodei: "helping to pass"
+card1	text	135	1853	70	AN EARLIER CALIFORNIA BILL THAT HELD MORE, VETOED SEPT. 29, 2024
+card1	text	135	1941	70	California SB 1047 (2024)
+card1	mark	1059	1972	0	CA_SB1047:E1:half
+card1	mark	1179	1972	0	CA_SB1047:E2:half
+card1	mark	1299	1972	0	CA_SB1047:E3:empty
+card1	mark	1419	1972	0	CA_SB1047:E4:empty
+card1	mark	1539	1972	0	CA_SB1047:E5:empty
+card1	text	1619	1928	76	0
+card1	text	1669	1936	70	+2
+card1	text	1769	1941	70	Anthropic's letters of 2024: below
+card1	text	135	2035	70	SB 1047: both letters predate the enrolled text. July 23, 2024, what its Aug. 21 letter calls
+card1	text	135	2113	70	"a Support if Amended letter": "Anthropic does not support SB 1047 in its current form."
+card1	text	135	2191	70	Aug. 21, 2024: "In our assessment the new SB 1047 is substantially improved, to the point
+card1	text	135	2269	70	where we believe its benefits likely outweigh its costs. However, we are not certain of this,
+card1	text	135	2347	70	and there are still some aspects of the bill which seem concerning or ambiguous to us."
+card1	text	135	2435	70	BILLS IN CONGRESS, AS INTRODUCED (SELECTED BILLS FOUND SO FAR)
+card1	text	135	2523	70	S. 5856
+card1	mark	1059	2554	0	S5856:E1:half
+card1	mark	1179	2554	0	S5856:E2:full
+card1	mark	1299	2554	0	S5856:E3:full
+card1	mark	1419	2554	0	S5856:E4:empty
+card1	mark	1539	2554	0	S5856:E5:full
+card1	text	1619	2510	76	3
+card1	text	1669	2518	70	+1
+card1	text	1769	2523	70	no page or statement names it
+card1	text	135	2617	70	H.R. 9925
+card1	mark	1059	2648	0	HR9925:E1:half
+card1	mark	1179	2648	0	HR9925:E2:half
+card1	mark	1299	2648	0	HR9925:E3:half
+card1	mark	1419	2648	0	HR9925:E4:empty
+card1	mark	1539	2648	0	HR9925:E5:empty
+card1	text	1619	2604	76	0
+card1	text	1669	2612	70	+3
+card1	text	1769	2617	70	lobbying report lists it; no position
+card1	text	135	2711	70	S. 5576
+card1	mark	1059	2742	0	S5576:E1:half
+card1	mark	1179	2742	0	S5576:E2:empty
+card1	mark	1299	2742	0	S5576:E3:empty
+card1	mark	1419	2742	0	S5576:E4:empty
+card1	mark	1539	2742	0	S5576:E5:half
+card1	text	1619	2698	76	0
+card1	text	1669	2706	70	+2
+card1	text	1769	2711	70	no page or statement names it
+card1	text	135	2805	70	H.R. 10981
+card1	mark	1059	2836	0	HR10981:E1:empty
+card1	mark	1179	2836	0	HR10981:E2:half
+card1	mark	1299	2836	0	HR10981:E3:empty
+card1	mark	1419	2836	0	HR10981:E4:empty
+card1	mark	1539	2836	0	HR10981:E5:half
+card1	text	1619	2792	76	0
+card1	text	1669	2800	70	+2
+card1	text	1769	2805	70	no page or statement names it
+card1	text	135	2899	70	S. 2938
+card1	mark	1059	2930	0	S2938:E1:empty
+card1	mark	1179	2930	0	S2938:E2:half
+card1	mark	1299	2930	0	S2938:E3:empty
+card1	mark	1419	2930	0	S2938:E4:empty
+card1	mark	1539	2930	0	S2938:E5:empty
+card1	text	1619	2886	76	0
+card1	text	1669	2894	70	+1
+card1	text	1769	2899	70	no page or statement names it
+card1	text	135	2993	70	H.R. 9965
+card1	mark	1059	3024	0	HR9965:E1:empty
+card1	mark	1179	3024	0	HR9965:E2:half
+card1	mark	1299	3024	0	HR9965:E3:empty
+card1	mark	1419	3024	0	HR9965:E4:empty
+card1	mark	1539	3024	0	HR9965:E5:empty
+card1	text	1619	2980	76	0
+card1	text	1669	2988	70	+1
+card1	text	1769	2993	70	no page or statement names it
+card1	text	135	3087	70	S. 5061
+card1	mark	1059	3118	0	S5061:E1:empty
+card1	mark	1179	3118	0	S5061:E2:empty
+card1	mark	1299	3118	0	S5061:E3:empty
+card1	mark	1419	3118	0	S5061:E4:empty
+card1	mark	1539	3118	0	S5061:E5:empty
+card1	text	1619	3074	76	0
+card1	text	1769	3087	70	lobbying report lists it; no position
+card1	text	135	3181	70	H.R. 11157
+card1	mark	1059	3212	0	HR11157:E1:empty
+card1	mark	1179	3212	0	HR11157:E2:empty
+card1	mark	1299	3212	0	HR11157:E3:empty
+card1	mark	1419	3212	0	HR11157:E4:empty
+card1	mark	1539	3212	0	HR11157:E5:empty
+card1	text	1619	3168	76	0
+card1	text	1769	3181	70	no page or statement names it
+card1	text	135	3271	70	Columns: Dario Amodei, "We Must Pace the Frontier, Part 2" (November 2026). New
+card1	text	135	3349	70	York's law is shown in both of its texts. California read in the legislature's official XML, not
+card1	text	135	3427	70	on a page image. S. 5856's pacing mark: deployment, not training. No Anthropic page or
+card1	text	135	3505	70	statement names any of the eight bills; its lobbying report for the third quarter of 2026 lists
+card1	text	135	3583	70	S. 5061 and H.R. 9925, without saying for or against.
+card2	text	135	110	70	SAFEGUARDS, BY LAW
+card2	text	135	262	96	Amodei says Anthropic helped pass SB 53, RAISE and SB 315,
+card2	text	135	365	96	and that it is time to go beyond transparency.
+card2	text	135	498	70	Dario Amodei, "Policy on the AI Exponential", darioamodei.com, June 2026 (rendered
+card2	text	135	578	70	page 3)
+card2	crop	100	670	2800	Dario Amodei, "Policy on the AI Exponential", darioamodei.com, June 2026 (rendered page 3)|h=652
+card2	text	135	1366	70	The same essay (rendered page 3)
+card2	crop	100	1458	2800	The same essay (rendered page 3)|h=436
+card2	text	135	1948	70	Rendered from the saved page (headless Chrome, network blocked); the first sentence
+card2	text	135	2026	70	goes on past the cut. A printed line too long for the card at a legible size is shown in two
+card2	text	135	2104	70	parts, one under the other.
+card3	text	135	110	70	SAFEGUARDS, BY LAW
+card3	text	135	262	96	New York's RAISE Act, as signed in 2025, barred a deployment at
+card3	text	135	365	96	unreasonable risk of critical harm. S8828, signed in 2026,
+card3	text	135	468	96	repeals that article and enacts a new one without the sentence.
+card3	text	135	601	70	S6953-B, signed Dec. 19, 2025 (Chapter 699): sec. 1421(2) (PDF page 4)
+card3	crop	100	693	2800	S6953-B, signed Dec. 19, 2025 (Chapter 699): sec. 1421(2) (PDF page 4)|h=270
+card3	text	135	1007	70	S8828, signed March 27, 2026 (Chapter 96): sec. 2 (PDF page 2)
+card3	crop	100	1099	2800	S8828, signed March 27, 2026 (Chapter 96): sec. 2 (PDF page 2)|h=820
+card3	text	135	1973	70	Both bills as the New York Senate's open legislation site serves them, 300 dpi. The
+card3	text	135	2051	70	Assembly's official pages print S6953-B "12/19/2025 SIGNED CHAP.699" and S8828
+card3	text	135	2129	70	"03/27/2026 SIGNED CHAP.96". S8828 holds no bar tied to risk; its sec. 1428(1) bars
+card3	text	135	2207	70	developing, deploying or operating a frontier model without a current disclosure statement
+card3	text	135	2285	70	on file. A printed line too long for the card at a legible size is shown in two parts, one under
+card3	text	135	2363	70	the other.
+card4	text	135	110	70	SAFEGUARDS, BY LAW
+card4	text	135	262	96	The list, on the page Dario Amodei published: five elements an AI
+card4	text	135	365	96	safety law should have.
+card4	text	135	498	70	The list opens
+card4	crop	100	590	2800	The list opens|h=220
+card4	text	135	854	70	1. Risk Assessment Requirements
+card4	crop	100	946	2800	1. Risk Assessment Requirements|h=656
+card4	text	135	1656	70	Dario Amodei, "We Must Pace the Frontier, Part 2", darioamodei.com, printed November
+card4	text	135	1734	70	2026; rendered from the saved page (headless Chrome, network blocked). A printed line
+card4	text	135	1812	70	too long for the card at a legible size is shown in two parts, one under the other.
+card5	text	135	110	70	SAFEGUARDS, BY LAW
+card5	text	135	262	96	Elements 2 and 3: mandatory testing with a power to block, and
+card5	text	135	365	96	embedded evaluators.
+card5	text	135	498	70	2. Testing and Auditing: the testing
+card5	crop	100	590	2800	2. Testing and Auditing: the testing|h=436
+card5	text	135	1070	70	2. Testing and Auditing: the power to block
+card5	crop	100	1162	2800	2. Testing and Auditing: the power to block|h=868
+card5	text	135	2074	70	3. Embedded Evaluators with Employee-Like Access
+card5	crop	100	2166	2800	3. Embedded Evaluators with Employee-Like Access|h=652
+card5	text	135	2872	70	Dario Amodei, "We Must Pace the Frontier, Part 2", darioamodei.com, printed November
+card5	text	135	2950	70	2026; rendered from the saved page (headless Chrome, network blocked). A printed line
+card5	text	135	3028	70	too long for the card at a legible size is shown in two parts, one under the other.
+card6	text	135	110	70	SAFEGUARDS, BY LAW
+card6	text	135	262	96	Elements 4 and 5: a waiting period before a model improves its
+card6	text	135	365	96	successors, and an agency that paces the frontier.
+card6	text	135	498	70	4. A Speed Limit to Prevent Full RSI
+card6	crop	100	590	2800	4. A Speed Limit to Prevent Full RSI|h=1134
+card6	text	135	1768	70	5. Pacing the Frontier
+card6	crop	100	1860	2800	5. Pacing the Frontier|h=652
+card6	text	135	2566	70	Dario Amodei, "We Must Pace the Frontier, Part 2", darioamodei.com, printed November
+card6	text	135	2644	70	2026; rendered from the saved page (headless Chrome, network blocked). A printed line
+card6	text	135	2722	70	too long for the card at a legible size is shown in two parts, one under the other.
+card7	text	135	110	70	SAFEGUARDS, BY LAW
+card7	text	135	262	96	The MONITOR Act, S. 5856, would bar deployment until an
+card7	text	135	365	96	independent evaluation is complete and the government
+card7	text	135	468	96	approves.
+card7	text	135	601	70	Element 2, testing with approval: sec. 9(a), the whole sentence (PDF page 75)
+card7	crop	100	693	2800	Element 2, testing with approval: sec. 9(a), the whole sentence (PDF page 75)|h=1294
+card7	text	135	2041	70	S. 5856, MONITOR Act, introduced Dec. 3, 2026 by Sen. Adam B. Schiff (D-CA); read
+card7	text	135	2119	70	twice and referred to the Committee on Commerce, Science, and Transportation (status
+card7	text	135	2197	70	file). Printed bill from govinfo.gov, 300 dpi.
+card8	text	135	110	70	SAFEGUARDS, BY LAW
+card8	text	135	262	96	Also in S. 5856: an emergency order that can halt training, a
+card8	text	135	365	96	resident monitor for each developer, agency standards.
+card8	text	135	498	70	Element 2: sec. 10(c)(1), an emergency order (PDF page 89)
+card8	crop	100	590	2800	Element 2: sec. 10(c)(1), an emergency order (PDF page 89)|h=461
+card8	text	135	1095	70	Element 3: sec. 8(a)(1) (PDF page 64)
+card8	crop	100	1187	2800	Element 3: sec. 8(a)(1) (PDF page 64)|h=370
+card8	text	135	1601	70	Element 5: sec. 4(a), agency standards (PDF page 25)
+card8	crop	100	1693	2800	Element 5: sec. 4(a), agency standards (PDF page 25)|h=368
+card8	text	135	2105	70	Element 5: sec. 9(f)(2)(A), a restriction names the standard; for deployment, not
+card8	text	135	2185	70	training (PDF page 80)
+card8	crop	100	2277	2800	Element 5: sec. 9(f)(2)(A), a restriction names the standard; for deployment, not training (PDF page 80)|h=180
+card8	text	135	2511	70	S. 5856, MONITOR Act, introduced Dec. 3, 2026 by Sen. Adam B. Schiff (D-CA); read
+card8	text	135	2589	70	twice and referred to the Committee on Commerce, Science, and Transportation (status
+card8	text	135	2667	70	file). The emergency order needs a finding of imminent risk of severe harm (sec. 10(b)(1)).
+card8	text	135	2745	70	Printed bill from govinfo.gov, 300 dpi.

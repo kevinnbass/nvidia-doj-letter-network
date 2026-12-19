@@ -1,0 +1,66 @@
+{
+ "crop": "card2_beyond",
+ "document": "Dario Amodei, \"Policy on the AI Exponential\" (essay)",
+ "address": "https://darioamodei.com/post/policy-on-the-ai-exponential",
+ "date_as_printed": "June 2026",
+ "saved_copy_sha256": "d17b9fd35e621e39070ddacb788b928e8d0ec6dab9fa6d26ff10dd0444efcf96",
+ "rendering_sha256": "89fea89319b47d5f3adfb64ec70c6fcfe23788cd10235fd13fd97b0f4e97ea5b",
+ "rendered_page": 3,
+ "sentence_marked": "It is time to go beyond transparency to more serious and binding regulation of AI.",
+ "how_cut": "the saved HTML rendered in headless Chrome (network blocked) to PDF; that PDF page rendered by pdftoppm at 300 dpi; each printed line holding the sentence cut at its word boxes (pdftotext -bbox-layout); the marked words under a translucent highlight multiplied over the pixels (build/card.py line_crops)",
+ "lines": [
+  {
+   "file": "card2_beyond_1.png",
+   "width_px": 2129,
+   "height_px": 60,
+   "word_gaps_px": [
+    210,
+    309,
+    382,
+    489,
+    563,
+    711,
+    822,
+    865,
+    911,
+    1013,
+    1064,
+    1127,
+    1286,
+    1554,
+    1606,
+    1721,
+    1875,
+    1960
+   ]
+  },
+  {
+   "file": "card2_beyond_2.png",
+   "width_px": 2277,
+   "height_px": 61,
+   "word_gaps_px": [
+    219,
+    272,
+    348,
+    377,
+    534,
+    608,
+    701,
+    881,
+    930,
+    1034,
+    1082,
+    1156,
+    1310,
+    1425,
+    1479,
+    1553,
+    1811,
+    1857,
+    1908,
+    2014,
+    2219
+   ]
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "crop": "card5_element_2_block",
+ "document": "Dario Amodei, \"We Must Pace the Frontier, Part 2\" (essay)",
+ "address": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+ "date_as_printed": "November 2026",
+ "saved_copy_sha256": "e287f9492b6815a088513da5e9543d299f4e59321d626fe38c2c9117cd569222",
+ "rendering_sha256": "63163bc3fe8c28e7749a647647437a08a641e49422b19f8261cd66bd5c1d53a3",
+ "rendered_page": 3,
+ "sentence_marked": "The government should have the ability to block both commercial model releases and internal frontier training/deployments if they present an unacceptable risk to the public, although such decisions should be subject to a well-defined administrative process to avoid arbitrary, secretive judgement calls.",
+ "how_cut": "the saved HTML rendered in headless Chrome (network blocked) to PDF; that PDF page rendered by pdftoppm at 300 dpi; each printed line holding the sentence cut at its word boxes (pdftotext -bbox-layout); the marked words under a translucent highlight multiplied over the pixels (build/card.py line_crops)",
+ "lines": [
+  {
+   "file": "card5_element_2_block_1.png",
+   "width_px": 2023,
+   "height_px": 60,
+   "word_gaps_px": [
+    175,
+    294,
+    383,
+    635,
+    781,
+    887,
+    961,
+    1101,
+    1153,
+    1276,
+    1378,
+    1626,
+    1764,
+    1934
+   ]
+  },
+  {
+   "file": "card5_element_2_block_2.png",
+   "width_px": 2058,
+   "height_px": 60,
+   "word_gaps_px": [
+    169,
+    332,
+    769,
+    812,
+    911,
+    1067,
+    1127,
+    1401,
+    1488,
+    1539,
+    1613,
+    1763,
+    1951
+   ]
+  },
+  {
+   "file": "card5_element_2_block_3.png",
+   "width_px": 2161,
+   "height_px": 61,
+   "word_gaps_px": [
+    202,
+    348,
+    408,
+    562,
+    614,
+    648,
+    913,
+    1212,
+    1374,
+    1426,
+    1549,
+    1743,
+    1933
+   ]
+  },
+  {
+   "file": "card5_element_2_block_4.png",
+   "width_px": 2059,
+   "height_px": 60,
+   "word_gaps_px": [
+    121,
+    308,
+    359,
+    444,
+    590,
+    675,
+    851,
+    997,
+    1056,
+    1133,
+    1306,
+    1411,
+    1469,
+    1606,
+    1838,
+    2001
+   ]
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "crop": "card5_element_3",
+ "document": "Dario Amodei, \"We Must Pace the Frontier, Part 2\" (essay)",
+ "address": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+ "date_as_printed": "November 2026",
+ "saved_copy_sha256": "e287f9492b6815a088513da5e9543d299f4e59321d626fe38c2c9117cd569222",
+ "rendering_sha256": "63163bc3fe8c28e7749a647647437a08a641e49422b19f8261cd66bd5c1d53a3",
+ "rendered_page": 3,
+ "sentence_marked": "All frontier AI companies should be required to grant roughly employee-like access to embedded evaluators who can independently assess whether the company’s safety practices and risk controls are adequate, and verify that they operate as described.",
+ "how_cut": "the saved HTML rendered in headless Chrome (network blocked) to PDF; that PDF page rendered by pdftoppm at 300 dpi; each printed line holding the sentence cut at its word boxes (pdftotext -bbox-layout); the marked words under a translucent highlight multiplied over the pixels (build/card.py line_crops)",
+ "lines": [
+  {
+   "file": "card5_element_3_1.png",
+   "width_px": 2116,
+   "height_px": 61,
+   "word_gaps_px": [
+    54,
+    297,
+    543,
+    650,
+    986,
+    1150,
+    1225,
+    1386,
+    1450,
+    1676,
+    1822,
+    1882,
+    2061
+   ]
+  },
+  {
+   "file": "card5_element_3_2.png",
+   "width_px": 2075,
+   "height_px": 60,
+   "word_gaps_px": [
+    119,
+    287,
+    586,
+    726,
+    777,
+    995,
+    1213,
+    1312,
+    1394,
+    1689,
+    1824,
+    1998
+   ]
+  },
+  {
+   "file": "card5_element_3_3.png",
+   "width_px": 2014,
+   "height_px": 60,
+   "word_gaps_px": [
+    233,
+    365,
+    555,
+    640,
+    727,
+    901,
+    974,
+    1177,
+    1262,
+    1394,
+    1481,
+    1580,
+    1739,
+    1793
+   ]
+  }
+ ]
+}

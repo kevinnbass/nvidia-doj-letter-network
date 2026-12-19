@@ -1,0 +1,55 @@
+{
+ "crop": "card5_element_2_testing",
+ "document": "Dario Amodei, \"We Must Pace the Frontier, Part 2\" (essay)",
+ "address": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+ "date_as_printed": "November 2026",
+ "saved_copy_sha256": "e287f9492b6815a088513da5e9543d299f4e59321d626fe38c2c9117cd569222",
+ "rendering_sha256": "63163bc3fe8c28e7749a647647437a08a641e49422b19f8261cd66bd5c1d53a3",
+ "rendered_page": 3,
+ "sentence_marked": "In addition to risk assessments by the company itself, frontier AI models should go through rigorous, mandatory testing by government agencies and/or third-party organizations they license.",
+ "how_cut": "the saved HTML rendered in headless Chrome (network blocked) to PDF; that PDF page rendered by pdftoppm at 300 dpi; each printed line holding the sentence cut at its word boxes (pdftotext -bbox-layout); the marked words under a translucent highlight multiplied over the pixels (build/card.py line_crops)",
+ "lines": [
+  {
+   "file": "card5_element_2_testing_1.png",
+   "width_px": 2199,
+   "height_px": 60,
+   "word_gaps_px": [
+    54,
+    220,
+    312,
+    524,
+    579,
+    755,
+    806,
+    894,
+    1148,
+    1211,
+    1284,
+    1480,
+    1605,
+    1766,
+    1830,
+    1987,
+    2133
+   ]
+  },
+  {
+   "file": "card5_element_2_testing_2.png",
+   "width_px": 2148,
+   "height_px": 61,
+   "word_gaps_px": [
+    172,
+    364,
+    590,
+    736,
+    798,
+    1050,
+    1234,
+    1374,
+    1601,
+    1882,
+    1980
+   ]
+  }
+ ]
+}
