@@ -1,0 +1,14 @@
+date_iso	what	line_as_printed	page_in_this_entry
+2025-09-08	Anthropic page "Anthropic is endorsing SB 53" (a posting date)	Published Sep 8, 2025	company document: record/company_documents.tsv endorsing_sb53 (not in this entry)
+2025-09-29	California SB 53 approved by the Governor and chaptered	Approved by the Governor.	pages/histories/CA-SB53-history.dat
+2025-10-16	Massachusetts S. 2630 reported favorably and referred to Senate Ways and Means	Reported favorably and referred to Senate Ways and Means.	tables/dated_actions_from_the_ai_legislation_project.tsv (row MAS2630)
+2025-12-19	New York S6953-B signed, Chapter 699	12/19/2025 SIGNED CHAP.699	the published entry SL4 (claims D03)
+2026-03-06	Utah H.B. 286 filed among bills that did not pass	"lastActionOwner":"House file for bills not passed","lastActionDate":"3/6/2026"	pages/bills/UT-HB286-history.json
+2026-03-27	New York S8828 signed, Chapter 96	03/27/2026 SIGNED CHAP.96	pages/histories/NY-S8828-history.html (copied from the published entry SL4; claim D10)
+2026-04-15	Tennessee SB 2171 re-referred to the Senate Commerce and Labor Committee	Re-refer to Senate Commerce & Labor Committee 04/15/2026	pages/tennessee/TN-SB2171-HB1898-bill-information.html
+2026-04-16	Tennessee HB 1898: House amendment 3 (HA1108) adopted; passed the House as amended	H. adopted am. (Amendment 3 - HA1108) 04/16/2026 ; Passed H., as am., Ayes 94, Nays 0, PNV 0 04/16/2026	pages/tennessee/TN-SB2171-HB1898-bill-information.html
+2026-04-21	Louisiana SB 474: Senate adopted amendments and returned the bill to the calendar	Senate adopted amendments and returned the bill to the calendar subject to call.	tables/dated_actions_from_the_ai_legislation_project.tsv (row LASB474)
+2026-07-06	Illinois SB 315 approved by the Governor; Public Act 104-0538	7/06/2026 Senate Governor Approved	the published entry SL4 (claims D05)
+2026-12-07	Dario Amodei, post on X (the date the project holds for it; read from its status id 2129813875638100084: Dec. 6, 2026, 11:42 PM CST, Dec. 7, 05:42:52 UTC)	Dec. 7, 2026	company document: amodei_post_20261207 (not in this entry)
+2026-07-06	Illinois SB 315 approved by the Governor (Public Act 104-0538)	7/06/2026 Senate Governor Approved	pages/histories/IL-SB315-history.html (copied from the published entry SL4; claim D11)
+2026-07-24	Massachusetts S.3228, the Senate's text (its cover; its SECTION 164 inserts chapters 93M and 93N)	Senate, July 24, 2026 -- Text of the Senate amendment to the House Bill relative to economic development in the commonwealth	pages/bills/MA-S3228-senate-text-2026-07-24.pdf, PDF page 1 (claim G12)

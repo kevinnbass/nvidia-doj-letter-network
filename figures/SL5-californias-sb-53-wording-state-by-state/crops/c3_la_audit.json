@@ -1,0 +1,24 @@
+{
+ "crop": "c3_la_audit",
+ "card": 3,
+ "label": "Louisiana SB 474 (engrossed), R.S. 51:3111.3(F)(1), page 8 of 17, {l}",
+ "source_file": "pages/bills/LA-SB474-engrossed.pdf",
+ "source_sha256": "97fff19831e5a9b5f195c55dff98ce785742350bb7c96dc5eca54f9d1380ea33",
+ "page_of_pdf": 8,
+ "printed_page": "8 of 17",
+ "printed_line_of_first_line": "5",
+ "line_kind": "the number printed in the margin",
+ "printed_lines": 7,
+ "passage": "F.(1) Beginning on July 1, 2028, and at least annually thereafter, a large frontier developer shall retain a third-party auditor to produce a report signed and certified by the auditor that contains but is not limited to both of the following: (a) A detailed assessment of whether the large frontier developer has substantially complied with its frontier AI framework during the prior year, including cybersecurity and biochemical risk management provisions.",
+ "marked": [
+  "Beginning on July 1, 2028, and at least annually thereafter",
+  "retain a third-party auditor"
+ ],
+ "not_marked": [],
+ "long_lines_in_two_parts": true,
+ "x_height_px_as_cut": 23,
+ "how_cut": "the official PDF rendered by pdftoppm at 300 dpi; the passage's printed lines, each cut ONCE in two at the word gap that makes the wider part narrowest (a line too long to read at 390 px), the parts in the order printed; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "c3_la_audit.png",
+ "width_px": 1068,
+ "height_px": 728
+}

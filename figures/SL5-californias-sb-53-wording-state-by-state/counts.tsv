@@ -1,0 +1,74 @@
+key	value	unit	what	source
+ma_same	147	units (sentences and numbered items)	Massachusetts S. 2630, proposed chapter 93M (SECTION 2), a bill: same	this entry's count, tables/count_output_COUNTS.tsv, part FRONTIER
+ma_mostly	20	units (sentences and numbered items)	Massachusetts S. 2630, proposed chapter 93M (SECTION 2), a bill: mostly	this entry's count, tables/count_output_COUNTS.tsv, part FRONTIER
+ma_partly	3	units (sentences and numbered items)	Massachusetts S. 2630, proposed chapter 93M (SECTION 2), a bill: partly	this entry's count, tables/count_output_COUNTS.tsv, part FRONTIER
+ma_own	4	units (sentences and numbered items)	Massachusetts S. 2630, proposed chapter 93M (SECTION 2), a bill: own	this entry's count, tables/count_output_COUNTS.tsv, part FRONTIER
+ma_total	174	units (sentences and numbered items)	Massachusetts S. 2630, proposed chapter 93M (SECTION 2), a bill: total	this entry's count, tables/count_output_COUNTS.tsv, part FRONTIER
+ma_50plus	167	units	Massachusetts S. 2630, proposed chapter 93M (SECTION 2), a bill: same + mostly	sum of the two rows above
+tn_same	25	units (sentences and numbered items)	Tennessee SB 2171 as introduced, new chapter 68-107 (SECTION 1), a bill: same	this entry's count, tables/count_output_COUNTS.tsv, part FRONTIER
+tn_mostly	33	units (sentences and numbered items)	Tennessee SB 2171 as introduced, new chapter 68-107 (SECTION 1), a bill: mostly	this entry's count, tables/count_output_COUNTS.tsv, part FRONTIER
+tn_partly	19	units (sentences and numbered items)	Tennessee SB 2171 as introduced, new chapter 68-107 (SECTION 1), a bill: partly	this entry's count, tables/count_output_COUNTS.tsv, part FRONTIER
+tn_own	38	units (sentences and numbered items)	Tennessee SB 2171 as introduced, new chapter 68-107 (SECTION 1), a bill: own	this entry's count, tables/count_output_COUNTS.tsv, part FRONTIER
+tn_total	115	units (sentences and numbered items)	Tennessee SB 2171 as introduced, new chapter 68-107 (SECTION 1), a bill: total	this entry's count, tables/count_output_COUNTS.tsv, part FRONTIER
+tn_50plus	58	units	Tennessee SB 2171 as introduced, new chapter 68-107 (SECTION 1), a bill: same + mostly	sum of the two rows above
+la_same	23	units (sentences and numbered items)	Louisiana SB 474 (engrossed), proposed R.S. 51:3111.1-3111.9 (Section 1), a bill: same	this entry's count, tables/count_output_COUNTS.tsv, part FRONTIER
+la_mostly	26	units (sentences and numbered items)	Louisiana SB 474 (engrossed), proposed R.S. 51:3111.1-3111.9 (Section 1), a bill: mostly	this entry's count, tables/count_output_COUNTS.tsv, part FRONTIER
+la_partly	27	units (sentences and numbered items)	Louisiana SB 474 (engrossed), proposed R.S. 51:3111.1-3111.9 (Section 1), a bill: partly	this entry's count, tables/count_output_COUNTS.tsv, part FRONTIER
+la_own	49	units (sentences and numbered items)	Louisiana SB 474 (engrossed), proposed R.S. 51:3111.1-3111.9 (Section 1), a bill: own	this entry's count, tables/count_output_COUNTS.tsv, part FRONTIER
+la_total	125	units (sentences and numbered items)	Louisiana SB 474 (engrossed), proposed R.S. 51:3111.1-3111.9 (Section 1), a bill: total	this entry's count, tables/count_output_COUNTS.tsv, part FRONTIER
+la_50plus	49	units	Louisiana SB 474 (engrossed), proposed R.S. 51:3111.1-3111.9 (Section 1), a bill: same + mostly	sum of the two rows above
+ut_same	22	units (sentences and numbered items)	Utah H.B. 286 (first substitute), proposed chapter 72b, 13-72b-101 to 13-72b-204, a bill: same	this entry's count, tables/count_output_COUNTS.tsv, part FRONTIER
+ut_mostly	34	units (sentences and numbered items)	Utah H.B. 286 (first substitute), proposed chapter 72b, 13-72b-101 to 13-72b-204, a bill: mostly	this entry's count, tables/count_output_COUNTS.tsv, part FRONTIER
+ut_partly	20	units (sentences and numbered items)	Utah H.B. 286 (first substitute), proposed chapter 72b, 13-72b-101 to 13-72b-204, a bill: partly	this entry's count, tables/count_output_COUNTS.tsv, part FRONTIER
+ut_own	89	units (sentences and numbered items)	Utah H.B. 286 (first substitute), proposed chapter 72b, 13-72b-101 to 13-72b-204, a bill: own	this entry's count, tables/count_output_COUNTS.tsv, part FRONTIER
+ut_total	165	units (sentences and numbered items)	Utah H.B. 286 (first substitute), proposed chapter 72b, 13-72b-101 to 13-72b-204, a bill: total	this entry's count, tables/count_output_COUNTS.tsv, part FRONTIER
+ut_50plus	56	units	Utah H.B. 286 (first substitute), proposed chapter 72b, 13-72b-101 to 13-72b-204, a bill: same + mostly	sum of the two rows above
+ma2_same	37	units (sentences and numbered items)	Massachusetts S.3228 (the Senate's text of July 24, 2026), SECTION 164's enacting sentence and chapter 93M, a bill: same	this entry's count, tables/count_output_COUNTS.tsv, part FRONTIER
+ma2_mostly	31	units (sentences and numbered items)	Massachusetts S.3228 (the Senate's text of July 24, 2026), SECTION 164's enacting sentence and chapter 93M, a bill: mostly	this entry's count, tables/count_output_COUNTS.tsv, part FRONTIER
+ma2_partly	18	units (sentences and numbered items)	Massachusetts S.3228 (the Senate's text of July 24, 2026), SECTION 164's enacting sentence and chapter 93M, a bill: partly	this entry's count, tables/count_output_COUNTS.tsv, part FRONTIER
+ma2_own	46	units (sentences and numbered items)	Massachusetts S.3228 (the Senate's text of July 24, 2026), SECTION 164's enacting sentence and chapter 93M, a bill: own	this entry's count, tables/count_output_COUNTS.tsv, part FRONTIER
+ma2_total	132	units (sentences and numbered items)	Massachusetts S.3228 (the Senate's text of July 24, 2026), SECTION 164's enacting sentence and chapter 93M, a bill: total	this entry's count, tables/count_output_COUNTS.tsv, part FRONTIER
+ma2_50plus	68	units	Massachusetts S.3228 (the Senate's text of July 24, 2026), SECTION 164's enacting sentence and chapter 93M, a bill: same + mostly	sum of the two rows above
+ny2026_same	62	units (sentences and numbered items)	New York's 2026 article (S8828 section 2, Article 44-B; signed March 27, 2026): same	published, copied (SL4 counts.tsv), not recounted here
+ny2026_mostly	22	units (sentences and numbered items)	New York's 2026 article (S8828 section 2, Article 44-B; signed March 27, 2026): mostly	published, copied (SL4 counts.tsv), not recounted here
+ny2026_partly	5	units (sentences and numbered items)	New York's 2026 article (S8828 section 2, Article 44-B; signed March 27, 2026): partly	published, copied (SL4 counts.tsv), not recounted here
+ny2026_own	37	units (sentences and numbered items)	New York's 2026 article (S8828 section 2, Article 44-B; signed March 27, 2026): own	published, copied (SL4 counts.tsv), not recounted here
+ny2026_total	126	units (sentences and numbered items)	New York's 2026 article (S8828 section 2, Article 44-B; signed March 27, 2026): total	published, copied (SL4 counts.tsv), not recounted here
+il_same	76	units (sentences and numbered items)	Illinois Public Act 104-0538 (SB 315; approved July 6, 2026): same	published, copied (SL4 counts.tsv), not recounted here
+il_mostly	22	units (sentences and numbered items)	Illinois Public Act 104-0538 (SB 315; approved July 6, 2026): mostly	published, copied (SL4 counts.tsv), not recounted here
+il_partly	11	units (sentences and numbered items)	Illinois Public Act 104-0538 (SB 315; approved July 6, 2026): partly	published, copied (SL4 counts.tsv), not recounted here
+il_own	54	units (sentences and numbered items)	Illinois Public Act 104-0538 (SB 315; approved July 6, 2026): own	published, copied (SL4 counts.tsv), not recounted here
+il_total	163	units (sentences and numbered items)	Illinois Public Act 104-0538 (SB 315; approved July 6, 2026): total	published, copied (SL4 counts.tsv), not recounted here
+ny2025_same	1	units (sentences and numbered items)	New York's 2025 article (S6953-B section 2; signed Dec. 19, 2025): same	published, copied (SL4 counts.tsv), not recounted here
+ny2025_mostly	3	units (sentences and numbered items)	New York's 2025 article (S6953-B section 2; signed Dec. 19, 2025): mostly	published, copied (SL4 counts.tsv), not recounted here
+ny2025_partly	1	units (sentences and numbered items)	New York's 2025 article (S6953-B section 2; signed Dec. 19, 2025): partly	published, copied (SL4 counts.tsv), not recounted here
+ny2025_own	58	units (sentences and numbered items)	New York's 2025 article (S6953-B section 2; signed Dec. 19, 2025): own	published, copied (SL4 counts.tsv), not recounted here
+ny2025_total	63	units (sentences and numbered items)	New York's 2025 article (S6953-B section 2; signed Dec. 19, 2025): total	published, copied (SL4 counts.tsv), not recounted here
+s5856_same	5	units (sentences and numbered items)	CONTROL: federal S. 5856 as introduced: same	published, copied (SL4 counts.tsv), not recounted here
+s5856_mostly	11	units (sentences and numbered items)	CONTROL: federal S. 5856 as introduced: mostly	published, copied (SL4 counts.tsv), not recounted here
+s5856_partly	9	units (sentences and numbered items)	CONTROL: federal S. 5856 as introduced: partly	published, copied (SL4 counts.tsv), not recounted here
+s5856_own	591	units (sentences and numbered items)	CONTROL: federal S. 5856 as introduced: own	published, copied (SL4 counts.tsv), not recounted here
+s5856_total	616	units (sentences and numbered items)	CONTROL: federal S. 5856 as introduced: total	published, copied (SL4 counts.tsv), not recounted here
+ma2_vs_ma_same	41	units (sentences and numbered items)	Massachusetts S.3228 chapter 93M (with SECTION 164's enacting sentence) against S. 2630's frontier part: same	this entry's count, tables/count_output_COUNTS.tsv, part 'FRONTIER against MA_S2630 FRONTIER'
+ma2_vs_ma_mostly	30	units (sentences and numbered items)	Massachusetts S.3228 chapter 93M (with SECTION 164's enacting sentence) against S. 2630's frontier part: mostly	this entry's count, tables/count_output_COUNTS.tsv, part 'FRONTIER against MA_S2630 FRONTIER'
+ma2_vs_ma_partly	19	units (sentences and numbered items)	Massachusetts S.3228 chapter 93M (with SECTION 164's enacting sentence) against S. 2630's frontier part: partly	this entry's count, tables/count_output_COUNTS.tsv, part 'FRONTIER against MA_S2630 FRONTIER'
+ma2_vs_ma_own	42	units (sentences and numbered items)	Massachusetts S.3228 chapter 93M (with SECTION 164's enacting sentence) against S. 2630's frontier part: own	this entry's count, tables/count_output_COUNTS.tsv, part 'FRONTIER against MA_S2630 FRONTIER'
+ma2_vs_ma_total	132	units (sentences and numbered items)	Massachusetts S.3228 chapter 93M (with SECTION 164's enacting sentence) against S. 2630's frontier part: total	this entry's count, tables/count_output_COUNTS.tsv, part 'FRONTIER against MA_S2630 FRONTIER'
+tn_drawn	1	flag	Tennessee's bill is drawn: this count and the Tennessee second count agree class by class, one unit's part decided (LIMITS.md 3d)	tools/compare_second_count.py exit 0
+sb53_total	207	units	SB 53's units (sentences and numbered items)	build/count_states.py assertion
+days_endorsing_to_ca_approved	21	days	Anthropic's page Sept. 8, 2025 to SB 53 approved Sept. 29, 2025	dates.tsv
+ma_same_first_count	147	units	Massachusetts, the first count, the rule as written: 147 of 173 (the enacting sentence outside its part)	first count COUNTS.tsv
+ma_same_second_count_state_swapped	148	units	Massachusetts, the second count's office-swap-off run, which still swaps the State's name: 148 of 174	second count MY_COUNTS.tsv
+eye_ma_hold	10	pairs of 10	"the same words" pairs read by eye that hold as the same sentence, Massachusetts	second count EYE_READ.tsv
+eye_la_hold	6	pairs of 10	the same, Louisiana	second count EYE_READ.tsv
+eye_ut_hold	6	pairs of 10	the same, Utah	second count EYE_READ.tsv
+ma_same_analogous_swaps	154	units (sentences and numbered items)	Massachusetts S. 2630, proposed chapter 93M (SECTION 2), a bill: the same words with the State's name and office swapped as New York's are (sensitivity, LIMITS.md 2)	tables/count_output_COUNTS_with_analogous_swaps.tsv
+ma_total_analogous_swaps	174	units (sentences and numbered items)	Massachusetts S. 2630, proposed chapter 93M (SECTION 2), a bill: total, the same run	tables/count_output_COUNTS_with_analogous_swaps.tsv
+tn_same_analogous_swaps	25	units (sentences and numbered items)	Tennessee SB 2171 as introduced, new chapter 68-107 (SECTION 1), a bill: the same words with the State's name and office swapped as New York's are (sensitivity, LIMITS.md 2)	tables/count_output_COUNTS_with_analogous_swaps.tsv
+tn_total_analogous_swaps	115	units (sentences and numbered items)	Tennessee SB 2171 as introduced, new chapter 68-107 (SECTION 1), a bill: total, the same run	tables/count_output_COUNTS_with_analogous_swaps.tsv
+la_same_analogous_swaps	24	units (sentences and numbered items)	Louisiana SB 474 (engrossed), proposed R.S. 51:3111.1-3111.9 (Section 1), a bill: the same words with the State's name and office swapped as New York's are (sensitivity, LIMITS.md 2)	tables/count_output_COUNTS_with_analogous_swaps.tsv
+la_total_analogous_swaps	124	units (sentences and numbered items)	Louisiana SB 474 (engrossed), proposed R.S. 51:3111.1-3111.9 (Section 1), a bill: total, the same run	tables/count_output_COUNTS_with_analogous_swaps.tsv
+ut_same_analogous_swaps	22	units (sentences and numbered items)	Utah H.B. 286 (first substitute), proposed chapter 72b, 13-72b-101 to 13-72b-204, a bill: the same words with the State's name and office swapped as New York's are (sensitivity, LIMITS.md 2)	tables/count_output_COUNTS_with_analogous_swaps.tsv
+ut_total_analogous_swaps	165	units (sentences and numbered items)	Utah H.B. 286 (first substitute), proposed chapter 72b, 13-72b-101 to 13-72b-204, a bill: total, the same run	tables/count_output_COUNTS_with_analogous_swaps.tsv
+ma2_same_analogous_swaps	38	units (sentences and numbered items)	Massachusetts S.3228 (the Senate's text of July 24, 2026), SECTION 164's enacting sentence and chapter 93M, a bill: the same words with the State's name and office swapped as New York's are (sensitivity, LIMITS.md 2)	tables/count_output_COUNTS_with_analogous_swaps.tsv
+ma2_total_analogous_swaps	132	units (sentences and numbered items)	Massachusetts S.3228 (the Senate's text of July 24, 2026), SECTION 164's enacting sentence and chapter 93M, a bill: total, the same run	tables/count_output_COUNTS_with_analogous_swaps.tsv

@@ -1,0 +1,21 @@
+{
+ "crop": "c2_ma_deceptive",
+ "card": 2,
+ "label": "Massachusetts S. 2630, ch. 93M, section 1(d)(4), page 4 of 23, {l}",
+ "source_file": "pages/bills/MA-S2630-194.pdf",
+ "source_sha256": "1f4b1de928fcf2dec32b40814c1586e531bcb60fc87ddbeb28ca0bcddbd7b7f0",
+ "page_of_pdf": 5,
+ "printed_page": "4 of 23",
+ "printed_line_of_first_line": "62",
+ "line_kind": "the number printed in the margin",
+ "printed_lines": 4,
+ "passage": "A frontier model that uses deceptive techniques against the frontier developer to subvert the controls or monitoring of its frontier developer outside of the context of an evaluation designed to elicit this behavior and in a manner that demonstrates materially increased catastrophic risk.",
+ "marked": "uses deceptive techniques against the frontier developer to subvert the controls or monitoring",
+ "not_marked": [],
+ "long_lines_in_two_parts": true,
+ "x_height_px_as_cut": 23,
+ "how_cut": "the official PDF rendered by pdftoppm at 300 dpi; the passage's printed lines, each cut ONCE in two at the word gap that makes the wider part narrowest (a line too long to read at 390 px), the parts in the order printed; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "c2_ma_deceptive.png",
+ "width_px": 1104,
+ "height_px": 462
+}

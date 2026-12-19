@@ -1,0 +1,21 @@
+{
+ "crop": "c2_ut_deceptive",
+ "card": 2,
+ "label": "Utah H.B. 286 (first substitute), 13-72b-101(10)(d), page 4, {l}",
+ "source_file": "pages/bills/UT-HB0286S01-first-substitute.pdf",
+ "source_sha256": "35a23f9034ee1b1bf243af5b65fe553812d2587f774e44365a4a1400b175b224",
+ "page_of_pdf": 4,
+ "printed_page": "4",
+ "printed_line_of_first_line": "109",
+ "line_kind": "the number printed in the margin",
+ "printed_lines": 4,
+ "passage": "a frontier model that uses deceptive techniques against the frontier developer to subvert the controls or monitoring of the frontier developer outside of the context of an evaluation designed to elicit this behavior and in a manner that demonstrates materially increased catastrophic risk.",
+ "marked": "uses deceptive techniques against the frontier developer to subvert the controls or monitoring",
+ "not_marked": [],
+ "long_lines_in_two_parts": true,
+ "x_height_px_as_cut": 23,
+ "how_cut": "the official PDF rendered by pdftoppm at 300 dpi; the passage's printed lines, each cut ONCE in two at the word gap that makes the wider part narrowest (a line too long to read at 390 px), the parts in the order printed; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "c2_ut_deceptive.png",
+ "width_px": 1146,
+ "height_px": 389
+}

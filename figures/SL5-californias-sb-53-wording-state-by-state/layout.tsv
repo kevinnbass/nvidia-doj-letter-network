@@ -1,0 +1,92 @@
+card	kind	x	y	size	text
+card1	text	135	110	70	CALIFORNIA'S AI SAFETY LAW, STATE BY STATE
+card1	text	135	250	124	California's AI safety law, State by State.
+card1	text	181	427	180	147 of 174
+card1	text	1176	455	70	sentences and numbered items of Massachusetts'
+card1	text	1176	532	70	bill S. 2630 repeat the wording of California's AI
+card1	text	1176	609	70	safety law
+card1	text	135	732	80	Massachusetts' bill (S. 2630)
+card1	text	1228	734	80	reported favorably and referred to Senate
+card1	text	1228	818	80	Ways and Means, Oct. 2025
+card1	bar	135	906	1546	ma:same=147:mostly=20:total=174
+card1	text	2005	890	84	147 of 174
+card1	text	2404	902	70	+20 mostly
+card1	text	135	990	80	Massachusetts, the Senate's later text
+card1	text	135	1082	80	Section 164 of the Senate's economic development bill, July 2026
+card1	bar	135	1170	513	ma2:same=37:mostly=31:total=132
+card1	text	2005	1154	84	37 of 132
+card1	text	2378	1166	70	+31 mostly
+card1	text	135	1254	80	New York's law (2026)
+card1	text	990	1256	80	signed March 2026
+card1	bar	135	1346	900	ny2026:same=62:mostly=22:total=126
+card1	text	2005	1330	84	62 of 126
+card1	text	2381	1342	70	+22 mostly
+card1	text	135	1430	80	Illinois' law
+card1	text	565	1432	80	approved July 2026
+card1	bar	135	1522	853	il:same=76:mostly=22:total=163
+card1	text	2005	1506	84	76 of 163
+card1	text	2378	1518	70	+22 mostly
+card1	text	135	1606	80	Tennessee's bill
+card1	text	744	1608	80	as introduced; in April 2026 the House passed a substitute
+card1	text	744	1692	80	without the frontier-developer duties
+card1	bar	135	1780	398	tn:same=25:mostly=33:total=115
+card1	text	2005	1764	84	25 of 115
+card1	text	2361	1776	70	+33 mostly
+card1	text	135	1864	80	Louisiana's bill
+card1	text	701	1866	80	amended on the Senate floor and returned to the calendar,
+card1	text	701	1950	80	April 2026
+card1	bar	135	2038	337	la:same=23:mostly=26:total=125
+card1	text	2005	2022	84	23 of 125
+card1	text	2380	2034	70	+26 mostly
+card1	text	135	2122	80	Utah's bill
+card1	text	524	2124	80	did not pass, March 2026
+card1	bar	135	2214	244	ut:same=22:mostly=34:total=165
+card1	text	2005	2198	84	22 of 165
+card1	text	2380	2210	70	+34 mostly
+card1	text	135	2320	70	The low end, measured the same way
+card1	text	135	2406	80	New York's first text (2025)
+card1	text	1173	2408	80	signed Dec. 2025
+card1	bar	135	2498	29	ny2025:same=1:mostly=3:total=63
+card1	text	2005	2482	84	1 of 63
+card1	text	2281	2494	70	+3 mostly
+card1	text	135	2582	80	A federal bill (S. 5856), the control
+card1	text	1409	2584	80	as introduced
+card1	bar	135	2674	15	s5856:same=5:mostly=11:total=616
+card1	text	2005	2658	84	5 of 616
+card1	text	2331	2670	70	+11 mostly
+card1	text	135	2762	70	Dark: 90% or more of an item's words stand in runs of six or more words, in order, in its
+card1	text	135	2840	70	closest SB 53 sentence. Light, "mostly": half or more. New York's and Illinois' names and
+card1	text	135	2918	70	offices read as California's, as the rule fixes; the other States' as printed.
+card1	text	135	3034	70	Counted: each measure's part that sets frontier developers' duties. Prints: Massachusetts
+card1	text	135	3111	70	S. 2630 (Oct. 16, 2025 cover) and S.3228 (July 24, 2026), its chapter 93M; Louisiana SB
+card1	text	135	3188	70	474 as engrossed; Utah H.B. 286, first substitute; Tennessee SB 2171 as introduced; New
+card1	text	135	3265	70	York S8828, S6953-B; Illinois P.A. 104-0538; SB 53 as chaptered. Dated actions for
+card1	text	135	3342	70	Massachusetts, Louisiana and Utah: AI Legislation Project; for Tennessee: the General
+card1	text	135	3419	70	Assembly's bill page.
+card2	text	135	110	70	CALIFORNIA'S AI SAFETY LAW, STATE BY STATE
+card2	text	135	250	100	One item of California's law in three more States' bills.
+card2	text	135	364	70	The item: California's SB 53, section 22757.11(d)(4), a kind of critical safety incident.
+card2	text	135	441	70	Shaded: its key words.
+card2	text	135	548	70	Massachusetts S. 2630, ch. 93M, section 1(d)(4), page 4 of 23, lines 62-65
+card2	text	135	629	70	Massachusetts S. 2630: 147 of 174 in the same words
+card2	countline	135	629	70	c2_ma_deceptive|Massachusetts S. 2630: 147 of 174 in the same words
+card2	crop	138	716	1902	c2_ma_deceptive|A frontier model that uses deceptive techniques against the |h=796
+card2	text	135	1547	70	Louisiana SB 474 (engrossed), R.S. 51:3111.2(5)(e), page 4 of 17, lines 7-10
+card2	text	135	1628	70	Louisiana: 23 of 125
+card2	countline	135	1628	70	c2_la_deceptive|Louisiana: 23 of 125
+card2	crop	138	1715	1810	c2_la_deceptive|A frontier model that uses deceptive techniques against the |h=772
+card2	text	135	2522	70	Utah H.B. 286 (first substitute), 13-72b-101(10)(d), page 4, lines 109-112
+card2	text	135	2603	70	Utah: 22 of 165
+card2	countline	135	2603	70	c2_ut_deceptive|Utah: 22 of 165
+card2	crop	138	2690	1974	c2_ut_deceptive|a frontier model that uses deceptive techniques against the |h=670
+card2	text	135	3395	70	Utah's print reads "the" where the others read "its" (line 110). Underlining and bold are the
+card2	text	135	3473	70	prints' own. Long printed lines shown in two parts.
+card3	text	135	110	70	CALIFORNIA'S AI SAFETY LAW, STATE BY STATE
+card3	text	135	250	112	What Louisiana's bill holds of its own.
+card3	text	135	378	70	49 of the bill's 125 sentences and numbered items are its own (under 20% of their words
+card3	text	135	456	70	in runs shared with any one SB 53 sentence). One of them: from July 1, 2028, a yearly
+card3	text	135	534	70	third-party audit of each large frontier developer.
+card3	text	135	654	70	Louisiana SB 474 (engrossed), R.S. 51:3111.3(F)(1), page 8 of 17, lines 5-11
+card3	crop	138	738	1840	c3_la_audit|F.(1) Beginning on July 1, 2028, and at least annually there|h=1254
+card3	text	135	2039	70	The print counted is the engrossed bill, before the Senate's later floor amendments (April
+card3	text	135	2116	70	21, 2026). Long printed lines shown in two parts.
