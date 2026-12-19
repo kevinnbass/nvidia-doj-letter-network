@@ -1,0 +1,16 @@
+group	reading	AS ASKED (or: as asked)	AS ASKED IN PART (or: in part)	NOT AS ASKED (or: not as asked or no counterpart)	NO SUCH POINT	total	ids
+the 17 asks (D, M)	reader 1	10	3	3	1	17	AS ASKED: D3a,D4,D5,M1,M2,M3,M4a,M4b,M5,M6; AS ASKED IN PART: D1,D6,M9; NOT AS ASKED: D2,D3b,M7; NO SUCH POINT: M8
+the 17 asks (D, M)	reader 2	9	4	2	2	17	AS ASKED: D3a,D4,D5,M1,M2,M3,M4a,M4b,M6; AS ASKED IN PART: D1,D6,M5,M9; NOT AS ASKED: D3b,M7; NO SUCH POINT: D2,M8
+the 17 asks (D, M)	stricter of the two (drawn)	9	4	2	2	17	AS ASKED: D3a,D4,D5,M1,M2,M3,M4a,M4b,M6; AS ASKED IN PART: D1,D6,M5,M9; NOT AS ASKED: D3b,M7; NO SUCH POINT: D2,M8
+the 3 framework points (F, p. 4)	reader 1	0	2	1	0	3	AS ASKED: ; AS ASKED IN PART: F1,F2; NOT AS ASKED: F3; NO SUCH POINT: 
+the 3 framework points (F, p. 4)	reader 2	0	2	1	0	3	AS ASKED: ; AS ASKED IN PART: F1,F2; NOT AS ASKED: F3; NO SUCH POINT: 
+the 3 framework points (F, p. 4)	stricter of the two (drawn)	0	2	1	0	3	AS ASKED: ; AS ASKED IN PART: F1,F2; NOT AS ASKED: F3; NO SUCH POINT: 
+the 17 asks (D, M)	drawn classes (card 1)	9	4	4		17	as asked: D3a,D4,D5,M1,M2,M3,M4a,M4b,M6; in part: D1,D6,M5,M9; not as asked or no counterpart: D2,D3b,M7,M8
+all 20 rows	rows where the two readers gave the same verdict	18				20	D1,D3a,D3b,D4,D5,D6,M1,M2,M3,M4a,M4b,M6,M7,M8,M9,F1,F2,F3
+all 20 rows	rows reader 1 marked "a reader could differ"	13				20	D1,D2,D3b,D6,M2,M4a,M5,M7,M8,M9,F1,F2,F3
+all 20 rows	rows reader 2 marked "a reader could differ"	12				20	D1,D2,D3b,M2,M4a,M5,M7,M8,M9,F1,F2,F3
+all 20 rows	rows that at least one reader marked "a reader could differ"	13				20	D1,D2,D3b,D6,M2,M4a,M5,M7,M8,M9,F1,F2,F3
+the 17 asks (D, M)	asks of kind take out or loosen (all 17)	8	0	0		8	all of the kind: D3a,D4,D5,M1,M2,M3,M4b,M6; drawn as asked: D3a,D4,D5,M1,M2,M3,M4b,M6
+the 17 asks (D, M)	asks of kind put in or change (all 17)	1	4	4		9	all of the kind: D1,D2,D3b,D6,M4a,M5,M7,M8,M9; drawn as asked: M4a
+the 9 drawn as asked	of kind take out or loosen	8				9	D3a,D4,D5,M1,M2,M3,M4b,M6
+the 9 drawn as asked	of kind put in or change	1				9	M4a

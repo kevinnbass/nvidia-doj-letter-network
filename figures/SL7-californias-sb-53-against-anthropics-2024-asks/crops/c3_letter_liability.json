@@ -1,0 +1,90 @@
+{
+ "crop": "c3_letter_liability",
+ "label": "Anthropic's letter, July 23, 2024, p. 4, the third point of its framework (a DocumentCloud copy)",
+ "claims": [
+  "L20"
+ ],
+ "passage": "However, if an actual catastrophic incident occurs, and a company's SSP falls short of best practices or relevant standards, in a way that materially contributed to the catastrophe, then the developer should also share liability, even if the catastrophe was partly precipitated by a downstream actor.",
+ "marked": [
+  "then the developer should also share liability,"
+ ],
+ "source": "Anthropic, letter on SB 1047, \"SUPPORT IF AMENDED\", July 23, 2024 (copy hosted by DocumentCloud, a third party), https://s3.documentcloud.org/documents/25003075/sia-sb-1047-anthropic.pdf",
+ "saved_copy_sha256": "51e63bc94b0112be991e95bb06fc68dad2abdfb25c78174aa4cd0e651fcccdae",
+ "cut_from_sha256": "51e63bc94b0112be991e95bb06fc68dad2abdfb25c78174aa4cd0e651fcccdae",
+ "page_of_the_pdf_cut": 4,
+ "printed_lines": 4,
+ "how_cut": "the PDF page rendered by pdftoppm at 300 dpi; each printed line holding the passage cut whole at its word boxes (pdftotext -bbox-layout), one file per printed line in the order printed; key words under a translucent band multiplied over the pixels",
+ "files": [
+  {
+   "file": "c3_letter_liability_1.png",
+   "width_px": 1851,
+   "height_px": 63,
+   "word_gaps_px": [
+    67,
+    292,
+    332,
+    395,
+    536,
+    815,
+    1002,
+    1169,
+    1260,
+    1296,
+    1531,
+    1622,
+    1720
+   ]
+  },
+  {
+   "file": "c3_letter_liability_2.png",
+   "width_px": 1747,
+   "height_px": 62,
+   "word_gaps_px": [
+    60,
+    162,
+    369,
+    428,
+    613,
+    846,
+    901,
+    938,
+    1036,
+    1132,
+    1359,
+    1611,
+    1664
+   ]
+  },
+  {
+   "file": "c3_letter_liability_3.png",
+   "width_px": 1751,
+   "height_px": 63,
+   "word_gaps_px": [
+    272,
+    382,
+    464,
+    687,
+    842,
+    938,
+    1067,
+    1244,
+    1357,
+    1397,
+    1479
+   ]
+  },
+  {
+   "file": "c3_letter_liability_4.png",
+   "width_px": 1024,
+   "height_px": 62,
+   "word_gaps_px": [
+    99,
+    236,
+    508,
+    571,
+    607,
+    885
+   ]
+  }
+ ]
+}

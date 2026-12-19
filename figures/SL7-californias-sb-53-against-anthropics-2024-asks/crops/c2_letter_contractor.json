@@ -1,0 +1,55 @@
+{
+ "crop": "c2_letter_contractor",
+ "label": "Anthropic's letter, July 23, 2024, p. 6 (a DocumentCloud copy)",
+ "claims": [
+  "L14"
+ ],
+ "passage": "Removing all whistleblower requirements that refer to \"any contractor or subcontractor\" of the developer of a covered model.",
+ "marked": [
+  "Removing all whistleblower requirements",
+  "\"any contractor or subcontractor\""
+ ],
+ "source": "Anthropic, letter on SB 1047, \"SUPPORT IF AMENDED\", July 23, 2024 (copy hosted by DocumentCloud, a third party), https://s3.documentcloud.org/documents/25003075/sia-sb-1047-anthropic.pdf",
+ "saved_copy_sha256": "51e63bc94b0112be991e95bb06fc68dad2abdfb25c78174aa4cd0e651fcccdae",
+ "cut_from_sha256": "51e63bc94b0112be991e95bb06fc68dad2abdfb25c78174aa4cd0e651fcccdae",
+ "page_of_the_pdf_cut": 6,
+ "printed_lines": 2,
+ "how_cut": "the PDF page rendered by pdftoppm at 300 dpi; each printed line holding the passage cut whole at its word boxes (pdftotext -bbox-layout), one file per printed line in the order printed; key words under a translucent band multiplied over the pixels",
+ "files": [
+  {
+   "file": "c2_letter_contractor_1.png",
+   "width_px": 1579,
+   "height_px": 62,
+   "word_gaps_px": [
+    227,
+    288,
+    600,
+    899,
+    997,
+    1113,
+    1170,
+    1274,
+    1514
+   ]
+  },
+  {
+   "file": "c2_letter_contractor_2.png",
+   "width_px": 1723,
+   "height_px": 63,
+   "word_gaps_px": [
+    336,
+    390,
+    473,
+    696,
+    750,
+    785,
+    967,
+    1123,
+    1226,
+    1368,
+    1492,
+    1548
+   ]
+  }
+ ]
+}

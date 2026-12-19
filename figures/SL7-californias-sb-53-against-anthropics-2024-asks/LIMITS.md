@@ -1,0 +1,21 @@
+# Limits
+
+1. This entry records what the letter asked and what the law holds. It makes no finding about who wrote or proposed any text.
+2. Every verdict is a reader's reading by the rule in RULE.md. Reader 2 marked 12 of the 20 rows "a reader could differ" and reader 1's column marks 13 (counts.tsv). Reader 1 wrote that on the strictest readings 8 rows are as asked and on the most generous 12 to 13. The card draws the stricter of the two readers' verdicts on each row.
+3. The two readers differ on two rows: M5 (reader 1 as asked, reader 2 in part) and D2 (reader 1 not as asked, reader 2 no such point). D2 falls in the same drawn class either way; M5 moves the count from 10 as asked and 3 in part to 9 and 4.
+4. "SB 53 holds no liability clause": the search for "liab" finds nothing in SB 53's act or its whole file with the Legislative Counsel's Digest (searches.tsv S01, S25); the same search finds 6 in SB 1047 as amended July 3, 2024 and 6 as enrolled; a planted name finds nothing in any of the three (S28, S29). The nearest sentence, SEC. 5(c), says the act's duties are cumulative and do not limit rights or remedies under existing law (claims.tsv G03).
+5. Every negative in ask_by_ask.tsv is a search with its control; a search term with no hit in any print is not used.
+6. Counts are of the act text of each official XML (element caml:Bill, the processing marks that hold struck text dropped), case-insensitive, by substring. Where a term is part of a longer word it is counted.
+7. Which July 3, 2024 text the letter's "catch-22" (M2) and "vague catch-all" (M4b) meant is a reader's identification; the letter names no section for them.
+8. The letter is a copy hosted by DocumentCloud, a third party; it was not compared with a copy on Anthropic's own site. The SB 1047 enrolled text was vetoed and never became law.
+9. Only SB 53 as chaptered was read; later amendments, if any, were not.
+10. Dates are compared only as printed: the letter's date is the date printed on it; Anthropic's page prints a posting date ("Published Sep 8, 2025"); the histories print the dates of the Governor's actions.
+11. Anthropic's page of Sept. 8, 2025 is cited in claims.tsv (E01 to E03) and not cropped: the sentence "Anthropic is endorsing SB 53, ..." stands as a crop on an earlier entry of this repository (SL4, card 3).
+12. "17 asks": the letter prints 15 bullets of asks (6 detailed, 9 minor; the minor list opens "such as"). Two bullets each hold two asks (the Frontier Model Division bullet; the "critical harms" bullet), counted apart: 17 (record A7's cut).
+13. The kind of an ask (ask_kind) is judged from the letter's printed verb (ask_verb), not from what the law does. 8 of the 9 asks drawn as asked are asks to take out or loosen something (counts.tsv): the law is as asked on them because it lacks the thing. SB 53 is a new, shorter bill; this entry makes no finding on why it lacks any of them.
+14. "No new state agency" means no Frontier Model Division and no Board of Frontier Models (searches S04 to S06). SB 53 does establish the CalCompute consortium within the Government Operations Agency (claims.tsv G21) and gives duties to the Office of Emergency Services and the Department of Technology, existing bodies (G04, G16, beyond_the_letter.tsv B03).
+15. "No liability clause" is a count of the law's own words (point 4); it is not a finding about liability under other law. SEC. 5(c) keeps existing rights and remedies (G03), and the letter itself called the 2024 bill "mostly a way of strengthening and clarifying existing tort law" (p. 4; claims.tsv L26).
+16. Anthropic's page of Sept. 8, 2025 endorses "the California bill"; the text it endorsed was not compared with the chaptered text (point 9).
+17. The search "reasonable care" (S02, S27) finds 0 in SB 53 and 0 in the July 3, 2024 print; its control hit is in the enrolled print only (6).
+18. The 72-hours-to-15-days ask is drawn "in part": SB 53 gives 15 days (22757.13(c)(1), G16) and, where an incident poses an imminent risk of death or serious physical injury, 24 hours to an authority (22757.13(c)(2), G17).
+19. The three analyses in pages/california (claims K01 to K03) were read only for the sentences cited; they are the Legislature's documents and name the 2025 bill's sponsors and its source of recommendations in their own words.

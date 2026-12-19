@@ -1,0 +1,25 @@
+{
+ "crop": "c2_law_covered_employee",
+ "label": "SB 53, Labor Code section 1107(b); approved Sept. 29, 2025 (official history); rendered from the official XML",
+ "claims": [
+  "G07"
+ ],
+ "passage": "\"Covered employee\" means an employee responsible for assessing, managing, or addressing risk of critical safety incidents.",
+ "marked": [
+  "\"Covered employee\" means an employee"
+ ],
+ "source": "California SB 53, Chapter 138, Statutes of 2025, the official XML (pages/california/CA-SB53-2025-CHP.xml) set plainly (pages/california/CA-SB53-2025-CHP.plain.html, .plain.pdf)",
+ "saved_copy_sha256": "20c44f4865db314fae2747d998189d47e70bf4cafb4add7be2294d0a73562b3c",
+ "cut_from_sha256": "65431096fbb1da94acd36e6649b7dc35bcc8cd330e0a4b110d4a71f2cb8c2184",
+ "page_of_the_pdf_cut": 15,
+ "printed_lines": 2,
+ "how_cut": "the official XML set as plain HTML (build/sb53_plain_html.py), printed to PDF by headless Chrome (network blocked) on a page 5.6 inches wide, pdftoppm at 300 dpi; ONE rectangle holding the whole printed lines of the passage; key words under a translucent band",
+ "files": [
+  {
+   "file": "c2_law_covered_employee.png",
+   "width_px": 1356,
+   "height_px": 131,
+   "word_gaps_px": []
+  }
+ ]
+}

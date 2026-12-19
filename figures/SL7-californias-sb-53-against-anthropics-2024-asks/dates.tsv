@@ -1,0 +1,7 @@
+date	event	source	claim_or_kind
+2024-07-03	SB 1047 as amended in the Assembly (the print the letter read)	caml history of CA-SB1047-2024-AMD-0703.xml	printed date of a print
+2024-07-23	Anthropic's letter, "SUPPORT IF AMENDED"	the letter, p. 1 (as printed; a signing date)	company document
+2024-09-29	SB 1047 "Vetoed by the Governor."	CA-SB1047-history.dat (official history; credit: AI Legislation Project, R-360 safeguards comparison)	H01
+2025-09-08	Anthropic's page "Anthropic is endorsing SB 53"	the page prints "Published Sep 8, 2025" (a posting date)	E03
+2025-09-29	SB 53 "Approved by the Governor." and chaptered (Chapter 138, Statutes of 2025)	CA-SB53-history.dat (official history; credit: AI Legislation Project, R-360 safeguards comparison)	H02
+interval	Sept. 8, 2025 to Sept. 29, 2025: 21 days (three weeks), from a posting date to the date of approval	computed from the two printed dates	

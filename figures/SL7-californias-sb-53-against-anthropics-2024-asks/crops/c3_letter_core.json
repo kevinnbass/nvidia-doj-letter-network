@@ -1,0 +1,67 @@
+{
+ "crop": "c3_letter_core",
+ "label": "Anthropic's letter, July 23, 2024, p. 4, the next paragraph (a DocumentCloud copy)",
+ "claims": [
+  "L21"
+ ],
+ "passage": "The third point is the core of the proposal and gets at one of the key ways AI is different from other technologies.",
+ "marked": [
+  "The third point is the core of the proposal"
+ ],
+ "source": "Anthropic, letter on SB 1047, \"SUPPORT IF AMENDED\", July 23, 2024 (copy hosted by DocumentCloud, a third party), https://s3.documentcloud.org/documents/25003075/sia-sb-1047-anthropic.pdf",
+ "saved_copy_sha256": "51e63bc94b0112be991e95bb06fc68dad2abdfb25c78174aa4cd0e651fcccdae",
+ "cut_from_sha256": "51e63bc94b0112be991e95bb06fc68dad2abdfb25c78174aa4cd0e651fcccdae",
+ "page_of_the_pdf_cut": 4,
+ "printed_lines": 2,
+ "how_cut": "the PDF page rendered by pdftoppm at 300 dpi; each printed line holding the passage cut whole at its word boxes (pdftotext -bbox-layout), one file per printed line in the order printed; key words under a translucent band multiplied over the pixels",
+ "files": [
+  {
+   "file": "c3_letter_core_1.png",
+   "width_px": 1889,
+   "height_px": 62,
+   "word_gaps_px": [
+    99,
+    216,
+    340,
+    386,
+    468,
+    576,
+    630,
+    712,
+    909,
+    1000,
+    1100,
+    1153,
+    1245,
+    1299,
+    1381,
+    1466,
+    1583,
+    1639,
+    1685
+   ]
+  },
+  {
+   "file": "c3_letter_core_2.png",
+   "width_px": 1870,
+   "height_px": 63,
+   "word_gaps_px": [
+    120,
+    249,
+    552,
+    600,
+    636,
+    828,
+    941,
+    976,
+    1124,
+    1180,
+    1284,
+    1374,
+    1554,
+    1590,
+    1709
+   ]
+  }
+ ]
+}

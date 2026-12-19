@@ -1,0 +1,101 @@
+card	kind	x	y	size	text_or_name
+card1	text	135	110	70	CALIFORNIA'S AI SAFETY LAW AND ANTHROPIC'S 2024 ASKS
+card1	text	135	260	112	Anthropic's 2024 letter asked California for 17 changes
+card1	text	135	385	112	to the state's AI safety bill. The law the Governor
+card1	text	135	510	112	approved in 2025 is as the letter asked on 9 of them,
+card1	text	135	635	112	and in part on 4.
+card1	text	185	800	210	9
+card1	text	340	870	72	as asked
+card1	text	1090	800	210	4
+card1	text	1245	870	72	in part
+card1	text	1995	800	210	4
+card1	text	2150	870	72	not as asked, or no
+card1	text	2150	952	72	counterpart
+card1	text	135	1070	80	8 of the 9 are things the letter asked California to drop or loosen. The law
+card1	text	135	1166	80	leaves them out.
+card1	text	135	1332	70	What the letter of July 23, 2024 asked, in its order
+card1	text	269	1458	78	narrow enforcement before harm
+card1	mark	135	1452	104	D1 in part
+card1	text	269	1598	78	plan as a liability factor
+card1	mark	135	1592	104	D2 not as asked or no counterpart
+card1	text	269	1738	78	drop the new state agency
+card1	mark	135	1732	104	D3a as asked
+card1	text	269	1878	78	agency to raise the threshold
+card1	mark	135	1872	104	D3b not as asked or no counterpart
+card1	text	269	2018	78	drop pricing rules
+card1	mark	135	2012	104	D4 as asked
+card1	text	269	2158	78	drop know-your-customer rules
+card1	mark	135	2152	104	D5 as asked
+card1	text	269	2298	78	narrow whistleblower rules
+card1	mark	135	2292	104	D6 in part
+card1	text	269	2438	78	loosen exact test procedures
+card1	mark	135	2432	104	M1 as asked
+card1	text	269	2578	78	drop the testing catch-22
+card1	mark	135	2572	104	M2 as asked
+card1	text	1664	1458	78	drop perjury
+card1	mark	1530	1452	104	M3 as asked
+card1	text	1664	1598	78	exclude military use
+card1	mark	1530	1592	104	M4a as asked
+card1	text	1664	1738	78	drop the vague catch-all harm
+card1	mark	1530	1732	104	M4b as asked
+card1	text	1664	1878	78	publish plan, not file it
+card1	mark	1530	1872	104	M5 in part
+card1	text	1664	2018	78	no contractors as whistleblowers
+card1	mark	1530	2012	104	M6 as asked
+card1	text	1664	2158	78	set a fine-tuning threshold
+card1	mark	1530	2152	104	M7 not as asked or no counterpart
+card1	text	1664	2298	78	secure weights, not delete
+card1	mark	1530	2292	104	M8 not as asked or no counterpart
+card1	text	1664	2438	78	72 hours to 15 days to report
+card1	mark	1530	2432	104	M9 in part
+card1	mark	135	2772	70	F1 in part
+card1	mark	225	2772	70	F2 in part
+card1	mark	315	2772	70	F3 not as asked or no counterpart
+card1	text	435	2772	74	The letter's own three-point framework: two points in part; the third,
+card1	text	435	2860	74	liability after a catastrophe, is not in the law.
+card1	text	135	2988	64	The letter prints 15 bullets (6 detailed, 9 minor; the minor list opens "such as"); two bullets each
+card1	text	135	3068	64	hold two asks, counted apart: 17. Read by two readers apart, ask by ask, by a rule fixed before the
+card1	text	135	3148	64	reading (in the repository entry); where they differed, the stricter reading is drawn. The letter:
+card1	text	135	3228	64	Anthropic to the Assembly Appropriations chair, "SUPPORT IF AMENDED", signed by its State and
+card1	text	135	3308	64	Local Policy Lead; a copy hosted by DocumentCloud. The 2024 bill was vetoed on Sept. 29, 2024;
+card1	text	135	3388	64	the 2025 law, SB 53, was approved on Sept. 29, 2025 (official histories: AI Legislation Project).
+card1	size	3000	3538		card_1_the_count_17_asks_of_2024_in_californias_2025_law.png
+card2	text	135	110	70	CALIFORNIA'S AI SAFETY LAW AND ANTHROPIC'S 2024 ASKS
+card2	text	135	260	100	Two of the 17, in the letter's words and the law's: 15 days to
+card2	text	135	372	100	report an incident, and no contractors in the whistleblower
+card2	text	135	484	100	rules.
+card2	text	135	646	70	Ask 17, the letter, p. 7 (the next sentence begins on this line)
+card2	crop	135	742	1667	c2_letter_72h; long printed lines in two parts
+card2	text	135	1032	70	The law: SB 53, Business and Professions Code section 22757.13(c)(1)
+card2	crop	135	1128	2550	c2_law_15days
+card2	text	135	1684	72	Paragraph (2): within 24 hours to an authority where the incident poses an imminent
+card2	text	135	1770	72	risk of death or serious physical injury (22757.13(c)(2)).
+card2	text	135	1916	70	Ask 14, the letter, p. 6 (the next sentence begins on the last line)
+card2	crop	135	2012	1734	c2_letter_contractor; long printed lines in two parts
+card2	text	135	2532	70	The law: SB 53, Labor Code section 1107(b)
+card2	crop	135	2628	2488	c2_law_covered_employee
+card2	text	135	2964	64	The letter: Anthropic, July 23, 2024, "SUPPORT IF AMENDED", a copy hosted by DocumentCloud;
+card2	text	135	3044	64	its pages at 300 dpi. Long printed lines shown in two parts. The law: SB 53, Chapter 138, Statutes
+card2	text	135	3124	64	of 2025, approved Sept. 29, 2025, set from the Legislature's official XML, which has no page or
+card2	text	135	3204	64	line numbers. Shaded: the key words.
+card2	size	3000	3354		card_2_the_letters_words_and_the_laws_words.png
+card3	text	135	110	70	CALIFORNIA'S AI SAFETY LAW AND ANTHROPIC'S 2024 ASKS
+card3	text	135	260	108	What the law does not hold: the liability clause the letter
+card3	text	135	380	108	called "the core of the proposal".
+card3	text	135	550	70	The letter, p. 4, the third point of its framework
+card3	crop	135	646	1889	c3_letter_liability; long printed lines in two parts
+card3	text	135	1515	70	The letter, p. 4, the next paragraph
+card3	crop	135	1611	1809	c3_letter_core; long printed lines in two parts
+card3	text	135	2171	72	Searched for the letters "liab" in each text:
+card3	text	135	2281	76	The 2024 bill, as amended July 3, 2024
+card3	text	2555	2275	80	6 hits
+card3	text	135	2396	76	The 2024 bill, as enrolled
+card3	text	2555	2390	80	6 hits
+card3	text	135	2511	76	The 2025 law, SB 53
+card3	text	1655	2505	80	0 hits
+card3	text	135	2656	64	The letter: Anthropic, July 23, 2024, "SUPPORT IF AMENDED", a copy hosted by DocumentCloud;
+card3	text	135	2736	64	its pages at 300 dpi. Long printed lines shown in two parts. The counts: every place the letters
+card3	text	135	2816	64	"liab" stand in the text of each print, from the Legislature's official XML (the 2024 bill was vetoed
+card3	text	135	2896	64	on Sept. 29, 2024). The same search finds nothing for a made-up name in any of the three.
+card3	text	135	2976	64	Shaded: the key words.
+card3	size	3000	3126		card_3_what_the_law_does_not_hold.png

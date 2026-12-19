@@ -1,0 +1,39 @@
+{
+ "crop": "c2_letter_72h",
+ "label": "Anthropic's letter, July 23, 2024, p. 7 (a DocumentCloud copy)",
+ "claims": [
+  "L17"
+ ],
+ "passage": "Increasing the time for reporting safety incidents from 72 hours to 15 days.",
+ "marked": [
+  "from 72 hours to 15 days."
+ ],
+ "source": "Anthropic, letter on SB 1047, \"SUPPORT IF AMENDED\", July 23, 2024 (copy hosted by DocumentCloud, a third party), https://s3.documentcloud.org/documents/25003075/sia-sb-1047-anthropic.pdf",
+ "saved_copy_sha256": "51e63bc94b0112be991e95bb06fc68dad2abdfb25c78174aa4cd0e651fcccdae",
+ "cut_from_sha256": "51e63bc94b0112be991e95bb06fc68dad2abdfb25c78174aa4cd0e651fcccdae",
+ "page_of_the_pdf_cut": 7,
+ "printed_lines": 1,
+ "how_cut": "the PDF page rendered by pdftoppm at 300 dpi; each printed line holding the passage cut whole at its word boxes (pdftotext -bbox-layout), one file per printed line in the order printed; key words under a translucent band multiplied over the pixels",
+ "files": [
+  {
+   "file": "c2_letter_72h_1.png",
+   "width_px": 1758,
+   "height_px": 63,
+   "word_gaps_px": [
+    240,
+    322,
+    430,
+    504,
+    719,
+    857,
+    1066,
+    1180,
+    1238,
+    1373,
+    1429,
+    1483,
+    1608
+   ]
+  }
+ ]
+}

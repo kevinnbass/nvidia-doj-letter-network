@@ -1,0 +1,6 @@
+# Checks
+
+Run from this folder (needs Python 3 with Pillow and numpy, and poppler-utils for the company copies):
+- `python3 -I -B check_card.py` : recounts 9, 4 and 4 and the framework 0, 2, 1 from ask_by_ask.tsv; re-finds every SB 53 sentence of claims.tsv and ask_by_ask.tsv and beyond_the_letter.tsv in pages/california/CA-SB53-2025-CHP.xml; re-runs every search of searches.tsv on the three prints and compares the hits; checks the planted controls find nothing; checks every crop JSON names files that exist and claims that exist; checks the kind of every ask (ask_verb printed in its ask sentence; 8 asks of kind take out or loosen, all 8 drawn as asked); re-finds the three analysis passages (K rows) in the saved .docx files (a planted name finds nothing); checks card 2's typeset line of 22757.13(c)(2) against its whole sentence G17 in the official XML; checks the cards are at most 1.25 times as tall as wide. Company quotations (L, A, E) are "not checked here" unless `--sources <folder>` gives the saved copies.
+- `python3 -I -B check_card.py --plant <fault>` : plants one fault (count, sentence, search, planted, crop, shape, company, kind, analysis, para2) and must FAIL; the faults are listed by `--plant list`.
+- `sha256sum -c SHA256SUMS.txt`.
