@@ -1,0 +1,8 @@
+ask_id	marker	what	whole_2024-07-03	whole_2024-08-19	whole_2024-08-22	whole_2024-09-03	bill_2024-07-03	bill_2024-08-19	bill_2024-08-22	bill_2024-09-03	digest_2024-07-03	digest_2024-08-19	digest_2024-08-22	digest_2024-09-03
+D3a	Frontier Model Division	the State office the letter asked to eliminate (p. 5)	31	0	0	0	27	0	0	0	4	0	0	0
+D4	price schedule	Section 22605, uniform pricing, which the letter asked to eliminate (p. 5)	2	0	0	0	2	0	0	0	0	0	0	0
+M3	perjury	a legal term the letter asked to remove (p. 6)	4	0	0	0	2	0	0	0	2	0	0	0
+M9	within 72 hours	the 72 hours the letter asked to make 15 days (p. 7); not changed (round 1 control row; off the card in round 2)	2	2	2	2	2	2	2	2	0	0	0	0
+D5	computing cluster	CONTROL ROW of card 3: a phrase of Section 22604 (know-your-customer), which the letter asked to eliminate (p. 5); not made	12	11	11	11	9	8	8	8	3	3	3	3
+CONTROL	covered model	CONTROL: a term of the bill in every print	112	146	146	146	97	127	127	127	15	19	19	19
+PLANTED	Frontier Model Divisionx	PLANTED: a made-up word; must count 0 everywhere	0	0	0	0	0	0	0	0	0	0	0	0

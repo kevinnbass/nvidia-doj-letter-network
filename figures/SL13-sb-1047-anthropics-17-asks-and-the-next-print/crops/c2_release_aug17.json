@@ -1,0 +1,26 @@
+{
+ "crop": "c2_release_aug17",
+ "label": "Senator Scott Wiener's statement, dated August 17, 2024 (his office's website, saved copy)",
+ "claims": [
+  "W04"
+ ],
+ "passage": "Anthropic recently provided us valuable feedback that also led us to amend the bill in very helpful ways.",
+ "marked": [
+  "Anthropic recently provided us valuable feedback",
+  "led us to amend the bill"
+ ],
+ "source": "https://sd11.senate.ca.gov/news/senator-wiener-responds-speaker-emerita-pelosis-opposition-sb-1047 (saved copy: pages/senator_wiener/senator-wiener-responds-speaker-emerita-pelosis-opposition-sb-1047.html)",
+ "saved_copy_sha256": "3be2d394324ab7f2a2510b468bf5cbf570b031cd9e7da84dc857a69fbde9fd77",
+ "page_of_the_pdf_cut": 1,
+ "printed_lines": 2,
+ "how_cut": "the saved HTML with one print rule added before </head> (@page{size:4.4in 40in;margin:0.25in}p{line-height:1.4}: a paper size and line spacing, no word changed; network blocked, so the site's style sheets are not loaded), printed to PDF by headless Chrome, pdftoppm at 300 dpi; ONE rectangle holding the whole printed lines of the passage; key words under a translucent band",
+ "render_page_width_inches": 4.4,
+ "files": [
+  {
+   "file": "c2_release_aug17.png",
+   "width_px": 1109,
+   "height_px": 131,
+   "word_gaps_px": []
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+# CHECKS
+
+- `python3 -I -B check_card.py --sources <round folder>/sources_kept_outside_the_entry` (the folder that holds pages/anthropic/): 17 asks, classes 4 / 8 / 5 (M4a, whose place differs, drawn not changed), 13 places differ in the table; the markers recounted from the prints by a separate reading (control "computing cluster" 12 and 11); every quotation of the Senator's pages found in its saved page; sha256 of every page; with --sources, every quotation of the two letters found on its page; crops; the three typeset passages word for word; the base rate recounted; shape; headline numbers. Planted faults (`--plant count|marker|quote|company|crop|shape|headline|typeset|base`) each make it FAIL.
+- `python3 -I -B recount.py .`: the second count (ElementTree route), unit by unit, agreeing with markers_in_the_prints.tsv, the place column and base_rate.tsv.
+- `python3 -I -B base_rate.py .`: the base rate with its controls.
+- The round's ladder (outside the entry, tests/ladder.py) adds: the build twice byte for byte; every number of the texts in a table; the round 1 headline count (13 places) nowhere in texts and cards; no crop passage repeating another pack's crop; no "own" as an intensifier; shape by figure_shape_check; barred words; the frame check with each offered first line and with none; legibility at 390; the form of the texts; sha256sum -c.

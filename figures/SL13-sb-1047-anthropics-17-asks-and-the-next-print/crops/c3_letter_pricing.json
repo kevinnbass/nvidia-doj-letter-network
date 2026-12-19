@@ -1,0 +1,55 @@
+{
+ "crop": "c3_letter_pricing",
+ "label": "Anthropic's letter, July 23, 2024, p. 5",
+ "claims": [
+  "L02"
+ ],
+ "passage": "Eliminate Section 22605 (uniform pricing for compute and AI models), which is unrelated to the primary goal of preventing catastrophic risks.",
+ "marked": [
+  "Eliminate Section 22605"
+ ],
+ "source": "Anthropic, letter on SB 1047, \"SUPPORT IF AMENDED\", July 23, 2024, https://s3.documentcloud.org/documents/25003075/sia-sb-1047-anthropic.pdf (a copy hosted by DocumentCloud)",
+ "saved_copy_sha256": "51e63bc94b0112be991e95bb06fc68dad2abdfb25c78174aa4cd0e651fcccdae",
+ "page_of_the_pdf_cut": 5,
+ "printed_lines": 2,
+ "how_cut": "the PDF page rendered by pdftoppm at 300 dpi; each printed line holding the passage cut whole at its word boxes (pdftotext -bbox-layout), one file per printed line in the order printed; key words under a translucent band multiplied over the pixels",
+ "render_page_width_inches": null,
+ "files": [
+  {
+   "file": "c3_letter_pricing_1.png",
+   "width_px": 1738,
+   "height_px": 62,
+   "word_gaps_px": [
+    229,
+    406,
+    547,
+    751,
+    921,
+    997,
+    1200,
+    1293,
+    1353,
+    1545,
+    1686
+   ]
+  },
+  {
+   "file": "c3_letter_pricing_2.png",
+   "width_px": 1613,
+   "height_px": 63,
+   "word_gaps_px": [
+    222,
+    279,
+    361,
+    543,
+    643,
+    697,
+    939,
+    1217,
+    1346,
+    1397,
+    1497
+   ]
+  }
+ ]
+}

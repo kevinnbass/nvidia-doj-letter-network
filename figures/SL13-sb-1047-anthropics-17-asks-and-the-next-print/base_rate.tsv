@@ -1,0 +1,6 @@
+print_a	print_b	what	sentences_over_40_characters_in_a	found_word_for_word_in_b	share
+2024-07-03	2024-08-19	MEASURE: the print before the letter against the next print	217	64	29%
+2024-08-19	2024-08-22	CONTROL: two prints three days apart	233	225	97%
+2024-07-03	2024-07-03	CONTROL: a print against itself (must be all)	217	217	100%
+2024-08-19	2024-08-19	CONTROL: a print against itself (must be all)	233	233	100%
+planted	2024-07-03	CONTROL: a made-up sentence (must be found 0 times)	1	0	0%

@@ -1,0 +1,176 @@
+card	kind	x	y	size	text_or_name
+card1	text	135	110	70	CALIFORNIA'S 2024 AI SAFETY BILL, SB 1047
+card1	text	135	260	108	Anthropic asked California for 17 changes to the State's
+card1	text	135	380	108	2024 AI safety bill. 27 days later, 4 were made as asked.
+card1	text	135	560	300	4 of 17
+card1	text	1251	640	76	asks of Anthropic's letter made as it asked in
+card1	text	1251	729	76	the bill's next print, Aug. 19, 2024
+card1	text	225	950	120	4
+card1	text	330	978	80	made as the letter asked
+card1	text	161	1108	70	3
+card1	text	259	1106	76	drop the new state agency
+card1	mark	135	1100	96	D3a made as asked
+card1	text	1557	1108	70	5
+card1	text	1654	1106	76	drop pricing rules
+card1	mark	1530	1100	96	D4 made as asked
+card1	text	161	1226	70	9
+card1	text	259	1224	76	drop the testing catch-22
+card1	mark	135	1218	96	M2 made as asked
+card1	text	1541	1226	70	10
+card1	text	1654	1224	76	drop perjury
+card1	mark	1530	1218	96	M3 made as asked
+card1	text	225	1346	120	8
+card1	text	330	1374	80	changed in part, or another way
+card1	text	169	1504	70	1
+card1	text	259	1502	76	narrow enforcement before harm
+card1	mark	135	1496	96	D1 in part or another way
+card1	text	1557	1504	70	2
+card1	text	1654	1502	76	plan as a liability factor
+card1	mark	1530	1496	96	D2 in part or another way
+card1	text	160	1622	70	4
+card1	text	259	1620	76	agency to raise the threshold
+card1	mark	135	1614	96	D3b in part or another way
+card1	text	1556	1622	70	8
+card1	text	1654	1620	76	loosen exact test procedures
+card1	mark	1530	1614	96	M1 in part or another way
+card1	text	147	1740	70	13
+card1	text	259	1738	76	publish plan, not file it
+card1	mark	135	1732	96	M5 in part or another way
+card1	text	1541	1740	70	14
+card1	text	1654	1738	76	no contractors as whistleblowers
+card1	mark	1530	1732	96	M6 in part or another way
+card1	text	148	1858	70	15
+card1	text	259	1856	76	set a fine-tuning threshold
+card1	mark	135	1850	96	M7 in part or another way
+card1	text	1542	1858	70	16
+card1	text	1654	1856	76	secure weights, not delete
+card1	mark	1530	1850	96	M8 in part or another way
+card1	text	225	1978	120	5
+card1	text	330	2006	80	not changed
+card1	text	161	2136	70	6
+card1	text	259	2134	76	drop know-your-customer rules
+card1	mark	135	2128	96	D5 not changed
+card1	text	1558	2136	70	7
+card1	text	1654	2134	76	narrow whistleblower rules
+card1	mark	1530	2128	96	D6 not changed
+card1	text	155	2254	70	11
+card1	text	259	2252	76	exclude military use
+card1	mark	135	2246	96	M4a not changed
+card1	text	1543	2254	70	12
+card1	text	1654	2252	76	drop the vague catch-all harm
+card1	mark	1530	2246	96	M4b not changed
+card1	text	150	2372	70	17
+card1	text	259	2370	76	72 hours to 15 days to report
+card1	mark	135	2364	96	M9 not changed
+card1	text	959	2558	76	27 days
+card1	text	165	2742	72	July 3, 2024
+card1	text	165	2832	70	the print
+card1	text	165	2914	70	before the
+card1	text	165	2996	70	letter
+card1	text	620	2742	72	July 23
+card1	text	620	2832	70	Anthropic's
+card1	text	620	2914	70	letter
+card1	text	1075	2742	72	Aug. 15
+card1	text	1075	2832	70	committee:
+card1	text	1075	2914	70	"Do pass as
+card1	text	1075	2996	70	amended"
+card1	text	1530	2742	72	Aug. 19
+card1	text	1530	2832	70	the next print
+card1	text	1985	2742	72	Aug. 21
+card1	text	1985	2832	70	Anthropic to
+card1	text	1985	2914	70	the Governor
+card1	text	2440	2742	72	Sept. 29
+card1	text	2440	2832	70	"Vetoed by
+card1	text	2440	2914	70	the
+card1	text	2440	2996	70	Governor."
+card1	text	135	3128	70	Each ask read against the Legislature's prints of July 3 and Aug. 19, 2024, by three
+card1	text	135	3212	70	readers; where they differ, the stricter reading is drawn. The letter prints 15 items; two hold
+card1	text	135	3296	70	two asks each. The Aug. 19 print rewrote much of the bill: 64 of the July 3 print's 217
+card1	text	135	3380	70	sentences stand word for word in it. Prints, dates and votes: the Legislature's official
+card1	text	135	3464	70	records.
+card1	size	3000	3608		card_1_the_17_asks_4_made_as_asked_at_the_next_print.png
+card2	text	135	110	70	CALIFORNIA'S 2024 AI SAFETY BILL, SB 1047
+card2	text	135	250	90	The bill's author: "we accepted a number of very reasonable
+card2	text	135	349	90	amendments proposed".
+card2	text	135	460	90	Anthropic, to the Governor: the bill appeared "halfway between our
+card2	text	135	559	90	suggested version and the original bill".
+card2	text	135	682	72	The next print, ask by ask (card 1), all 17:
+card2	mark	135	787	642	made as asked 4
+card2	mark	777	787	1284	in part or another way 8
+card2	mark	2062	787	802	not changed 5
+card2	text	205	869	70	4 made as the letter asked
+card2	text	1177	869	70	8 changed in part, or another way
+card2	text	2373	869	70	5 not changed
+card2	text	135	982	70	Senator Scott Wiener, the bill's author: release dated August 15, 2024 (the Senator's
+card2	text	135	1066	70	office website)
+card2	crop	135	1162	2093	c2_release_aug15
+card2	cropend	135	1932	2093	c2_release_aug15
+card2	text	135	1954	70	Senator Wiener's statement dated August 17, 2024 (the same website)
+card2	crop	135	2050	2042	c2_release_aug17
+card2	cropend	135	2316	2042	c2_release_aug17
+card2	text	135	2338	70	Anthropic's letter to the Governor, August 21, 2024, p. 3 (typeset)
+card2	text	195	2460	70	One of our central concerns in our "Support if Amended" letter was the Frontier Model
+card2	text	195	2548	70	Division's (FMD) prescriptive guidance, reinforced by pre-harm enforcement. We
+card2	text	195	2636	70	believe this approach was too rigid, given the nascent state of AI technology. In the
+card2	text	195	2724	70	amended SB 1047, the FMD is eliminated and pre-harm enforcement is
+card2	text	195	2812	70	substantially narrowed, but some of the FMD's powers have been moved to GovOps,
+card2	text	195	2900	70	and GovOps can now issue binding requirements for private auditors.
+card2	typeset	135	2436	2730	Anthropic's letter to the Governor, August 21, 2024, p. 3 (typeset)
+card2	text	135	3034	70	The same letter, p. 1 (typeset)
+card2	text	195	3156	70	The bill "appears to us to be halfway between our suggested version and the original
+card2	text	195	3244	70	bill: many of our amendments were adopted while many others were not."
+card2	typeset	135	3132	2730	The same letter, p. 1 (typeset)
+card2	text	135	3384	70	Web pages: saved copies rendered 4.4 inches wide, network blocked; shaded: the key
+card2	text	135	3468	70	words. Anthropic's letter is typeset, word for word as printed; bold: the key words.
+card2	size	3000	3612		card_2_what_each_side_said.png
+card3	text	135	110	70	CALIFORNIA'S 2024 AI SAFETY BILL, SB 1047
+card3	text	135	260	104	The letter asked the Legislature to eliminate the bill's new
+card3	text	135	376	104	State office. The print before the letter names it 31 times.
+card3	text	135	492	104	The next print names it 0 times.
+card3	text	135	658	70	The letter, p. 5 (typeset)
+card3	text	195	780	76	"Eliminate the Frontier Model Division (Section
+card3	text	195	875	76	11547.6)."
+card3	typeset	135	756	1860	The letter, p. 5 (typeset)
+card3	text	2065	658	70	"Frontier Model Division"
+card3	text	2065	758	70	July 3 print
+card3	text	2705	848	72	31
+card3	mark	2065	854	620	Frontier Model Division July 3 print 31
+card3	text	2065	944	70	Aug. 19 print
+card3	text	2089	1034	72	0
+card3	mark	2065	1040	0	Frontier Model Division Aug. 19 print 0
+card3	text	135	1190	70	The letter, p. 5
+card3	crop	135	1286	1699	c3_letter_pricing; long printed lines in two parts
+card3	cropend	135	1776	1699	c3_letter_pricing
+card3	text	2065	1190	70	"price schedule"
+card3	text	2065	1290	70	July 3 print
+card3	text	2125	1380	72	2
+card3	mark	2065	1386	40	price schedule July 3 print 2
+card3	text	2065	1476	70	Aug. 19 print
+card3	text	2089	1566	72	0
+card3	mark	2065	1572	0	price schedule Aug. 19 print 0
+card3	text	135	1836	70	The letter, p. 6
+card3	crop	135	1932	1674	c3_letter_perjury; long printed lines in two parts
+card3	cropend	135	2426	1674	c3_letter_perjury
+card3	text	2065	1836	70	"perjury"
+card3	text	2065	1936	70	July 3 print
+card3	text	2165	2026	72	4
+card3	mark	2065	2032	80	perjury July 3 print 4
+card3	text	2065	2122	70	Aug. 19 print
+card3	text	2089	2212	72	0
+card3	mark	2065	2218	0	perjury Aug. 19 print 0
+card3	text	135	2486	70	Control row: an ask not made. The letter, p. 5
+card3	crop	135	2582	1860	c3_letter_d5; long printed lines in two parts
+card3	cropend	135	3174	1860	c3_letter_d5
+card3	text	2065	2486	70	"computing cluster"
+card3	text	2065	2586	70	July 3 print
+card3	text	2325	2676	72	12
+card3	mark	2065	2682	240	computing cluster July 3 print 12
+card3	text	2065	2772	70	Aug. 19 print
+card3	text	2305	2862	72	11
+card3	mark	2065	2868	220	computing cluster Aug. 19 print 11
+card3	text	135	3234	70	Counted by script in the text of each print, the Legislature's official file (the Legislative
+card3	text	135	3318	70	Counsel's Digest and the bill; struck-out text left out). Control: "computing cluster", words
+card3	text	135	3402	70	of the section the letter asked to eliminate (know-your-customer rules), stands in both
+card3	text	135	3486	70	prints; a made-up word counts 0 in every print. The letter as printed, at 300 dpi; its first
+card3	text	135	3570	70	ask typeset. Long printed lines shown in two parts. Shaded: the key words.
+card3	size	3000	3714		card_3_three_things_the_letter_asked_out_counted_in_the_two_prints.png

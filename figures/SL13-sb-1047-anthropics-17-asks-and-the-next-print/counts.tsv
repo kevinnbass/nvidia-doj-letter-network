@@ -1,0 +1,25 @@
+what	n	from	unit
+asks in the letter of July 23, 2024	17	asks_at_the_next_print.tsv rows	ask (15 printed items; two hold two asks each)
+places where the Aug. 19, 2024 print differs from the July 3, 2024 print	13	asks_at_the_next_print.tsv place_at_aug19 = differs	ask
+made as asked	4	drawn_class	ask
+changed in part or another way	8	drawn_class	ask
+not changed	5	drawn_class	ask
+days from the letter (July 23, 2024) to the next print (Aug. 19, 2024)	27	dates.tsv	day
+days from the letter (July 23, 2024) to the committee row (Aug. 15, 2024)	23	dates.tsv	day
+days from the release (Aug. 15, 2024) to the letter to the Governor (Aug. 21, 2024)	6	dates.tsv	day
+"Frontier Model Division" in the July 3, 2024 print (Digest and bill, struck text removed)	31	markers_in_the_prints.tsv	occurrence
+"Frontier Model Division" in the Aug. 19, 2024 print (Digest and bill, struck text removed)	0	markers_in_the_prints.tsv	occurrence
+"price schedule" in the July 3, 2024 print (Digest and bill, struck text removed)	2	markers_in_the_prints.tsv	occurrence
+"price schedule" in the Aug. 19, 2024 print (Digest and bill, struck text removed)	0	markers_in_the_prints.tsv	occurrence
+"perjury" in the July 3, 2024 print (Digest and bill, struck text removed)	4	markers_in_the_prints.tsv	occurrence
+"perjury" in the Aug. 19, 2024 print (Digest and bill, struck text removed)	0	markers_in_the_prints.tsv	occurrence
+"within 72 hours" in the July 3, 2024 print (Digest and bill, struck text removed)	2	markers_in_the_prints.tsv	occurrence
+"within 72 hours" in the Aug. 19, 2024 print (Digest and bill, struck text removed)	2	markers_in_the_prints.tsv	occurrence
+"computing cluster" in the July 3, 2024 print (Digest and bill, struck text removed)	12	markers_in_the_prints.tsv	occurrence
+"computing cluster" in the Aug. 19, 2024 print (Digest and bill, struck text removed)	11	markers_in_the_prints.tsv	occurrence
+sentences over 40 characters in the bill of the July 3, 2024 print	217	base_rate.tsv	sentence
+of them standing word for word in the bill of the Aug. 19, 2024 print	64	base_rate.tsv	sentence
+CONTROL: sentences over 40 characters in the Aug. 19, 2024 bill	233	base_rate.tsv	sentence
+CONTROL: of them standing word for word in the Aug. 22, 2024 bill	225	base_rate.tsv	sentence
+asks whose place differs at Aug. 19, 2024 (in the table; not drawn: M4a differs but was not made)	13	asks_at_the_next_print.tsv place_at_aug19	ask
+analyses of the Legislature after the letter that name Anthropic	0	searches.tsv	analysis (of 4)

@@ -1,0 +1,26 @@
+{
+ "crop": "c2_release_aug15",
+ "label": "Senator Scott Wiener's release, dated August 15, 2024 (his office's website, saved copy)",
+ "claims": [
+  "W01"
+ ],
+ "passage": "While the amendments do not reflect 100% of the changes requested by Anthropic—a world leader on both innovation and safety—we accepted a number of very reasonable amendments proposed, and I believe we've addressed the core concerns expressed by Anthropic and many others in the industry.",
+ "marked": [
+  "While the amendments do not reflect 100% of the changes requested by Anthropic",
+  "we accepted a number of very reasonable amendments proposed"
+ ],
+ "source": "https://sd11.senate.ca.gov/news/senator-wieners-groundbreaking-artificial-intelligence-bill-advances-assembly-floor-amendments (saved copy: pages/senator_wiener/senator-wieners-groundbreaking-artificial-intelligence-bill-advances-assembly-floor-amendments.html)",
+ "saved_copy_sha256": "291822aa42b838bf753ede59c567e1e43be50b4ecdbaf052ca6810fb22453bef",
+ "page_of_the_pdf_cut": 1,
+ "printed_lines": 6,
+ "how_cut": "the saved HTML with one print rule added before </head> (@page{size:4.4in 40in;margin:0.25in}p{line-height:1.4}: a paper size and line spacing, no word changed; network blocked, so the site's style sheets are not loaded), printed to PDF by headless Chrome, pdftoppm at 300 dpi; ONE rectangle holding the whole printed lines of the passage; key words under a translucent band",
+ "render_page_width_inches": 4.4,
+ "files": [
+  {
+   "file": "c2_release_aug15.png",
+   "width_px": 1137,
+   "height_px": 410,
+   "word_gaps_px": []
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+# REPRODUCE: from the public pages to the pictures
+
+1. The prints, analyses and history: download https://downloads.leginfo.legislature.ca.gov/pubinfo_2023.zip ; the members named in pages/INDEX.tsv are the files in pages/california/ (compare sha256).
+2. The Senator's pages: the addresses in pages/INDEX.tsv (sd11.senate.ca.gov/news/...); the copies here are as fetched on Dec. 19, 2026.
+3. Anthropic's letters: the addresses in record/company_documents.tsv (compare sha256). They are not in this entry.
+4. The count: `python3 -I -B recount.py .` (struck text left out; counts the aimed words of each ask in the bill of the prints of July 3 and Aug. 19, 2024, and the base rate). The rule is RULE.md. The base rate: `python3 -I -B base_rate.py .` (its rule is in its first lines).
+5. The crops: the letters' pages rendered with `pdftoppm -r 300`; the lines holding each passage found with `pdftotext -bbox-layout` and cut whole; the Senator's pages printed to PDF by headless Chrome with the network blocked after one print rule was added before </head> (`@page{size:4.4in 40in;margin:0.25in}p{line-height:1.4}`), then `pdftoppm -r 300`. Each crop's JSON (crops/) records how it was cut. Passages a placed pair already showed as crops are typeset on the cards from claims.tsv (A04, A05, L01).
+6. The cards: `python3 -I -B build/build_cards.py --out <folder>` (Pillow, numpy; fonts in build/fonts with their licences). The build is byte-for-byte the same on a second run.
+7. Check: `python3 -I -B check_card.py --sources <folder holding pages/anthropic/...>`; `sha256sum -c SHA256SUMS.txt`.
+
+FOR AN AGENT: start with asks_at_the_next_print.tsv; each row gives the letter's sentence and page, the July 3 and Aug. 19 paragraphs at the place, the aimed words and their counts, and three readers' verdicts. To test "4 made as asked", read drawn_class and, for each of the four, the two paragraphs side by side; to test a class, read the readers' columns. The place column (13 differ) is not a count of changes made: compare it with base_rate.tsv, which shows the next print rewrote much of the whole bill. The quotations of the Senator are in authors_words.tsv and claims.tsv (W01 to W07) with the saved page; search the page's text for the sentence. Do not read the release's "amendments proposed" as saying who proposed them: the sentence does not say.
