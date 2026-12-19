@@ -1,0 +1,25 @@
+{
+ "crop": "f2_floor_p11",
+ "card": 2,
+ "label": "(B) The transcript, page {pp} as printed at its foot; the line above opens \"MR. BORES: Thank you, Madam Speaker. This bill\"; the sentence that begins \"It keeps the intent\" ends on page 12: \"protections for New Yorkers.\"",
+ "source_file": "pages/new_york_assembly/asm_transcript_2026-03-11.pdf",
+ "source_sha256": "4cfeab105ab72242fa34460e31cc8f4a5ee79540cacb3b8746e55b7712933bc1",
+ "rendering_sha256": "4cfeab105ab72242fa34460e31cc8f4a5ee79540cacb3b8746e55b7712933bc1",
+ "page_of_rendering": 11,
+ "printed_line_of_first_line": "",
+ "printed_line_of_last_line": "",
+ "line_kind": "none (the transcript prints no line numbers; its page number is printed at the foot)",
+ "printed_page_at_foot": 11,
+ "printed_lines": 7,
+ "passage": "represents the chapter amendments to the RAISE Act as passed by the Legislature last year and has been negotiated with the Governor and the Senate. It keeps the intent of the original legislation while making amendments and restructuring it such that it is more consistent with California's SB 53 and establishes a nationwide standard for how we will regulate Frontier AI, while still maintaining seven or eight places where it goes beyond California's rules and provides real, new",
+ "marked": [
+  "negotiated with the Governor and the Senate",
+  "more consistent with California's SB 53"
+ ],
+ "long_lines_in_two_parts": false,
+ "x_height_px_as_cut": 26,
+ "how_cut": "the Assembly's PDF of its transcript rendered by pdftoppm at 300 dpi; ONE rectangle of the rendered page holding the passage's printed lines, as printed, on the page's own ground; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "f2_floor_p11.png",
+ "width_px": 1663,
+ "height_px": 744
+}

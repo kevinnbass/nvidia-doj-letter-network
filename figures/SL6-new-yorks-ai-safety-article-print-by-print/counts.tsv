@@ -1,0 +1,28 @@
+key	value	unit	what	how
+a2025_same	5	sentences and numbered items (units)	2025 article (S6953-B, Article 44-B), its units against the 2026 article: the same words	tables/count_output_COUNTS.tsv and again tables/units_2025_against_2026.tsv column class
+a2025_mostly	6	sentences and numbered items (units)	2025 article (S6953-B, Article 44-B), its units against the 2026 article: mostly the same words	tables/count_output_COUNTS.tsv and again tables/units_2025_against_2026.tsv column class
+a2025_partly	4	sentences and numbered items (units)	2025 article (S6953-B, Article 44-B), its units against the 2026 article: partly	tables/count_output_COUNTS.tsv and again tables/units_2025_against_2026.tsv column class
+a2025_own	48	sentences and numbered items (units)	2025 article (S6953-B, Article 44-B), its units against the 2026 article: its own	tables/count_output_COUNTS.tsv and again tables/units_2025_against_2026.tsv column class
+a2025_total	63	sentences and numbered items (units)	2025 article: all units	the same two tables
+a2025_kept	11	sentences and numbered items (units)	2025 article: units still printed in the 2026 article in the same words or mostly (share 50% or more)	the same two tables
+a2025_kept_or_partly	15	sentences and numbered items (units)	2025 article: units at 20% or more	the same two tables
+a2026_vs2025_same	5	sentences and numbered items (units)	2026 article (S8828 § 2, Article 44-B), its units against the 2025 article: the same words	tables/count_output_COUNTS.tsv and again tables/units_2026_against_2025.tsv column class
+a2026_vs2025_mostly	5	sentences and numbered items (units)	2026 article (S8828 § 2, Article 44-B), its units against the 2025 article: mostly the same words	tables/count_output_COUNTS.tsv and again tables/units_2026_against_2025.tsv column class
+a2026_vs2025_partly	7	sentences and numbered items (units)	2026 article (S8828 § 2, Article 44-B), its units against the 2025 article: partly	tables/count_output_COUNTS.tsv and again tables/units_2026_against_2025.tsv column class
+a2026_vs2025_own	109	sentences and numbered items (units)	2026 article (S8828 § 2, Article 44-B), its units against the 2025 article: its own	tables/count_output_COUNTS.tsv and again tables/units_2026_against_2025.tsv column class
+a2026_total	126	sentences and numbered items (units)	2026 article: all units (the bill section 2 enacting sentence included, as in the published 126)	the same two tables
+tw_ca	79	sentences and numbered items (units)	2026 article, where each unit stands (the same words or mostly, 50% or more): in California's words only	tables/count_output_COUNTS.tsv FOUR-WAY and again tables/three_way.tsv column four_way_at_50pct
+tw_both	5	sentences and numbered items (units)	2026 article, where each unit stands (the same words or mostly, 50% or more): in both	tables/count_output_COUNTS.tsv FOUR-WAY and again tables/three_way.tsv column four_way_at_50pct
+tw_a2025	5	sentences and numbered items (units)	2026 article, where each unit stands (the same words or mostly, 50% or more): in the 2025 article's words only	tables/count_output_COUNTS.tsv FOUR-WAY and again tables/three_way.tsv column four_way_at_50pct
+tw_neither	37	sentences and numbered items (units)	2026 article, where each unit stands (the same words or mostly, 50% or more): in neither	tables/count_output_COUNTS.tsv FOUR-WAY and again tables/three_way.tsv column four_way_at_50pct
+sb53_same	62	sentences and numbered items (units)	2026 article against California SB 53, the published table: the same words	tables/overlap_ny2026_against_sb53.tsv and again tables/three_way.tsv
+sb53_mostly	22	sentences and numbered items (units)	2026 article against California SB 53, the published table: mostly the same words	tables/overlap_ny2026_against_sb53.tsv and again tables/three_way.tsv
+sb53_partly	5	sentences and numbered items (units)	2026 article against California SB 53, the published table: partly	tables/overlap_ny2026_against_sb53.tsv and again tables/three_way.tsv
+sb53_own	37	sentences and numbered items (units)	2026 article against California SB 53, the published table: New York's own	tables/overlap_ny2026_against_sb53.tsv and again tables/three_way.tsv
+tw_ca_any	84	sentences and numbered items (units)	2026 article: units in California's words, the same or mostly (California only plus both)	the same two tables
+neither_disclosure	15	sentences and numbered items (units)	2026 article, in neither text: the disclosure statement of section 1428	tables/neither_by_kind.tsv and again tables/three_way.tsv by unit range
+neither_office_reports	7	sentences and numbered items (units)	2026 article, in neither text: what the office does with reports; its annual report	tables/neither_by_kind.tsv and again tables/three_way.tsv by unit range
+neither_definitions	4	sentences and numbered items (units)	2026 article, in neither text: definitions and who is covered	tables/neither_by_kind.tsv and again tables/three_way.tsv by unit range
+neither_exceptions	3	sentences and numbered items (units)	2026 article, in neither text: exceptions (colleges and universities; Empire AI consortium)	tables/neither_by_kind.tsv and again tables/three_way.tsv by unit range
+neither_rules	2	sentences and numbered items (units)	2026 article, in neither text: rulemaking authority of the office	tables/neither_by_kind.tsv and again tables/three_way.tsv by unit range
+neither_other	6	sentences and numbered items (units)	2026 article, in neither text: all other kinds (incident reports, the federal route, the penalty sentence, the bill line that enacts the article, one transparency item)	tables/neither_by_kind.tsv and again tables/three_way.tsv

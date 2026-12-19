@@ -1,0 +1,10 @@
+direction	threshold	same	mostly	partly	own	total	words_same	words_mostly	words_partly	words_own	words_total
+2025_article_units_vs_2026_article	top90	5	6	4	48	63	136	145	130	1426	1837
+2025_article_units_vs_2026_article	top80	6	5	4	48	63	162	119	130	1426	1837
+2025_article_units_vs_2026_article	top95	5	6	4	48	63	136	145	130	1426	1837
+2026_article_units_vs_2025_article	top90	5	5	7	109	126	142	100	292	2916	3450
+2026_article_units_vs_2025_article	top80	6	4	7	109	126	165	77	292	2916	3450
+2026_article_units_vs_2025_article	top95	4	6	7	109	126	117	125	292	2916	3450
+four_way_at_50pct (same words or mostly)		California_only=79	NY2025_only=5	both=5	neither=37	126					
+four_way_at_90pct (the same words)		California_only=60	NY2025_only=3	both=2	neither=61	126					
+four_way_at_20pct (partly or more)		California_only=79	NY2025_only=7	both=10	neither=30	126					

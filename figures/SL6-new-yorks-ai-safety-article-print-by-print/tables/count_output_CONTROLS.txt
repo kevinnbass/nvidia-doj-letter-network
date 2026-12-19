@@ -1,0 +1,5 @@
+S6953-B article vs itself: minimum share 1.000 (must be 1.000): PASS
+S6953-B shuffled vs S8828: units >=90% = 0, median 0.000 (must be 0 and under 0.05): PASS
+Recount of S8828 article vs SB 53 against the published table: 0 of 126 shares differ: PASS
+Units: S6953-B article 63, S8828 article 126
+Inputs sha256: S6953-B b86253154bfd1e37773a9c3ffa49106f141ebe60ba8ba6ca6ece2b35bf1c5367; S8828 28fd1308dfae93ece389b411fda528871bc0b9aaba3b3c7d94e5aed192bb0a4e; SB53 XML 20c44f4865db314fae2747d998189d47e70bf4cafb4add7be2294d0a73562b3c; published table 35c3e367f47eed377b39cc1e72d84f5908c2ad276c41defc9f0311d63307c0fe

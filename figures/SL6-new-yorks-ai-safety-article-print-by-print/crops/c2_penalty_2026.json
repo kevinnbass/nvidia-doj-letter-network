@@ -1,0 +1,25 @@
+{
+ "crop": "c2_penalty_2026",
+ "card": 3,
+ "label": "2026: S8828 § 1427.1, page {p}, {l} (the sentence runs on)",
+ "source_file": "pages/new_york/S8828.pdf",
+ "source_sha256": "28fd1308dfae93ece389b411fda528871bc0b9aaba3b3c7d94e5aed192bb0a4e",
+ "rendering_sha256": "28fd1308dfae93ece389b411fda528871bc0b9aaba3b3c7d94e5aed192bb0a4e",
+ "page_of_rendering": 8,
+ "printed_line_of_first_line": "8",
+ "printed_line_of_last_line": "10",
+ "line_kind": "the number printed in the margin",
+ "printed_page_at_foot": "",
+ "printed_lines": 3,
+ "passage": "to recover a civil penalty in an amount not to exceed one million dollars for a first violation and in an amount not to exceed three million dollars per subsequent violation, determined based on the sever-",
+ "marked": [
+  "one million dollars",
+  "three million dollars"
+ ],
+ "long_lines_in_two_parts": true,
+ "x_height_px_as_cut": 18,
+ "how_cut": "the Senate's PDF rendered by pdftoppm at 300 dpi; the passage's printed lines, each cut ONCE in two at the word gap that makes the wider part narrowest (a line too long to read at 390 px), the parts in the order printed; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "c2_penalty_2026.png",
+ "width_px": 1117,
+ "height_px": 290
+}

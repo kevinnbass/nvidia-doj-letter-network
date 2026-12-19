@@ -1,0 +1,13 @@
+card	kind	x	y	size	text
+card4	text	135	110	70	NEW YORK'S AI SAFETY ARTICLE, PRINT BY PRINT
+card4	text	135	250	112	The sponsor's memo for the 2026 bill.
+card4	text	135	378	70	New York State Assembly, memorandum in support of A9449 (same as S8828), as the
+card4	text	135	456	70	Assembly's page prints it.
+card4	text	135	575	70	PURPOSE
+card4	crop	138	659	2188	c3_memo_purpose|PURPOSE OR GENERAL IDEA OF BILL: The purpose of this bill is|h=1309
+card4	text	135	2014	70	JUSTIFICATION
+card4	crop	138	2098	1829	c3_memo_justification|This chapter makes amendments to clarify Chapter 699 of the |h=329
+card4	text	135	2473	70	Chapter 699 of the laws of 2025 is the act signed Dec. 19, 2025 (the Assembly's page of
+card4	text	135	2551	70	its history: "SIGNED CHAP.699"). Cropped from a rendering of the saved Assembly page
+card4	text	135	2629	70	(network blocked), its lines as printed. Shaded: the words this card is about. Long printed
+card4	text	135	2707	70	lines shown in two parts.

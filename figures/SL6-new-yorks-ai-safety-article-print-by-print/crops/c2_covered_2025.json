@@ -1,0 +1,22 @@
+{
+ "crop": "c2_covered_2025",
+ "card": 3,
+ "label": "2025: S6953-B § 1420.9, page {p}, {l}",
+ "source_file": "pages/new_york/S6953B.pdf",
+ "source_sha256": "b86253154bfd1e37773a9c3ffa49106f141ebe60ba8ba6ca6ece2b35bf1c5367",
+ "rendering_sha256": "b86253154bfd1e37773a9c3ffa49106f141ebe60ba8ba6ca6ece2b35bf1c5367",
+ "page_of_rendering": 3,
+ "printed_line_of_first_line": "4",
+ "printed_line_of_last_line": "6",
+ "line_kind": "the number printed in the margin",
+ "printed_page_at_foot": "",
+ "printed_lines": 3,
+ "passage": "9. \"Large developer\" means a person that has trained at least one frontier model and has spent over one hundred million dollars in compute costs in aggregate in training frontier models. Accredited colleges and",
+ "marked": "spent over one hundred million dollars in compute costs",
+ "long_lines_in_two_parts": true,
+ "x_height_px_as_cut": 18,
+ "how_cut": "the Senate's PDF rendered by pdftoppm at 300 dpi; the passage's printed lines, each cut ONCE in two at the word gap that makes the wider part narrowest (a line too long to read at 390 px), the parts in the order printed; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "c2_covered_2025.png",
+ "width_px": 1117,
+ "height_px": 288
+}

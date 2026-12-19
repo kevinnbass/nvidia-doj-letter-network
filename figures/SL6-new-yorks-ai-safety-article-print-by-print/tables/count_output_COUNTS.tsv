@@ -1,0 +1,97 @@
+comparison	class_or_measure	units	words
+S6953-B Article 44-B (2025) units vs S8828 Article 44-B (2026) [no name swap]	the same words	5	136
+S6953-B Article 44-B (2025) units vs S8828 Article 44-B (2026) [no name swap]	mostly the same words	6	145
+S6953-B Article 44-B (2025) units vs S8828 Article 44-B (2026) [no name swap]	partly	4	130
+S6953-B Article 44-B (2025) units vs S8828 Article 44-B (2026) [no name swap]	its own	48	1426
+S6953-B Article 44-B (2025) units vs S8828 Article 44-B (2026) [no name swap]	TOTAL	63	1837
+S6953-B Article 44-B (2025) units vs S8828 Article 44-B (2026) [no name swap]	KEPT (the same words or mostly: share >= 50%)	11	281
+S6953-B Article 44-B (2025) units vs S8828 Article 44-B (2026) [no name swap]	share >= 80%	6	162
+S6953-B Article 44-B (2025) units vs S8828 Article 44-B (2026) [no name swap]	share >= 95%	5	136
+S6953-B Article 44-B (2025) units vs S8828 Article 44-B (2026) [no name swap]	median share %	0.0	
+S6953-B Article 44-B (2025) units vs S8828 Article 44-B (2026) [no name swap]	deciles 0..100 %	0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 34.6 70.7 100.0	
+S8828 Article 44-B (2026) units vs S6953-B Article 44-B (2025) [no name swap]	the same words	5	142
+S8828 Article 44-B (2026) units vs S6953-B Article 44-B (2025) [no name swap]	mostly the same words	5	100
+S8828 Article 44-B (2026) units vs S6953-B Article 44-B (2025) [no name swap]	partly	7	292
+S8828 Article 44-B (2026) units vs S6953-B Article 44-B (2025) [no name swap]	its own	109	2916
+S8828 Article 44-B (2026) units vs S6953-B Article 44-B (2025) [no name swap]	TOTAL	126	3450
+S8828 Article 44-B (2026) units vs S6953-B Article 44-B (2025) [no name swap]	KEPT (the same words or mostly: share >= 50%)	10	242
+S8828 Article 44-B (2026) units vs S6953-B Article 44-B (2025) [no name swap]	share >= 80%	6	165
+S8828 Article 44-B (2026) units vs S6953-B Article 44-B (2025) [no name swap]	share >= 95%	4	117
+S8828 Article 44-B (2026) units vs S6953-B Article 44-B (2025) [no name swap]	median share %	0.0	
+S8828 Article 44-B (2026) units vs S6953-B Article 44-B (2025) [no name swap]	deciles 0..100 %	0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 36.4 100.0	
+S6953-B Article 44-B (2025) units vs S8828 Article 44-B (2026) [with the rule's swaps]	the same words	5	128
+S6953-B Article 44-B (2025) units vs S8828 Article 44-B (2026) [with the rule's swaps]	mostly the same words	6	142
+S6953-B Article 44-B (2025) units vs S8828 Article 44-B (2026) [with the rule's swaps]	partly	4	128
+S6953-B Article 44-B (2025) units vs S8828 Article 44-B (2026) [with the rule's swaps]	its own	48	1422
+S6953-B Article 44-B (2025) units vs S8828 Article 44-B (2026) [with the rule's swaps]	TOTAL	63	1820
+S6953-B Article 44-B (2025) units vs S8828 Article 44-B (2026) [with the rule's swaps]	KEPT (the same words or mostly: share >= 50%)	11	270
+S6953-B Article 44-B (2025) units vs S8828 Article 44-B (2026) [with the rule's swaps]	share >= 80%	6	154
+S6953-B Article 44-B (2025) units vs S8828 Article 44-B (2026) [with the rule's swaps]	share >= 95%	5	128
+S6953-B Article 44-B (2025) units vs S8828 Article 44-B (2026) [with the rule's swaps]	median share %	0.0	
+S6953-B Article 44-B (2025) units vs S8828 Article 44-B (2026) [with the rule's swaps]	deciles 0..100 %	0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 36.0 72.5 100.0	
+S8828 Article 44-B (2026) units vs S6953-B Article 44-B (2025) [with the rule's swaps]	the same words	5	136
+S8828 Article 44-B (2026) units vs S6953-B Article 44-B (2025) [with the rule's swaps]	mostly the same words	5	97
+S8828 Article 44-B (2026) units vs S6953-B Article 44-B (2025) [with the rule's swaps]	partly	6	243
+S8828 Article 44-B (2026) units vs S6953-B Article 44-B (2025) [with the rule's swaps]	its own	110	2932
+S8828 Article 44-B (2026) units vs S6953-B Article 44-B (2025) [with the rule's swaps]	TOTAL	126	3408
+S8828 Article 44-B (2026) units vs S6953-B Article 44-B (2025) [with the rule's swaps]	KEPT (the same words or mostly: share >= 50%)	10	233
+S8828 Article 44-B (2026) units vs S6953-B Article 44-B (2025) [with the rule's swaps]	share >= 80%	6	157
+S8828 Article 44-B (2026) units vs S6953-B Article 44-B (2025) [with the rule's swaps]	share >= 95%	4	111
+S8828 Article 44-B (2026) units vs S6953-B Article 44-B (2025) [with the rule's swaps]	median share %	0.0	
+S8828 Article 44-B (2026) units vs S6953-B Article 44-B (2025) [with the rule's swaps]	deciles 0..100 %	0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 37.5 100.0	
+RECOUNT S8828 Article 44-B vs SB 53 [rule's swaps; published: 62/22/5/37 of 126]	the same words	62	1439
+RECOUNT S8828 Article 44-B vs SB 53 [rule's swaps; published: 62/22/5/37 of 126]	mostly the same words	22	684
+RECOUNT S8828 Article 44-B vs SB 53 [rule's swaps; published: 62/22/5/37 of 126]	partly	5	272
+RECOUNT S8828 Article 44-B vs SB 53 [rule's swaps; published: 62/22/5/37 of 126]	its own	37	1013
+RECOUNT S8828 Article 44-B vs SB 53 [rule's swaps; published: 62/22/5/37 of 126]	TOTAL	126	3408
+RECOUNT S8828 Article 44-B vs SB 53 [rule's swaps; published: 62/22/5/37 of 126]	KEPT (the same words or mostly: share >= 50%)	84	2123
+RECOUNT S8828 Article 44-B vs SB 53 [rule's swaps; published: 62/22/5/37 of 126]	share >= 80%	79	1931
+RECOUNT S8828 Article 44-B vs SB 53 [rule's swaps; published: 62/22/5/37 of 126]	share >= 95%	53	1149
+RECOUNT S8828 Article 44-B vs SB 53 [rule's swaps; published: 62/22/5/37 of 126]	median share %	89.7	
+RECOUNT S8828 Article 44-B vs SB 53 [rule's swaps; published: 62/22/5/37 of 126]	deciles 0..100 %	0.0 0.0 0.0 21.1 82.8 89.9 98.3 100.0 100.0 100.0 100.0	
+CONTROL S6953-B article vs itself (must be all 100%)	the same words	63	1837
+CONTROL S6953-B article vs itself (must be all 100%)	mostly the same words	0	0
+CONTROL S6953-B article vs itself (must be all 100%)	partly	0	0
+CONTROL S6953-B article vs itself (must be all 100%)	its own	0	0
+CONTROL S6953-B article vs itself (must be all 100%)	TOTAL	63	1837
+CONTROL S6953-B article vs itself (must be all 100%)	KEPT (the same words or mostly: share >= 50%)	63	1837
+CONTROL S6953-B article vs itself (must be all 100%)	share >= 80%	63	1837
+CONTROL S6953-B article vs itself (must be all 100%)	share >= 95%	63	1837
+CONTROL S6953-B article vs itself (must be all 100%)	median share %	100.0	
+CONTROL S6953-B article vs itself (must be all 100%)	deciles 0..100 %	100.0 100.0 100.0 100.0 100.0 100.0 100.0 100.0 100.0 100.0 100.0	
+CONTROL S6953-B article, words shuffled, vs S8828 article (must be near nothing)	the same words	0	0
+CONTROL S6953-B article, words shuffled, vs S8828 article (must be near nothing)	mostly the same words	0	0
+CONTROL S6953-B article, words shuffled, vs S8828 article (must be near nothing)	partly	0	0
+CONTROL S6953-B article, words shuffled, vs S8828 article (must be near nothing)	its own	63	1837
+CONTROL S6953-B article, words shuffled, vs S8828 article (must be near nothing)	TOTAL	63	1837
+CONTROL S6953-B article, words shuffled, vs S8828 article (must be near nothing)	KEPT (the same words or mostly: share >= 50%)	0	0
+CONTROL S6953-B article, words shuffled, vs S8828 article (must be near nothing)	share >= 80%	0	0
+CONTROL S6953-B article, words shuffled, vs S8828 article (must be near nothing)	share >= 95%	0	0
+CONTROL S6953-B article, words shuffled, vs S8828 article (must be near nothing)	median share %	0.0	
+CONTROL S6953-B article, words shuffled, vs S8828 article (must be near nothing)	deciles 0..100 %	0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0	
+FOUR-WAY of the 126 S8828 article units: share >= 50% (the same words or mostly) counts as standing in a text	in California's words only	79	2021
+FOUR-WAY of the 126 S8828 article units: share >= 50% (the same words or mostly) counts as standing in a text	in the 2025 article's words only	5	130
+FOUR-WAY of the 126 S8828 article units: share >= 50% (the same words or mostly) counts as standing in a text	in both	5	112
+FOUR-WAY of the 126 S8828 article units: share >= 50% (the same words or mostly) counts as standing in a text	in neither	37	1187
+FOUR-WAY of the 126 S8828 article units: share >= 50% (the same words or mostly) counts as standing in a text	TOTAL	126	3450
+FOUR-WAY of the 126 S8828 article units: share >= 20% (any but its own) counts	in California's words only	79	2072
+FOUR-WAY of the 126 S8828 article units: share >= 20% (any but its own) counts	in the 2025 article's words only	7	198
+FOUR-WAY of the 126 S8828 article units: share >= 20% (any but its own) counts	in both	10	336
+FOUR-WAY of the 126 S8828 article units: share >= 20% (any but its own) counts	in neither	30	844
+FOUR-WAY of the 126 S8828 article units: share >= 20% (any but its own) counts	TOTAL	126	3450
+FOUR-WAY of the 126 S8828 article units: cross: vs SB 53 (published) x vs 2025 article	the same words | the same words	2	75
+FOUR-WAY of the 126 S8828 article units: cross: vs SB 53 (published) x vs 2025 article	the same words | mostly the same words	3	37
+FOUR-WAY of the 126 S8828 article units: cross: vs SB 53 (published) x vs 2025 article	the same words | partly	3	51
+FOUR-WAY of the 126 S8828 article units: cross: vs SB 53 (published) x vs 2025 article	the same words | its own	54	1278
+FOUR-WAY of the 126 S8828 article units: cross: vs SB 53 (published) x vs 2025 article	mostly the same words | the same words	0	0
+FOUR-WAY of the 126 S8828 article units: cross: vs SB 53 (published) x vs 2025 article	mostly the same words | mostly the same words	0	0
+FOUR-WAY of the 126 S8828 article units: cross: vs SB 53 (published) x vs 2025 article	mostly the same words | partly	0	0
+FOUR-WAY of the 126 S8828 article units: cross: vs SB 53 (published) x vs 2025 article	mostly the same words | its own	22	692
+FOUR-WAY of the 126 S8828 article units: cross: vs SB 53 (published) x vs 2025 article	partly | the same words	0	0
+FOUR-WAY of the 126 S8828 article units: cross: vs SB 53 (published) x vs 2025 article	partly | mostly the same words	0	0
+FOUR-WAY of the 126 S8828 article units: cross: vs SB 53 (published) x vs 2025 article	partly | partly	2	173
+FOUR-WAY of the 126 S8828 article units: cross: vs SB 53 (published) x vs 2025 article	partly | its own	3	102
+FOUR-WAY of the 126 S8828 article units: cross: vs SB 53 (published) x vs 2025 article	New York's own | the same words	3	67
+FOUR-WAY of the 126 S8828 article units: cross: vs SB 53 (published) x vs 2025 article	New York's own | mostly the same words	2	63
+FOUR-WAY of the 126 S8828 article units: cross: vs SB 53 (published) x vs 2025 article	New York's own | partly	2	68
+FOUR-WAY of the 126 S8828 article units: cross: vs SB 53 (published) x vs 2025 article	New York's own | its own	30	844

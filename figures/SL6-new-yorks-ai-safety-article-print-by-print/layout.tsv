@@ -1,0 +1,118 @@
+card	kind	x	y	size	text
+card1	text	135	110	70	NEW YORK'S AI SAFETY LAW, PRINT BY PRINT
+card1	text	135	250	118	New York's first AI safety law had 63 sentences and
+card1	text	135	375	118	numbered items. Three months later, 11 stand in the
+card1	text	135	500	118	new text.
+card1	text	181	667	180	11 of 63
+card1	text	945	691	80	sentences and numbered items of the text signed
+card1	text	945	779	80	Dec. 19, 2025 stand in the text signed March 27,
+card1	text	945	867	80	2026 in the same words or mostly
+card1	text	135	1008	76	THE 2025 TEXT (63), each sentence against the 2026 text
+card1	bar	135	1112	2730	a2025:the same words=5:mostly the same words=6:partly=4:no twin=48:total=63
+card1	text	219	1234	88	5
+card1	text	295	1240	80	the same words
+card1	text	1584	1234	88	6
+card1	text	1662	1240	80	mostly the same words
+card1	text	219	1341	88	4
+card1	text	300	1347	80	partly
+card1	text	1584	1341	88	48
+card1	text	1719	1347	80	no twin
+card1	text	135	1478	76	THE 2026 TEXT (126), where each sentence stands
+card1	bar	135	1582	2730	a2026:in California's words only=79:in both=5:in the first text's words only=5:in neither=37:total=126
+card1	text	219	1704	88	79
+card1	text	344	1710	80	in California's words only
+card1	text	1584	1704	88	5
+card1	text	1660	1710	80	in both
+card1	text	219	1811	88	5
+card1	text	295	1817	80	in the first text's words only
+card1	text	1584	1811	88	37
+card1	text	1710	1817	80	in neither
+card1	text	135	1930	80	84 of the 126 stand in the words of California's law (SB 53, approved Sept.
+card1	text	135	2019	80	29, 2025), the same or mostly; 62 of them the same words: the published
+card1	text	135	2108	80	count.
+card1	text	135	2236	76	The rule: the same words when 90% or more of a sentence's words stand in runs
+card1	text	135	2321	76	of six or more words, in order, in its closest sentence of the other text; mostly: half
+card1	text	135	2406	76	or more; partly: a fifth or more.
+card1	text	135	2530	74	New York S6953-B, § 1421.2, page 4, lines 34-35; signed Dec. 19, 2025
+card1	crop	138	2618	2344	c1_bar_2025|2. A large developer shall not deploy a frontier model if do|h=423
+card1	text	135	3054	80	No twin in the 2026 print.
+card1	text	135	3160	76	Two of the 11 changed in substance: the penalty's amounts and the relief sentence,
+card1	text	135	3245	76	whose 'injunctive or declaratory relief' is in no sentence of the 2026 print. Each
+card1	text	135	3330	76	count includes its bill's enacting line. Green underlining is the print's own. Prints:
+card1	text	135	3415	76	New York Senate; California Legislature. Long printed lines shown in two parts.
+card2	text	135	110	70	NEW YORK'S AI SAFETY LAW, PRINT BY PRINT
+card2	text	135	240	106	The sponsor said it on the Assembly floor: "There's now no
+card2	text	135	348	106	requirement to not release dangerous models."
+card2	text	135	475	70	(A) Assembly member Alex Bores, sponsor of the bill (the transcript prints "MR.
+card2	text	135	550	70	BORES"). New York State Assembly, transcript of the session of March 11, 2026, page
+card2	text	135	625	70	13 as printed at its foot
+card2	crop	138	709	2471	f2_floor_p13|There's now no requirement to not release dangerous models. |h=627
+card2	text	179	1343	72	In the prints: the sentence "A large developer shall not deploy a frontier model if
+card2	text	179	1419	72	doing so would create an unreasonable risk of critical harm." has no twin in the
+card2	text	179	1495	72	2026 text.
+card2	text	135	1586	70	(B) The transcript, page 11 as printed at its foot; the line above opens "MR. BORES:
+card2	text	135	1661	70	Thank you, Madam Speaker. This bill"; the sentence that begins "It keeps the intent"
+card2	text	135	1736	70	ends on page 12: "protections for New Yorkers."
+card2	crop	138	1820	2470	f2_floor_p11|represents the chapter amendments to the RAISE Act as passed|h=1105
+card2	text	135	2932	72	In the prints: 84 of the 2026 text's 126 sentences and
+card2	text	135	3009	72	numbered items stand in the words of California's law, the
+card2	text	135	3086	72	same or mostly
+card2	text	2129	2940	76	84
+card2	text	2636	2940	76	42
+card2	bar	2105	2936	760	floor_b:in California's words=84:not=42:total=126
+card2	text	135	3184	70	The State's lobbying reports, Jan. and Feb. 2026 (data.ny.gov rows, typeset):
+card2	text	175	3258	70	Anthropic PBC: bill A9449; party lobbied: Governor Kathy Hochul.
+card2	text	175	3332	70	Google Client Services LLC, a16z Capital Management, L.L.C., American Innovators
+card2	text	175	3404	70	Network, each through one firm: bills A9449 and S8828; parties: Assembly member Alex
+card2	text	175	3476	70	Bores, the Executive Chamber.
+card2	text	135	3550	70	A report prints no position. Shaded: the words this card is about. Transcript cropped from
+card2	text	135	3624	70	the Assembly's PDF at 300 dpi.
+card3	text	135	110	70	NEW YORK'S AI SAFETY LAW, PRINT BY PRINT
+card3	text	135	240	112	The top civil penalty: thirty million dollars, then three
+card3	text	135	355	112	million.
+card3	text	135	479	70	2025: S6953-B § 1422.1(a), page 5, lines 5-7 (the sentence opens on line 4)
+card3	crop	138	563	2401	c2_penalty_2025|article, a civil penalty in an amount not exceeding ten mill|h=638
+card3	text	135	1208	70	2026: S8828 § 1427.1, page 8, lines 8-10 (the sentence runs on)
+card3	crop	138	1292	2458	c2_penalty_2026|to recover a civil penalty in an amount not to exceed one mi|h=638
+card3	text	135	1946	76	And who is covered
+card3	text	135	2031	70	2025: S6953-B § 1420.9, page 3, lines 4-6
+card3	crop	138	2115	2458	c2_covered_2025|9. "Large developer" means a person that has trained at leas|h=634
+card3	text	135	2756	70	2026: S8828 § 1420.10, page 3, lines 53-55
+card3	crop	138	2840	2401	c2_covered_2026|10. "Large frontier developer" means a frontier developer th|h=660
+card3	text	135	3518	76	Shaded: the words this card is about. Green underlining is the prints' own. Long
+card3	text	135	3601	76	printed lines shown in two parts.
+card4	text	135	110	70	NEW YORK'S AI SAFETY LAW, PRINT BY PRINT
+card4	text	135	240	112	The harm line: one hundred people, then more than
+card4	text	135	358	112	fifty. And what stands in neither text's words.
+card4	text	135	497	70	2025: S6953-B, § 1420.7, "critical harm", page 2, lines 35-36 (the definition runs on)
+card4	crop	138	581	2401	c3_harm_2025|7. "Critical harm" means the death or serious injury of one |h=423
+card4	text	135	1015	70	2026: S8828, § 1420.3(a), "catastrophic risk", page 2, lines 50-51 (the definition opens
+card4	text	135	1090	70	on line 48 and runs on)
+card4	crop	138	1174	2458	c3_harm_2026|frontier model will materially contribute to the death of, o|h=423
+card4	text	135	1631	76	37 sentences and numbered items of the 2026 text stand in neither the first
+card4	text	135	1714	76	text's words nor California's:
+card4	text	715	1811	72	15
+card4	bar	135	1811	560	neither:the disclosure statement (owners, contacts, a share of the department's costs)=15
+card4	text	865	1813	70	the disclosure statement (owners, contacts, a share of the
+card4	text	865	1886	70	department's costs)
+card4	text	416	1969	72	7
+card4	bar	135	1969	261	neither:the office: what it does with reports; its annual report=7
+card4	text	865	1971	70	the office: what it does with reports; its annual report
+card4	text	304	2053	72	4
+card4	bar	135	2053	149	neither:definitions: the department, the superintendent, the office=4
+card4	text	865	2055	70	definitions: the department, the superintendent, the office
+card4	text	267	2137	72	3
+card4	bar	135	2137	112	neither:exceptions: colleges; the Empire AI consortium=3
+card4	text	865	2139	70	exceptions: colleges; the Empire AI consortium
+card4	text	230	2221	72	2
+card4	bar	135	2221	75	neither:the office's rules=2
+card4	text	865	2223	70	the office's rules
+card4	text	379	2305	72	6
+card4	bar	135	2305	224	neither:other items=6
+card4	text	865	2307	70	other items
+card4	text	135	2401	70	2026: S8828, § 1428.1, page 8, lines 25-28 (the sentence opens on line 24: "Except as
+card4	text	135	2476	70	otherwise provided in this section")
+card4	crop	138	2560	2430	c3_disclosure_2026|provided in this section, no large frontier developer may de|h=850
+card4	text	135	3431	76	"Office": an office within the Department of Financial Services (S8828 § 1420.16).
+card4	text	135	3514	76	Shaded: the words this card is about. Green underlining is the prints' own. Long
+card4	text	135	3597	76	printed lines shown in two parts.

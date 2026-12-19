@@ -1,0 +1,24 @@
+{
+ "crop": "f2_floor_p13",
+ "card": 2,
+ "label": "(A) Assembly member Alex Bores, sponsor of the bill (the transcript prints \"MR. BORES\"). New York State Assembly, transcript of the session of March 11, 2026, page {pp} as printed at its foot",
+ "source_file": "pages/new_york_assembly/asm_transcript_2026-03-11.pdf",
+ "source_sha256": "4cfeab105ab72242fa34460e31cc8f4a5ee79540cacb3b8746e55b7712933bc1",
+ "rendering_sha256": "4cfeab105ab72242fa34460e31cc8f4a5ee79540cacb3b8746e55b7712933bc1",
+ "page_of_rendering": 13,
+ "printed_line_of_first_line": "",
+ "printed_line_of_last_line": "",
+ "line_kind": "none (the transcript prints no line numbers; its page number is printed at the foot)",
+ "printed_page_at_foot": 13,
+ "printed_lines": 4,
+ "passage": "There's now no requirement to not release dangerous models. That -- that bit of potential liability was removed. Our definition of catastrophic risk went from potentially causing 100 deaths to 50 deaths.",
+ "marked": [
+  "There's now no requirement to not release dangerous models."
+ ],
+ "long_lines_in_two_parts": false,
+ "x_height_px_as_cut": 26,
+ "how_cut": "the Assembly's PDF of its transcript rendered by pdftoppm at 300 dpi; ONE rectangle of the rendered page holding the passage's printed lines, as printed, on the page's own ground; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "f2_floor_p13.png",
+ "width_px": 1664,
+ "height_px": 422
+}

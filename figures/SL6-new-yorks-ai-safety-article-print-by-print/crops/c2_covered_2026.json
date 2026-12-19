@@ -1,0 +1,22 @@
+{
+ "crop": "c2_covered_2026",
+ "card": 3,
+ "label": "2026: S8828 § 1420.10, page {p}, {l}",
+ "source_file": "pages/new_york/S8828.pdf",
+ "source_sha256": "28fd1308dfae93ece389b411fda528871bc0b9aaba3b3c7d94e5aed192bb0a4e",
+ "rendering_sha256": "28fd1308dfae93ece389b411fda528871bc0b9aaba3b3c7d94e5aed192bb0a4e",
+ "page_of_rendering": 3,
+ "printed_line_of_first_line": "53",
+ "printed_line_of_last_line": "55",
+ "line_kind": "the number printed in the margin",
+ "printed_page_at_foot": "",
+ "printed_lines": 3,
+ "passage": "10. \"Large frontier developer\" means a frontier developer that togeth- er with its affiliates collectively had annual gross revenues in excess of five hundred million dollars in the preceding calendar year.",
+ "marked": "annual gross revenues in excess of five hundred million dollars",
+ "long_lines_in_two_parts": true,
+ "x_height_px_as_cut": 18,
+ "how_cut": "the Senate's PDF rendered by pdftoppm at 300 dpi; the passage's printed lines, each cut ONCE in two at the word gap that makes the wider part narrowest (a line too long to read at 390 px), the parts in the order printed; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "c2_covered_2026.png",
+ "width_px": 1091,
+ "height_px": 300
+}

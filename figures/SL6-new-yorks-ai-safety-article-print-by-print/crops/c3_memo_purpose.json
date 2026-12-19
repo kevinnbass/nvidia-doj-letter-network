@@ -1,0 +1,24 @@
+{
+ "crop": "c3_memo_purpose",
+ "card": 0,
+ "label": "New York State Assembly, memorandum in support of A9449 (same as S8828), sponsor Bores: PURPOSE",
+ "source_file": "pages/new_york_assembly/a9449_summary_actions_memo.html",
+ "source_sha256": "0041705fba14f0c67938f3df6c14d081b21897ee999d63d3d7998fc0057bcb04",
+ "rendering_sha256": "d112d7f31fc778e6967a783f7c71ca15a1d38dd00320a1519700ed30f693edcf",
+ "page_of_rendering": 2,
+ "printed_line_of_first_line": "",
+ "printed_line_of_last_line": "",
+ "line_kind": "none (the memo prints no line numbers)",
+ "printed_page_at_foot": "",
+ "printed_lines": 5,
+ "passage": "PURPOSE OR GENERAL IDEA OF BILL: The purpose of this bill is to effectuate an amendment to Chapter 699 of the laws of 2025 (approval memo 76) relating to implementing a frontier AI framework that establishes safety protocols and discloses potential risks to the State.",
+ "marked": [
+  "effectuate an amendment to Chapter 699 of the laws of 2025 (approval memo 76)"
+ ],
+ "long_lines_in_two_parts": true,
+ "x_height_px_as_cut": 22,
+ "how_cut": "the saved Assembly page printed to PDF by headless Chrome with every network name blocked (its memo is set in fixed lines, a pre block, so its lines are the page's own), that PDF rendered by pdftoppm at 300 dpi; the passage's printed lines, each cut ONCE in two at the word gap that makes the wider part narrowest (a line too long to read at 390 px), the parts in the order printed; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "c3_memo_purpose.png",
+ "width_px": 1043,
+ "height_px": 624
+}

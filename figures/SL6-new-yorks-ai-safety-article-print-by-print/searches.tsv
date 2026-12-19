@@ -1,0 +1,17 @@
+term	absent_from	hits_S6953-B	hits_S8828	control	verdict
+shall not deploy	S8828	1	0	the same search finds it 1 time(s) in the other print	holds
+injunctive	S8828	1	0	the same search finds it 1 time(s) in the other print	holds
+declaratory	S8828	1	0	the same search finds it 1 time(s) in the other print	holds
+compute cost	S8828	4	0	the same search finds it 4 time(s) in the other print	holds
+one hundred million dollars	S8828	2	0	the same search finds it 2 time(s) in the other print	holds
+thirty million dollars	S8828	1	0	the same search finds it 1 time(s) in the other print	holds
+ten million dollars	S8828	1	0	the same search finds it 1 time(s) in the other print	holds
+safety and security protocol	S8828	12	0	the same search finds it 12 time(s) in the other print	holds
+division of homeland security and emergency services	S8828	3	0	the same search finds it 3 time(s) in the other print	holds
+three million dollars	S6953-B	0	1	the same search finds it 1 time(s) in the other print	holds
+five hundred million dollars	S6953-B	0	1	the same search finds it 1 time(s) in the other print	holds
+disclosure statement	S6953-B	0	6	the same search finds it 6 time(s) in the other print	holds
+department of financial services	S6953-B	0	2	the same search finds it 2 time(s) in the other print	holds
+one thousand dollars	S6953-B	0	1	the same search finds it 1 time(s) in the other print	holds
+twenty-four hours	S6953-B	0	1	the same search finds it 1 time(s) in the other print	holds
+ZZQ planted control 9471	both	0	0	planted term: must find nothing in either print	holds
