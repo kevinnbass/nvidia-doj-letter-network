@@ -1,0 +1,40 @@
+key	value	from
+ny_same	62	ranked.tsv, row ny
+ny_mostly	22	ranked.tsv, row ny
+ny_total	126	ranked.tsv, row ny
+il_same	76	ranked.tsv, row il
+il_mostly	22	ranked.tsv, row il
+il_total	163	ranked.tsv, row il
+ma_same	37	ranked.tsv, row ma
+ma_mostly	32	ranked.tsv, row ma
+ma_total	132	ranked.tsv, row ma
+tn_same	25	ranked.tsv, row tn
+tn_mostly	33	ranked.tsv, row tn
+tn_total	115	ranked.tsv, row tn
+ne_same	27	ranked.tsv, row ne
+ne_mostly	44	ranked.tsv, row ne
+ne_total	143	ranked.tsv, row ne
+ut_same	22	ranked.tsv, row ut
+ut_mostly	34	ranked.tsv, row ut
+ut_total	165	ranked.tsv, row ut
+nj_same	25	ranked.tsv, row nj
+nj_mostly	27	ranked.tsv, row nj
+nj_total	284	ranked.tsv, row nj
+mi_same	2	ranked.tsv, row mi
+mi_mostly	7	ranked.tsv, row mi
+mi_total	82	ranked.tsv, row mi
+ab1864_same	2	ranked.tsv, row ab1864
+ab1864_mostly	2	ranked.tsv, row ab1864
+ab1864_total	24	ranked.tsv, row ab1864
+a3283_same	0	ranked.tsv, row a3283
+a3283_mostly	0	ranked.tsv, row a3283
+a3283_total	4	ranked.tsv, row a3283
+co_same	1	ranked.tsv, row co
+co_mostly	2	ranked.tsv, row co
+co_total	41	ranked.tsv, row co
+s2630_same	147	tables/overlap_MA_S2630_against_sb53.tsv
+s2630_total	174	tables/overlap_MA_S2630_against_sb53.tsv
+list_rows	14	the_list.tsv
+list_states_in_table	10	the_list.tsv
+states_named_in_the_sentence	9	claims.tsv C2
+laws_outside_california	2	ranked.tsv status_short

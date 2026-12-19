@@ -1,0 +1,168 @@
+uid	kind	part	section	page	line	n_words	text
+	HEADING	FINDINGS	bill § 1	1	1	4	Legislative findings and intent.
+S8828-0001	UNIT	FINDINGS	bill § 1	1	1	9	The legislature finds and declares all of the following:
+S8828-0002	UNIT	FINDINGS	bill § 1	1	3	24	New York is leading the world in artificial intelligence innovation and research through companies large and small and through the state's remarkable public and private universities.
+S8828-0003	UNIT	FINDINGS	bill § 1	1	6	49	Artificial intelligence, including new advances in foundation models, has the potential to catalyze innovation and the rapid development of a wide range of benefits for New Yorkers and the New York econo-my, including advances in medicine, wildfire forecasting and prevention, and climate modeling, and to push the bounds of human creativity and capacity.
+S8828-0004	UNIT	FINDINGS	bill § 1	1	12	21	In building a robust and transparent evidence environment, policy-makers can simultaneously protect consumers, leverage industry exper-tise, and recognize leading safety practices.
+S8828-0005	UNIT	FINDINGS	bill § 1	1	15	30	As industry actors conduct internal research on their technologies' impacts, public trust in these technologies would significantly benefit from access to information regarding, and increased awareness of, frontier AI capabilities.
+S8828-0006	UNIT	FINDINGS	bill § 1	1	19	10	Greater transparency can also advance accountability, competition, and public trust.
+S8828-0007	UNIT	FINDINGS	bill § 1	1	21	14	Incident reporting systems facilitate understanding and monitoring of the post-deployment impacts of artificial intelligence.
+S8828-0008	UNIT	FINDINGS	bill § 1	2	1	25	Unless they are developed with careful diligence and reasonable precaution, there is concern that advanced artificial intelligence systems could have capabilities that pose catastrophic risks.
+S8828-0009	UNIT	FINDINGS	bill § 1	2	4	44	While the major artificial intelligence developers have already voluntarily established the creation, use, and publication of frontier AI frameworks as an industry best practice, not all developers are providing information that is consistent and sufficient to ensure necessary transparency and protection of the public.
+S8828-0010	UNIT	FINDINGS	bill § 1	2	8	22	Mandatory, standardized, and objective disclosures by frontier developers are necessary to provide the government and the public with timely and accurate information.
+S8828-0011	UNIT	FINDINGS	bill § 1	2	12	27	Timely reporting of critical safety incidents to the government is essential to ensure that public authorities are promptly informed of ongoing and emerging risks to public safety.
+S8828-0012	UNIT	FINDINGS	bill § 1	2	14	28	This reporting enables the government to monitor effectively in the event that advanced capabilities emerge in frontier artificial intelligence models that may pose a threat to the public.
+S8828-0013	UNIT	FINDINGS	bill § 1	2	18	40	It is the intent of the legislature to create more transparency, and collective safety will depend in part on frontier developers taking due care in their development and deployment of frontier models propor-tional to the scale of the foreseeable risks.
+S8828-0014	UNIT	ARTICLE	bill § 2	2	22	61	Article 44-B of the general business law, as added by a chapter of the laws of 2025 amending the general business law relating to the training and use of artificial intelligence frontier models, as proposed in legislative bills numbers S. 6953-B and A. 6453-B, is REPEALED and a new article 44-B is added to read as follows:
+	HEADING	ARTICLE	bill § 2	2	27	3	ARTICLE 44-B
+	HEADING	ARTICLE	bill § 2	2	28	7	RESPONSIBLE AI SAFETY AND EDUCATION (RAISE) ACT
+	HEADING	ARTICLE	bill § 2	2	29	2	Section 1420. Definitions.
+	HEADING	ARTICLE	bill § 2	2	30	2	1421. Transparency requirements.
+	HEADING	ARTICLE	bill § 2	2	31	1	1422. Reporting.
+	HEADING	ARTICLE	bill § 2	2	32	3	1423. Loss of equity.
+	HEADING	ARTICLE	bill § 2	2	33	3	1424 Duties and obligations.
+	HEADING	ARTICLE	bill § 2	2	34	1	1425. Scope.
+	HEADING	ARTICLE	bill § 2	2	35	1	1426. Exceptions.
+	HEADING	ARTICLE	bill § 2	2	36	1	1427. Violations.
+	HEADING	ARTICLE	bill § 2	2	37	4	1428. Large frontier developer disclosure.
+	HEADING	ARTICLE	bill § 2	2	38	2	1429. Rulemaking authority.
+	HEADING	ARTICLE	§ 1420	2	39	1	Definitions.
+S8828-0015	UNIT	ARTICLE	§ 1420	2	39	12	As used in this article, the following terms shall have the following meanings:
+S8828-0016	UNIT	ARTICLE	§ 1420	2	41	23	"Affiliate" means a person controlling, controlled by, or under common control with a specified person, directly or indirectly, through one or more intermediaries.
+S8828-0017	UNIT	ARTICLE	§ 1420	2	44	41	"Artificial intelligence model" means an engineered or machine-based system that varies in its level of autonomy and that can, for explicit or implicit objectives, infer from the input it receives how to generate outputs that can influence physical or virtual environments.
+S8828-0018	UNIT	ARTICLE	§ 1420	2	48	63	"Catastrophic risk" means a foreseeable and material risk that a frontier developer's development, storage, use, or deployment of a frontier model will materially contribute to the death of, or serious injury to, more than fifty people or more than one billion dollars in damage to, or loss of, property arising from a single incident involving a frontier model doing any of the following:
+S8828-0019	UNIT	ARTICLE	§ 1420	3	1	16	providing expert-level assistance in the creation or release of a chemical, biological, radiological, or nuclear weapon;
+S8828-0020	UNIT	ARTICLE	§ 1420	3	3	42	engaging in conduct with no meaningful human oversight, inter-vention, or supervision that is either a cyberattack or, if the conduct had been committed by a human, would constitute the crime of murder, assault, extortion, or theft, including theft by false pretense; or
+S8828-0021	UNIT	ARTICLE	§ 1420	3	7	9	evading the control of its frontier developer or user.
+S8828-0022	UNIT	ARTICLE	§ 1420	3	8	15	"Catastrophic risk" does not include a foreseeable and material risk from any of the following:
+S8828-0023	UNIT	ARTICLE	§ 1420	3	10	26	information that a frontier model outputs if the information is otherwise publicly accessible in a substantially similar form from a source other than a foundation model;
+S8828-0024	UNIT	ARTICLE	§ 1420	3	13	7	lawful activity of the federal government; or
+S8828-0025	UNIT	ARTICLE	§ 1420	3	14	22	harm caused by a frontier model in combination with other soft-ware if the frontier model did not materially contribute to the harm.
+S8828-0026	UNIT	ARTICLE	§ 1420	3	16	8	"Critical safety incident" means any of the following:
+S8828-0027	UNIT	ARTICLE	§ 1420	3	17	22	unauthorized access to, modification of, or exfiltration of, the model weights of a frontier model that results in death or bodily injury;
+S8828-0028	UNIT	ARTICLE	§ 1420	3	20	9	harm resulting from the materialization of a catastrophic risk;
+S8828-0029	UNIT	ARTICLE	§ 1420	3	21	13	loss of control of a frontier model causing death or bodily injury; or
+S8828-0030	UNIT	ARTICLE	§ 1420	3	23	43	a frontier model that uses deceptive techniques against the frontier developer to subvert the controls or monitoring of its frontier developer outside of the context of an evaluation designed to elicit this behavior and in a manner that demonstrates materially increased catastrophic risk.
+S8828-0031	UNIT	ARTICLE	§ 1420	3	28	21	"Deploy" means to make a frontier model available to a third party for use, modification, copying, or combination with other soft-ware.
+S8828-0032	UNIT	ARTICLE	§ 1420	3	31	24	"Deploy" does not include making a frontier model available to a third party for the primary purpose of developing or evaluating the frontier model.
+S8828-0033	UNIT	ARTICLE	§ 1420	3	34	13	"Foundation model" means an artificial intelligence model that is all of the following:
+S8828-0034	UNIT	ARTICLE	§ 1420	3	36	6	trained on a broad data set;
+S8828-0035	UNIT	ARTICLE	§ 1420	3	37	6	designed for generality of output; and
+S8828-0036	UNIT	ARTICLE	§ 1420	3	38	8	adaptable to a wide range of distinctive tasks.
+S8828-0037	UNIT	ARTICLE	§ 1420	3	39	16	"Frontier AI framework" means documented technical and organiza-tional protocols to manage, assess, and mitigate catastrophic risks.
+S8828-0038	UNIT	ARTICLE	§ 1420	3	41	52	"Frontier developer" means a person who has trained, or initiated the training of, a frontier model, with respect to which the person has used, or intends to use, at least as much computing power to train the frontier model as would meet the technical specifications found in subdivision nine of this section.
+S8828-0039	UNIT	ARTICLE	§ 1420	3	46	23	"Frontier model" means a foundation model that was trained using a quantity of computing power greater than 10º26 integer or float-ing-point operations.
+S8828-0040	UNIT	ARTICLE	§ 1420	3	49	38	The quantity of computing power described in paragraph (a) of this subdivision shall include computing for the original training run and for any subsequent fine-tuning, reinforcement learning, or other material modifications the developer applies to a preceding foundation model.
+S8828-0041	UNIT	ARTICLE	§ 1420	3	53	29	"Large frontier developer" means a frontier developer that togeth-er with its affiliates collectively had annual gross revenues in excess of five hundred million dollars in the preceding calendar year.
+S8828-0042	UNIT	ARTICLE	§ 1420	4	1	25	"Model weight" means a numerical parameter in a frontier model that is adjusted through training and that helps determine how inputs are transformed into outputs.
+S8828-0043	UNIT	ARTICLE	§ 1420	4	4	7	"Department" means the department of financial services.
+S8828-0044	UNIT	ARTICLE	§ 1420	4	5	6	"Property" means tangible or intangible property.
+S8828-0045	UNIT	ARTICLE	§ 1420	4	6	31	"Person" means an individual, proprietorship, firm, partnership, joint venture, syndicate, business trust, company, corporation, limited liability company, association, committee, or any other nongovernmental organization or group of persons acting in concert.
+S8828-0046	UNIT	ARTICLE	§ 1420	4	10	7	"Superintendent" means the superintendent of financial services.
+S8828-0047	UNIT	ARTICLE	§ 1420	4	11	26	"Office" means an office within the department of financial services, which shall report to the superintendent of financial services and is tasked with implementation of this article.
+	HEADING	ARTICLE	§ 1421	4	14	2	Transparency requirements.
+S8828-0048	UNIT	ARTICLE	§ 1421	4	14	45	A large frontier developer shall write, implement, comply with, and clearly and conspicuously publish on its internet website a frontier AI framework that applies to the large frontier developer's frontier models and describes in detail how the large frontier developer handles all of the following:
+S8828-0049	UNIT	ARTICLE	§ 1421	4	19	15	incorporating national standards, international standards, and industry consensus best practices into its frontier AI framework;
+S8828-0050	UNIT	ARTICLE	§ 1421	4	21	31	defining and assessing thresholds used by the large frontier developer to identify and assess whether a frontier model has capabilities that could pose a catastrophic risk, which may include multiple-ti-ered thresholds;
+S8828-0051	UNIT	ARTICLE	§ 1421	4	25	22	applying mitigations to address the potential for catastrophic risks based on the results of assessments undertaken pursuant to paragraph (b) of this subdivision;
+S8828-0052	UNIT	ARTICLE	§ 1421	4	28	21	reviewing assessments and adequacy of mitigations as part of the decision to deploy a frontier model or use it extensively internally;
+S8828-0053	UNIT	ARTICLE	§ 1421	4	30	18	using third parties to assess the potential for catastrophic risks and the effectiveness of mitigations of catastrophic risks;
+S8828-0054	UNIT	ARTICLE	§ 1421	4	32	38	revisiting and updating the frontier AI framework, including any criteria that trigger updates and how the large frontier developer determines when its frontier models are substantially modified enough to require disclosures pursuant to subdivision three of this section;
+S8828-0055	UNIT	ARTICLE	§ 1421	4	36	17	cybersecurity practices to secure unreleased model weights from unauthorized modification or transfer by internal or external parties;
+S8828-0056	UNIT	ARTICLE	§ 1421	4	38	7	identifying and responding to critical safety incidents;
+S8828-0057	UNIT	ARTICLE	§ 1421	4	39	11	instituting internal governance practices to ensure implementation of these processes; and
+S8828-0058	UNIT	ARTICLE	§ 1421	4	41	24	assessing and managing catastrophic risk resulting from the internal use of its frontier models, including risks resulting from a frontier model circumventing oversight mechanisms.
+S8828-0059	UNIT	ARTICLE	§ 1421	4	44	19	A large frontier developer shall review and, as appropriate, update its frontier AI framework at least once per year.
+S8828-0060	UNIT	ARTICLE	§ 1421	4	46	37	If a large frontier developer makes a material modification to its frontier AI framework, the large frontier developer shall clearly and conspicuously publish the modified frontier AI framework and a justification for that modification within thirty days.
+S8828-0061	UNIT	ARTICLE	§ 1421	4	50	39	Before, or concurrently with, deploying a new frontier model or a substantially modified version of an existing frontier model, a frontier developer shall clearly and conspicuously publish on its internet website a transparency report containing all of the following:
+S8828-0062	UNIT	ARTICLE	§ 1421	4	54	7	the internet website of the frontier developer;
+S8828-0063	UNIT	ARTICLE	§ 1421	4	55	13	a mechanism that enables a natural person to communicate with the frontier developer;
+S8828-0064	UNIT	ARTICLE	§ 1421	5	1	7	the release date of the frontier model;
+S8828-0065	UNIT	ARTICLE	§ 1421	5	2	7	the languages supported by the frontier model;
+S8828-0066	UNIT	ARTICLE	§ 1421	5	3	9	the modalities of output supported by the frontier model;
+S8828-0067	UNIT	ARTICLE	§ 1421	5	4	8	the intended uses of the frontier model; and
+S8828-0068	UNIT	ARTICLE	§ 1421	5	5	12	any generally applicable restrictions or conditions on uses of the frontier model.
+S8828-0069	UNIT	ARTICLE	§ 1421	5	7	41	Before, or concurrently with, deploying a new frontier model or a substantially modified version of an existing frontier model, a large frontier developer shall include in the transparency report required by paragraph (a) of this subdivision, summaries of all of the following:
+S8828-0070	UNIT	ARTICLE	§ 1421	5	11	18	assessments of catastrophic risks from the frontier model conducted pursuant to the large frontier developer's frontier AI framework;
+S8828-0071	UNIT	ARTICLE	§ 1421	5	14	10	the results of the assessments under subparagraph (i) of this paragraph;
+S8828-0072	UNIT	ARTICLE	§ 1421	5	16	9	the extent to which third-party evaluators were involved; and
+S8828-0073	UNIT	ARTICLE	§ 1421	5	17	18	other steps taken to fulfill the requirements of the frontier AI framework with respect to the frontier model.
+S8828-0074	UNIT	ARTICLE	§ 1421	5	19	36	A frontier developer that publishes the information described in paragraph (a) or (b) of this subdivision as part of a larger document, including a system card or model card, shall be deemed in compliance with the applicable paragraph.
+S8828-0075	UNIT	ARTICLE	§ 1421	5	23	25	A frontier developer shall not make a materially false or misleading statement about catastrophic risk from its frontier models or its management of catastrophic risk.
+S8828-0076	UNIT	ARTICLE	§ 1421	5	26	24	A large frontier developer shall not make a materially false or misleading statement about its implementation of, or compliance with, its frontier AI framework.
+S8828-0077	UNIT	ARTICLE	§ 1421	5	29	20	This subdivision shall not apply to a statement that was made in good faith and was reasonable under the circumstances.
+S8828-0078	UNIT	ARTICLE	§ 1421	5	31	53	When a frontier developer publishes documents to comply with this section, such frontier developer may make redactions to such documents that are necessary to protect such frontier developer's trade secrets, such frontier developer's cybersecurity, public safety, or the national security of the United States or to comply with any federal or state law.
+S8828-0079	UNIT	ARTICLE	§ 1421	5	37	51	If a frontier developer redacts information in a document pursuant to this subdivision, such frontier developer shall describe the charac-ter and justification of such redaction in any published version of such document to the extent permitted by the concerns that justify redaction and shall retain the unredacted information for five years.
+	HEADING	ARTICLE	§ 1422	5	42	1	Reporting.
+S8828-0080	UNIT	ARTICLE	§ 1422	5	42	31	The office shall establish a mechanism to be used by a frontier developer or a member of the public to report a critical safety incident that includes all of the following:
+S8828-0081	UNIT	ARTICLE	§ 1422	5	45	7	the date of the critical safety incident;
+S8828-0082	UNIT	ARTICLE	§ 1422	5	46	10	the reasons the incident qualifies as a critical safety incident;
+S8828-0083	UNIT	ARTICLE	§ 1422	5	47	11	a short and plain statement describing the critical safety incident; and
+S8828-0084	UNIT	ARTICLE	§ 1422	5	49	12	whether the incident was associated with internal use of a frontier model.
+S8828-0085	UNIT	ARTICLE	§ 1422	5	51	57	A large frontier developer shall transmit to the office a summary of any assessment of catastrophic risk resulting from internal use of its frontier models every three months or pursuant to another reasonable schedule requested by the large frontier developer, communi-cated in writing to the office with written updates, as appropriate, and agreed upon by the office.
+S8828-0086	UNIT	ARTICLE	§ 1422	5	56	35	The office shall establish a mechanism to be used by a large frontier developer to confidentially submit summaries of any assessments of the potential for catastrophic risk resulting from internal use of its frontier models.
+S8828-0087	UNIT	ARTICLE	§ 1422	6	4	36	The office shall take all reasonable precautions to limit access to any reports related to internal use of frontier models to only personnel authorized to know the information and to protect the reports from unauthorized access.
+S8828-0088	UNIT	ARTICLE	§ 1422	6	8	63	Subject to paragraph (b) of this subdivision, a frontier developer shall report any critical safety incident pertaining to one or more of its frontier models to the office within seventy-two hours from a determination that a critical safety incident has occurred or within seventy-two hours of the frontier developer learning facts sufficient to establish a reasonable belief that a critical safety incident has occurred.
+S8828-0089	UNIT	ARTICLE	§ 1422	6	15	59	If a frontier developer discovers that a critical safety incident poses an imminent risk of death or serious physical injury, the frontier developer shall disclose that incident within twenty-four hours to an authority, including any law enforcement agency or public safety agency with jurisdiction, that is appropriate based on the nature of that incident and as required by law.
+S8828-0090	UNIT	ARTICLE	§ 1422	6	21	25	A frontier developer that discovers information about a critical safety incident after filing the initial report required by this subdivision may file an amended report.
+S8828-0091	UNIT	ARTICLE	§ 1422	6	24	22	The office shall review critical safety incident reports submitted by frontier developers and may review reports submitted by members of the public.
+S8828-0092	UNIT	ARTICLE	§ 1422	6	27	67	The office may transmit reports of critical safety incidents or summaries of any assessments of catastrophic risk from internal use of frontier models to other governmental entities at their discretion, considering for example and without limitation the following: the sever-ity of any such incident, potential ongoing risks, legal or regulatory obligations, the need for coordinating with other governmental agencies or other entities and the availability of information.
+S8828-0093	UNIT	ARTICLE	§ 1422	6	33	18	The office shall consider transmitting such reports or summaries to the office of the attorney general, as appropriate.
+S8828-0094	UNIT	ARTICLE	§ 1422	6	35	23	Any report transmitted from the office to another governmental entity shall be exempt from disclosure under article six of the public officers law.
+S8828-0095	UNIT	ARTICLE	§ 1422	6	38	26	The office may consider, at its discretion, any risks related to trade secrets, public safety, cybersecurity of a frontier developer, or national security when transmitting reports.
+S8828-0096	UNIT	ARTICLE	§ 1422	6	41	46	A report of a critical safety incident submitted to the office pursuant to this section and a report of assessments of catastrophic risk from internal use pursuant to section fourteen hundred twenty-one of this article, are exempt from disclosure under article six of the public officers law.
+S8828-0097	UNIT	ARTICLE	§ 1422	6	46	19	Beginning January first, two thousand twenty-eight, and annual-ly thereafter, the office shall produce a report, that includes the following:
+S8828-0098	UNIT	ARTICLE	§ 1422	6	49	19	anonymized and aggregated information about critical safety incidents that have been reviewed by the office since the preceding report;
+S8828-0099	UNIT	ARTICLE	§ 1422	6	51	11	any information that the office deems relevant to frontier model safety;
+S8828-0100	UNIT	ARTICLE	§ 1422	6	53	7	recommended updates to this article, if any; and
+S8828-0101	UNIT	ARTICLE	§ 1422	6	54	8	any developments relevant to the purposes of this article.
+S8828-0102	UNIT	ARTICLE	§ 1422	6	55	46	The office shall not include information in a report pursuant to this subdivision that would compromise the trade secrets or cybersecurity of a frontier developer, public safety, or the national security of the United States or that would be prohibited by any federal or state law.
+S8828-0103	UNIT	ARTICLE	§ 1422	7	4	57	The office shall transmit a report pursuant to this subdivision to the governor, the temporary president and minority leader of the senate, the speaker and minority leader of the assembly, the chair and ranking member of the senate committee on internet and technology, and the chair and ranking member of the assembly committee on science and technology.
+S8828-0104	UNIT	ARTICLE	§ 1422	7	9	31	The office may adopt regulations designating one or more federal laws, regulations, or guidance documents that meet all of the following conditions for the purposes of subdivision nine of this section:
+S8828-0105	UNIT	ARTICLE	§ 1422	7	12	34	the law, regulation, or guidance document imposes or states standards or requirements for critical safety incident reporting that are substantially equivalent to, or stricter than, those required by subdivision three of this section; and
+S8828-0106	UNIT	ARTICLE	§ 1422	7	16	23	the law, regulation, or guidance document described in subparagraph (i) of this paragraph does not need to require critical safety incident reporting to the state of New York; and
+S8828-0107	UNIT	ARTICLE	§ 1422	7	19	16	the law, regulation, or guidance document is intended to assess, detect, or mitigate the catastrophic risk.
+S8828-0108	UNIT	ARTICLE	§ 1422	7	21	50	A frontier developer that intends to comply with subdivision three of this section by complying with the requirements of, or meeting the standards stated by, a federal law, regulation, or guidance document designated pursuant to subdivision eight of this section shall declare its intent to do so to the office.
+S8828-0109	UNIT	ARTICLE	§ 1422	7	26	18	After a frontier developer has declared its intent pursuant to paragraph (a) of this subdivision, the following shall apply:
+S8828-0110	UNIT	ARTICLE	§ 1422	7	28	69	the frontier developer shall be deemed in compliance with subdivision three of this section to the extent that the frontier developer meets the standards of, or complies with the requirements imposed or stated by, the designated federal law, regulation, or guidance document until the frontier developer declares the revocation of that intent to the office or the office revokes a relevant regulation pursuant to subdivision ten of this section;
+S8828-0111	UNIT	ARTICLE	§ 1422	7	35	40	the failure by a frontier developer to meet the standards of, or comply with the requirements stated by, the federal law, regulation, or guidance document designated pursuant to subdivision eight of this section shall constitute a violation of this article; and
+S8828-0112	UNIT	ARTICLE	§ 1422	7	39	39	frontier developers who comply with subdivision three of this section by meeting such federal standards shall send copies of any critical safety incident reports required by such federal standards to the office concurrently with sending them to federal authorities.
+S8828-0113	UNIT	ARTICLE	§ 1422	7	43	26	The office shall revoke a regulation adopted under subdivision eight of this section if the requirements of subdivision eight of this section are no longer met.
+	HEADING	ARTICLE	§ 1423	7	46	3	Loss of equity.
+S8828-0114	UNIT	ARTICLE	§ 1423	7	46	21	The loss of value of equity shall not count as damage to or loss of property for the purposes of this article.
+	HEADING	ARTICLE	§ 1424	7	48	3	Duties and obligations.
+S8828-0115	UNIT	ARTICLE	§ 1424	7	48	49	The duties and obligations imposed by this article are cumulative with any other duties or obligations imposed under other law and shall not be construed to relieve any party from any other duties or obligations imposed under other law and do not limit any rights or remedies under existing law.
+	HEADING	ARTICLE	§ 1425	7	53	1	Scope.
+S8828-0116	UNIT	ARTICLE	§ 1425	7	53	19	This article shall only apply to frontier models that are developed, deployed, or operating in whole or in part in New York state.
+	HEADING	ARTICLE	§ 1426	7	56	1	Exceptions.
+S8828-0117	UNIT	ARTICLE	§ 1426	7	56	6	Nothing in this article shall apply to:
+S8828-0118	UNIT	ARTICLE	§ 1426	8	1	22	accredited colleges and universities in New York state, to the extent such colleges and universities are engaging in academic research regarding artificial intelligence models; or
+S8828-0119	UNIT	ARTICLE	§ 1426	8	4	22	the Empire AI consortium or the institute, as such terms are defined by section three hundred sixty-one of the economic development law.
+	HEADING	ARTICLE	§ 1427	8	7	1	Violations.
+S8828-0120	UNIT	ARTICLE	§ 1427	8	7	107	The attorney general may bring a civil action to recover a civil penalty in an amount not to exceed one million dollars for a first violation and in an amount not to exceed three million dollars per subsequent violation, determined based on the sever-ity of the violation where a large frontier developer fails to publish or transmit a compliant document required to be published or transmitted under this article, makes a statement in violation of subdivision four of section fourteen hundred twenty-one of this article, fails to report an incident as required by section fourteen hundred twenty-two of this article, or fails to comply with its own frontier AI framework.
+S8828-0121	UNIT	ARTICLE	§ 1427	8	17	21	Nothing in this article shall be construed to establish, authorize or create a private right of action associated with violations of this article.
+S8828-0122	UNIT	ARTICLE	§ 1427	8	20	39	Nothing in this article shall be construed to prevent a large frontier developer from asserting that another person, entity, or factor, may be responsible for any alleged harm, injury or damage resulting from a catastrophic risk or critical safety incident.
+	HEADING	ARTICLE	§ 1428	8	24	4	Large frontier developer disclosure.
+S8828-0123	UNIT	ARTICLE	§ 1428	8	24	40	Except as otherwise provided in this section, no large frontier developer may develop, deploy, or operate a frontier model, in whole or in part in New York state, without having a current disclosure statement filed with the office and paying the required share.
+S8828-0124	UNIT	ARTICLE	§ 1428	8	29	26	The disclosure statement shall be filed in the form and the manner prescribed by the office and shall contain all the information required by the office.
+S8828-0125	UNIT	ARTICLE	§ 1428	8	31	35	It shall be renewed every two years, whenever ownership of the frontier model is transferred or whenever there is a material change to the information reported in the previously filed disclosure statement, whichever occurs earlier.
+S8828-0126	UNIT	ARTICLE	§ 1428	8	35	5	Such disclosure statement shall identify:
+S8828-0127	UNIT	ARTICLE	§ 1428	8	36	18	the identity of the large frontier developer and all names under which such large frontier developer conducts business;
+S8828-0128	UNIT	ARTICLE	§ 1428	8	38	17	the address of the principal place of business and the address of each office it maintains in New York state;
+S8828-0129	UNIT	ARTICLE	§ 1428	8	40	80	in the event such large frontier developer or the ultimate parent of such large frontier developer is a privately or closely held company, a list of all persons or entities that beneficially own a five percent or greater interest in such large frontier developer at the time of the filing of the disclosure statement and a list of persons who formerly beneficially owned a five percent or greater interest in such owner or its predecessors in the preceding five years.
+S8828-0130	UNIT	ARTICLE	§ 1428	8	46	45	In the event such owner or the ultimate parent is a publicly traded company, such owner shall file a list of all persons or entities that beneficially own a fifty percent or greater interest in the large frontier developer at the time of registration; and
+S8828-0131	UNIT	ARTICLE	§ 1428	8	51	20	the name and contact information of a point of contact, secondary contact, and tertiary contact for such large frontier developer.
+S8828-0132	UNIT	ARTICLE	§ 1428	8	52	20	Such point of contact shall be responsible for receiving inquiries relating to this article from the office or other governmental entities.
+S8828-0133	UNIT	ARTICLE	§ 1428	8	55	31	Large frontier developers shall be assessed in pro rata shares by the department to defray the operating expenses, including all direct and indirect costs, of administering the obligations imposed by this article.
+S8828-0134	UNIT	ARTICLE	§ 1428	9	3	72	If any person develops, deploys, or operates a large frontier model in part in New York state without a current disclosure filed with the office as required by this section, submits false information in its disclosure or fails to timely pay any assessment required by this article, in addition to any other penalty or liability that may be imposed under this article, the office may, after notice and hearing, levy civil penalties, fees, and costs as follows:
+S8828-0135	UNIT	ARTICLE	§ 1428	9	10	29	a civil penalty of one thousand dollars for each day the entity fails to file a disclosure as required by this section or fails to correct false information; and
+S8828-0136	UNIT	ARTICLE	§ 1428	9	13	7	an amount equal to the assessments owed.
+S8828-0137	UNIT	ARTICLE	§ 1428	9	14	36	The office shall maintain and publish a list of large frontier developers who have filed disclosure statements, however such publication shall not include the contact information set forth in paragraph (d) of subdivision three of this section.
+	HEADING	ARTICLE	§ 1429	9	18	2	Rulemaking authority.
+S8828-0138	UNIT	ARTICLE	§ 1429	9	18	18	The office is hereby authorized to adopt rules and regulations to implement the provisions of this article as needed.
+S8828-0139	UNIT	ARTICLE	§ 1429	9	20	60	To the extent the office determines that doing so will facilitate safety and transparency consistent with the underlying purpose of this article, the office may consider additional reporting or publication requirements for information to facilitate safety and transparency, including but not limited to, post-critical safety incident information, sharing plans and protocols, and the transmission of frontier AI frameworks to the office.
+S8828-0140	UNIT	OTHER	bill § 3	9	27	45	Section 3 of a chapter of the laws of 2025 amending the general business law relating to the training and use of artificial intelligence frontier models, as proposed in legislative bills numbers S. 6953-B and A. 6453-B, is amended to read as follows:
+S8828-0141	UNIT	OTHER	bill § 3	9	31	18	This act shall take effect [on the ninetieth day after it shall have become a law] January 1, 2027.
+	HEADING	OTHER	bill § 4	9	33	1	Severability.
+S8828-0142	UNIT	OTHER	bill § 4	9	33	64	If any clause, sentence, paragraph, subdivision, section or part of this act shall be adjudged by any court of competent jurisdiction to be invalid, such judgment shall not affect, impair, or invalidate the remainder thereof, but shall be confined in its operation to the clause, sentence, paragraph, subdivision, section, or part thereof directly involved in the controversy in which such judgment shall have been made.
+S8828-0143	UNIT	OTHER	bill § 5	9	40	69	This act shall take effect immediately; provided, however that the provisions of sections one, two and four of this act shall take effect on the same date and in the same manner as a chapter of the laws of 2025 amending the general business law relating to the training and use of artificial intelligence frontier models, as proposed in legislative bills numbers S. 6953-B and A. 6453-B, takes effect.

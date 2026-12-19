@@ -1,0 +1,82 @@
+comparison	class_or_measure	units	words
+S8828 Article 44-B (§ 2) vs SB 53	the same words	62	1439
+S8828 Article 44-B (§ 2) vs SB 53	mostly the same words	22	684
+S8828 Article 44-B (§ 2) vs SB 53	partly	5	272
+S8828 Article 44-B (§ 2) vs SB 53	New York's own	37	1013
+S8828 Article 44-B (§ 2) vs SB 53	TOTAL	126	3408
+S8828 Article 44-B (§ 2) vs SB 53	share >= 80%	79	1931
+S8828 Article 44-B (§ 2) vs SB 53	share >= 95%	53	1149
+S8828 Article 44-B (§ 2) vs SB 53	median share %	89.7	
+S8828 Article 44-B (§ 2) vs SB 53	deciles 0..100 %	0.0 0.0 0.0 21.1 82.8 89.9 98.3 100.0 100.0 100.0 100.0	
+S8828 findings (§ 1) vs SB 53	the same words	11	307
+S8828 findings (§ 1) vs SB 53	mostly the same words	2	36
+S8828 findings (§ 1) vs SB 53	partly	0	0
+S8828 findings (§ 1) vs SB 53	New York's own	0	0
+S8828 findings (§ 1) vs SB 53	TOTAL	13	343
+S8828 findings (§ 1) vs SB 53	share >= 80%	11	307
+S8828 findings (§ 1) vs SB 53	share >= 95%	11	307
+S8828 findings (§ 1) vs SB 53	median share %	100.0	
+S8828 findings (§ 1) vs SB 53	deciles 0..100 %	54.5 57.1 97.5 97.7 100.0 100.0 100.0 100.0 100.0 100.0 100.0	
+S8828 other sections (§§ 3-5) vs SB 53	the same words	0	0
+S8828 other sections (§§ 3-5) vs SB 53	mostly the same words	0	0
+S8828 other sections (§§ 3-5) vs SB 53	partly	0	0
+S8828 other sections (§§ 3-5) vs SB 53	New York's own	4	196
+S8828 other sections (§§ 3-5) vs SB 53	TOTAL	4	196
+S8828 other sections (§§ 3-5) vs SB 53	share >= 80%	0	0
+S8828 other sections (§§ 3-5) vs SB 53	share >= 95%	0	0
+S8828 other sections (§§ 3-5) vs SB 53	median share %	0.0	
+S8828 other sections (§§ 3-5) vs SB 53	deciles 0..100 %	0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0	
+S6953-B Article 44-B (§ 2) vs SB 53	the same words	1	48
+S6953-B Article 44-B (§ 2) vs SB 53	mostly the same words	3	50
+S6953-B Article 44-B (§ 2) vs SB 53	partly	1	18
+S6953-B Article 44-B (§ 2) vs SB 53	New York's own	58	1704
+S6953-B Article 44-B (§ 2) vs SB 53	TOTAL	63	1820
+S6953-B Article 44-B (§ 2) vs SB 53	share >= 80%	2	74
+S6953-B Article 44-B (§ 2) vs SB 53	share >= 95%	1	48
+S6953-B Article 44-B (§ 2) vs SB 53	median share %	0.0	
+S6953-B Article 44-B (§ 2) vs SB 53	deciles 0..100 %	0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 15.8 100.0	
+S6953-B other sections vs SB 53	the same words	0	0
+S6953-B other sections vs SB 53	mostly the same words	0	0
+S6953-B other sections vs SB 53	partly	0	0
+S6953-B other sections vs SB 53	New York's own	2	34
+S6953-B other sections vs SB 53	TOTAL	2	34
+S6953-B other sections vs SB 53	share >= 80%	0	0
+S6953-B other sections vs SB 53	share >= 95%	0	0
+S6953-B other sections vs SB 53	median share %	0.0	
+S6953-B other sections vs SB 53	deciles 0..100 %	0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0	
+Illinois PA 104-0538 (Sections 1-35, 95-99) vs SB 53	the same words	76	1964
+Illinois PA 104-0538 (Sections 1-35, 95-99) vs SB 53	mostly the same words	22	688
+Illinois PA 104-0538 (Sections 1-35, 95-99) vs SB 53	partly	11	315
+Illinois PA 104-0538 (Sections 1-35, 95-99) vs SB 53	New York's own	54	1365
+Illinois PA 104-0538 (Sections 1-35, 95-99) vs SB 53	TOTAL	163	4332
+Illinois PA 104-0538 (Sections 1-35, 95-99) vs SB 53	share >= 80%	86	2217
+Illinois PA 104-0538 (Sections 1-35, 95-99) vs SB 53	share >= 95%	64	1599
+Illinois PA 104-0538 (Sections 1-35, 95-99) vs SB 53	median share %	85.7	
+Illinois PA 104-0538 (Sections 1-35, 95-99) vs SB 53	deciles 0..100 %	0.0 0.0 0.0 0.0 52.6 85.7 94.4 100.0 100.0 100.0 100.0	
+CONTROL S. 5856 vs SB 53	the same words	5	35
+CONTROL S. 5856 vs SB 53	mostly the same words	11	164
+CONTROL S. 5856 vs SB 53	partly	9	384
+CONTROL S. 5856 vs SB 53	New York's own	591	13453
+CONTROL S. 5856 vs SB 53	TOTAL	616	14036
+CONTROL S. 5856 vs SB 53	share >= 80%	8	65
+CONTROL S. 5856 vs SB 53	share >= 95%	5	35
+CONTROL S. 5856 vs SB 53	median share %	0.0	
+CONTROL S. 5856 vs SB 53	deciles 0..100 %	0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 100.0	
+CONTROL SB 53 vs itself	the same words	207	5417
+CONTROL SB 53 vs itself	mostly the same words	0	0
+CONTROL SB 53 vs itself	partly	0	0
+CONTROL SB 53 vs itself	New York's own	0	0
+CONTROL SB 53 vs itself	TOTAL	207	5417
+CONTROL SB 53 vs itself	share >= 80%	207	5417
+CONTROL SB 53 vs itself	share >= 95%	207	5417
+CONTROL SB 53 vs itself	median share %	100.0	
+CONTROL SB 53 vs itself	deciles 0..100 %	100.0 100.0 100.0 100.0 100.0 100.0 100.0 100.0 100.0 100.0 100.0	
+CONTROL SB 53 shuffled vs SB 53	the same words	0	0
+CONTROL SB 53 shuffled vs SB 53	mostly the same words	0	0
+CONTROL SB 53 shuffled vs SB 53	partly	0	0
+CONTROL SB 53 shuffled vs SB 53	New York's own	207	5417
+CONTROL SB 53 shuffled vs SB 53	TOTAL	207	5417
+CONTROL SB 53 shuffled vs SB 53	share >= 80%	0	0
+CONTROL SB 53 shuffled vs SB 53	share >= 95%	0	0
+CONTROL SB 53 shuffled vs SB 53	median share %	0.0	
+CONTROL SB 53 shuffled vs SB 53	deciles 0..100 %	0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0	

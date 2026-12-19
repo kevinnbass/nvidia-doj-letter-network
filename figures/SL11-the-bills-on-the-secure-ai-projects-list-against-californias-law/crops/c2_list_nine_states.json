@@ -1,0 +1,33 @@
+{
+ "file": "c2_list_nine_states.png",
+ "label": "Secure AI Project, \"Bills We Support (updated 8 December 2026)\", as saved Dec. 10, 2026",
+ "passage": "We’ve supported prescient lawmakers in their efforts to develop, explain, negotiate, and advance such bills in nine states so far: Utah, Nebraska, Tennessee, Michigan, Colorado, New York, Massachusetts, Illinois, and California.",
+ "marked": [
+  "develop, explain, negotiate, and advance such bills in nine states"
+ ],
+ "how": "the saved copy rendered by headless Google Chrome (network blocked: every host name resolves to nothing; the page's own fonts and images not loaded unless held in the copy), window 520 px wide, device scale 3",
+ "document": "Secure AI Project, \"Bills We Support (updated 8 December 2026)\"",
+ "address": "https://secureaiproject.org/bills-we-support",
+ "saved_utc": "2026-12-10T08:10:50Z",
+ "saved_copy_sha256": "aa0346ffa301f94cf93ff9ade493e8d700071cc3978ccadd4f1feead9d097f48",
+ "kind": "company or advocacy-group page: not held whole in this entry",
+ "box_px_in_rendering": [
+  12,
+  1848,
+  1548,
+  2067
+ ],
+ "window_px": [
+  520,
+  6400
+ ],
+ "device_scale_factor": 3,
+ "printed_lines": 4,
+ "lines_shared_with_the_other_crop": 1,
+ "dark_px_on_cut_rows": [
+  0,
+  0
+ ],
+ "x_height_px_as_cut": 22,
+ "note": "The two sentences stand in one paragraph; each crop holds the whole printed lines of its sentence, so the line where one ends and the other begins stands in both. The band marks only the quoted words; letters keep the rendering's ink."
+}

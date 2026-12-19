@@ -1,0 +1,50 @@
+card	kind	x	y	size_or_width	text
+card1	text	110	84	104	The Secure AI Project says it has "advised on and promoted"
+card1	text	110	194	104	state AI bills, and lists 14. Outside California, two are now
+card1	text	110	304	104	law, about half in the words of California's AI safety law.
+card1	text	110	440	70	Secure AI Project, "Bills We Support (updated 8 December 2026)", saved Dec. 10, 2026
+card1	crop	113	524	2774	c1_list_advised_on_and_promoted|xh=39.7|pitch=98.7|lines=3|h=296
+card1	text	110	843	70	The same page, its next sentence
+card1	crop	113	927	2774	c2_list_nine_states|xh=39.7|pitch=99.0|lines=4|h=396
+card1	text	110	1376	70	Sentences and numbered items in "the same words" as California's SB 53
+card1	text	110	1469	76	New York, RAISE Act
+card1	text	873	1475	70	law: signed March 27, 2026
+card1	bar	110	1569	738	ny:same=62:total=126
+card1	text	1650	1547	84	62 of 126
+card1	text	110	1643	76	Illinois, SB 315
+card1	text	642	1649	70	law: approved July 6, 2026
+card1	bar	110	1743	699	il:same=76:total=163
+card1	text	1650	1721	84	76 of 163
+card1	text	110	1817	76	Massachusetts, Section 164 of S.3228
+card1	text	1487	1823	70	Senate text, July 24, 2026
+card1	bar	110	1917	420	ma:same=37:total=132
+card1	text	1650	1895	84	37 of 132
+card1	text	110	1973	70	an earlier Massachusetts text, S. 2630: 147 of 174
+card1	text	110	2075	76	Tennessee, HB 1898
+card1	text	850	2081	70	bill: re-referred in the Senate, April 15, 2026
+card1	bar	110	2175	326	tn:same=25:total=115
+card1	text	1650	2153	84	25 of 115
+card1	text	110	2249	76	Nebraska, LB 1083
+card1	text	799	2255	70	bill: indefinitely postponed, April 17, 2026
+card1	bar	110	2349	283	ne:same=27:total=143
+card1	text	1650	2327	84	27 of 143
+card1	text	110	2423	76	Utah, HB 286
+card1	text	610	2429	70	bill: filed as not passed, March 6, 2026
+card1	bar	110	2523	200	ut:same=22:total=165
+card1	text	1650	2501	84	22 of 165
+card1	text	110	2597	76	New Jersey, A5864 Frontier AI Safety Act
+card1	text	1605	2603	70	bill: introduced December 3, 2026
+card1	bar	110	2697	132	nj:same=25:total=284
+card1	text	1650	2675	84	25 of 284
+card1	text	110	2771	76	Michigan, HB 4668
+card1	text	816	2777	70	bill: re-referred in the House, March 19, 2026
+card1	bar	110	2871	37	mi:same=2:total=82
+card1	text	1650	2849	84	2 of 82
+card1	text	110	2967	70	California: the list names the law itself (the base of this count) and two 2027 bills that
+card1	text	110	3044	70	amend it. Three listed bills are of another kind (gene synthesis; whistleblower protections):
+card1	text	110	3121	70	2 of 24, 0 of 4, 1 of 41.
+card1	text	110	3232	70	"The same words": 90% or more of a sentence's or item's words in runs of six or more, in
+card1	text	110	3309	70	order, as in SB 53. New York's and Illinois' names and offices read as California's, as the rule
+card1	text	110	3386	70	fixes; other States' as printed. The list says "nine states"; its table has 14 rows in 10 States
+card1	text	110	3463	70	(New Jersey's bill is in the table, not in the sentence). The count shows which words two
+card1	text	110	3540	70	official texts share, and nothing on who wrote either.
