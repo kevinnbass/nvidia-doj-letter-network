@@ -1,0 +1,22 @@
+{
+ "source": "body.html",
+ "source_sha256": "5b305a6c1b8b9bd4e36080be3a810126594ccbc5fd652d19e4c3d766db2fac94",
+ "viewport_css_px": 760,
+ "scale": 3,
+ "serif_css": true,
+ "mark": "The blocks will apply to all users by default",
+ "context": "The blocks will apply to all users by default, partly because we often can’t tell who’s behind a request, and partly because compute multipliers spread quickly.",
+ "marked": "The blocks will apply to all users by default",
+ "clip_css_px": {
+  "x": 18,
+  "y": 2801.84375,
+  "w": 724,
+  "h": 67.5
+ },
+ "crop_size": [
+  2172,
+  203
+ ],
+ "scripts_removed": true,
+ "network": "refused"
+}

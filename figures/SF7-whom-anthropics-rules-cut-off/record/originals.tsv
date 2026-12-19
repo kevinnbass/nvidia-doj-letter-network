@@ -1,0 +1,14 @@
+name	address	sha256	bytes
+techcrunch_20250603_windsurf	https://techcrunch.com/2025/06/03/windsurf-says-anthropic-is-limiting-its-direct-access-to-claude-ai-models/	56475914e767454fcfaf11038e2beadb1653c22a1c0b14f0f0afdc7469804d37	236700
+techcrunch_20250605_kaplan_windsurf	https://techcrunch.com/2025/06/05/anthropic-co-founder-on-cutting-access-to-windsurf-it-would-be-odd-for-us-to-sell-claude-to-openai/	d7a91a10acad7a95315fa36d303294b4c8c828144fa2120efce94edec4d1fceb	236586
+press_officechai_xai_cutoff	https://officechai.com/ai/anthropic-cuts-off-xais-access-to-its-coding-models-xs-product-head-says-time-to-ban-anthropic-from-x	a56a26d8f4d9e644bcd922fd0d27a71e6d216b9ef1e14fb2625498c40cc4c906	269424
+press_venturebeat_harness_crackdown	https://venturebeat.com/technology/anthropic-cracks-down-on-unauthorized-claude-usage-by-third-party-harnesses	c3504863e7aabf61c18ab78c61b1f7663694520bb4f5203cd72388c2c60477ee	116987
+press_wired_openai_revoked	https://www.wired.com/story/anthropic-revokes-openais-access-to-claude/	c77f71bbd09c233ea0a2cb5cf556b4c7e4a1726ef127c7b6b9ff609cf9eff1b6	1241786
+press_decoder_xai_trained_on_claude	https://the-decoder.com/elon-musks-xai-reportedly-trained-its-coding-models-on-claude-outputs-for-months-before-getting-cut-off/	db56fae8a3a3d6c85c24841565481b1fa516e0172b7bb1159f73861bf70a7bc4	147571
+techcrunch_20260410_openclaw_ban	https://techcrunch.com/2026/04/10/anthropic-temporarily-banned-openclaws-creator-from-accessing-claude/	553fb54a350933112319a43b4892155a3cd72872d87bb3897b4e74a4d2ec3817	234439
+press_tomshardware_60_employees	https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-nuked-a-companys-access-to-claude-stopping-60-employees-dead-in-their-tracks-support-via-google-form-is-the-only-recourse-for-vague-usage-policy-violation	616cf5efd6a272d2e2e60707759a86f45d3d46107e484a03868f16ef1d7c22e2	1904747
+aup_v20250915_archive	https://www.anthropic.com/legal/archive/22742366-2ef0-4c7a-a833-6523f10d3944	8ed5342aa501589d3c5704a0851d25624d64894f97a3c4b68d59d3bd264ec7ac	593913
+aup_v20261112_archive	https://www.anthropic.com/legal/archive/fbaea72f-9ddc-47cc-bb3e-45c94c0b4dd1	fe4bac8cc8f6565e9385d2c6cc00ab9b828fc4da6e76301da546547c31ffa0eb	994571
+anthropic_expanding_safeguards_ai_research	https://www.anthropic.com/news/expanding-safeguards-ai-research	5b305a6c1b8b9bd4e36080be3a810126594ccbc5fd652d19e4c3d766db2fac94	170142
+steipete_2042615534567457102.jpg	image of https://x.com/steipete/status/2042615534567457102	c66d88362de26436d53f427a730bf0a4520ea7ab9ceac4cf86af0046aec3ef31	37410
+patomolina_2045254152377323970.png	image of https://x.com/patomolina/status/2045254152377323970	de650d099ea3ec77bb0e22c3310605f5f6f684f6bd0a42f095dc81f58848ba0b	55744

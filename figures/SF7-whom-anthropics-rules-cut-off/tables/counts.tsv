@@ -1,0 +1,11 @@
+measure	value	rows	rule
+cases	7	C1 C2 C3 C4 C5 C6 C7	every row of cases.tsv
+cases the party itself stated	6	C1 C2 C4 C5 C6 C7	how_known = own words (the party's own post, or its spokesperson to the press)
+cases counted in the headline	6	C1 C2 C4 C5 C6 C7	in_headline = yes
+cases known only through a reporter	1	C3	how_known = reporter view
+tied to a rival AI company, by the record	4	C1 C2 C3 C4	tied_to_rival = yes (tie_source names the quoted sentence that says so)
+no tie to a rival in the record	3	C5 C6 C7	tied_to_rival = no
+headline: no tie to a rival	3	C5 C6 C7	in_headline = yes and tied_to_rival = no
+access back, as the press reported	3	C1 C4 C5	back = yes (every one by a press report)
+access kept in part, as Anthropic said	1	C2	back = partly
+access back not stated	3	C3 C6 C7	back = not stated

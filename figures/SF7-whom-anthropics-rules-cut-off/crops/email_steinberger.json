@@ -1,0 +1,22 @@
+{
+ "source_file": "steipete_2042615534567457102.jpg",
+ "source_sha256": "c66d88362de26436d53f427a730bf0a4520ea7ab9ceac4cf86af0046aec3ef31",
+ "post": "https://x.com/steipete/status/2042615534567457102",
+ "box_px": [
+  36,
+  168,
+  668,
+  282
+ ],
+ "highlight_px": [
+  [
+   44,
+   244,
+   590,
+   280
+  ]
+ ],
+ "scale": 3,
+ "highlighted": "As a result, we have revoked your access to Claude.",
+ "method": "boxes set by eye on the saved image; the e-mail is pixels, not text"
+}

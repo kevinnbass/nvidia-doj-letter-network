@@ -1,0 +1,28 @@
+{
+ "source_file": "patomolina_2045254152377323970.png",
+ "source_sha256": "de650d099ea3ec77bb0e22c3310605f5f6f684f6bd0a42f095dc81f58848ba0b",
+ "post": "https://x.com/patomolina/status/2045254152377323970",
+ "box_px": [
+  12,
+  128,
+  514,
+  270
+ ],
+ "highlight_px": [
+  [
+   262,
+   212,
+   502,
+   242
+  ],
+  [
+   16,
+   240,
+   212,
+   268
+  ]
+ ],
+ "scale": 3,
+ "highlighted": "As a result, we have revoked your access to Claude.",
+ "method": "boxes set by eye on the saved image; the e-mail is pixels, not text"
+}

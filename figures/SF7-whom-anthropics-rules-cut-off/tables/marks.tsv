@@ -1,0 +1,3 @@
+mark	date	date_shown	text_key	line	after_case	drawn
+M1	2025-09-15	Sept. 15, 2025	q_au4	Anthropic’s Usage Policy adds a ban on “model distillation” without its prior authorization	C2	yes
+M2	2026-11-12	Nov. 12, 2026	q_au10	Usage Policy: on a suspected violation, “we may warn you or throttle, limit, suspend, or terminate your access”	C5	no (card 2 would pass 1.25 times its width; the clause is in the texts and LIMITS.md)
