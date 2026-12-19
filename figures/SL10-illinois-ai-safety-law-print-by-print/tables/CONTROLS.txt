@@ -1,0 +1,5 @@
+SB 53 against itself: minimum share 1.000 (must be 1.000): PASS
+SB 53 shuffled against SB 53: units at 90% or more 0, median 0.000 (must be 0 and 0): PASS
+SB 3312 shuffled against SB 53: units at 90% or more 0 (must be 0): PASS
+planted: SB 3312 with Section 30 words reversed: Section 30 units at 90% or more 0 (must be 0): PASS
+the act row equals the SL4 published count 76 / 22 / 11 / 54 of 163: [163, 76, 22, 11, 54] PASS

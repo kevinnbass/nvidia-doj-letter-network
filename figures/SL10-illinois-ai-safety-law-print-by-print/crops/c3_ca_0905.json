@@ -1,0 +1,25 @@
+{
+ "crop": "c3_ca_0905",
+ "card": 3,
+ "label": "California's SB 53 as amended Sept. 5, 2025, section 22757.12(b)(1), set from the Legislature's official XML",
+ "source_file": "pages/california/PRINT__2025-09-05__Amended_Assembly__version_92.xml",
+ "source_sha256": "92da975d3d7d81b904145a9ec4745a94699f12b2ac86e91c166d9edd5bddcd20",
+ "rendering_sha256": "b39886d36d3c9c527e23779c8d0d254c32ecbe11cfce92ed7ba2bb65fce9d41b",
+ "page_of_rendering": 7,
+ "printed_page": "",
+ "printed_line_of_first_line": "",
+ "printed_line_of_last_line": "",
+ "line_kind": "none (no lines in this source)",
+ "printed_lines": 3,
+ "passage": "A large frontier developer shall review and, as appropriate, update its frontier AI framework at least once per year.",
+ "marked": [
+  "A large frontier developer shall review and, as appropriate, update its frontier AI framework at least once per year."
+ ],
+ "not_marked": [],
+ "long_lines_in_two_parts": false,
+ "x_height_px_as_cut": 23,
+ "how_cut": "the print's official XML set as plain HTML (build/plain_print.py), printed to PDF by headless Chrome, rendered by pdftoppm at 300 dpi; ONE rectangle of the rendered page holding the passage's printed lines, as printed, on the page's own ground; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "c3_ca_0905.png",
+ "width_px": 1091,
+ "height_px": 232
+}

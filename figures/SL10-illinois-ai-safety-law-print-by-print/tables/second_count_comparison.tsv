@@ -1,0 +1,9 @@
+print	units_this_entry	units_second	same_this	same_second	mostly_this	mostly_second	partly_this	partly_second	own_this	own_second	verdict
+HB3506	72	73	4	4	6	6	3	3	59	60	DIFFER
+HB4705	149	149	49	49	32	32	21	21	47	47	agree
+SB3261	149	149	49	49	32	32	21	21	47	47	agree
+SB3312	134	134	101	101	22	22	2	2	9	9	agree
+SB315_FA1	133	133	80	80	18	18	7	7	28	28	agree
+SB315_FA2	166	166	76	76	22	22	11	11	57	57	agree
+SB315_ENG	162	162	76	76	22	22	11	11	53	53	agree
+SB315_ENR	162	162	76	76	22	22	11	11	53	53	agree

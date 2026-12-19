@@ -1,0 +1,13 @@
+key	date	what	as_printed_on
+ca_approved	2025-09-29	California's Governor approves SB 53	pages/california/CA-SB53-history.dat: "Approved by the Governor." 2025-09-29
+anthropic_page	2025-09-08	Anthropic posts "Anthropic is endorsing SB 53" (a posting date)	claims.tsv C-ANTH (company page kept outside the entry)
+hb3506_filed	2025-02-07	HB 3506 filed by Rep. Daniel Didech	pages/illinois_status/il_hb3506_status.xml: "2/7/2025 House Filed with the Clerk by Rep. Daniel Didech"
+hb4705_filed	2026-01-29	HB 4705 filed by Rep. Daniel Didech	pages/illinois_status/il_hb4705_status.xml: "1/29/2026 House Filed with the Clerk by Rep. Daniel Didech"
+sb3312_introduced	2026-02-03	SB 3312 introduced by Sen. Mary Edly-Allen	pages/illinois_prints/il_sb3312_introduced.pdf page 1: "Introduced 2/3/2026, by Sen. Mary Edly-Allen"
+sb3261_filed	2026-02-03	SB 3261 filed by Sen. Mary Edly-Allen	pages/illinois_status/il_sb3261_status.xml: "2/3/2026 Senate Filed with Secretary by Sen. Mary Edly-Allen"
+fa1_filed	2026-05-11	SB 315 Senate Floor Amendment No. 1 filed by Sen. Mary Edly-Allen	pages/illinois_status/IL-SB315-history.html: "5/11/2026 Senate Senate Floor Amendment No. 1 Filed with Secretary by Sen. Mary Edly-Allen"
+fa2_filed	2026-05-19	SB 315 Senate Floor Amendment No. 2 filed by Sen. Mary Edly-Allen	pages/illinois_status/IL-SB315-history.html: "5/19/2026 Senate Senate Floor Amendment No. 2 Filed with Secretary by Sen. Mary Edly-Allen"
+passed_both	2026-05-29	SB 315 passed both houses	pages/illinois_status/IL-SB315-history.html: "5/29/2026 Senate Passed Both Houses"
+il_approved	2026-07-06	Illinois' Governor approves SB 315 (Public Act 104-0538)	pages/illinois_status/IL-SB315-history.html: "7/06/2026 Senate Governor Approved"
+senate_floor	2026-05-21	Senate floor debate, 107th Legislative Day	pages/illinois_transcripts/il_senate_transcript_20260521.pdf
+house_floor	2026-05-27	House floor debate, 113th Legislative Day	pages/illinois_transcripts/il_house_transcript_20260527.pdf

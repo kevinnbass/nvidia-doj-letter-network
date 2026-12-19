@@ -1,0 +1,28 @@
+{
+ "crop": "c2_ca_calcompute",
+ "card": 2,
+ "label": "California's law (SB 53, approved Sept. 29, 2025), Government Code section 11546.8(a), set from the Legislature's official XML",
+ "source_file": "pages/california/CA-SB53-2025-CHP.xml",
+ "source_sha256": "20c44f4865db314fae2747d998189d47e70bf4cafb4add7be2294d0a73562b3c",
+ "rendering_sha256": "daafad1af0f7771852a06450caf2e74a3185d98f5d8b98680885360ae44e7151",
+ "page_of_rendering": 15,
+ "printed_page": "",
+ "printed_line_of_first_line": "",
+ "printed_line_of_last_line": "",
+ "line_kind": "none (no lines in this source)",
+ "printed_lines": 5,
+ "passage": "There is hereby established within the Government Operations Agency a consortium that shall develop, pursuant to this section, a framework for the creation of a public cloud computing cluster to be known as “CalCompute.”",
+ "marked": [
+  "There is hereby established within the",
+  "a consortium that shall develop, pursuant to this section, a framework for the creation of a public cloud computing cluster to be known as"
+ ],
+ "not_marked": [
+  "CalCompute"
+ ],
+ "long_lines_in_two_parts": false,
+ "x_height_px_as_cut": 23,
+ "how_cut": "the Legislature's official XML of SB 53 as chaptered set as plain HTML (tools/sb53_plain_html.py, the posted entry SL4's), printed to PDF by headless Chrome, rendered by pdftoppm at 300 dpi; ONE rectangle of the rendered page holding the passage's printed lines, as printed, on the page's own ground; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "c2_ca_calcompute.png",
+ "width_px": 1117,
+ "height_px": 375
+}

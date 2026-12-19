@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xml>
+<title>Illinois General Assembly - Bill Status for HB 3506</title>
+<shortdesc>ARTIFICIAL INTELLIGENCE SAFETY</shortdesc>
+<sponsor>
+<sponsorhead1>House Sponsors</sponsorhead1><sponsors>Rep. Daniel Didech and Matt Hanson</sponsors>
+</sponsor>
+<lastaction>
+<statusdate>4/11/2025</statusdate><chamber>House</chamber><action>Rule 19(a) / Re-referred to Rules Committee</action>
+</lastaction>
+<synopsis>
+<synopsistitle></synopsistitle>
+<reference>New Act</reference><aliasreference></aliasreference><SynopsisText>     Creates the Artificial Intelligence Safety and Security Protocol Act. Provides that a developer shall produce, implement, follow, and conspicuously publish a safety and security protocol that includes specified information. Provides that, no less than every 90 days, a developer shall produce and conspicuously publish a risk assessment report that includes specified information. Provides that, at least once every calendar year, a developer shall retain a reputable third-party auditor to produce a report assessing whether the developer has complied with its safety and security protocol. Sets forth provisions on the redaction of sensitive information and whistleblower protections. Provides for civil penalties for violations on the Act.</SynopsisText><synopsistitle>House Committee Amendment No. 1 </synopsistitle>
+<SynopsisText>Replaces everything after the enacting clause. Reinserts the provisions of the introduced bill with the following changes. Changes references from "developer" to "large developer". Provides that a large developer that has one or more employees in the State shall not make, adopt, or enforce any rule, regulation, or policy preventing an employee from disclosing information to a government or law enforcement agency or any supervisor, principal officer, or board member related to an activity, policy, or practice of the large developer, where the employee has a good faith belief that the activity, policy, or practice of the large developer poses critical risk. Sets forth provisions concerning enforcement of whistleblower protections and civil damages for employees. Makes changes in definitions. Makes other changes.</SynopsisText></synopsis>
+<actions>
+<statusdate>2/7/2025</statusdate><chamber>House</chamber><action>Filed with the Clerk by Rep. Daniel Didech</action>
+<statusdate>2/18/2025</statusdate><chamber>House</chamber><action>First Reading</action>
+<statusdate>2/18/2025</statusdate><chamber>House</chamber><action>Referred to Rules Committee</action>
+<statusdate>3/11/2025</statusdate><chamber>House</chamber><action>Assigned to Cybersecurity, Data Analytics, &amp; IT Committee</action>
+<statusdate>3/18/2025</statusdate><chamber>House</chamber><action>House Committee Amendment No. 1 Filed with Clerk by Rep. Daniel Didech</action>
+<statusdate>3/18/2025</statusdate><chamber>House</chamber><action>House Committee Amendment No. 1 Referred to Rules Committee</action>
+<statusdate>3/19/2025</statusdate><chamber>House</chamber><action>House Committee Amendment No. 1 Rules Refers to Cybersecurity, Data Analytics, &amp; IT Committee</action>
+<statusdate>3/20/2025</statusdate><chamber>House</chamber><action>House Committee Amendment No. 1 Adopted in Cybersecurity, Data Analytics, &amp; IT Committee;  007-004-000</action>
+<statusdate>3/20/2025</statusdate><chamber>House</chamber><action>Do Pass as Amended / Short Debate Cybersecurity, Data Analytics, &amp; IT Committee;  007-004-000</action>
+<statusdate>3/20/2025</statusdate><chamber>House</chamber><action>Placed on Calendar 2nd Reading - Short Debate</action>
+<statusdate>3/26/2025</statusdate><chamber>House</chamber><action>Second Reading - Short Debate</action>
+<statusdate>3/26/2025</statusdate><chamber>House</chamber><action>Held on Calendar Order of Second Reading - Short Debate</action>
+<statusdate>4/8/2025</statusdate><chamber>House</chamber><action>House Floor Amendment No. 2 Filed with Clerk by Rep. Daniel Didech</action>
+<statusdate>4/8/2025</statusdate><chamber>House</chamber><action>House Floor Amendment No. 2 Referred to Rules Committee</action>
+<statusdate>4/8/2025</statusdate><chamber>House</chamber><action>House Floor Amendment No. 2 Rules Refers to Cybersecurity, Data Analytics, &amp; IT Committee</action>
+<statusdate>4/11/2025</statusdate><chamber>House</chamber><action>Rule 19(a) / Re-referred to Rules Committee</action>
+<statusdate>4/11/2025</statusdate><chamber>House</chamber><action>House Floor Amendment No. 2 Rule 19(c) / Re-referred to Rules Committee</action>
+<statusdate>1/21/2026</statusdate><chamber>House</chamber><action>Added Co-Sponsor Rep. Matt Hanson</action>
+</actions>
+</xml>

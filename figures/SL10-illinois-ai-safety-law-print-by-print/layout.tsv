@@ -1,0 +1,115 @@
+card	kind	x	y	size	text
+card1	text	135	110	70	ILLINOIS' AI SAFETY LAW, PRINT BY PRINT
+card1	text	135	250	100	In February 2026, an Illinois Senate bill held 101 of its 134
+card1	text	135	358	100	sentences and numbered items in the words of California's AI
+card1	text	135	466	100	safety law. The law Illinois approved in July holds 76 of 163.
+card1	text	181	610	170	101 of 134
+card1	text	1119	634	70	sentences and numbered items of SB 3312, introduced
+card1	text	1119	711	70	Feb. 3, 2026, stand in the same words as California's
+card1	text	1119	788	70	law.
+card1	text	1700	909	70	In the same words as California's law
+card1	text	135	1009	70	Feb. 7, 2025
+card1	text	715	1009	70	HB 3506, filed by Rep. Daniel
+card1	text	715	1089	70	Didech
+card1	bar	1700	1019	46	HB3506:the same words=4 of 73
+card1	text	2559	1007	70	4 of 73
+card1	text	135	1199	70	Sept. 29, 2025
+card1	text	715	1199	70	California's Governor
+card1	text	715	1279	70	approves SB 53, the state's
+card1	text	715	1359	70	AI safety law
+card1	text	135	1469	70	Jan. 29, 2026
+card1	text	715	1469	70	HB 4705, filed by Rep. Daniel
+card1	text	715	1549	70	Didech
+card1	bar	1700	1479	275	HB4705:the same words=49 of 149
+card1	text	2559	1467	70	49 of 149
+card1	text	135	1659	70	Feb. 3, 2026
+card1	text	715	1659	70	SB 3312, introduced by Sen.
+card1	text	715	1739	70	Mary Edly-Allen
+card1	bar	1700	1669	629	SB3312:the same words=101 of 134
+card1	text	2559	1657	70	101 of 134
+card1	text	135	1849	70	May 11, 2026
+card1	text	715	1849	70	SB 315, Senate Floor
+card1	text	715	1929	70	Amendment No. 1, filed by
+card1	text	715	2009	70	Sen. Mary Edly-Allen
+card1	bar	1700	1859	502	SB315_FA1:the same words=80 of 133
+card1	text	2559	1847	70	80 of 133
+card1	text	135	2119	70	May 19, 2026
+card1	text	715	2119	70	Senate Floor Amendment No.
+card1	text	715	2199	70	2, filed by Sen. Mary
+card1	text	715	2279	70	Edly-Allen
+card1	bar	1700	2129	382	SB315_FA2:the same words=76 of 166
+card1	text	2559	2117	70	76 of 166
+card1	text	135	2389	70	May 29, 2026
+card1	text	715	2389	70	SB 315 passes both houses
+card1	text	715	2469	70	(bar: the law as published,
+card1	text	715	2549	70	Public Act 104-0538)
+card1	bar	1700	2399	389	PA104_0538:the same words=76 of 163
+card1	text	2559	2387	70	76 of 163
+card1	text	135	2659	70	July 6, 2026
+card1	text	715	2659	70	Illinois' Governor approves it
+card1	text	135	2801	70	The rule: a print is cut into sentences and numbered items; one stands in "the same
+card1	text	135	2879	70	words" when 90% or more of its words lie in runs of six or more words, in the same
+card1	text	135	2957	70	order, in one sentence of California's law as approved. State names and the
+card1	text	135	3035	70	emergency office's name are read alike.
+card1	text	135	3129	70	Counted in each print: the whole new Act it would enact; sections that amend other Illinois
+card1	text	135	3207	70	laws are left out. SB 3312's 134 include its computing-consortium section. Senate Floor
+card1	text	135	3285	70	Amendments No. 3 and No. 4 (filed May 20 and 21, 2026), also adopted, are not counted
+card1	text	135	3363	70	(not held). HB 4705 is another Act that also covers chatbots; SB 3261, filed Feb. 3, 2026,
+card1	text	135	3441	70	holds its text. Dates and sponsors as the General Assembly's pages print them. Prints: the
+card1	text	135	3519	70	Illinois General Assembly's; California's law: the Legislature's official file.
+card2	text	135	110	70	ILLINOIS' AI SAFETY LAW: CALCOMPUTE AND ILCOMPUTE
+card2	text	135	250	84	California's law calls for a public cloud computing cluster to be known as
+card2	text	135	339	84	“CalCompute.” The Illinois Senate bill of February 2026 called for one to
+card2	text	135	428	84	be known as ILCompute.
+card2	text	135	537	70	California's law (SB 53, approved Sept. 29, 2025), Government Code section
+card2	text	135	612	70	11546.8(a), set from the Legislature's official XML
+card2	crop	138	696	1924	c2_ca_calcompute|There is hereby established within the Government Operations|h=646
+card2	text	135	1367	70	Illinois SB 3312 as introduced Feb. 3, 2026, Section 30(a), page 15, lines 6 to 9
+card2	crop	138	1451	2152	c2_il_ilcompute|There is hereby established within the Department of Innovat|h=1373
+card2	text	135	2851	70	SB 3312's Section 30, "Consortium for ILCompute": 28 sentences and numbered
+card2	text	135	2928	70	items
+card2	squares	1461	3015	17	Section 30 same=17
+card2	squares	2085	3015	8	Section 30 mostly=8
+card2	squares	2319	3015	3	Section 30 other=3
+card2	text	197	3095	70	17 in the same words
+card2	text	984	3095	70	8 mostly the same
+card2	text	1698	3095	70	3 other
+card2	text	135	3189	70	The section is not in Floor Amendment No. 1 or in the law: "ILCompute" stands in
+card2	text	135	3264	70	neither print.
+card2	text	135	3361	70	Shaded: the words both passages print in runs of six or more, word for word; the two
+card2	text	135	3438	70	names are not shaded. California's passage is set from the Legislature's official XML,
+card2	text	135	3515	70	which holds no page or line; Illinois' is cut from its print as printed. Counted by the rule of
+card2	text	135	3592	70	card 1, each sentence against California's law. Long printed lines shown in two parts.
+card3	text	135	110	70	ILLINOIS' AI SAFETY LAW: WHICH CALIFORNIA TEXT
+card3	text	135	250	100	The Illinois bills repeat California's final text, amended Sept. 5,
+card3	text	135	358	100	2025, not its print of July 17, 2025.
+card3	text	135	480	70	Sentences and numbered items in the same words as each California print, by the rule of
+card3	text	135	558	70	card 1.
+card3	text	135	660	70	HB 4705, Jan. 29, 2026
+card3	text	175	756	70	against California's print of
+card3	text	175	829	70	July 17, 2025
+card3	bar	1195	760	135	HB4705 jul17=15 of 149
+card3	text	2559	752	70	15 of 149
+card3	text	175	932	70	against its print of Sept. 5,
+card3	text	175	1005	70	2025
+card3	bar	1195	936	441	HB4705 sep05=49 of 149
+card3	text	2559	928	70	49 of 149
+card3	text	135	1118	70	SB 3312, Feb. 3, 2026
+card3	text	175	1214	70	against California's print of
+card3	text	175	1287	70	July 17, 2025
+card3	bar	1195	1218	330	SB3312 jul17=33 of 134
+card3	text	2559	1210	70	33 of 134
+card3	text	175	1390	70	against its print of Sept. 5,
+card3	text	175	1463	70	2025
+card3	bar	1195	1394	1010	SB3312 sep05=101 of 134
+card3	text	2559	1386	70	101 of 134
+card3	text	135	1592	70	A sentence in California's print of Sept. 5, 2025, and not in that of July 17, and its twin
+card3	text	135	1669	70	in SB 3312:
+card3	text	135	1758	70	California's SB 53 as amended Sept. 5, 2025, section 22757.12(b)(1), set from the
+card3	text	135	1833	70	Legislature's official XML
+card3	crop	138	1917	1879	c3_ca_0905|A large frontier developer shall review and, as appropriate,|h=400
+card3	text	135	2336	70	Illinois SB 3312 as introduced Feb. 3, 2026, Section 10(b)(1), page 6, lines 3 to 5
+card3	crop	138	2420	2141	c3_il_3312|A large frontier developer shall review and, as appropriate,|h=847
+card3	text	135	3304	70	Shaded: the words both print, word for word. California's prints are set from the
+card3	text	135	3382	70	Legislature's official XML; its print of Sept. 5 counts the same as the law as approved.
+card3	text	135	3460	70	Long printed lines shown in two parts.

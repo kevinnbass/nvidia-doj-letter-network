@@ -1,0 +1,77 @@
+key	value	unit	what	how
+HB3506_units_script	72	units (sentences and numbered items)	HB 3506 as introduced (2025) against SB 53 as chaptered: all units counted, by the script (LIMITS 4)	tables/prints_against_sb53.tsv, row HB3506
+HB3506_units	73	units (sentences and numbered items)	HB 3506 as introduced (2025) against SB 53 as chaptered: all units counted	tables/second_count_comparison.tsv, row HB3506, columns *_second (the second count: the rule as written; the differing unit in tables/second_count_differing_units.tsv)
+HB3506_same	4	units (sentences and numbered items)	HB 3506 as introduced (2025) against SB 53 as chaptered: the same words (90% or more)	tables/second_count_comparison.tsv, row HB3506, columns *_second (the second count: the rule as written; the differing unit in tables/second_count_differing_units.tsv)
+HB3506_mostly	6	units (sentences and numbered items)	HB 3506 as introduced (2025) against SB 53 as chaptered: mostly the same words (50% to under 90%)	tables/second_count_comparison.tsv, row HB3506, columns *_second (the second count: the rule as written; the differing unit in tables/second_count_differing_units.tsv)
+HB3506_partly	3	units (sentences and numbered items)	HB 3506 as introduced (2025) against SB 53 as chaptered: partly (20% to under 50%)	tables/second_count_comparison.tsv, row HB3506, columns *_second (the second count: the rule as written; the differing unit in tables/second_count_differing_units.tsv)
+HB3506_under20	60	units (sentences and numbered items)	HB 3506 as introduced (2025) against SB 53 as chaptered: under 20%	tables/second_count_comparison.tsv, row HB3506, columns *_second (the second count: the rule as written; the differing unit in tables/second_count_differing_units.tsv)
+HB3506_same_pct	5	percent, rounded	HB 3506 as introduced (2025): the same words as a share of its units	by script from tables/second_count_comparison.tsv, row HB3506, columns *_second (the second count: the rule as written; the differing unit in tables/second_count_differing_units.tsv)
+HB4705_units	149	units (sentences and numbered items)	HB 4705 as introduced against SB 53 as chaptered: all units counted	tables/prints_against_sb53.tsv, row HB4705
+HB4705_same	49	units (sentences and numbered items)	HB 4705 as introduced against SB 53 as chaptered: the same words (90% or more)	tables/prints_against_sb53.tsv, row HB4705
+HB4705_mostly	32	units (sentences and numbered items)	HB 4705 as introduced against SB 53 as chaptered: mostly the same words (50% to under 90%)	tables/prints_against_sb53.tsv, row HB4705
+HB4705_partly	21	units (sentences and numbered items)	HB 4705 as introduced against SB 53 as chaptered: partly (20% to under 50%)	tables/prints_against_sb53.tsv, row HB4705
+HB4705_under20	47	units (sentences and numbered items)	HB 4705 as introduced against SB 53 as chaptered: under 20%	tables/prints_against_sb53.tsv, row HB4705
+HB4705_same_pct	33	percent, rounded	HB 4705 as introduced: the same words as a share of its units	by script from tables/prints_against_sb53.tsv, row HB4705
+SB3261_units	149	units (sentences and numbered items)	SB 3261 as introduced against SB 53 as chaptered: all units counted	tables/prints_against_sb53.tsv, row SB3261
+SB3261_same	49	units (sentences and numbered items)	SB 3261 as introduced against SB 53 as chaptered: the same words (90% or more)	tables/prints_against_sb53.tsv, row SB3261
+SB3261_mostly	32	units (sentences and numbered items)	SB 3261 as introduced against SB 53 as chaptered: mostly the same words (50% to under 90%)	tables/prints_against_sb53.tsv, row SB3261
+SB3261_partly	21	units (sentences and numbered items)	SB 3261 as introduced against SB 53 as chaptered: partly (20% to under 50%)	tables/prints_against_sb53.tsv, row SB3261
+SB3261_under20	47	units (sentences and numbered items)	SB 3261 as introduced against SB 53 as chaptered: under 20%	tables/prints_against_sb53.tsv, row SB3261
+SB3261_same_pct	33	percent, rounded	SB 3261 as introduced: the same words as a share of its units	by script from tables/prints_against_sb53.tsv, row SB3261
+SB3312_units	134	units (sentences and numbered items)	SB 3312 as introduced against SB 53 as chaptered: all units counted	tables/prints_against_sb53.tsv, row SB3312
+SB3312_same	101	units (sentences and numbered items)	SB 3312 as introduced against SB 53 as chaptered: the same words (90% or more)	tables/prints_against_sb53.tsv, row SB3312
+SB3312_mostly	22	units (sentences and numbered items)	SB 3312 as introduced against SB 53 as chaptered: mostly the same words (50% to under 90%)	tables/prints_against_sb53.tsv, row SB3312
+SB3312_partly	2	units (sentences and numbered items)	SB 3312 as introduced against SB 53 as chaptered: partly (20% to under 50%)	tables/prints_against_sb53.tsv, row SB3312
+SB3312_under20	9	units (sentences and numbered items)	SB 3312 as introduced against SB 53 as chaptered: under 20%	tables/prints_against_sb53.tsv, row SB3312
+SB3312_same_pct	75	percent, rounded	SB 3312 as introduced: the same words as a share of its units	by script from tables/prints_against_sb53.tsv, row SB3312
+SB315_FA1_units	133	units (sentences and numbered items)	SB 315, Senate Floor Amendment No. 1 against SB 53 as chaptered: all units counted	tables/prints_against_sb53.tsv, row SB315_FA1
+SB315_FA1_same	80	units (sentences and numbered items)	SB 315, Senate Floor Amendment No. 1 against SB 53 as chaptered: the same words (90% or more)	tables/prints_against_sb53.tsv, row SB315_FA1
+SB315_FA1_mostly	18	units (sentences and numbered items)	SB 315, Senate Floor Amendment No. 1 against SB 53 as chaptered: mostly the same words (50% to under 90%)	tables/prints_against_sb53.tsv, row SB315_FA1
+SB315_FA1_partly	7	units (sentences and numbered items)	SB 315, Senate Floor Amendment No. 1 against SB 53 as chaptered: partly (20% to under 50%)	tables/prints_against_sb53.tsv, row SB315_FA1
+SB315_FA1_under20	28	units (sentences and numbered items)	SB 315, Senate Floor Amendment No. 1 against SB 53 as chaptered: under 20%	tables/prints_against_sb53.tsv, row SB315_FA1
+SB315_FA1_same_pct	60	percent, rounded	SB 315, Senate Floor Amendment No. 1: the same words as a share of its units	by script from tables/prints_against_sb53.tsv, row SB315_FA1
+SB315_FA2_units	166	units (sentences and numbered items)	SB 315, Senate Floor Amendment No. 2 against SB 53 as chaptered: all units counted	tables/prints_against_sb53.tsv, row SB315_FA2
+SB315_FA2_same	76	units (sentences and numbered items)	SB 315, Senate Floor Amendment No. 2 against SB 53 as chaptered: the same words (90% or more)	tables/prints_against_sb53.tsv, row SB315_FA2
+SB315_FA2_mostly	22	units (sentences and numbered items)	SB 315, Senate Floor Amendment No. 2 against SB 53 as chaptered: mostly the same words (50% to under 90%)	tables/prints_against_sb53.tsv, row SB315_FA2
+SB315_FA2_partly	11	units (sentences and numbered items)	SB 315, Senate Floor Amendment No. 2 against SB 53 as chaptered: partly (20% to under 50%)	tables/prints_against_sb53.tsv, row SB315_FA2
+SB315_FA2_under20	57	units (sentences and numbered items)	SB 315, Senate Floor Amendment No. 2 against SB 53 as chaptered: under 20%	tables/prints_against_sb53.tsv, row SB315_FA2
+SB315_FA2_same_pct	46	percent, rounded	SB 315, Senate Floor Amendment No. 2: the same words as a share of its units	by script from tables/prints_against_sb53.tsv, row SB315_FA2
+SB315_ENG_units	162	units (sentences and numbered items)	SB 315 engrossed against SB 53 as chaptered: all units counted	tables/prints_against_sb53.tsv, row SB315_ENG
+SB315_ENG_same	76	units (sentences and numbered items)	SB 315 engrossed against SB 53 as chaptered: the same words (90% or more)	tables/prints_against_sb53.tsv, row SB315_ENG
+SB315_ENG_mostly	22	units (sentences and numbered items)	SB 315 engrossed against SB 53 as chaptered: mostly the same words (50% to under 90%)	tables/prints_against_sb53.tsv, row SB315_ENG
+SB315_ENG_partly	11	units (sentences and numbered items)	SB 315 engrossed against SB 53 as chaptered: partly (20% to under 50%)	tables/prints_against_sb53.tsv, row SB315_ENG
+SB315_ENG_under20	53	units (sentences and numbered items)	SB 315 engrossed against SB 53 as chaptered: under 20%	tables/prints_against_sb53.tsv, row SB315_ENG
+SB315_ENG_same_pct	47	percent, rounded	SB 315 engrossed: the same words as a share of its units	by script from tables/prints_against_sb53.tsv, row SB315_ENG
+SB315_ENR_units	162	units (sentences and numbered items)	SB 315 enrolled against SB 53 as chaptered: all units counted	tables/prints_against_sb53.tsv, row SB315_ENR
+SB315_ENR_same	76	units (sentences and numbered items)	SB 315 enrolled against SB 53 as chaptered: the same words (90% or more)	tables/prints_against_sb53.tsv, row SB315_ENR
+SB315_ENR_mostly	22	units (sentences and numbered items)	SB 315 enrolled against SB 53 as chaptered: mostly the same words (50% to under 90%)	tables/prints_against_sb53.tsv, row SB315_ENR
+SB315_ENR_partly	11	units (sentences and numbered items)	SB 315 enrolled against SB 53 as chaptered: partly (20% to under 50%)	tables/prints_against_sb53.tsv, row SB315_ENR
+SB315_ENR_under20	53	units (sentences and numbered items)	SB 315 enrolled against SB 53 as chaptered: under 20%	tables/prints_against_sb53.tsv, row SB315_ENR
+SB315_ENR_same_pct	47	percent, rounded	SB 315 enrolled: the same words as a share of its units	by script from tables/prints_against_sb53.tsv, row SB315_ENR
+PA104_0538_units	163	units (sentences and numbered items)	Public Act 104-0538 (the law as published) against SB 53 as chaptered: all units counted	tables/prints_against_sb53.tsv, row PA104_0538
+PA104_0538_same	76	units (sentences and numbered items)	Public Act 104-0538 (the law as published) against SB 53 as chaptered: the same words (90% or more)	tables/prints_against_sb53.tsv, row PA104_0538
+PA104_0538_mostly	22	units (sentences and numbered items)	Public Act 104-0538 (the law as published) against SB 53 as chaptered: mostly the same words (50% to under 90%)	tables/prints_against_sb53.tsv, row PA104_0538
+PA104_0538_partly	11	units (sentences and numbered items)	Public Act 104-0538 (the law as published) against SB 53 as chaptered: partly (20% to under 50%)	tables/prints_against_sb53.tsv, row PA104_0538
+PA104_0538_under20	54	units (sentences and numbered items)	Public Act 104-0538 (the law as published) against SB 53 as chaptered: under 20%	tables/prints_against_sb53.tsv, row PA104_0538
+PA104_0538_same_pct	47	percent, rounded	Public Act 104-0538 (the law as published): the same words as a share of its units	by script from tables/prints_against_sb53.tsv, row PA104_0538
+HB4705_jul17_same	15	units (sentences and numbered items)	HB4705 against SB 53's print CA_2025-07-17: the same words	tables/against_two_california_prints.tsv
+HB4705_sep05_same	49	units (sentences and numbered items)	HB4705 against SB 53's print CA_2025-09-05: the same words	tables/against_two_california_prints.tsv
+HB4705_chp_same	49	units (sentences and numbered items)	HB4705 against SB 53's print CA_chaptered: the same words	tables/against_two_california_prints.tsv
+SB3312_jul17_same	33	units (sentences and numbered items)	SB3312 against SB 53's print CA_2025-07-17: the same words	tables/against_two_california_prints.tsv
+SB3312_sep05_same	101	units (sentences and numbered items)	SB3312 against SB 53's print CA_2025-09-05: the same words	tables/against_two_california_prints.tsv
+SB3312_chp_same	101	units (sentences and numbered items)	SB3312 against SB 53's print CA_chaptered: the same words	tables/against_two_california_prints.tsv
+PA104_0538_jul17_same	16	units (sentences and numbered items)	PA104_0538 against SB 53's print CA_2025-07-17: the same words	tables/against_two_california_prints.tsv
+PA104_0538_sep05_same	76	units (sentences and numbered items)	PA104_0538 against SB 53's print CA_2025-09-05: the same words	tables/against_two_california_prints.tsv
+PA104_0538_chp_same	76	units (sentences and numbered items)	PA104_0538 against SB 53's print CA_chaptered: the same words	tables/against_two_california_prints.tsv
+ilc_units	28	units (sentences and numbered items)	SB 3312's Section 30 (Consortium for ILCompute): all units	tables/ilcompute_section_against_calcompute.tsv rows
+ilc_same	17	units (sentences and numbered items)	Section 30 units in the same words as SB 53 (best twin)	same, class
+ilc_mostly	8	units (sentences and numbered items)	Section 30 units mostly the same words	same, class
+ilc_twin_in_11546_8	17	units (sentences and numbered items)	Section 30 units in the same words whose best twin is in SB 53's CalCompute section (Government Code 11546.8)	same, sb53_section
+SB3312_duties_units	105	units (sentences and numbered items)	SB 3312's duties part alone (Sections 1 to 25, without the consortium section and Section 95)	tables/units_every_print_against_sb53.tsv, by script
+SB3312_duties_same	84	units (sentences and numbered items)	SB 3312's duties part: the same words	same
+HB4705_same_only_from_sep05	34	units (sentences and numbered items)	HB4705 units in the same words as the Sept. 5, 2025 print and not as the July 17 print	tables/units_against_two_california_prints.tsv
+SB3312_same_only_from_sep05	68	units (sentences and numbered items)	SB3312 units in the same words as the Sept. 5, 2025 print and not as the July 17 print	tables/units_against_two_california_prints.tsv
+months_ca_approved_to_hb4705	4	whole months	Sept. 29, 2025 to Jan. 29, 2026 (and 0 days)	dates.tsv, by script
+days_hb4705_to_sb3312	5	days	Jan. 29, 2026 to Feb. 3, 2026	dates.tsv, by script
+days_anthropic_to_ca_approved	21	days	Sept. 8, 2025 (posting) to Sept. 29, 2025 (approval)	dates.tsv, by script
+months_sb3312_to_il_approved	5	whole months	Feb. 3, 2026 to July 6, 2026	dates.tsv, by script

@@ -1,0 +1,28 @@
+{
+ "crop": "c2_il_ilcompute",
+ "card": 2,
+ "label": "Illinois SB 3312 as introduced Feb. 3, 2026, Section 30(a), page {pp}, lines {l1} to {l2}",
+ "source_file": "pages/illinois_prints/il_sb3312_introduced.pdf",
+ "source_sha256": "2a1d9f9daf186bf5fbee5f40b35d95b181c279957581d920e859d1975840989b",
+ "rendering_sha256": "2a1d9f9daf186bf5fbee5f40b35d95b181c279957581d920e859d1975840989b",
+ "page_of_rendering": 16,
+ "printed_page": "15",
+ "printed_line_of_first_line": "6",
+ "printed_line_of_last_line": "9",
+ "line_kind": "the number printed in the margin",
+ "printed_lines": 4,
+ "passage": "There is hereby established within the Department of Innovation and Technology a consortium that shall develop, pursuant to this Section, a framework for the creation of a public cloud computing cluster to be known as ILCompute.",
+ "marked": [
+  "There is hereby established within the",
+  "a consortium that shall develop, pursuant to this Section, a framework for the creation of a public cloud computing cluster to be known as"
+ ],
+ "not_marked": [
+  "ILCompute"
+ ],
+ "long_lines_in_two_parts": true,
+ "x_height_px_as_cut": 21,
+ "how_cut": "the Illinois General Assembly's PDF as printed, rendered by pdftoppm at 300 dpi; ONE rectangle of the rendered page holding the passage's printed lines, as printed, on the page's own ground; each printed line too long to read at 390 px cut ONCE in two at the word gap that makes the wider part narrowest, the parts in the order printed; a printed line short enough stands whole; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "c2_il_ilcompute.png",
+ "width_px": 1141,
+ "height_px": 728
+}

@@ -1,0 +1,13 @@
+search	term	in	saved_as	hits	expected	verdict
+S1 ILCompute in each later print	ILCompute	SB315_FA1	pages/illinois_prints/il_sb0315_sfa1.pdf	0	none	PASS
+S1 ILCompute in each later print	ILCompute	SB315_FA2	pages/illinois_prints/il_sb0315_sfa2.pdf	0	none	PASS
+S1 ILCompute in each later print	ILCompute	SB315_ENG	pages/illinois_prints/il_sb0315_engrossed.pdf	0	none	PASS
+S1 ILCompute in each later print	ILCompute	SB315_ENR	pages/illinois_prints/il_sb0315_enrolled.pdf	0	none	PASS
+S1 ILCompute in each later print	ILCompute	PA104_0538	pages/illinois_prints/public_act_104-0538.pdf	0	none	PASS
+S1 control: the same search finds it	ILCompute	SB3312	pages/illinois_prints/il_sb3312_introduced.pdf	16	one or more	PASS
+S1 planted term finds nothing	ILComputeQX	SB3312	pages/illinois_prints/il_sb3312_introduced.pdf	0	none	PASS
+S2 CalCompute in each later Illinois print	CalCompute	PA104_0538	pages/illinois_prints/public_act_104-0538.pdf	0	none	PASS
+S2 control: CalCompute in SB 53	CalCompute	CA chaptered	pages/california/CA-SB53-2025-CHP.xml	15	one or more	PASS
+S3 card 3's sentence in California's print of July 17, 2025	A large frontier developer shall review and, as appropriate, update its frontier AI framework at least once per year.	CA 2025-07-17	pages/california/PRINT__2025-07-17__Amended_Assembly__version_94.xml	0	none	PASS
+S3 control: the same search in the print of Sept. 5, 2025	A large frontier developer shall review and, as appropriate, update its frontier AI framework at least once per year.	CA 2025-09-05	pages/california/PRINT__2025-09-05__Amended_Assembly__version_92.xml	1	one or more	PASS
+S3 control: the same search in the law as chaptered	A large frontier developer shall review and, as appropriate, update its frontier AI framework at least once per year.	CA chaptered	pages/california/CA-SB53-2025-CHP.xml	1	one or more	PASS

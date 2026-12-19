@@ -1,0 +1,25 @@
+{
+ "crop": "c3_il_3312",
+ "card": 3,
+ "label": "Illinois SB 3312 as introduced Feb. 3, 2026, Section 10(b)(1), page {pp}, lines {l1} to {l2}",
+ "source_file": "pages/illinois_prints/il_sb3312_introduced.pdf",
+ "source_sha256": "2a1d9f9daf186bf5fbee5f40b35d95b181c279957581d920e859d1975840989b",
+ "rendering_sha256": "2a1d9f9daf186bf5fbee5f40b35d95b181c279957581d920e859d1975840989b",
+ "page_of_rendering": 7,
+ "printed_page": "6",
+ "printed_line_of_first_line": "3",
+ "printed_line_of_last_line": "5",
+ "line_kind": "the number printed in the margin",
+ "printed_lines": 3,
+ "passage": "A large frontier developer shall review and, as appropriate, update its frontier AI framework at least once per year.",
+ "marked": [
+  "A large frontier developer shall review and, as appropriate, update its frontier AI framework at least once per year."
+ ],
+ "not_marked": [],
+ "long_lines_in_two_parts": true,
+ "x_height_px_as_cut": 21,
+ "how_cut": "the Illinois General Assembly's PDF as printed, rendered by pdftoppm at 300 dpi; ONE rectangle of the rendered page holding the passage's printed lines, as printed, on the page's own ground; each printed line too long to read at 390 px cut ONCE in two at the word gap that makes the wider part narrowest, the parts in the order printed; a printed line short enough stands whole; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "c3_il_3312.png",
+ "width_px": 1135,
+ "height_px": 449
+}
