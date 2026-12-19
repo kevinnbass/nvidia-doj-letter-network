@@ -1,0 +1,42 @@
+{
+ "crop": "c2_ab1405_entry",
+ "list_lines_whole": [
+  "A-LIGN",
+  "Anthropic",
+  "California Initiative for Technology and Democracy",
+  "Common Sense Media",
+  "Fathom",
+  "Oakland Privacy",
+  "Omidyar Network",
+  "TechEquity Action",
+  "Transparency Coalition.ai"
+ ],
+ "printed_lines_between_this_and_the_crop_above": null,
+ "file": "c2_ab1405_entry.png",
+ "document_in_pages": "pages/ca_legislature_analyses/AB1405_analysis_405655_2026-08-27.docx",
+ "document_sha256": "0691adb7ddd411a051a39b87bc89e62b8f2ffc9b48a8233dc206f46147bc79b6",
+ "rendering_sha256": "95c7b1cace412dae3c0a6ecf9114de3c70d9bee99ac6cd0f3bff67992114e1cc",
+ "rendered_page": 6,
+ "dpi": 300,
+ "rectangle_px": [
+  290,
+  2572,
+  547,
+  2657
+ ],
+ "how_rendered": "the Legislature's .docx (held whole in pages/) converted to PDF by LibreOffice 'soffice --headless --convert-to pdf' (own profile, nice 19); the page drawn at 300 dpi by pdftoppm; one rectangle of whole printed lines cut once; marked words under a translucent band multiplied over the pixels",
+ "printed_lines": [
+  "Anthropic"
+ ],
+ "passage": "Anthropic",
+ "marked": [
+  "Anthropic"
+ ],
+ "list_entry": 2,
+ "list_names": 9,
+ "x_height_px_as_cut": 27,
+ "long_lines_in_two_parts": false,
+ "label": "The same list, line 2 of its 9 (the list whole is in the repo)",
+ "width_px": 257,
+ "height_px": 85
+}

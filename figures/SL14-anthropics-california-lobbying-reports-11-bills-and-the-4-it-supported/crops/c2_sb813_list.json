@@ -1,0 +1,37 @@
+{
+ "crop": "c2_sb813_list",
+ "list_lines_whole": [
+  "Anthropic",
+  "Encode",
+  "Fathom"
+ ],
+ "printed_lines_between_this_and_the_crop_above": null,
+ "file": "c2_sb813_list.png",
+ "document_in_pages": "pages/ca_legislature_analyses/SB813_analysis_406214_2026-09-22.docx",
+ "document_sha256": "d94b1be25e7c9be8b03326243db645fbd55b1b059a43e70710c3ccedffb6ee8e",
+ "rendering_sha256": "0ceec00cb0fa2271c842dc6488d049c43614a68dfc0f1f86bbcb3a004703d8ff",
+ "rendered_page": 5,
+ "dpi": 300,
+ "rectangle_px": [
+  290,
+  1920,
+  1070,
+  2121
+ ],
+ "how_rendered": "the Legislature's .docx (held whole in pages/) converted to PDF by LibreOffice 'soffice --headless --convert-to pdf' (own profile, nice 19); the page drawn at 300 dpi by pdftoppm; one rectangle of whole printed lines cut once; marked words under a translucent band multiplied over the pixels",
+ "printed_lines": [
+  "SUPPORT: (Verified 8/30/26)",
+  "Anthropic"
+ ],
+ "passage": "SUPPORT: (Verified 8/30/26) Anthropic",
+ "marked": [
+  "Anthropic"
+ ],
+ "list_entry": 1,
+ "list_names": 3,
+ "x_height_px_as_cut": 38,
+ "long_lines_in_two_parts": false,
+ "label": "Senate floor analysis of SB 813, dated Sept. 22, 2026, page 5: the support list, its heading and line 1 of its 3",
+ "width_px": 780,
+ "height_px": 201
+}

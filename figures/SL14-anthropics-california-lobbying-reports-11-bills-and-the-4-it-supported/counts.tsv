@@ -1,0 +1,16 @@
+count	value	table
+reports held (Anthropic PBC, own, latest amendment)	8	tables/reports.tsv
+quarters from 2024 Q3 to 2026 Q3	9	tables/reports.tsv
+quarters of that span with no report held	1	tables/reports.tsv
+bills named on the reports	11	tables/the_11_bills_and_the_printed_positions.tsv
+bills where the Legislature prints Anthropic in support	4	tables/the_11_bills_and_the_printed_positions.tsv
+bills where the Legislature prints Anthropic opposed, opposed unless amended or support if amended	0	tables/the_11_bills_and_the_printed_positions.tsv
+bills where the Legislature prints no position of Anthropic	7	tables/the_11_bills_and_the_printed_positions.tsv
+supported bills whose chaptered text never uses the word developer	3	tables/the_four_supported_laws_whom_each_binds.tsv
+supported bills whose printed letter says the requirements would formalize practices Anthropic already follows	1	claims.tsv C05
+quarters whose report names SB 53	7	tables/the_11_bills_and_the_printed_positions.tsv
+quarters whose report names SB 53 after it was chaptered on 2025-09-29	4	tables/the_11_bills_and_the_printed_positions.tsv
+the word developer in SB 53 as chaptered	86	tables/the_four_supported_laws_whom_each_binds.tsv
+the other filer: bills of the 11 named on its reports	8	tables/base_rate_the_other_filer.tsv
+the other filer: bills of the 11 where the Legislature prints a position of its	0	tables/base_rate_the_other_filer.tsv
+analyses read (route B, both sessions)	105	record/route_b_controls.txt

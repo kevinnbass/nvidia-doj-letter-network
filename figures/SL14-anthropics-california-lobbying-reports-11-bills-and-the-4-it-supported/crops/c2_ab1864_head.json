@@ -1,0 +1,30 @@
+{
+ "crop": "c2_ab1864_head",
+ "list_lines_whole": null,
+ "printed_lines_between_this_and_the_crop_above": null,
+ "file": "c2_ab1864_head.png",
+ "document_in_pages": "pages/ca_legislature_analyses/AB1864_analysis_404140_2026-08-17.docx",
+ "document_sha256": "37535e4cf9725e58903200d576962c4f9574b11a1832826457e2a957f70145a8",
+ "rendering_sha256": "756b7c8ce0e3dd8a8cf920428feeca8d54191e6a3e7b222029a0d215789dc61d",
+ "rendered_page": 7,
+ "dpi": 300,
+ "rectangle_px": [
+  290,
+  1668,
+  1070,
+  1752
+ ],
+ "how_rendered": "the Legislature's .docx (held whole in pages/) converted to PDF by LibreOffice 'soffice --headless --convert-to pdf' (own profile, nice 19); the page drawn at 300 dpi by pdftoppm; one rectangle of whole printed lines cut once; marked words under a translucent band multiplied over the pixels",
+ "printed_lines": [
+  "SUPPORT: (Verified 8/14/26)"
+ ],
+ "passage": "SUPPORT: (Verified 8/14/26)",
+ "marked": [],
+ "list_entry": null,
+ "list_names": null,
+ "x_height_px_as_cut": 38,
+ "long_lines_in_two_parts": false,
+ "label": "Senate floor analysis of AB 1864, dated Aug. 17, 2026, page 7: the heading of the support list",
+ "width_px": 780,
+ "height_px": 84
+}

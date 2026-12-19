@@ -1,0 +1,30 @@
+{
+ "crop": "c2_ab1405_head",
+ "list_lines_whole": null,
+ "printed_lines_between_this_and_the_crop_above": null,
+ "file": "c2_ab1405_head.png",
+ "document_in_pages": "pages/ca_legislature_analyses/AB1405_analysis_405655_2026-08-27.docx",
+ "document_sha256": "0691adb7ddd411a051a39b87bc89e62b8f2ffc9b48a8233dc206f46147bc79b6",
+ "rendering_sha256": "95c7b1cace412dae3c0a6ecf9114de3c70d9bee99ac6cd0f3bff67992114e1cc",
+ "rendered_page": 6,
+ "dpi": 300,
+ "rectangle_px": [
+  290,
+  2388,
+  1070,
+  2473
+ ],
+ "how_rendered": "the Legislature's .docx (held whole in pages/) converted to PDF by LibreOffice 'soffice --headless --convert-to pdf' (own profile, nice 19); the page drawn at 300 dpi by pdftoppm; one rectangle of whole printed lines cut once; marked words under a translucent band multiplied over the pixels",
+ "printed_lines": [
+  "SUPPORT: (Verified 8/25/26)"
+ ],
+ "passage": "SUPPORT: (Verified 8/25/26)",
+ "marked": [],
+ "list_entry": null,
+ "list_names": null,
+ "x_height_px_as_cut": 38,
+ "long_lines_in_two_parts": false,
+ "label": "Senate floor analysis of AB 1405, dated Aug. 27, 2026, page 6: the heading of the support list",
+ "width_px": 780,
+ "height_px": 85
+}

@@ -1,0 +1,33 @@
+{
+ "crop": "c2_sb53_leadin",
+ "list_lines_whole": null,
+ "printed_lines_between_this_and_the_crop_above": null,
+ "file": "c2_sb53_leadin.png",
+ "document_in_pages": "pages/ca_legislature_analyses/SB53_analysis_393377_2025-09-11.docx",
+ "document_sha256": "351115ee0b1dd5e2155fc13642d00cdfebf9b242d7c10d9b0e708608fc40de58",
+ "rendering_sha256": "d944729548b0158cf20bfb35d2c67ad37bbb3a1d6fe1da8aa01b7435c240ca44",
+ "rendered_page": 4,
+ "dpi": 300,
+ "rectangle_px": [
+  290,
+  748,
+  888,
+  881
+ ],
+ "how_rendered": "the Legislature's .docx (held whole in pages/) converted to PDF by LibreOffice 'soffice --headless --convert-to pdf' (own profile, nice 19); the page drawn at 300 dpi by pdftoppm; one rectangle of whole printed lines cut once; marked words under a translucent band multiplied over the pixels",
+ "printed_lines": [
+  "Arguments in Support",
+  "Anthropic, writes in support:"
+ ],
+ "passage": "Arguments in Support Anthropic, writes in support:",
+ "marked": [
+  "Anthropic, writes in support:"
+ ],
+ "list_entry": null,
+ "list_names": null,
+ "x_height_px_as_cut": 23,
+ "long_lines_in_two_parts": true,
+ "label": "Assembly floor analysis of SB 53 (as amended Sept. 5, 2025), dated Sept. 11, 2025, page 4: the lead-in",
+ "width_px": 614,
+ "height_px": 147
+}

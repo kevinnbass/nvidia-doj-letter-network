@@ -1,0 +1,23 @@
+bill_id	company	last_list_analysis	class_at_last_list	entry_as_printed	list_classes_at_any_analysis
+202320240AB2013	Anthropic	2024-08-20 Sen. Floor Analyses id 380045 sha256 a516f44b784740ee82a56f3d46be9141fa37ed8cf2e24c7c0d03d74e765fdd3a	not printed		not printed in any list
+202320240AB2013	OpenAI	2024-08-20 Sen. Floor Analyses id 380045 sha256 a516f44b784740ee82a56f3d46be9141fa37ed8cf2e24c7c0d03d74e765fdd3a	not printed		not printed in any list
+202320240SB1047	Anthropic	2024-10-10 Sen. Floor Analyses id 381877 sha256 c9a808ce0b68508c58d407624f3f167110c49d1303fbd3d25e2a65fceb258bb4	not printed		not printed in any list
+202320240SB1047	OpenAI	2024-10-10 Sen. Floor Analyses id 381877 sha256 c9a808ce0b68508c58d407624f3f167110c49d1303fbd3d25e2a65fceb258bb4	not printed		not printed in any list
+202520260AB1405	Anthropic	2026-08-27 Sen. Floor Analyses id 405655 sha256 0691adb7ddd411a051a39b87bc89e62b8f2ffc9b48a8233dc206f46147bc79b6	SUPPORT LIST	Anthropic	SUPPORT LIST (2026-08-27 Sen. Floor Analyses)
+202520260AB1405	OpenAI	2026-08-27 Sen. Floor Analyses id 405655 sha256 0691adb7ddd411a051a39b87bc89e62b8f2ffc9b48a8233dc206f46147bc79b6	not printed		not printed in any list
+202520260AB1864	Anthropic	2026-08-17 Sen. Floor Analyses id 404140 sha256 37535e4cf9725e58903200d576962c4f9574b11a1832826457e2a957f70145a8	SUPPORT LIST	Anthropic	SUPPORT LIST (2026-06-08 Senate Health) | SUPPORT LIST (2026-06-19 Senate Judiciary) | SUPPORT LIST (2026-08-17 Sen. Floor Analyses)
+202520260AB1864	OpenAI	2026-08-17 Sen. Floor Analyses id 404140 sha256 37535e4cf9725e58903200d576962c4f9574b11a1832826457e2a957f70145a8	not printed		not printed in any list
+202520260AB2023	Anthropic	2026-08-15 Sen. Floor Analyses id 403949 sha256 6cf186aab781660c5519b16b6c759632e74986a81d7999c9b6281802da89120c	not printed		not printed in any list
+202520260AB2023	OpenAI	2026-08-15 Sen. Floor Analyses id 403949 sha256 6cf186aab781660c5519b16b6c759632e74986a81d7999c9b6281802da89120c	not printed		not printed in any list
+202520260SB1106	Anthropic	2026-06-29 Assembly Privacy and Consumer Protection id 401855 sha256 3d94c738d4ddb84f15761360001d8125604296b80d88cbcb779e736d6f79975b	not printed		not printed in any list
+202520260SB1106	OpenAI	2026-06-29 Assembly Privacy and Consumer Protection id 401855 sha256 3d94c738d4ddb84f15761360001d8125604296b80d88cbcb779e736d6f79975b	not printed		not printed in any list
+202520260SB1119	Anthropic	2026-09-22 Sen. Floor Analyses id 406239 sha256 c99286fbe50300ba979e7794ac58fd01d8b51fea1f98ddd204e0587f093d2fae	not printed		not printed in any list
+202520260SB1119	OpenAI	2026-09-22 Sen. Floor Analyses id 406239 sha256 c99286fbe50300ba979e7794ac58fd01d8b51fea1f98ddd204e0587f093d2fae	not printed		not printed in any list
+202520260SB420	Anthropic	2026-08-27 Sen. Floor Analyses id 405599 sha256 67a57d0179eb6943fca8040a66c3035d4d6b1fe33f9d68d99cd7b4b969810acb	not printed		not printed in any list
+202520260SB420	OpenAI	2026-08-27 Sen. Floor Analyses id 405599 sha256 67a57d0179eb6943fca8040a66c3035d4d6b1fe33f9d68d99cd7b4b969810acb	not printed		not printed in any list
+202520260SB503	Anthropic	2026-11-05 Sen. Floor Analyses id 406436 sha256 b974c25df3fa7a431626165269f9bd49caa988c1074fa64cff26e84f207b7981	not printed		not printed in any list
+202520260SB503	OpenAI	2026-11-05 Sen. Floor Analyses id 406436 sha256 b974c25df3fa7a431626165269f9bd49caa988c1074fa64cff26e84f207b7981	not printed		not printed in any list
+202520260SB53	Anthropic	2026-07-21 Sen. Floor Analyses id 402127 sha256 f022bcff250673e87de4b77a2197e34366c74eb93eac91cd6b74279b87dd4b65	not printed		SUPPORT LIST (2025-09-10 Assembly Privacy and Consumer Protection)
+202520260SB53	OpenAI	2026-07-21 Sen. Floor Analyses id 402127 sha256 f022bcff250673e87de4b77a2197e34366c74eb93eac91cd6b74279b87dd4b65	not printed		not printed in any list
+202520260SB813	Anthropic	2026-09-22 Sen. Floor Analyses id 406214 sha256 d94b1be25e7c9be8b03326243db645fbd55b1b059a43e70710c3ccedffb6ee8e	SUPPORT LIST	Anthropic	SUPPORT LIST (2026-09-22 Sen. Floor Analyses)
+202520260SB813	OpenAI	2026-09-22 Sen. Floor Analyses id 406214 sha256 d94b1be25e7c9be8b03326243db645fbd55b1b059a43e70710c3ccedffb6ee8e	not printed		not printed in any list

@@ -1,0 +1,6 @@
+file_in_record	made_from	source_sha256
+route_b_every_anthropic_paragraph_in_every_analysis_of_the_11.tsv	this round's tools/scan_analyses.py over BILL_ANALYSIS_TBL of pubinfo_2023.zip and pubinfo_2025.zip (the Legislature's bulk files)	members' sha256 in each row
+route_a_t2_census_rows_of_the_11.tsv	record T2 (CENSUS.tsv, a census of every analysis of 2023-24 and 2025-26 for the word Anthropic)	45d32d7edcf88dae7a05e6c4d94a3a471bda94aa80614c6c1da62504729b2bdf
+base_rate_t2_printed_lists_anthropic_and_openai.tsv	record T2 (BASE_RATE.tsv)	5a532b4ed4b073bce6a8d240d8f71d33cc0a2d03b1f54e1b9f3a8d955d853327
+l1_by_bill_columns.tsv	record L1 (BY_BILL.tsv), columns named	f0fd9e4613970be00d2d0feeff110f184d7062e96043c34522bd92cbe0700524
+base_rate_openai_reports_parsed.tsv	Cal-Access extracts CVR_LOBBY_DISCLOSURE_CD__openai_own.tsv and TEXT_MEMO_CD__openai.tsv (dbwebexport.zip of 2026-12-09)	2b5bc9c0078ef6c9224d7178d450fc0c51a5e6960a591ac9c40ecc07c8dc2239 / 5083c583eb2ec04e0eb5e267b841548e8c524682d2d9ef6d968cfbf26dc278ca

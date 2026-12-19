@@ -1,0 +1,3 @@
+analyses read: 105
+analyses holding TechNet (control, must be > 0): 44
+analyses holding Zorblaxian Quantum (planted, must be 0): 0
