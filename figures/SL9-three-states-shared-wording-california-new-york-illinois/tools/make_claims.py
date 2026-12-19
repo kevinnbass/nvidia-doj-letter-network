@@ -35,7 +35,26 @@ def text_of(path, scratch):
     return _cache[path]
 
 
+PBR_PAGES = (8, 9)   # round 3: the report's sentence opens at the foot of PDF page 8 and runs on at the head of page 9
+PBR_CONTROL = "In 2025 and 2026, we worked with lawmakers to strengthen and pass California's SB 53, New York's RAISE Act, and Massachusetts's SB 315."
+
+
+def pbr_text(path, scratch):
+    """The text layer of the report's PDF pages 8 and 9 only, the foot line of page 8 ("8   Our assessment") left out, so a
+    sentence that runs across the page break reads whole."""
+    key = (path, PBR_PAGES)
+    if key not in _cache:
+        out = os.path.join(scratch, 'pbr_pages_8_9.claims.txt')
+        subprocess.run(['pdftotext', '-layout', '-f', str(PBR_PAGES[0]), '-l', str(PBR_PAGES[1]), path, out], check=True)
+        t = open(out, encoding='utf-8').read().replace('\f', '\n')
+        t = re.sub(r'(?m)^\s*\d{1,2}\s+Our assessment\s*$', ' ', t)
+        _cache[key] = flat(t)
+    return _cache[key]
+
+
 def found(path, passage, scratch):
+    if path.endswith('public_benefit_report_2026.pdf'):
+        return flat(passage) in pbr_text(path, scratch)
     t = text_of(path, scratch)
     p = flat(passage)
     if p in t:
@@ -45,12 +64,19 @@ def found(path, passage, scratch):
 
 
 TR = 'pages/transcripts/'
+COMPANY = {  # company documents kept outside the entry: address and sha256 of the saved copy (record/company_documents.tsv)
+    'endorsing_sb53_20250908/body.html': ('https://www.anthropic.com/news/anthropic-is-endorsing-sb-53',
+                                          'ad3aeca3d54ce02a0f0d710bf995f67cc3184130574aec210d4bc1a74d044af4'),
+    'anthropic/public_benefit_report_2026.pdf': ('https://assets.claude.com/a9ceec76a54d28d27affffcdab6faf7c142cd587.pdf',
+                                                 '1b3f5b38489a2f4245a584b62f3be8b05c04545acda0e23a87f73c611ac1ab8c'),
+}
 CLAIMS = [
     # id, what, passage as printed, file in the entry (or company:<doc>), printed page, used in
     ('C01', 'California SB 53: approved by the Governor (status record, 2025-09-29)', 'Approved by the Governor.', 'pages/histories/CA-SB53-history.dat', '', 'card 1 box; long and medium texts (September 2025)'),
     ('C02', 'California SB 53: chaptered', 'Chapter 138, Statutes of 2025.', 'pages/histories/CA-SB53-history.dat', '', 'card 1 foot'),
-    ('C03', 'Anthropic page, published Sep 8, 2025 (company document, kept outside the entry)', 'Anthropic is endorsing SB 53', 'company:endorsing_sb53_20250908/body.html', '', 'long and medium texts ("a page endorsing the bill three weeks before")'),
-    ('C04', 'Anthropic page: its printed date', 'Published Sep 8, 2025', 'company:endorsing_sb53_20250908/body.html', '', 'long and medium texts (three weeks before Sept. 29)'),
+    ('C03', 'Anthropic page, published Sep 8, 2025 (company document, kept outside the entry)', 'Anthropic is endorsing SB 53', 'company:endorsing_sb53_20250908/body.html', '', 'NOTES (point on the endorsement of California\'s bill; not in the texts or on the cards)'),
+    ('C04', 'Anthropic page: its printed date', 'Published Sep 8, 2025', 'company:endorsing_sb53_20250908/body.html', '', 'NOTES (the endorsement\'s printed date)'),
+    ('C15', 'Anthropic, 2026 Public Benefit Report (company document, kept outside the entry), PDF pages 8 to 9: the sentence opens at the foot of page 8 and runs on at the head of page 9', 'In 2025 and 2026, we worked with lawmakers to strengthen and pass California\u2019s SB 53, New York\u2019s RAISE Act, and Illinois\u2019s SB 315.', 'company:anthropic/public_benefit_report_2026.pdf', '8-9', 'card 1 band (crop of page 9, the words from "strengthen" to "SB 315" shaded); long text; medium text ("worked with lawmakers to strengthen and pass"); release claim B; FIRST_LINES 2 (reported); NOTES point 2'),
     ('C05', 'New York S8828: signed', '03/27/2026 SIGNED CHAP.96', 'pages/histories/NY-S8828-history.html', '', 'card 1 box; texts (March 2026)'),
     ('C06', 'New York: the Assembly bill A9449 is the same as S8828 and its sponsor is Bores', 'BILL NO A09449 SAME AS SAME AS S08828 SPONSOR Bores', 'pages/histories/a9449_summary_actions_memo.html', '', 'card 2 label (a)'),
     ('C07', 'Illinois SB 315: approved by the Governor', '7/06/2026 Senate Governor Approved', 'pages/histories/IL-SB315-history.html', '', 'card 1 box; texts (July 2026)'),
@@ -87,6 +113,7 @@ CLAIMS = [
 ]
 DATES = [
     ('2025-09-08', 'Anthropic page "Anthropic is endorsing SB 53" (a posting date)', 'C04'),
+    ('2026-10-21', 'Anthropic, 2026 Public Benefit Report: the PDF\'s own creation date (its first page prints "Anthropic 2026"; no day printed); the sentence speaks of "2025 and 2026"', 'C15'),
     ('2025-09-29', 'California SB 53 approved by the Governor; chaptered, Chapter 138, Statutes of 2025', 'C01, C02'),
     ('2026-03-11', 'New York Assembly floor debate on S8828 (the transcript date)', 'F1'),
     ('2026-03-27', 'New York S8828 signed, Chapter 96', 'C05'),
@@ -109,8 +136,8 @@ def main():
         if f.startswith('company:'):
             src = os.path.join(a.sources, 'pages', f[8:]) if a.sources else None
             ok = ('yes' if found(src, passage, a.scratch) else 'NO') if src and os.path.exists(src) else 'not checked here (company page kept outside the entry)'
-            h = sha(src) if src and os.path.exists(src) else 'ad3aeca3d54ce02a0f0d710bf995f67cc3184130574aec210d4bc1a74d044af4'
-            loc = 'https://www.anthropic.com/news/anthropic-is-endorsing-sb-53'
+            h = sha(src) if src and os.path.exists(src) else COMPANY[f[8:]][1]
+            loc = COMPANY[f[8:]][0]
         else:
             p = os.path.join(H, f)
             ok = 'yes' if found(p, passage, a.scratch) else 'NO'
@@ -129,6 +156,12 @@ def main():
                     'yes' if found(os.path.join(H, 'pages/illinois/public_act_104-0538.pdf'), il, a.scratch) else 'NO'])
     with open(os.path.join(H, 'tables', 'numbers_side_by_side.tsv'), 'w', encoding='utf-8') as fh:
         fh.write(''.join('\t'.join(r) + '\n' for r in out))
+    # round 3: the planted control (a made-up State in the report's sentence) must not be found in the same pages
+    pbr = os.path.join(a.sources, 'pages', 'anthropic/public_benefit_report_2026.pdf') if a.sources else None
+    if pbr and os.path.exists(pbr):
+        print('report control found:', 'yes' if found(pbr, PBR_CONTROL, a.scratch) else 'no')
+    else:
+        print('report control: not checked here (company PDF kept outside the entry)')
     bad = [r[0] for r in rows if r[6] == 'NO'] + [r[0] for r in out[1:] if 'NO' in (r[3], r[6])]
     print('claims', len(rows), 'numbers', len(out) - 1, 'not found:', bad)
 

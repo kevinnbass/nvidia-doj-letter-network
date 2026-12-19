@@ -33,12 +33,19 @@ card1	text	1630	1726	94	15
 card1	text	1776	1740	72	in New York's words only
 card1	text	1630	1844	94	72
 card1	text	1776	1858	72	in neither, at this line
-card1	text	135	2073	70	The line, THE SAME WORDS: 90% or more of a sentence's words stand in runs of six
-card1	text	135	2153	70	or more words, in the same order, in its closest sentence of the other law. Case,
-card1	text	135	2233	70	punctuation and the States' and offices' names are read as equal.
-card1	text	135	2335	70	Units: the sentences and numbered items of each law's text (headings left out), cut by one
-card1	text	135	2413	70	fixed rule. Prints: California Legislature (SB 53, Chapter 138, Statutes of 2025); New York
-card1	text	135	2491	70	Senate (S8828, Chapter 96); Illinois General Assembly (Public Act 104-0538).
+card1	text	135	2073	80	The same three laws, in Anthropic's own words:
+card1	text	135	2175	70	Anthropic, 2026 Public Benefit Report, pages 8 to 9. The sentence opens at the foot of
+card1	text	135	2250	70	page 8 with "In 2025 and 2026, we"; page 9 as printed:
+card1	crop	138	2334	1080	c1_anthropic_report_p9|worked with lawmakers to strengthen and pass California’s SB|h=363
+card1	text	135	2759	70	The line, THE SAME WORDS: 90% or more of a sentence's words stand in runs of six
+card1	text	135	2839	70	or more words, in the same order, in its closest sentence of the other law. Case,
+card1	text	135	2919	70	punctuation and the States' and offices' names are read as equal.
+card1	text	135	3021	70	Units: the sentences and numbered items of each law's text (headings left out), cut by one
+card1	text	135	3099	70	fixed rule. Prints: California Legislature (SB 53, Chapter 138, Statutes of 2025); New York
+card1	text	135	3177	70	Senate (S8828, Chapter 96); Illinois General Assembly (Public Act 104-0538). Anthropic's
+card1	text	135	3255	70	sentence: its 2026 Public Benefit Report (PDF), pages 8 to 9, rendered at 300 dpi;
+card1	text	135	3333	70	shaded: the words this card is about; the dotted underlines are the report's own. Long
+card1	text	135	3411	70	printed lines shown in two parts.
 card2	text	135	110	70	THREE STATES, SHARED WORDING
 card2	text	135	245	96	Illinois' Senate sponsor on the floor: joining New York and
 card2	text	135	344	96	California would create "what would effectively become a

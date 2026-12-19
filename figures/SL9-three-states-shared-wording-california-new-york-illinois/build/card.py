@@ -51,6 +51,15 @@ CROPS = [
          passage='The Agency shall maintain and publish a list of large frontier developers who have filed disclosure statements; however, the publication shall not include the contact information set forth in subsection (c).',
          mark=['shall maintain and publish a list of large frontier developers who have filed disclosure statements', 'publication shall not include the contact information set forth in']),
 ]
+# round 3: Anthropic's own sentence on the three laws (a company PDF, kept outside the entry; the build draws from the crop file)
+PBR_HOW = "Anthropic's PDF (assets.claude.com), rendered by pdftoppm at 300 dpi"
+CROPS.append(dict(name='c1_anthropic_report_p9', card=1, source='company', file='pages/anthropic/public_benefit_report_2026.pdf',
+                  source_file='https://assets.claude.com/a9ceec76a54d28d27affffcdab6faf7c142cd587.pdf', lines='', how=PBR_HOW,
+                  printed_page='', printed_pages_note='PDF pages 8 to 9; the page numbers printed in the feet are 8 and 9',
+                  label=('Anthropic, 2026 Public Benefit Report, pages 8 to 9. The sentence opens at the foot of page 8 with '
+                         '"In 2025 and 2026, we"; page 9 as printed:'),
+                  passage="worked with lawmakers to strengthen and pass California\u2019s SB 53, New York\u2019s RAISE Act, and Illinois\u2019s SB 315.",
+                  mark="strengthen and pass California\u2019s SB 53, New York\u2019s RAISE Act, and Illinois\u2019s SB 315"))
 cb.CROPS = CROPS
 
 
@@ -146,13 +155,20 @@ def card1(out):
     yb = legend(d, cd, MARGIN + half + 30, y0, [(ny, NYONLY, "in New York's words only"),
                                                 (ne, HAIR, "in neither, at this line")], width=half - 290)
     y = max(ya, yb) + 10
+    # round 3: one band, Anthropic's own sentence on the same three laws (one marked crop of the report's page 9)
+    y = hair(d, y) + 26
+    y = para(d, MARGIN, y, "The same three laws, in Anthropic's own words:", 'x', 80, W - 2 * MARGIN, INK, 1.1, cd) + 14
+    y = put_crop(im, d, cd, 'c1_anthropic_report_p9', MARGIN, y, W - 2 * MARGIN, label=crop_label('c1_anthropic_report_p9'),
+                 label_size=LABEL) + 30
     y = hair(d, y) + 26
     rule = (f"The line, {THRESHOLD}: 90% or more of a sentence's words stand in runs of six or more words, in the same order, "
             "in its closest sentence of the other law. Case, punctuation and the States' and offices' names are read as equal.")
     y = para(d, MARGIN, y, rule, 'b', 70, W - 2 * MARGIN, INK, 1.15, cd) + 22
     foot = ("Units: the sentences and numbered items of each law's text (headings left out), cut by one fixed rule. "
             "Prints: California Legislature (SB 53, Chapter 138, Statutes of 2025); New York Senate (S8828, Chapter 96); "
-            "Illinois General Assembly (Public Act 104-0538).")
+            "Illinois General Assembly (Public Act 104-0538). Anthropic's sentence: its 2026 Public Benefit Report (PDF), "
+            "pages 8 to 9, rendered at 300 dpi; shaded: the words this card is about; the dotted underlines are the report's own."
+            + split_note(['c1_anthropic_report_p9']))
     y = para(d, MARGIN, y, foot, 'r', LABEL, W - 2 * MARGIN, MUTED, 1.12, cd)
     if y + 50 > H:
         raise SystemExit(f'card 1 runs to {y + 50} px')

@@ -204,13 +204,20 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--scratch', required=True)
     ap.add_argument('--render', action='store_true')
+    ap.add_argument('--sources', help='round 3: the folder kept outside the entry; a crop of source "company" is cut from <sources>/<file>')
     a = ap.parse_args()
     os.makedirs(a.scratch, exist_ok=True)
     os.makedirs(os.path.join(H, 'crops'), exist_ok=True)
     cache = {}
     for c in card.CROPS:
-        pdf = os.path.join(H, c['file'])
-        src_sha = sha(os.path.join(H, c['source_file']))
+        if c.get('source') == 'company':  # round 3: a company PDF, kept outside the entry; its address and sha256 go in the JSON
+            if not a.sources:
+                raise SystemExit('a company crop needs --sources: ' + c['name'])
+            pdf = os.path.join(a.sources, c['file'])
+            src_sha = sha(pdf)
+        else:
+            pdf = os.path.join(H, c['file'])
+            src_sha = sha(os.path.join(H, c['source_file']))
         if pdf not in cache:
             cache[pdf] = card.words_of(pdf)
             if c.get('lines') == 'body':
@@ -222,10 +229,11 @@ def main():
             lw = card.find(pages, c['passage'])[3][-1]
             last_no = margin_line(pages, pi, lw[1], lw[3])
         meta = {'crop': c['name'], 'card': c['card'], 'label': c['label'], 'source_file': c['source_file'],
-                'source_sha256': src_sha, 'rendering_sha256': sha(pdf), 'page_of_rendering': pi + 1, 'printed_page': c.get('printed_page', ''),
+                'source_sha256': src_sha, 'rendering_sha256': sha(pdf), 'page_of_rendering': pi + 1, 'printed_page': c.get('printed_page', ''), 'printed_pages_note': c.get('printed_pages_note', ''),
                 'printed_line_of_first_line': line_no,
                 'printed_line_of_last_line': last_no,
                 'line_kind': 'the number printed in the margin' if c.get('lines') == 'margin' else 'none (the print has no line numbers)',
+                'kept_outside_the_entry_as': c['file'] if c.get('source') == 'company' else '',
                 'printed_lines': nlines, 'passage': c['passage'], 'marked': '' if c.get('nomark') else (c.get('mark') or c['passage']),
                 'long_lines_in_two_parts': split, 'x_height_px_as_cut': xh,
                 'how_cut': c['how'] + ('; ONE rectangle of the rendered page holding the passage\'s printed lines, as printed, on the page\'s own ground'

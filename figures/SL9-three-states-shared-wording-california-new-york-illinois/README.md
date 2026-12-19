@@ -10,7 +10,7 @@ What the figure shows, in five lines:
 5. New York's new text added a section that California's law does not have (section 1428, a disclosure statement every large frontier developer must file). Illinois' Section 18 is one too: 4 of its 14 units stand in the same words in New York's section 1428; none stands in California's law (0 of 14 at any line). Section 18 first stands in Senate Floor Amendment 2 (filed May 19, 2026), not in Floor Amendment 1.
 
 ## The pictures (upload order)
-- card_1_three_states_shared_wording_the_count.png: the three laws by date and Illinois' 163 units in four parts, with the rule.
+- card_1_three_states_shared_wording_the_count.png: the three laws by date and Illinois' 163 units in four parts, with the rule; under the bar's legend, one band: the same three laws in Anthropic's own words, a marked crop of page 9 of its 2026 Public Benefit Report (the sentence opens at the foot of page 8 with "In 2025 and 2026, we"; claim C15; the PDF is kept outside the entry, record/company_documents.tsv).
 - card_2_the_sponsors_on_their_floors.png: marked crops of the three official transcripts, with the count in one line and a bar.
 - card_3_a_section_californias_law_does_not_have_in_new_york_and_illinois.png: Section 18 against section 1428, 14 squares a row, and one pair of crops of a unit that is one of the 4: the public list (New York section 1428.6, Illinois Section 18(f); Illinois unit IL-0139, 93.3%).
 

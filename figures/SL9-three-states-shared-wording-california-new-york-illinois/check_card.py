@@ -59,9 +59,27 @@ def check(counts, layout, three, s18):
             if w not in j.get(cd, ''):
                 bad.append(f'{cd}: not drawn: {w[:60]}')
     alltext = ' '.join(j.values())
-    for w in ('one wording', 'of its own', 'on its own', 'again in illinois', 'it is section 18', '"same as"', 'anthropic'):
+    for w in ('one wording', 'of its own', 'on its own', 'again in illinois', 'it is section 18', '"same as"'):
         if w in alltext.lower():
             bad.append('barred on a card: ' + w)
+    # round 3: Anthropic is named on card 1's band only (its header, the crop's label, the foot); never on cards 2 and 3;
+    # no other company on any card
+    for cd in ('card2', 'card3'):
+        if 'anthropic' in j.get(cd, '').lower():
+            bad.append(cd + ': names Anthropic')
+    band = "The same three laws, in Anthropic's own words:"
+    if band not in j.get('card1', ''):
+        bad.append('card1: the band line is not drawn')
+    if "Anthropic, 2026 Public Benefit Report, pages 8 to 9" not in j.get('card1', '') or '"In 2025 and 2026, we"' not in j.get('card1', ''):
+        bad.append("card1: the crop's label lacks the report, its pages or the sentence's opening words")
+    if not any(r['kind'] == 'crop' and r['card'] == 'card1' and r['text'].startswith('c1_anthropic_report_p9|') for r in layout):
+        bad.append("card1: the report's crop is not drawn")
+    for r in by.get('card1', []):
+        if 'anthropic' in r.lower() and not any(k in r for k in ('Anthropic\'s own words', 'Anthropic, 2026 Public Benefit Report', "Anthropic's sentence", 'Anthropic\'s')):
+            bad.append('card1: Anthropic outside the band: ' + r[:50])
+    for w in ('openai', 'google', 'meta ', 'microsoft', 'xai', 'a16z', 'andreessen', 'nvidia', 'deepmind', 'amazon'):
+        if w in alltext.lower():
+            bad.append('another company on a card: ' + w)
     for r in layout:
         if r['kind'] == 'text' and int(r['size']) < 70:
             bad.append(f"text under 70 px of 3000 (9.1 px at 390 wide): {r['card']} {r['text'][:40]}")
@@ -112,6 +130,9 @@ def main():
                    ('label (c) without the three duties', counts, lay(sub("after listing the bill's three main duties", '')), three, s18),
                    ('Illinois label "page 19 (no line numbers printed)"', counts, lay(sub('PDF page 19 (the print has no page or line numbers)', 'page 19 (no line numbers printed)')), three, s18),
                    ('card 1 headline back to "Three States, one wording."', counts, lay(sub('91 of the 163 sentences and', 'Three States, one wording. 91 of the 163 sentences and')), three, s18),
+                   ('Anthropic named on card 3', counts, lay(sub("One of the 4, the public list.", "One of the 4, the public list, as Anthropic says.")), three, s18),
+                   ('the band line missing on card 1', counts, lay(sub("The same three laws, in Anthropic's own words:", "The same three laws:")), three, s18),
+                   ('another company on card 1', counts, lay(sub("The same three laws, in Anthropic's own words:", "The same three laws, in Anthropic's own words: OpenAI")), three, s18),
                    ('card 3 headline "of its own"', counts, lay(sub("New York's new text added a section that", "New York added a section of its own that")), three, s18)]
         missed = [n for n, *a in plants if not check(*a)]
         print('planted faults caught:', len(plants) - len(missed), 'of', len(plants), 'missed:', missed)
