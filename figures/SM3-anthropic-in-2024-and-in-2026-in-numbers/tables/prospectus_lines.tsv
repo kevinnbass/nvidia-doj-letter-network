@@ -1,0 +1,5 @@
+# rule: found by script in pages/sec_424b4_20261119/text.txt (the text of the saved filing); page = the printed page number that opens the page block holding the line (the filing sets each page as one block that opens with its foot number, then Table of Contents)
+item	text_as_printed	text_line	printed_page
+revenue_row	Revenue $ 41 $ 386 $ 4,585 $ 2,545 $ 33,242 (in millions; years 2023, 2024, 2025; nine months to Sept. 30, 2025 and 2026)	7896	153
+customers_100k	The number of customers with $100,000 or more of revenue on a TTM basis grew from approximately 20 as of December 31, 2023, to approximately 200 as of December 31, 2024, to approximately 1,500 as of December 31, 2025, and to more than 11,900 as of September 30, 2026.	7646	148
+political_activity	We have participated in, and will likely continue to participate in, political processes, including through contributions, advocacy, or support of political organizations.	2887	51

@@ -1,0 +1,6 @@
+# rule: each quotation found word for word by pdftotext in the PDF itself (kept outside the entry: company document), page by page; page = the PDF page
+id	quote	pdf_file	pdf_sha256	pdf_page	pdf_pages
+Q_JUL2024	Eliminate the Frontier Model Division	sb1047_letter_20240723__documentcloud_copy.pdf	51e63bc94b0112be991e95bb06fc68dad2abdfb25c78174aa4cd0e651fcccdae	5	7
+Q_JUL2024B	a new state agency	sb1047_letter_20240723__documentcloud_copy.pdf	51e63bc94b0112be991e95bb06fc68dad2abdfb25c78174aa4cd0e651fcccdae	3	7
+Q_AUG2024	perhaps in as little as 2-3 years	letter_newsom_20240821.pdf	52f1277021d18c15319acd4f2db8746c5bf8e200b248037b8fcd0f056098bacc	4	6
+Q_DEC2026	government power to block training runs or model releases	expanding_safeguards_dec18.rendered.pdf	b1e2eba4a058edf4955747ed4e7c62c7a3480914634e214b36b4f99e09380ef2	4	6

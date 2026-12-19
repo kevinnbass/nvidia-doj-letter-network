@@ -1,0 +1,7 @@
+# rule: card 3, one row a bar: the bar starts at x0 on row y_mid; true_px = full_px x dollars / the 2026 dollars; drawn_px is what the build painted; a bar under one pixel is a hairline of one pixel with the note printed beside it
+year	y_mid	x0	full_px	true_px	drawn_px	note
+2022	853	495	2370	1.3332	1	
+2023	1128	495	2370	0.0855	1	too small to draw at this scale
+2024	1403	495	2370	6.2849	6	
+2025	1678	495	2370	168.0509	168	
+2026	1953	495	2370	2370.0000	2370	

@@ -1,0 +1,79 @@
+{
+ "crop": "c1_dec18",
+ "document": "Anthropic, \"Expanding our safeguards on AI research\" (news page)",
+ "address": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+ "date_as_printed": "Published Dec 18, 2026",
+ "saved_copy_sha256": "5b305a6c1b8b9bd4e36080be3a810126594ccbc5fd652d19e4c3d766db2fac94",
+ "cut_from_sha256": "b1e2eba4a058edf4955747ed4e7c62c7a3480914634e214b36b4f99e09380ef2",
+ "page": 4,
+ "page_is": "the page of the rendering",
+ "claims_in_the_crop": [
+  "Q31",
+  "Q32"
+ ],
+ "sentences_in_the_crop": "These steps are voluntary. We would prefer them not to be: we support laws that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases.",
+ "words_marked": [
+  "government power to block training runs or model releases"
+ ],
+ "how_cut": "the PDF page rendered by pdftoppm at 300 dpi; each printed line holding the sentences cut at its word boxes (pdftotext -bbox-layout), the first and the last line at the marked words, every line trimmed to its ink rows; the key words (words_marked) under a translucent highlight multiplied over the pixels, nothing else shaded (build/card.py line_crops_tight and KEY_WORDS); the PDF is a rendering of the saved page: the saved HTML as saved, opened in headless Chrome with the network blocked and printed to PDF (Letter paper)",
+ "lines": [
+  {
+   "file": "c1_dec18_1.png",
+   "width_px": 2222,
+   "height_px": 51,
+   "word_gaps_px": [
+    136,
+    248,
+    322,
+    535,
+    612,
+    750,
+    881,
+    994,
+    1070,
+    1122,
+    1195,
+    1266,
+    1429,
+    1533,
+    1620,
+    1758,
+    1881,
+    1933,
+    2056
+   ]
+  },
+  {
+   "file": "c1_dec18_2.png",
+   "width_px": 2202,
+   "height_px": 51,
+   "word_gaps_px": [
+    224,
+    425,
+    495,
+    596,
+    759,
+    918,
+    973,
+    1141,
+    1278,
+    1382,
+    1467,
+    1718,
+    1856,
+    1907,
+    2031
+   ]
+  },
+  {
+   "file": "c1_dec18_3.png",
+   "width_px": 481,
+   "height_px": 42,
+   "word_gaps_px": [
+    102,
+    157,
+    294
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "ok": true,
+ "filing": "body.html",
+ "filing_sha256": "8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696",
+ "page_block_chars": [
+  4558900,
+  4589015
+ ],
+ "page_foot_as_found": "9",
+ "context": "Thenumberofcustomerswith$100,000ormoreofrevenueonaTTMbasisgrewfromapproximately20asofDecember31,2023,toapproximately200asofDecember31,2024,toapproximately1,500asofDecember31,2025,andtomorethan11,900asofSeptember30,2026.",
+ "marks": [
+  "approximately200asofDecember31,2024",
+  "morethan11,900asofSeptember30,2026"
+ ],
+ "size": [
+  1949,
+  200
+ ]
+}

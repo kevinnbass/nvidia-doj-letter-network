@@ -1,0 +1,19 @@
+{
+ "ok": true,
+ "filing": "body.html",
+ "filing_sha256": "8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696",
+ "page_block_chars": [
+  4705371,
+  4786758
+ ],
+ "page_foot_as_found": "153",
+ "context": "YearEndedDecember31,NineMonthsEndedSeptember30,(inmillions)20232024202520252026Revenue$41$386$4,585$2,545$33,242",
+ "marks": [
+  "$386",
+  "$33,242"
+ ],
+ "size": [
+  1940,
+  254
+ ]
+}

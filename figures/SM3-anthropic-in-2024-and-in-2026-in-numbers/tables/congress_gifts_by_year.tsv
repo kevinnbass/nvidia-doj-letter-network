@@ -1,0 +1,7 @@
+# rule: the Congress study's public table of gifts to members of Congress, as corrected on Dec. 18, 2026 (note PN3, employee_gifts.tsv, copied whole in tables/congress_study_pn3_employee_gifts.tsv): gifts to members' committees by people who list Anthropic as their employer, as the study counts them, the givers' own money; grouped by the year of the gift date; gifts = lines; dollars = sum of usd; givers = distinct name_on_cards; members = distinct member_key
+year	dollars	gifts	givers	members	first_date	last_date
+2022	3900.00	2	2	2	2022-10-30	2022-12-03
+2023	250.00	1	1	1	2023-06-07	2023-06-07
+2024	18385.00	20	9	13	2024-02-04	2024-10-20
+2025	491596.12	149	20	54	2025-01-28	2025-12-31
+2026	6932916.86	1186	80	205	2026-01-08	2026-11-22

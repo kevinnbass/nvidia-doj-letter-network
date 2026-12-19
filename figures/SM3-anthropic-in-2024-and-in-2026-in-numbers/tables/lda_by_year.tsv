@@ -1,0 +1,5 @@
+# rule: from tables/lda_filings.tsv; in-house expenses and outside firms income are never summed; names = distinct (registrant, name) pairs on the year's LD-2s, Tower 19 included
+year	quarters_on_file	inhouse_expenses_usd	outside_firm_income_usd	outside_firms_n	outside_firms	lobbyist_names_n	issue_codes_n
+2024	Q1+Q2+Q3+Q4	720000	240000	1	AQUIA GROUP INC.	5	2
+2025	Q1+Q2+Q3+Q4	3130000	600000	5	AQUIA GROUP INC.; CONTINENTAL STRATEGY, LLC; FIERCE GOVERNMENT RELATIONS; KOUNTOUPES DENHAM CARR & REID, LLC; THORN RUN PARTNERS	22	7
+2026	Q1+Q2+Q3	5640000	2410000	8	AQUIA GROUP INC.; AVENUE SOLUTIONS; BALLARD PARTNERS; CONTINENTAL STRATEGY, LLC; FIERCE GOVERNMENT RELATIONS; KOUNTOUPES DENHAM CARR & REID, LLC; NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC); THORN RUN PARTNERS	45	8
