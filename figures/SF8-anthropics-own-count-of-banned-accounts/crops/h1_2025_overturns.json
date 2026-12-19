@@ -1,0 +1,19 @@
+{
+ "source": "platform_report_2025H1_pdf",
+ "source_sha256": "4bc51eb8ba9b6d10d432ad4285c412122c018885ff0c75408a1dbbf7dc632061",
+ "address": "https://assets.claude.com/1ad8a528583bdc77728d1e9a24492e69eeaa3b5f.pdf",
+ "page": 2,
+ "mark": "1.0k",
+ "context": "1.0k Appeal Overturns January - June 2025",
+ "clip_pdf_pt": [
+  220.31,
+  174.06,
+  388.76,
+  250.64
+ ],
+ "crop_size": [
+  1408,
+  644
+ ],
+ "highlight": "translucent fill behind the number and an underline, added"
+}

@@ -1,0 +1,19 @@
+{
+ "source": "platform_report_2024H2_pdf",
+ "source_sha256": "813e5d07600d70557eee79db08f5b070efee83ff68979cfa0de2047acd901dac",
+ "address": "https://assets.anthropic.com/m/545ed3faa0bf5093/original/Anthropic-Platform-Security-Web-Archive.pdf",
+ "page": 1,
+ "mark": "1.5k",
+ "context": "1.5k Appeal Overturns July - December 2024",
+ "clip_pdf_pt": [
+  462.35,
+  1467.53,
+  993.18,
+  1646.82
+ ],
+ "crop_size": [
+  1408,
+  481
+ ],
+ "highlight": "translucent fill behind the number and an underline, added"
+}

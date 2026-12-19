@@ -1,0 +1,19 @@
+{
+ "source": "platform_report_2025H1_pdf",
+ "source_sha256": "4bc51eb8ba9b6d10d432ad4285c412122c018885ff0c75408a1dbbf7dc632061",
+ "address": "https://assets.claude.com/1ad8a528583bdc77728d1e9a24492e69eeaa3b5f.pdf",
+ "page": 1,
+ "mark": "690k",
+ "context": "690k Banned Accounts January - June 2025",
+ "clip_pdf_pt": [
+  221.46,
+  541.28,
+  388.38,
+  617.22
+ ],
+ "crop_size": [
+  1408,
+  645
+ ],
+ "highlight": "translucent fill behind the number and an underline, added"
+}

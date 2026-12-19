@@ -1,0 +1,22 @@
+{
+ "source": "body.html",
+ "source_sha256": "23596f42bfc76764221681da4e39d22b9d41a5988b30a220b99de02f0f80f14f",
+ "viewport_css_px": 520,
+ "scale": 3,
+ "serif_css": true,
+ "mark": "11.4 million",
+ "context": "11.4 millionBanned AccountsJanuary - June 2026",
+ "marked": "11.4 million",
+ "clip_css_px": {
+  "x": 18,
+  "y": 785.4375,
+  "w": 484,
+  "h": 134
+ },
+ "crop_size": [
+  1452,
+  402
+ ],
+ "scripts_removed": true,
+ "network": "refused"
+}

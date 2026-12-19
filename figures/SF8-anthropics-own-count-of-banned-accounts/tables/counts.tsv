@@ -1,0 +1,19 @@
+measure	value	shown	formula
+banned 2026H1 / banned 2025H2	7.862	about 7.9 times; nearly eight times	11400000 / 1450000
+overturns 2026H1 / overturns 2025H2	24.706	about 25 times	42000 / 1700
+appeals 2026H1 / appeals 2025H2	7.654	about 7.7 times	398000 / 52000
+overturns as a share of appeals, 2024H2	4.17	about 4.2 percent	100 * 1500 / 36000
+overturns as a share of appeals, 2025H1	2.86	about 2.9 percent	100 * 1000 / 35000
+overturns as a share of appeals, 2025H2	3.27	about 3.3 percent	100 * 1700 / 52000
+overturns as a share of appeals, 2026H1	10.55	about 10.6 percent	100 * 42000 / 398000
+appeals as a share of banned accounts, 2024H2	3.27	about 3.3 percent	100 * 36000 / 1100000
+appeals as a share of banned accounts, 2025H1	5.07	about 5.1 percent	100 * 35000 / 690000
+appeals as a share of banned accounts, 2025H2	3.59	about 3.6 percent	100 * 52000 / 1450000
+appeals as a share of banned accounts, 2026H1	3.49	about 3.5 percent	100 * 398000 / 11400000
+overturns as a share of banned accounts, 2026H1 (same six months, not the same accounts)	0.37	about 0.4 percent	100 * 42000 / 11400000
+banned accounts, four half-years together	14640000	about 14.6 million	1100000 + 690000 + 1450000 + 11400000
+appeals, four half-years together	521000	about 521,000	36000 + 35000 + 52000 + 398000
+overturns, four half-years together	46200	about 46,200	1500 + 1000 + 1700 + 42000
+banned 2025H1 / banned 2024H2	0.627	about 0.63 times (a fall)	690000 / 1100000
+banned 2026H1 / the three earlier half-years together	3.519	about 3.5 times; about three and a half times	11400000 / (1100000 + 690000 + 1450000)
+banned 2026H1 as a share of the four half-years	77.87	about 78 percent	100 * 11400000 / sum of the four
