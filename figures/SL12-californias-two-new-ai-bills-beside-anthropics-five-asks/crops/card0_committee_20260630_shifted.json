@@ -1,0 +1,51 @@
+{
+ "crop": "card0_committee_20260630_shifted",
+ "file": "card0_committee_20260630_shifted.png",
+ "label_on_card": "Assembly Committee on Privacy and Consumer Protection, analysis of SB 813 (as amended June 16, 2026); it prints \"Date of Hearing: July 1, 2026\", the Legislature's table dates it June 30, 2026: the committee's comment \"AI auditing\"",
+ "document": "Assembly Committee on Privacy and Consumer Protection, analysis of SB 813 (as amended June 16, 2026), for its hearing of July 1, 2026 (June 30, 2026 in the Legislature's table)",
+ "file_in_this_entry": "pages/ca_20252026_from_bulk_2025/SB813_analysis_401958_2026-06-30_assembly_privacy_and_consumer_protection.docx",
+ "file_sha256": "d53c636e5ed33c0be9d218c5e0ea01ff12fba5dad81404076075ec0a64fae373",
+ "how_rendered": "the Legislature's .docx (held whole in pages/) converted to PDF by LibreOffice (soffice --headless --convert-to pdf); page drawn at 300 dpi by pdftoppm",
+ "page": 8,
+ "dpi": 300,
+ "rectangle_px": [
+  276,
+  584,
+  2267,
+  711
+ ],
+ "width_px": 1035,
+ "height_px": 200,
+ "printed_lines": 2,
+ "lines_as_printed": [
+  "Anthropic’s position has since shifted toward calling for mandatory, binding pre-deployment",
+  "testing and auditing for frontier models."
+ ],
+ "passage_from": "Anthropic’s position has since shifted toward calling for mandatory",
+ "passage_to": "testing and auditing for frontier models.",
+ "marked": [
+  "Anthropic’s position has since shifted toward calling for mandatory, binding pre-deployment testing and auditing for frontier models."
+ ],
+ "marked_words": 17,
+ "how_cut": "the paper kept above and below each printed line at most 14 px; one rectangle: whole printed lines from the first line of the passage to its last, across the widest of them; then each printed line wider than 70% of the rectangle cut ONCE in two at the space between words nearest its middle, the two parts set one under the other in the order printed (the second indented 48 px from the first word of its line); the last printed line cut at the end of the passage's last sentence (the words after it on that line left out); marked words under a translucent highlight multiplied over the pixels",
+ "pieces_px": [
+  [
+   276,
+   590,
+   1213,
+   661
+  ],
+  [
+   1213,
+   590,
+   2267,
+   661
+  ],
+  [
+   276,
+   661,
+   1102,
+   719
+  ]
+ ]
+}

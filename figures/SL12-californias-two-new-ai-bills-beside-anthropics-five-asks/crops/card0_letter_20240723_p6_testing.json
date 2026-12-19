@@ -1,0 +1,131 @@
+{
+ "crop": "card0_letter_20240723_p6_testing",
+ "file": "card0_letter_20240723_p6_testing.png",
+ "label_on_card": "Anthropic, letter on SB 1047 (\"SUPPORT IF AMENDED\"), July 23, 2024, page 6",
+ "document": "Anthropic, letter on SB 1047, \"SUPPORT IF AMENDED\" (PDF; copy on DocumentCloud, a third party host)",
+ "address": "https://s3.documentcloud.org/documents/25003075/sia-sb-1047-anthropic.pdf",
+ "date_as_printed": "July 23, 2024",
+ "saved_copy_sha256": "51e63bc94b0112be991e95bb06fc68dad2abdfb25c78174aa4cd0e651fcccdae",
+ "how_rendered": "the saved PDF as printed, page drawn at 300 dpi by pdftoppm",
+ "page": 6,
+ "dpi": 300,
+ "rectangle_px": [
+  276,
+  549,
+  2223,
+  1168
+ ],
+ "width_px": 1157,
+ "height_px": 999,
+ "printed_lines": 9,
+ "lines_as_printed": [
+  "We also call for a number of minor changes, such as:",
+  "Lowering the expectations for completely precise and independently reproducible",
+  "●",
+  "testing procedures. Our experience is that policies like SSPs are wet clay and",
+  "companies are still learning and iterating rapidly on them - if we are overly",
+  "prescriptive now, we risk “locking the industry in” to poor practices for the",
+  "long-term. As frontier model training runs may last several months, it is also",
+  "impractical to state comprehensively and reproducibly the details of all",
+  "predeployment tests that will be run before initiating a months-long training run."
+ ],
+ "passage_from": "We also call for a number of minor changes, such as:",
+ "passage_to": "before initiating a months-long training run.",
+ "marked": [
+  "Lowering the expectations for completely precise and independently reproducible testing procedures."
+ ],
+ "marked_words": 11,
+ "how_cut": "the paper kept above and below each printed line at most 4 px; one rectangle: whole printed lines from the first line of the passage to its last, across the widest of them; then each printed line wider than 70% of the rectangle cut ONCE in two at the space between words nearest its middle, the two parts set one under the other in the order printed (the second indented 48 px from the first word of its line); the last printed line cut at the end of the passage's last sentence (the words after it on that line left out); marked words under a translucent highlight multiplied over the pixels",
+ "pieces_px": [
+  [
+   276,
+   565,
+   2223,
+   632
+  ],
+  [
+   276,
+   700,
+   1343,
+   767
+  ],
+  [
+   1343,
+   700,
+   2223,
+   767
+  ],
+  [
+   276,
+   768,
+   1271,
+   834
+  ],
+  [
+   1271,
+   768,
+   2223,
+   834
+  ],
+  [
+   276,
+   835,
+   1326,
+   902
+  ],
+  [
+   1326,
+   835,
+   2223,
+   902
+  ],
+  [
+   276,
+   903,
+   1254,
+   969
+  ],
+  [
+   1254,
+   903,
+   2223,
+   969
+  ],
+  [
+   276,
+   970,
+   1260,
+   1037
+  ],
+  [
+   1260,
+   970,
+   2223,
+   1037
+  ],
+  [
+   276,
+   1038,
+   1243,
+   1104
+  ],
+  [
+   1243,
+   1038,
+   2223,
+   1104
+  ],
+  [
+   276,
+   1105,
+   1369,
+   1172
+  ],
+  [
+   1369,
+   1105,
+   2189,
+   1172
+  ]
+ ]
+}

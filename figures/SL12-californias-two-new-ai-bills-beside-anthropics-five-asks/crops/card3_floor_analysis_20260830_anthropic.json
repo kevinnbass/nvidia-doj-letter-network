@@ -1,0 +1,111 @@
+{
+ "crop": "card3_floor_analysis_20260830_anthropic",
+ "file": "card3_floor_analysis_20260830_anthropic.png",
+ "label_on_card": "Assembly floor analysis of AB 1405 (concurrence in Senate amendments; as amended Aug. 25, 2026); it prints no date, Aug. 30, 2026 is the date of the Legislature's table: Arguments in Support",
+ "document": "Assembly floor analysis of AB 1405 (concurrence in Senate amendments; as amended Aug. 25, 2026), undated as printed (Aug. 30, 2026 in the Legislature's table)",
+ "file_in_this_entry": "pages/ca_20252026_from_bulk_2025/AB1405_analysis_405897_2026-08-30_assembly_floor.docx",
+ "file_sha256": "27e05a703efd67eac397d713fae7bfc36ff1bbdcd02e200448b6f0f50bc8c442",
+ "how_rendered": "the Legislature's .docx (held whole in pages/) converted to PDF by LibreOffice (soffice --headless --convert-to pdf); page drawn at 300 dpi by pdftoppm",
+ "page": 2,
+ "dpi": 300,
+ "rectangle_px": [
+  276,
+  1317,
+  2237,
+  1811
+ ],
+ "width_px": 1126,
+ "height_px": 766,
+ "printed_lines": 7,
+ "lines_as_printed": [
+  "Arguments in Support",
+  "According to Anthropic:",
+  "There is more work to be done to ensure AI developers are required to put safe guardrails in",
+  "place that are evaluated by independent third party experts. We stand ready to collaborate",
+  "with policymakers to get this right. We strongly support California taking this simple but",
+  "important step to designate AI auditors and thereby help to create an ecosystem of qualified",
+  "organizations to perform AI audits that assess compliance with state law."
+ ],
+ "passage_from": "Arguments in Support According to Anthropic:",
+ "passage_to": "that assess compliance with state law.",
+ "marked": [
+  "There is more work to be done to ensure AI developers are required to put safe guardrails in place that are evaluated by independent third party experts.",
+  "We stand ready to collaborate with policymakers to get this right."
+ ],
+ "marked_words": 38,
+ "how_cut": "the paper kept above and below each printed line at most 14 px; one rectangle: whole printed lines from the first line of the passage to its last, across the widest of them; then each printed line wider than 70% of the rectangle cut ONCE in two at the space between words nearest its middle, the two parts set one under the other in the order printed (the second indented 48 px from the first word of its line); marked words under a translucent highlight multiplied over the pixels",
+ "pieces_px": [
+  [
+   276,
+   1323,
+   2237,
+   1394
+  ],
+  [
+   276,
+   1394,
+   2237,
+   1463
+  ],
+  [
+   276,
+   1488,
+   1255,
+   1559
+  ],
+  [
+   1255,
+   1488,
+   2237,
+   1559
+  ],
+  [
+   276,
+   1559,
+   1278,
+   1616
+  ],
+  [
+   1278,
+   1559,
+   2237,
+   1616
+  ],
+  [
+   276,
+   1616,
+   1339,
+   1674
+  ],
+  [
+   1339,
+   1616,
+   2237,
+   1674
+  ],
+  [
+   276,
+   1674,
+   1245,
+   1731
+  ],
+  [
+   1245,
+   1674,
+   2237,
+   1731
+  ],
+  [
+   276,
+   1731,
+   1073,
+   1801
+  ],
+  [
+   1073,
+   1731,
+   2237,
+   1801
+  ]
+ ]
+}

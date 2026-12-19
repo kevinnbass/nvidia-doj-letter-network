@@ -1,0 +1,172 @@
+document	kind	search	regex	hits
+Dario Amodei, "We Must Pace the Frontier, Part 2" (essay)	Anthropic or its chief executive	AB 1	\bA\.?\s?B\.?\s?1\b(?![\d,]\d)	0
+Dario Amodei, "We Must Pace the Frontier, Part 2" (essay)	Anthropic or its chief executive	Assembly Bill 1	\bAssembly\s+Bill\s+(No\.\s*)?1\b(?!\d)	0
+Dario Amodei, "We Must Pace the Frontier, Part 2" (essay)	Anthropic or its chief executive	SB 27	\bS\.?\s?B\.?\s?27\b	0
+Dario Amodei, "We Must Pace the Frontier, Part 2" (essay)	Anthropic or its chief executive	Senate Bill 27	\bSenate\s+Bill\s+(No\.\s*)?27\b	0
+Dario Amodei, "We Must Pace the Frontier, Part 2" (essay)	Anthropic or its chief executive	ASSURE	\bASSURE\b	0
+Dario Amodei, "We Must Pace the Frontier, Part 2" (essay)	Anthropic or its chief executive	Bauer-Kahan	Bauer[\s\-]+Kahan	0
+Dario Amodei, "We Must Pace the Frontier, Part 2" (essay)	Anthropic or its chief executive	Becker	\bBecker\b	0
+Dario Amodei, "We Must Pace the Frontier, Part 2" (essay)	Anthropic or its chief executive	SB 53 (control: a bill Anthropic named)	\bS\.?\s?B\.?\s?53\b	0
+Dario Amodei, "We Must Pace the Frontier, Part 2" (essay)	Anthropic or its chief executive	SB 7733 (planted: no such bill)	\bS\.?\s?B\.?\s?7733\b	0
+Dario Amodei, "We Must Pace the Frontier, Part 2" (essay) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	AB 1	\bA\.?\s?B\.?\s?1\b(?![\d,]\d)	0
+Dario Amodei, "We Must Pace the Frontier, Part 2" (essay) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	Assembly Bill 1	\bAssembly\s+Bill\s+(No\.\s*)?1\b(?!\d)	0
+Dario Amodei, "We Must Pace the Frontier, Part 2" (essay) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	SB 27	\bS\.?\s?B\.?\s?27\b	0
+Dario Amodei, "We Must Pace the Frontier, Part 2" (essay) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	Senate Bill 27	\bSenate\s+Bill\s+(No\.\s*)?27\b	0
+Dario Amodei, "We Must Pace the Frontier, Part 2" (essay) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	ASSURE	\bASSURE\b	0
+Dario Amodei, "We Must Pace the Frontier, Part 2" (essay) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	Bauer-Kahan	Bauer[\s\-]+Kahan	0
+Dario Amodei, "We Must Pace the Frontier, Part 2" (essay) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	Becker	\bBecker\b	0
+Dario Amodei, "We Must Pace the Frontier, Part 2" (essay) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	SB 53 (control: a bill Anthropic named)	\bS\.?\s?B\.?\s?53\b	0
+Dario Amodei, "We Must Pace the Frontier, Part 2" (essay) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	SB 7733 (planted: no such bill)	\bS\.?\s?B\.?\s?7733\b	0
+Dario Amodei, "Policy on the AI Exponential" (essay)	Anthropic or its chief executive	AB 1	\bA\.?\s?B\.?\s?1\b(?![\d,]\d)	0
+Dario Amodei, "Policy on the AI Exponential" (essay)	Anthropic or its chief executive	Assembly Bill 1	\bAssembly\s+Bill\s+(No\.\s*)?1\b(?!\d)	0
+Dario Amodei, "Policy on the AI Exponential" (essay)	Anthropic or its chief executive	SB 27	\bS\.?\s?B\.?\s?27\b	0
+Dario Amodei, "Policy on the AI Exponential" (essay)	Anthropic or its chief executive	Senate Bill 27	\bSenate\s+Bill\s+(No\.\s*)?27\b	0
+Dario Amodei, "Policy on the AI Exponential" (essay)	Anthropic or its chief executive	ASSURE	\bASSURE\b	0
+Dario Amodei, "Policy on the AI Exponential" (essay)	Anthropic or its chief executive	Bauer-Kahan	Bauer[\s\-]+Kahan	0
+Dario Amodei, "Policy on the AI Exponential" (essay)	Anthropic or its chief executive	Becker	\bBecker\b	0
+Dario Amodei, "Policy on the AI Exponential" (essay)	Anthropic or its chief executive	SB 53 (control: a bill Anthropic named)	\bS\.?\s?B\.?\s?53\b	1
+Dario Amodei, "Policy on the AI Exponential" (essay)	Anthropic or its chief executive	SB 7733 (planted: no such bill)	\bS\.?\s?B\.?\s?7733\b	0
+Dario Amodei, "Policy on the AI Exponential" (essay) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	AB 1	\bA\.?\s?B\.?\s?1\b(?![\d,]\d)	0
+Dario Amodei, "Policy on the AI Exponential" (essay) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	Assembly Bill 1	\bAssembly\s+Bill\s+(No\.\s*)?1\b(?!\d)	0
+Dario Amodei, "Policy on the AI Exponential" (essay) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	SB 27	\bS\.?\s?B\.?\s?27\b	0
+Dario Amodei, "Policy on the AI Exponential" (essay) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	Senate Bill 27	\bSenate\s+Bill\s+(No\.\s*)?27\b	0
+Dario Amodei, "Policy on the AI Exponential" (essay) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	ASSURE	\bASSURE\b	0
+Dario Amodei, "Policy on the AI Exponential" (essay) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	Bauer-Kahan	Bauer[\s\-]+Kahan	0
+Dario Amodei, "Policy on the AI Exponential" (essay) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	Becker	\bBecker\b	0
+Dario Amodei, "Policy on the AI Exponential" (essay) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	SB 53 (control: a bill Anthropic named)	\bS\.?\s?B\.?\s?53\b	2
+Dario Amodei, "Policy on the AI Exponential" (essay) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	SB 7733 (planted: no such bill)	\bS\.?\s?B\.?\s?7733\b	0
+Anthropic, "Expanding our safeguards on AI research" (news page)	Anthropic or its chief executive	AB 1	\bA\.?\s?B\.?\s?1\b(?![\d,]\d)	0
+Anthropic, "Expanding our safeguards on AI research" (news page)	Anthropic or its chief executive	Assembly Bill 1	\bAssembly\s+Bill\s+(No\.\s*)?1\b(?!\d)	0
+Anthropic, "Expanding our safeguards on AI research" (news page)	Anthropic or its chief executive	SB 27	\bS\.?\s?B\.?\s?27\b	0
+Anthropic, "Expanding our safeguards on AI research" (news page)	Anthropic or its chief executive	Senate Bill 27	\bSenate\s+Bill\s+(No\.\s*)?27\b	0
+Anthropic, "Expanding our safeguards on AI research" (news page)	Anthropic or its chief executive	ASSURE	\bASSURE\b	0
+Anthropic, "Expanding our safeguards on AI research" (news page)	Anthropic or its chief executive	Bauer-Kahan	Bauer[\s\-]+Kahan	0
+Anthropic, "Expanding our safeguards on AI research" (news page)	Anthropic or its chief executive	Becker	\bBecker\b	0
+Anthropic, "Expanding our safeguards on AI research" (news page)	Anthropic or its chief executive	SB 53 (control: a bill Anthropic named)	\bS\.?\s?B\.?\s?53\b	0
+Anthropic, "Expanding our safeguards on AI research" (news page)	Anthropic or its chief executive	SB 7733 (planted: no such bill)	\bS\.?\s?B\.?\s?7733\b	0
+Anthropic, "Expanding our safeguards on AI research" (news page) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	AB 1	\bA\.?\s?B\.?\s?1\b(?![\d,]\d)	0
+Anthropic, "Expanding our safeguards on AI research" (news page) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	Assembly Bill 1	\bAssembly\s+Bill\s+(No\.\s*)?1\b(?!\d)	0
+Anthropic, "Expanding our safeguards on AI research" (news page) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	SB 27	\bS\.?\s?B\.?\s?27\b	0
+Anthropic, "Expanding our safeguards on AI research" (news page) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	Senate Bill 27	\bSenate\s+Bill\s+(No\.\s*)?27\b	0
+Anthropic, "Expanding our safeguards on AI research" (news page) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	ASSURE	\bASSURE\b	0
+Anthropic, "Expanding our safeguards on AI research" (news page) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	Bauer-Kahan	Bauer[\s\-]+Kahan	0
+Anthropic, "Expanding our safeguards on AI research" (news page) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	Becker	\bBecker\b	0
+Anthropic, "Expanding our safeguards on AI research" (news page) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	SB 53 (control: a bill Anthropic named)	\bS\.?\s?B\.?\s?53\b	0
+Anthropic, "Expanding our safeguards on AI research" (news page) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	SB 7733 (planted: no such bill)	\bS\.?\s?B\.?\s?7733\b	0
+Anthropic, "Anthropic is endorsing SB 53" (news page)	Anthropic or its chief executive	AB 1	\bA\.?\s?B\.?\s?1\b(?![\d,]\d)	0
+Anthropic, "Anthropic is endorsing SB 53" (news page)	Anthropic or its chief executive	Assembly Bill 1	\bAssembly\s+Bill\s+(No\.\s*)?1\b(?!\d)	0
+Anthropic, "Anthropic is endorsing SB 53" (news page)	Anthropic or its chief executive	SB 27	\bS\.?\s?B\.?\s?27\b	0
+Anthropic, "Anthropic is endorsing SB 53" (news page)	Anthropic or its chief executive	Senate Bill 27	\bSenate\s+Bill\s+(No\.\s*)?27\b	0
+Anthropic, "Anthropic is endorsing SB 53" (news page)	Anthropic or its chief executive	ASSURE	\bASSURE\b	0
+Anthropic, "Anthropic is endorsing SB 53" (news page)	Anthropic or its chief executive	Bauer-Kahan	Bauer[\s\-]+Kahan	0
+Anthropic, "Anthropic is endorsing SB 53" (news page)	Anthropic or its chief executive	Becker	\bBecker\b	0
+Anthropic, "Anthropic is endorsing SB 53" (news page)	Anthropic or its chief executive	SB 53 (control: a bill Anthropic named)	\bS\.?\s?B\.?\s?53\b	10
+Anthropic, "Anthropic is endorsing SB 53" (news page)	Anthropic or its chief executive	SB 7733 (planted: no such bill)	\bS\.?\s?B\.?\s?7733\b	0
+Anthropic, "Anthropic is endorsing SB 53" (news page) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	AB 1	\bA\.?\s?B\.?\s?1\b(?![\d,]\d)	0
+Anthropic, "Anthropic is endorsing SB 53" (news page) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	Assembly Bill 1	\bAssembly\s+Bill\s+(No\.\s*)?1\b(?!\d)	0
+Anthropic, "Anthropic is endorsing SB 53" (news page) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	SB 27	\bS\.?\s?B\.?\s?27\b	0
+Anthropic, "Anthropic is endorsing SB 53" (news page) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	Senate Bill 27	\bSenate\s+Bill\s+(No\.\s*)?27\b	0
+Anthropic, "Anthropic is endorsing SB 53" (news page) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	ASSURE	\bASSURE\b	0
+Anthropic, "Anthropic is endorsing SB 53" (news page) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	Bauer-Kahan	Bauer[\s\-]+Kahan	0
+Anthropic, "Anthropic is endorsing SB 53" (news page) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	Becker	\bBecker\b	0
+Anthropic, "Anthropic is endorsing SB 53" (news page) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	SB 53 (control: a bill Anthropic named)	\bS\.?\s?B\.?\s?53\b	33
+Anthropic, "Anthropic is endorsing SB 53" (news page) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	SB 7733 (planted: no such bill)	\bS\.?\s?B\.?\s?7733\b	0
+Anthropic, "Policy on the AI Exponential" (policy page with its framework)	Anthropic or its chief executive	AB 1	\bA\.?\s?B\.?\s?1\b(?![\d,]\d)	0
+Anthropic, "Policy on the AI Exponential" (policy page with its framework)	Anthropic or its chief executive	Assembly Bill 1	\bAssembly\s+Bill\s+(No\.\s*)?1\b(?!\d)	0
+Anthropic, "Policy on the AI Exponential" (policy page with its framework)	Anthropic or its chief executive	SB 27	\bS\.?\s?B\.?\s?27\b	0
+Anthropic, "Policy on the AI Exponential" (policy page with its framework)	Anthropic or its chief executive	Senate Bill 27	\bSenate\s+Bill\s+(No\.\s*)?27\b	0
+Anthropic, "Policy on the AI Exponential" (policy page with its framework)	Anthropic or its chief executive	ASSURE	\bASSURE\b	0
+Anthropic, "Policy on the AI Exponential" (policy page with its framework)	Anthropic or its chief executive	Bauer-Kahan	Bauer[\s\-]+Kahan	0
+Anthropic, "Policy on the AI Exponential" (policy page with its framework)	Anthropic or its chief executive	Becker	\bBecker\b	0
+Anthropic, "Policy on the AI Exponential" (policy page with its framework)	Anthropic or its chief executive	SB 53 (control: a bill Anthropic named)	\bS\.?\s?B\.?\s?53\b	0
+Anthropic, "Policy on the AI Exponential" (policy page with its framework)	Anthropic or its chief executive	SB 7733 (planted: no such bill)	\bS\.?\s?B\.?\s?7733\b	0
+Anthropic, "Policy on the AI Exponential" (policy page with its framework) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	AB 1	\bA\.?\s?B\.?\s?1\b(?![\d,]\d)	0
+Anthropic, "Policy on the AI Exponential" (policy page with its framework) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	Assembly Bill 1	\bAssembly\s+Bill\s+(No\.\s*)?1\b(?!\d)	0
+Anthropic, "Policy on the AI Exponential" (policy page with its framework) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	SB 27	\bS\.?\s?B\.?\s?27\b	0
+Anthropic, "Policy on the AI Exponential" (policy page with its framework) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	Senate Bill 27	\bSenate\s+Bill\s+(No\.\s*)?27\b	0
+Anthropic, "Policy on the AI Exponential" (policy page with its framework) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	ASSURE	\bASSURE\b	0
+Anthropic, "Policy on the AI Exponential" (policy page with its framework) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	Bauer-Kahan	Bauer[\s\-]+Kahan	0
+Anthropic, "Policy on the AI Exponential" (policy page with its framework) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	Becker	\bBecker\b	0
+Anthropic, "Policy on the AI Exponential" (policy page with its framework) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	SB 53 (control: a bill Anthropic named)	\bS\.?\s?B\.?\s?53\b	0
+Anthropic, "Policy on the AI Exponential" (policy page with its framework) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	SB 7733 (planted: no such bill)	\bS\.?\s?B\.?\s?7733\b	0
+Anthropic, "AI policy" (policy index page; held as read, quoted by no claim)	Anthropic or its chief executive	AB 1	\bA\.?\s?B\.?\s?1\b(?![\d,]\d)	0
+Anthropic, "AI policy" (policy index page; held as read, quoted by no claim)	Anthropic or its chief executive	Assembly Bill 1	\bAssembly\s+Bill\s+(No\.\s*)?1\b(?!\d)	0
+Anthropic, "AI policy" (policy index page; held as read, quoted by no claim)	Anthropic or its chief executive	SB 27	\bS\.?\s?B\.?\s?27\b	0
+Anthropic, "AI policy" (policy index page; held as read, quoted by no claim)	Anthropic or its chief executive	Senate Bill 27	\bSenate\s+Bill\s+(No\.\s*)?27\b	0
+Anthropic, "AI policy" (policy index page; held as read, quoted by no claim)	Anthropic or its chief executive	ASSURE	\bASSURE\b	0
+Anthropic, "AI policy" (policy index page; held as read, quoted by no claim)	Anthropic or its chief executive	Bauer-Kahan	Bauer[\s\-]+Kahan	0
+Anthropic, "AI policy" (policy index page; held as read, quoted by no claim)	Anthropic or its chief executive	Becker	\bBecker\b	0
+Anthropic, "AI policy" (policy index page; held as read, quoted by no claim)	Anthropic or its chief executive	SB 53 (control: a bill Anthropic named)	\bS\.?\s?B\.?\s?53\b	1
+Anthropic, "AI policy" (policy index page; held as read, quoted by no claim)	Anthropic or its chief executive	SB 7733 (planted: no such bill)	\bS\.?\s?B\.?\s?7733\b	0
+Anthropic, "AI policy" (policy index page; held as read, quoted by no claim) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	AB 1	\bA\.?\s?B\.?\s?1\b(?![\d,]\d)	0
+Anthropic, "AI policy" (policy index page; held as read, quoted by no claim) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	Assembly Bill 1	\bAssembly\s+Bill\s+(No\.\s*)?1\b(?!\d)	0
+Anthropic, "AI policy" (policy index page; held as read, quoted by no claim) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	SB 27	\bS\.?\s?B\.?\s?27\b	0
+Anthropic, "AI policy" (policy index page; held as read, quoted by no claim) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	Senate Bill 27	\bSenate\s+Bill\s+(No\.\s*)?27\b	0
+Anthropic, "AI policy" (policy index page; held as read, quoted by no claim) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	ASSURE	\bASSURE\b	0
+Anthropic, "AI policy" (policy index page; held as read, quoted by no claim) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	Bauer-Kahan	Bauer[\s\-]+Kahan	0
+Anthropic, "AI policy" (policy index page; held as read, quoted by no claim) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	Becker	\bBecker\b	0
+Anthropic, "AI policy" (policy index page; held as read, quoted by no claim) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	SB 53 (control: a bill Anthropic named)	\bS\.?\s?B\.?\s?53\b	2
+Anthropic, "AI policy" (policy index page; held as read, quoted by no claim) [every byte of the saved HTML, scripts included]	Anthropic or its chief executive	SB 7733 (planted: no such bill)	\bS\.?\s?B\.?\s?7733\b	0
+Anthropic, 2026 Public Benefit Report (PDF)	Anthropic or its chief executive	AB 1	\bA\.?\s?B\.?\s?1\b(?![\d,]\d)	0
+Anthropic, 2026 Public Benefit Report (PDF)	Anthropic or its chief executive	Assembly Bill 1	\bAssembly\s+Bill\s+(No\.\s*)?1\b(?!\d)	0
+Anthropic, 2026 Public Benefit Report (PDF)	Anthropic or its chief executive	SB 27	\bS\.?\s?B\.?\s?27\b	0
+Anthropic, 2026 Public Benefit Report (PDF)	Anthropic or its chief executive	Senate Bill 27	\bSenate\s+Bill\s+(No\.\s*)?27\b	0
+Anthropic, 2026 Public Benefit Report (PDF)	Anthropic or its chief executive	ASSURE	\bASSURE\b	0
+Anthropic, 2026 Public Benefit Report (PDF)	Anthropic or its chief executive	Bauer-Kahan	Bauer[\s\-]+Kahan	0
+Anthropic, 2026 Public Benefit Report (PDF)	Anthropic or its chief executive	Becker	\bBecker\b	0
+Anthropic, 2026 Public Benefit Report (PDF)	Anthropic or its chief executive	SB 53 (control: a bill Anthropic named)	\bS\.?\s?B\.?\s?53\b	1
+Anthropic, 2026 Public Benefit Report (PDF)	Anthropic or its chief executive	SB 7733 (planted: no such bill)	\bS\.?\s?B\.?\s?7733\b	0
+Anthropic, letter to Governor Newsom on SB 1047 (PDF)	Anthropic or its chief executive	AB 1	\bA\.?\s?B\.?\s?1\b(?![\d,]\d)	0
+Anthropic, letter to Governor Newsom on SB 1047 (PDF)	Anthropic or its chief executive	Assembly Bill 1	\bAssembly\s+Bill\s+(No\.\s*)?1\b(?!\d)	0
+Anthropic, letter to Governor Newsom on SB 1047 (PDF)	Anthropic or its chief executive	SB 27	\bS\.?\s?B\.?\s?27\b	0
+Anthropic, letter to Governor Newsom on SB 1047 (PDF)	Anthropic or its chief executive	Senate Bill 27	\bSenate\s+Bill\s+(No\.\s*)?27\b	0
+Anthropic, letter to Governor Newsom on SB 1047 (PDF)	Anthropic or its chief executive	ASSURE	\bASSURE\b	0
+Anthropic, letter to Governor Newsom on SB 1047 (PDF)	Anthropic or its chief executive	Bauer-Kahan	Bauer[\s\-]+Kahan	0
+Anthropic, letter to Governor Newsom on SB 1047 (PDF)	Anthropic or its chief executive	Becker	\bBecker\b	0
+Anthropic, letter to Governor Newsom on SB 1047 (PDF)	Anthropic or its chief executive	SB 53 (control: a bill Anthropic named)	\bS\.?\s?B\.?\s?53\b	0
+Anthropic, letter to Governor Newsom on SB 1047 (PDF)	Anthropic or its chief executive	SB 7733 (planted: no such bill)	\bS\.?\s?B\.?\s?7733\b	0
+Anthropic, letter on SB 1047, "SUPPORT IF AMENDED" (PDF; copy on DocumentCloud, a third party host)	Anthropic or its chief executive	AB 1	\bA\.?\s?B\.?\s?1\b(?![\d,]\d)	0
+Anthropic, letter on SB 1047, "SUPPORT IF AMENDED" (PDF; copy on DocumentCloud, a third party host)	Anthropic or its chief executive	Assembly Bill 1	\bAssembly\s+Bill\s+(No\.\s*)?1\b(?!\d)	0
+Anthropic, letter on SB 1047, "SUPPORT IF AMENDED" (PDF; copy on DocumentCloud, a third party host)	Anthropic or its chief executive	SB 27	\bS\.?\s?B\.?\s?27\b	0
+Anthropic, letter on SB 1047, "SUPPORT IF AMENDED" (PDF; copy on DocumentCloud, a third party host)	Anthropic or its chief executive	Senate Bill 27	\bSenate\s+Bill\s+(No\.\s*)?27\b	0
+Anthropic, letter on SB 1047, "SUPPORT IF AMENDED" (PDF; copy on DocumentCloud, a third party host)	Anthropic or its chief executive	ASSURE	\bASSURE\b	0
+Anthropic, letter on SB 1047, "SUPPORT IF AMENDED" (PDF; copy on DocumentCloud, a third party host)	Anthropic or its chief executive	Bauer-Kahan	Bauer[\s\-]+Kahan	0
+Anthropic, letter on SB 1047, "SUPPORT IF AMENDED" (PDF; copy on DocumentCloud, a third party host)	Anthropic or its chief executive	Becker	\bBecker\b	0
+Anthropic, letter on SB 1047, "SUPPORT IF AMENDED" (PDF; copy on DocumentCloud, a third party host)	Anthropic or its chief executive	SB 53 (control: a bill Anthropic named)	\bS\.?\s?B\.?\s?53\b	0
+Anthropic, letter on SB 1047, "SUPPORT IF AMENDED" (PDF; copy on DocumentCloud, a third party host)	Anthropic or its chief executive	SB 7733 (planted: no such bill)	\bS\.?\s?B\.?\s?7733\b	0
+Rendering of the saved "We Must Pace the Frontier, Part 2" page (headless Chrome, network blocked); its text layer is counted here	Anthropic or its chief executive	AB 1	\bA\.?\s?B\.?\s?1\b(?![\d,]\d)	0
+Rendering of the saved "We Must Pace the Frontier, Part 2" page (headless Chrome, network blocked); its text layer is counted here	Anthropic or its chief executive	Assembly Bill 1	\bAssembly\s+Bill\s+(No\.\s*)?1\b(?!\d)	0
+Rendering of the saved "We Must Pace the Frontier, Part 2" page (headless Chrome, network blocked); its text layer is counted here	Anthropic or its chief executive	SB 27	\bS\.?\s?B\.?\s?27\b	0
+Rendering of the saved "We Must Pace the Frontier, Part 2" page (headless Chrome, network blocked); its text layer is counted here	Anthropic or its chief executive	Senate Bill 27	\bSenate\s+Bill\s+(No\.\s*)?27\b	0
+Rendering of the saved "We Must Pace the Frontier, Part 2" page (headless Chrome, network blocked); its text layer is counted here	Anthropic or its chief executive	ASSURE	\bASSURE\b	0
+Rendering of the saved "We Must Pace the Frontier, Part 2" page (headless Chrome, network blocked); its text layer is counted here	Anthropic or its chief executive	Bauer-Kahan	Bauer[\s\-]+Kahan	0
+Rendering of the saved "We Must Pace the Frontier, Part 2" page (headless Chrome, network blocked); its text layer is counted here	Anthropic or its chief executive	Becker	\bBecker\b	0
+Rendering of the saved "We Must Pace the Frontier, Part 2" page (headless Chrome, network blocked); its text layer is counted here	Anthropic or its chief executive	SB 53 (control: a bill Anthropic named)	\bS\.?\s?B\.?\s?53\b	0
+Rendering of the saved "We Must Pace the Frontier, Part 2" page (headless Chrome, network blocked); its text layer is counted here	Anthropic or its chief executive	SB 7733 (planted: no such bill)	\bS\.?\s?B\.?\s?7733\b	0
+Rendering of the saved "Policy on the AI Exponential" essay page (headless Chrome, network blocked); its text layer is counted here	Anthropic or its chief executive	AB 1	\bA\.?\s?B\.?\s?1\b(?![\d,]\d)	0
+Rendering of the saved "Policy on the AI Exponential" essay page (headless Chrome, network blocked); its text layer is counted here	Anthropic or its chief executive	Assembly Bill 1	\bAssembly\s+Bill\s+(No\.\s*)?1\b(?!\d)	0
+Rendering of the saved "Policy on the AI Exponential" essay page (headless Chrome, network blocked); its text layer is counted here	Anthropic or its chief executive	SB 27	\bS\.?\s?B\.?\s?27\b	0
+Rendering of the saved "Policy on the AI Exponential" essay page (headless Chrome, network blocked); its text layer is counted here	Anthropic or its chief executive	Senate Bill 27	\bSenate\s+Bill\s+(No\.\s*)?27\b	0
+Rendering of the saved "Policy on the AI Exponential" essay page (headless Chrome, network blocked); its text layer is counted here	Anthropic or its chief executive	ASSURE	\bASSURE\b	0
+Rendering of the saved "Policy on the AI Exponential" essay page (headless Chrome, network blocked); its text layer is counted here	Anthropic or its chief executive	Bauer-Kahan	Bauer[\s\-]+Kahan	0
+Rendering of the saved "Policy on the AI Exponential" essay page (headless Chrome, network blocked); its text layer is counted here	Anthropic or its chief executive	Becker	\bBecker\b	0
+Rendering of the saved "Policy on the AI Exponential" essay page (headless Chrome, network blocked); its text layer is counted here	Anthropic or its chief executive	SB 53 (control: a bill Anthropic named)	\bS\.?\s?B\.?\s?53\b	1
+Rendering of the saved "Policy on the AI Exponential" essay page (headless Chrome, network blocked); its text layer is counted here	Anthropic or its chief executive	SB 7733 (planted: no such bill)	\bS\.?\s?B\.?\s?7733\b	0
+AB 1 as introduced (control: the search can see the bill names)	control	AB 1	\bA\.?\s?B\.?\s?1\b(?![\d,]\d)	1
+AB 1 as introduced (control: the search can see the bill names)	control	Assembly Bill 1	\bAssembly\s+Bill\s+(No\.\s*)?1\b(?!\d)	0
+AB 1 as introduced (control: the search can see the bill names)	control	SB 27	\bS\.?\s?B\.?\s?27\b	0
+AB 1 as introduced (control: the search can see the bill names)	control	Senate Bill 27	\bSenate\s+Bill\s+(No\.\s*)?27\b	0
+AB 1 as introduced (control: the search can see the bill names)	control	ASSURE	\bASSURE\b	9
+AB 1 as introduced (control: the search can see the bill names)	control	Bauer-Kahan	Bauer[\s\-]+Kahan	2
+AB 1 as introduced (control: the search can see the bill names)	control	Becker	\bBecker\b	0
+AB 1 as introduced (control: the search can see the bill names)	control	SB 53 (control: a bill Anthropic named)	\bS\.?\s?B\.?\s?53\b	0
+AB 1 as introduced (control: the search can see the bill names)	control	SB 7733 (planted: no such bill)	\bS\.?\s?B\.?\s?7733\b	0
+SB 27 as introduced (control: the search can see the bill names)	control	AB 1	\bA\.?\s?B\.?\s?1\b(?![\d,]\d)	0
+SB 27 as introduced (control: the search can see the bill names)	control	Assembly Bill 1	\bAssembly\s+Bill\s+(No\.\s*)?1\b(?!\d)	0
+SB 27 as introduced (control: the search can see the bill names)	control	SB 27	\bS\.?\s?B\.?\s?27\b	1
+SB 27 as introduced (control: the search can see the bill names)	control	Senate Bill 27	\bSenate\s+Bill\s+(No\.\s*)?27\b	0
+SB 27 as introduced (control: the search can see the bill names)	control	ASSURE	\bASSURE\b	0
+SB 27 as introduced (control: the search can see the bill names)	control	Bauer-Kahan	Bauer[\s\-]+Kahan	0
+SB 27 as introduced (control: the search can see the bill names)	control	Becker	\bBecker\b	2
+SB 27 as introduced (control: the search can see the bill names)	control	SB 53 (control: a bill Anthropic named)	\bS\.?\s?B\.?\s?53\b	0
+SB 27 as introduced (control: the search can see the bill names)	control	SB 7733 (planted: no such bill)	\bS\.?\s?B\.?\s?7733\b	0

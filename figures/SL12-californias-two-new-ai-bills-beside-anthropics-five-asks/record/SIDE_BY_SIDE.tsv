@@ -1,0 +1,26 @@
+ask_id	bill	ask	reader_1	reader_1_sure	reader_2	reader_2_sure	stricter	agree
+E1	AB 1	five elements (Amodei essay, Nov. 2026)	AS ASKED IN PART	a reader could differ	AS ASKED IN PART	a reader could differ	AS ASKED IN PART	same
+E1	SB 27	five elements	AS ASKED IN PART	sure	AS ASKED IN PART	a reader could differ	AS ASKED IN PART	same
+E2	AB 1	five elements	AS ASKED	a reader could differ	AS ASKED	a reader could differ	AS ASKED	same
+E2	SB 27	five elements	NOT AS ASKED	a reader could differ	AS ASKED IN PART	a reader could differ	NOT AS ASKED	DIFFER
+E3	AB 1	five elements	AS ASKED	sure	AS ASKED	a reader could differ	AS ASKED	same
+E3	SB 27	five elements	NOT AS ASKED	sure	NOT AS ASKED	a reader could differ	NOT AS ASKED	same
+E4	AB 1	five elements	NOT AS ASKED	sure	NOT AS ASKED	sure	NOT AS ASKED	same
+E4	SB 27	five elements	AS ASKED IN PART	a reader could differ	AS ASKED IN PART	a reader could differ	AS ASKED IN PART	same
+E5	AB 1	five elements	AS ASKED IN PART	a reader could differ	AS ASKED IN PART	a reader could differ	AS ASKED IN PART	same
+E5	SB 27	five elements	AS ASKED IN PART	a reader could differ	AS ASKED IN PART	a reader could differ	AS ASKED IN PART	same
+DEC18	AB 1	Anthropic page of Dec. 18, 2026	AS ASKED IN PART	sure	AS ASKED IN PART	sure	AS ASKED IN PART	same
+DEC18	SB 27	Anthropic page of Dec. 18, 2026	AS ASKED IN PART	sure	AS ASKED IN PART	sure	AS ASKED IN PART	same
+D2	AB 1 and SB 27	2024 letter, ask D2 (SB 53: NO SUCH POINT)	NO SUCH POINT	sure	NO SUCH POINT	sure	NO SUCH POINT	same
+D3b	AB 1	2024 letter, ask D3b (SB 53: NOT AS ASKED)	NOT AS ASKED	sure	NOT AS ASKED	sure	NOT AS ASKED	same
+D3b	SB 27	2024 letter, ask D3b	NOT AS ASKED	sure	NOT AS ASKED	sure	NOT AS ASKED	same
+M7	AB 1	2024 letter, ask M7 (SB 53: NOT AS ASKED)	NOT AS ASKED	sure	NO SUCH POINT	a reader could differ	NOT AS ASKED or NO SUCH POINT (the readers differ in kind)	DIFFER
+M7	SB 27	2024 letter, ask M7	NOT AS ASKED	sure	NO SUCH POINT	a reader could differ	NOT AS ASKED or NO SUCH POINT (the readers differ in kind)	DIFFER
+M8	AB 1 and SB 27	2024 letter, ask M8 (SB 53: NO SUCH POINT)	NO SUCH POINT	sure	AS ASKED	a reader could differ	NO SUCH POINT	DIFFER
+F3	AB 1 and SB 27	2024 letter, framework point 3 (SB 53: NOT AS ASKED)	NOT AS ASKED	sure	NOT AS ASKED	a reader could differ	NOT AS ASKED	same
+M9	AB 1	2024 letter, ask M9 (SB 53: AS ASKED IN PART); beyond the task list	NOT AS ASKED	sure	NOT AS ASKED	sure	NOT AS ASKED	same
+M6	AB 1	2024 letter, ask M6 (SB 53: AS ASKED); beyond the task list	NOT AS ASKED	sure	NOT AS ASKED	a reader could differ	NOT AS ASKED	same
+D3a	AB 1	2024 letter, ask D3a (SB 53: AS ASKED); beyond the task list	NOT AS ASKED	a reader could differ	NOT AS ASKED	a reader could differ	NOT AS ASKED	same
+F1	AB 1	2024 letter, framework point 1 (SB 53: AS ASKED IN PART); beyond the task list	NOT AS ASKED	sure	AS ASKED IN PART	sure	NOT AS ASKED	DIFFER
+F2	AB 1	2024 letter, framework point 2 (SB 53: AS ASKED IN PART); beyond the task list	NOT AS ASKED	sure	NOT AS ASKED	sure	NOT AS ASKED	same
+F2	SB 27	2024 letter, framework point 2; beyond the task list	NOT AS ASKED	sure	NOT AS ASKED	sure	NOT AS ASKED	same

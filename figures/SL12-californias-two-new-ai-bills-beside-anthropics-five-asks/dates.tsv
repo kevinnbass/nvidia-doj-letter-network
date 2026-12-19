@@ -1,0 +1,7 @@
+document	date	as_printed	where
+California SB 53 (the 2025 law)	2025-09-29	ActionText APPROVED, ActionDate 2025-09-29	pages/CA-SB53-2025-CHP.xml
+Dario Amodei, "We Must Pace the Frontier, Part 2"	2026-11 (month only)	November 2026 (under the title)	saved copy kept outside the entry; record/company_documents.tsv
+AB 1 as introduced	2026-12-07	ActionText INTRODUCED, ActionDate 2026-12-07	pages/ca_202720280AB1_from_bulk_2027/PRINT__2026-12-07__Introduced__version_99.xml
+SB 27 as introduced	2026-12-07	ActionText INTRODUCED, ActionDate 2026-12-07	pages/ca_202720280SB27_from_bulk_2027/PRINT__2026-12-07__Introduced__version_99.xml
+Anthropic, "Expanding our safeguards on AI research"	2026-12-18	Published Dec 18, 2026	saved copy kept outside the entry; record/company_documents.tsv
+days from the bills to the page	11	2026-12-07 to 2026-12-18 = 11 days	computed

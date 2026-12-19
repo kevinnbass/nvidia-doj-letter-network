@@ -1,0 +1,41 @@
+{
+ "crop": "card0_essay_already_begun",
+ "file": "card0_essay_already_begun.png",
+ "document": "Dario Amodei, \"We Must Pace the Frontier, Part 2\" (essay)",
+ "address": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+ "date_as_printed": "November 2026",
+ "saved_copy_sha256": "e287f9492b6815a088513da5e9543d299f4e59321d626fe38c2c9117cd569222",
+ "sentences_in_the_crop": [
+  "Anthropic has already begun the work of granting embedded evaluators employee-like access."
+ ],
+ "marked": [
+  "Anthropic has already begun the work of granting embedded evaluators employee-like access"
+ ],
+ "window_css_px": 520,
+ "device_scale_factor": 3,
+ "rectangle_px": [
+  138,
+  18349,
+  1542,
+  18519
+ ],
+ "width_px": 1404,
+ "height_px": 170,
+ "printed_lines": 3,
+ "how_rendered": "the saved copy rendered by headless Google Chrome (network blocked: every host name resolves to nothing; the page's own fonts and images not loaded unless held in the copy), window 520 px wide, device scale 3",
+ "how_cut": "one rectangle, cut once: the block's full width, from the top of the sentence's first printed line (or of the list item, where it opens on its heading) to the bottom of its last; the last printed line cut at the sentence's end (the words after it on that line left out, the paper there left blank); marked words under a translucent highlight multiplied over the pixels; the underline is the page's own link",
+ "pieces_px": [
+  [
+   138,
+   18349,
+   1542,
+   18457
+  ],
+  [
+   138,
+   18457,
+   282,
+   18519
+  ]
+ ]
+}

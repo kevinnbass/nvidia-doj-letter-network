@@ -1,0 +1,7 @@
+file	sha256	bytes	member	what	date	table_row
+PRINT__2026-12-07__Introduced__version_99.xml	dbb4feab2cfc58675137b137124ba06b7b638ad17e12a307173ab2e8cd4eb066	129070	BILL_VERSION_TBL_11.lob	print: Introduced	2026-12-07	20270AB199INT | 202720280AB1 | 99 | 2026-12-07 00:00:00 | Introduced | NULL | AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act. | Two Thirds | No | Yes | Yes | NULL | Yes | No | BILL_VERSION_TBL_11.lob | Y | LEG_ESI | 2026-12-07 16:54:22
+HISTORY_ROWS.dat	cba6e2abd8e2f54f5978a5e93ba3d20d1f05b1b2d6457cad13576d781c9b56cc	352	BILL_HISTORY_TBL.dat (the rows of this bill, unmodified lines)	table rows		2 rows
+AUTHORS_ROWS.dat	a9d849a46e430b2e4ef0b3bfc4774a9699f9e2b6987006cff8ca83e242de38ba	325	BILL_VERSION_AUTHORS_TBL.dat (the rows of this bill, unmodified lines)	table rows		3 rows
+BILL_ROW.dat	beb1adc17fb0aba843dba731e0904c8b9570c3f9694e65f2f039c9ab55a34113	181	BILL_TBL.dat (the rows of this bill, unmodified lines)	table rows		1 rows
+VERSION_ROWS.dat	06bacb613eafd301ccbf41db43f4b691cb8cda7bffbd6aaa0184302fef362a02	245	BILL_VERSION_TBL.dat (the rows of this bill, unmodified lines)	table rows		1 rows
+ANALYSIS_ROWS.dat	01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b	1	BILL_ANALYSIS_TBL.dat (the rows of this bill, unmodified lines)	table rows		0 rows

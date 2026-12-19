@@ -1,0 +1,33 @@
+count	value	what
+term_sb53	0	"embedded evaluator(s)" in SB 53 as chaptered, whole print
+term_ab1	88	"embedded evaluator(s)" in AB 1 as introduced, whole print (digest and bill text)
+term_ab1_digest	9	in AB 1, its digest
+term_ab1_bill	79	in AB 1, the text the bill would enact
+term_sb27	1	"embedded evaluator(s)" in SB 27 as introduced, whole print
+term_essay	11	in the essay as rendered (text layer)
+term_report	1	in Anthropic's 2026 public benefit report (text layer)
+term_dec18	0	in Anthropic's page of Dec. 18, 2026
+name_hits_in_anthropic_documents	0	hits for the bills' names in every saved Anthropic document (seven searches)
+name_control_sb53_hits	51	control: "SB 53" in the same documents
+name_planted_hits	0	planted: "SB 7733" everywhere
+name_control_in_bills	15	control: the bill-name searches in the bills' own prints
+rows_read	25	rows read by both readers
+rows_agree	20	rows where the readers agree
+rows_differ	5	rows where the readers differ
+elements	5	the essay's elements ("at least 5 central elements")
+ab1_as_asked	2	AB 1: elements as asked (stricter of two readers)
+ab1_in_part	2	AB 1: elements in part
+ab1_not	1	AB 1: elements not
+sb27_as_asked	0	SB 27: elements as asked
+sb27_in_part	3	SB 27: elements in part
+sb27_not	2	SB 27: elements not
+would_undo_left_out_in_2025	1	of the would-undo asks, those the 2025 law met by leaving a thing out (ask verb, by script)
+would_undo_changed_in_2025	2	of the would-undo asks, those the 2025 law met by changing a thing (ask verb, by script)
+would_undo_at_least	3	the floor: asks of 2024 met in 2025 (SL7 stricter), NOT AS ASKED in AB 1 by both readers, at least one reader sure: M9, M6, F2
+would_undo_by_both_readers	4	asks of 2024 met in 2025 (SL7 stricter) and NOT AS ASKED in AB 1 by both readers, sure or not: M9, M6, D3a, F2
+term_ai_auditor_ab1405	58	"AI auditor(s)" in AB 1405 as chaptered (Ch. 178), whole print
+term_ai_auditor_ab1	4	"AI auditor(s)" in AB 1 as introduced, whole print
+term_ee_ab1405	0	"embedded evaluator(s)" in AB 1405 as chaptered, whole print
+days_bills_to_page	11	days from Dec. 7 to Dec. 18, 2026
+report_days_2025_law	15	days to report a critical safety incident in SB 53 (22757.13(c)(1))
+report_hours_ab1	24	hours to report a critical safety incident in AB 1 as introduced (22757.13(c)(1))

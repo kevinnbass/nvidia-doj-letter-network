@@ -1,0 +1,181 @@
+card	kind	x	y	size	text
+card0	text	135	110	70	SAFEGUARDS, BY LAW: CALIFORNIA, DEC. 2026
+card0	text	135	260	80	In 2024 Anthropic asked California to expect less exact testing procedures. In
+card0	text	135	352	80	2026 its chief executive said the law should require embedded evaluators.
+card0	text	135	458	100	July 23, 2024
+card0	text	135	578	70	Anthropic, letter on SB 1047
+card0	text	135	662	70	("SUPPORT IF AMENDED"),
+card0	text	135	746	70	page 6: the change it asked
+card0	text	135	830	70	for, shaded, and the letter's
+card0	text	135	914	70	next two sentences
+card0	crop	1165	468	1467	card0_letter_20240723_p6_testing.png
+card0	text	135	1975	100	June 30, 2026
+card0	text	135	2095	70	The Legislature's table date.
+card0	text	135	2179	70	Assembly Committee on Privacy
+card0	text	135	2263	70	and Consumer Protection, SB 813
+card0	text	135	2347	70	analysis, printed "Date of Hearing:
+card0	text	135	2431	70	July 1, 2026"
+card0	crop	1265	1985	309	card0_committee_20260630_shifted.png
+card0	text	135	2549	110	Nov. 2026
+card0	text	698	2579	70	Dario Amodei's essay: all frontier AI companies "should be required
+card0	text	698	2663	70	to grant roughly employee-like access to embedded evaluators"
+card0	crop	135	2753	284	card0_essay_already_begun.png
+card0	text	135	3073	72	"Embedded evaluator", counted in each whole print (the 2025 law as chaptered)
+card0	text	135	3167	72	California's AI safety law of 2025 (as chaptered)
+card0	text	2073	3161	84	0
+card0	text	135	3289	72	The bill of Dec. 7, 2026, as introduced
+card0	text	2635	3283	84	88
+card0	text	135	3451	70	Analysis rendered from the Legislature's .docx; key words shaded; long printed lines in two
+card0	text	135	3540	70	parts; the essay's underline is its link. No Anthropic document found names the bill.
+card1	text	135	110	70	SAFEGUARDS, BY LAW: CALIFORNIA, DEC. 2026
+card1	text	135	260	100	A California bill introduced on Dec. 7, 2026 uses the words
+card1	text	135	378	100	"embedded evaluator" 88 times. California's 2025 AI safety
+card1	text	135	496	100	law uses them 0 times. An essay by Anthropic's chief executive,
+card1	text	135	614	100	dated November 2026, asks that all frontier AI companies be
+card1	text	135	732	100	required to grant access to "embedded evaluators".
+card1	text	125	910	400	88
+card1	text	717	1050	80	times "embedded evaluator" stands in AB 1 as introduced
+card1	text	717	1150	80	(Dec. 7, 2026): 79 in the text the bill would enact, 9 in its
+card1	text	717	1250	80	digest.
+card1	text	135	1370	76	The term, counted in each document, in order of date
+card1	text	135	1491	74	Sept. 29, 2025
+card1	text	835	1485	70	California's AI safety law (SB 53), approved
+card1	text	873	1564	84	0
+card1	text	135	1684	74	Undated
+card1	text	835	1678	70	Anthropic's 2026 public benefit report, undated: "we advocated
+card1	text	835	1759	70	that AI companies bring in embedded evaluators" (it gives
+card1	text	835	1840	70	September 2026 as the date of that call)
+card1	text	883	1919	84	1
+card1	text	135	2039	74	November 2026
+card1	text	835	2033	70	Essay by Dario Amodei, Anthropic's chief executive (the date as
+card1	text	835	2114	70	the page prints it)
+card1	text	1071	2193	84	11
+card1	text	135	2313	74	Dec. 7, 2026
+card1	text	835	2307	70	AB 1 as introduced (Assembly Member Bauer-Kahan)
+card1	text	2515	2386	84	88
+card1	text	135	2506	74	Dec. 7, 2026
+card1	text	835	2500	70	SB 27 as introduced (Senator Becker)
+card1	text	883	2579	84	1
+card1	text	135	2699	74	Dec. 18, 2026
+card1	text	835	2693	70	Anthropic's page "Expanding our safeguards on AI research"
+card1	text	873	2772	84	0
+card1	text	135	2936	70	How counted: the words "embedded evaluator" and "embedded evaluators", letters only,
+card1	text	135	3025	70	any case, in the whole official print of each bill (digest and text) and in the 2025 law as
+card1	text	135	3114	70	chaptered (California's official bulk file); in the essay, the text of the saved page as
+card1	text	135	3203	70	rendered; in the Dec. 18 page, its visible text; in the report, the PDF's text layer; counted
+card1	text	135	3292	70	twice by two methods that agree. Both bills as introduced: first prints, pending referral. No
+card1	text	135	3381	70	Anthropic document found names either bill.
+card2	text	135	110	70	SAFEGUARDS, BY LAW: CALIFORNIA, DEC. 2026
+card2	text	135	260	96	The essay says all frontier AI companies should be required to
+card2	text	135	375	96	grant embedded evaluators roughly employee-like access. The
+card2	text	135	490	96	bill, as introduced: a large frontier developer may not use or
+card2	text	135	605	96	release a frontier model "in a manner that could foreseeably affect
+card2	text	135	720	96	a third party" until an embedded evaluator has reported.
+card2	text	135	885	70	November 2026: Dario Amodei, Anthropic's chief executive, "We Must Pace the
+card2	text	135	972	70	Frontier, Part 2" (the date as the page prints it), its element 3, told in reported speech:
+card2	text	135	1073	80	Dario Amodei's essay says all frontier AI companies should be required to grant
+card2	text	135	1173	80	roughly employee-like access to embedded evaluators who can independently assess
+card2	text	135	1273	80	whether the company's safety practices and risk controls are adequate.
+card2	text	135	1423	70	Dec. 7, 2026: AB 1 as introduced, section 22757.12.7(b)(1)(A), as the bill would add it (set
+card2	text	135	1510	70	in type from the official print)
+card2	text	135	1609	74	(b) (1) (A) Except as otherwise specified by this chapter or required by state or federal
+card2	text	135	1706	74	law, a large frontier developer shall provide its assigned embedded evaluator with
+card2	text	135	1803	74	timely access to information, personnel, computing resources, facilities, and frontier
+card2	text	135	1900	74	models under the large frontier developer's control that is reasonably necessary to
+card2	text	135	1997	74	perform the evaluator's duties pursuant to this section, including by performing
+card2	text	135	2094	74	evaluations at the embedded evaluator's direction.
+card2	text	135	2231	70	AB 1 as introduced: section 22757.12.7(d)(4)
+card2	text	135	2330	74	(4) A large frontier developer shall not use or release a frontier model in a manner that
+card2	text	135	2427	74	could foreseeably affect a third party until an embedded evaluator has completed an
+card2	text	135	2524	74	evaluation and submitted a report pursuant to this subdivision.
+card2	text	135	2661	70	AB 1 as introduced: who may be an embedded evaluator from Dec. 1, 2027, section
+card2	text	135	2748	70	22757.11(i)(2)
+card2	text	135	2847	74	(2) Beginning December 1, 2027, an AI auditor registered with the Government
+card2	text	135	2944	74	Operations Agency.
+card2	text	135	3121	70	Marked: "embedded evaluator(s)", the bar's clause on a third party, and "AI auditor
+card2	text	135	3210	70	registered". The essay's sentence goes on ("and verify that they operate as described").
+card2	text	135	3299	70	The bill is a first print, as introduced, pending referral.
+card3	text	135	110	70	SAFEGUARDS, BY LAW: CALIFORNIA, DEC. 2026
+card3	text	135	260	80	August 2026: an Assembly analysis of the AI auditor bill printed Anthropic's
+card3	text	135	352	80	words in support. December 2026: the same author's new bill, as introduced,
+card3	text	135	444	80	would draw its embedded evaluators from registered AI auditors from Dec. 1,
+card3	text	135	536	80	2027.
+card3	text	135	668	70	Apr.-Sept. 2026
+card3	text	735	668	70	Anthropic's California lobbying reports for April to June and for July to
+card3	text	735	752	70	September 2026 name AB 1405; the second also names the subject
+card3	text	735	836	70	"Independent Evaluations/ Audits".
+card3	text	735	922	70	The State's lobbying data. A report prints no position.
+card3	text	135	1020	70	Aug. 25, 2026
+card3	text	735	1020	70	Anthropic on AB 1405's support list (Senate floor analysis: "SUPPORT:
+card3	text	735	1104	70	(Verified 8/25/26)")
+card3	text	135	1198	100	Aug. 30, 2026
+card3	text	135	1318	70	Assembly floor analysis of
+card3	text	135	1402	70	AB 1405 (Assembly
+card3	text	135	1486	70	Member Bauer-Kahan), a
+card3	text	135	1570	70	bill on AI auditors; it prints
+card3	text	135	1654	70	no date: Aug. 30, 2026 is
+card3	text	135	1738	70	the Legislature's table date;
+card3	text	135	1822	70	rendered from its file
+card3	crop	1065	1208	1224	card3_floor_analysis_20260830_anthropic.png
+card3	text	135	2472	70	Sept. 9, 2026
+card3	text	735	2472	70	AB 1405 approved: Chapter 178, a State registry of AI auditors
+card3	text	135	2570	70	Dec. 7, 2026
+card3	text	735	2570	70	AB 1 as introduced, by the same author: from Dec. 1, 2027, an
+card3	text	735	2654	70	embedded evaluator, assigned by the State, is an AI auditor registered
+card3	text	735	2738	70	with the Government Operations Agency (section 22757.11(i)(2))
+card3	text	135	2832	72	Two terms, counted in each whole print: AB 1405 as chaptered, AB 1 as introduced
+card3	text	135	2924	72	"AI auditor", AB 1405
+card3	text	2185	2918	84	58
+card3	text	135	3046	72	"embedded evaluator", AB 1405
+card3	text	1323	3040	84	0
+card3	text	135	3168	72	"embedded evaluator", AB 1
+card3	text	2635	3162	84	88
+card3	text	135	3290	76	No Anthropic document found names AB 1.
+card3	text	135	3441	70	Anthropic's paragraph is shown whole. Long printed lines shown in two parts. AB 1 is a first
+card3	text	135	3530	70	print, pending referral.
+card4	text	135	110	70	SAFEGUARDS, BY LAW: CALIFORNIA, DEC. 2026
+card4	text	135	260	98	Of the five things the essay asks, the Assembly bill as introduced
+card4	text	135	377	98	holds two as asked and two more in part.
+card4	text	1575	534	78	AB 1
+card4	text	2255	534	78	SB 27
+card4	text	1575	629	70	Bauer-Kahan
+card4	text	2255	629	70	Becker
+card4	text	135	629	70	The essay's five elements
+card4	text	135	789	74	1. Risk assessments, incidents disclosed
+card4	text	1705	797	70	in part
+card4	text	2385	797	70	in part
+card4	text	135	935	74	2. Testing, and a power to block
+card4	text	1705	943	70	as asked
+card4	text	2385	943	70	not
+card4	text	135	1081	74	3. Embedded evaluators with access
+card4	text	1705	1089	70	as asked
+card4	text	2385	1089	70	not
+card4	text	135	1227	74	4. A speed limit
+card4	text	1705	1235	70	not
+card4	text	2385	1235	70	in part
+card4	text	135	1373	74	5. Pacing the frontier
+card4	text	1705	1381	70	in part
+card4	text	2385	1381	70	in part
+card4	text	1575	1499	70	2 as asked,
+card4	text	1575	1574	70	2 in part, 1 not
+card4	text	2255	1499	70	0 as asked,
+card4	text	2255	1574	70	3 in part, 2 not
+card4	text	135	1664	70	The stricter of two readers is drawn; they read apart and differ on one of these ten cells
+card4	text	135	1753	70	(SB 27, element 2: not, or in part). Both bills are first prints, as introduced, with blanks left in
+card4	text	135	1842	70	them.
+card4	text	135	2021	76	What cuts the other way: the same bill, as introduced, would undo at least three
+card4	text	135	2116	76	changes that Anthropic proposed to California in 2024 and that the 2025 law
+card4	text	135	2211	76	made (one by leaving a thing out, two by changing one).
+card4	text	195	2326	70	Time to report a safety incident: 15 days in the 2025 law, the time the letter asked for; 24
+card4	text	195	2413	70	hours in the bill.
+card4	text	195	2514	70	Contractors as whistleblowers: left out of the 2025 law, as the letter asked; written into
+card4	text	195	2601	70	the bill.
+card4	text	195	2702	70	Enforcement before any harm: the letter proposed it be limited to honesty; the bill fines
+card4	text	195	2789	70	any failure to comply.
+card4	text	195	2890	70	A fourth, not in the number (both readers: a reader could differ): a new State body. The
+card4	text	195	2977	70	2024 bill's division is not in the 2025 law, as the letter asked; the bill sets up a California
+card4	text	195	3064	70	Frontier AI Preparedness Center.
+card4	text	135	3185	76	No Anthropic document found names either bill.
+card4	text	135	3350	70	Bills as introduced Dec. 7, 2026, first prints, pending referral. Elements: Dario Amodei, "We
+card4	text	135	3439	70	Must Pace the Frontier, Part 2" (November 2026). The letter: Anthropic's letter on SB 1047,
+card4	text	135	3528	70	July 23, 2024.
