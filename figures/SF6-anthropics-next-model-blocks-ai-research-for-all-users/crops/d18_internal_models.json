@@ -1,0 +1,22 @@
+{
+ "source": "body.html",
+ "source_sha256": "5b305a6c1b8b9bd4e36080be3a810126594ccbc5fd652d19e4c3d766db2fac94",
+ "viewport_css_px": 760,
+ "scale": 3,
+ "serif_css": true,
+ "mark": "Our internal research models do not have these limits",
+ "context": "But we think it’s the right thing to do for safety, and an important way to reduce the risks of accelerating AI development. Our internal research models do not have these limits, for reasons I explain below.",
+ "marked": "Our internal research models do not have these limits",
+ "clip_css_px": {
+  "x": 18,
+  "y": 1135.78125,
+  "w": 724,
+  "h": 96
+ },
+ "crop_size": [
+  2172,
+  288
+ ],
+ "scripts_removed": true,
+ "network": "refused"
+}

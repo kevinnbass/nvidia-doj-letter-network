@@ -1,0 +1,22 @@
+{
+ "source": "body.html",
+ "source_sha256": "5b305a6c1b8b9bd4e36080be3a810126594ccbc5fd652d19e4c3d766db2fac94",
+ "viewport_css_px": 760,
+ "scale": 3,
+ "serif_css": true,
+ "mark": "we’ll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes",
+ "context": "Starting with our next Opus model, we’ll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes.",
+ "marked": "we’ll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes",
+ "clip_css_px": {
+  "x": 18,
+  "y": 2583.34375,
+  "w": 724,
+  "h": 67.5
+ },
+ "crop_size": [
+  2172,
+  203
+ ],
+ "scripts_removed": true,
+ "network": "refused"
+}

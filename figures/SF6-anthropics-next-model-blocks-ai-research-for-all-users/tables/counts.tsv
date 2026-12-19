@@ -1,0 +1,4 @@
+measure	value	source
+areas of LLM work the next Opus model blocks	5	areas.tsv; the list in Q1 split at its commas and "and"
+sentences of the page quoted on the card, whole or by their marked words	6	quotes.tsv: Q1, Q2, Q3, Q4, Q5, Q17
+crops of the page on the card	3	quotes.tsv rows with crop
