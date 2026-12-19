@@ -1,0 +1,176 @@
+{
+ "versions": 15,
+ "up_versions": 7,
+ "ct_versions": 8,
+ "captures_counted_once": 1,
+ "with_competing": 8,
+ "with_training": 15,
+ "with_either": 15,
+ "with_research": 0,
+ "live_with_research": 0,
+ "control_terms_found_dec18": 9,
+ "control_pretraining_count_dec18": 4,
+ "changes_training": 6,
+ "changes_competing": 3,
+ "first_year": "2023",
+ "customers_40m": "40 million",
+ "customers_100k": "11,900",
+ "up_names": [
+  "Acceptable Use Policy",
+  "Usage Policy"
+ ],
+ "up_first_name": "Acceptable Use Policy",
+ "pct_violation": "5% to 7%",
+ "marks": [
+  {
+   "version": "UP 2023-07-08",
+   "doc": "UP",
+   "date": "2023-07-08",
+   "c1": false,
+   "c2": true,
+   "research": false,
+   "c1_changed": false,
+   "c2_changed": false
+  },
+  {
+   "version": "UP 2023-09-15",
+   "doc": "UP",
+   "date": "2023-09-15",
+   "c1": false,
+   "c2": true,
+   "research": false,
+   "c1_changed": false,
+   "c2_changed": false
+  },
+  {
+   "version": "UP 2024-06-06",
+   "doc": "UP",
+   "date": "2024-06-06",
+   "c1": false,
+   "c2": true,
+   "research": false,
+   "c1_changed": false,
+   "c2_changed": true
+  },
+  {
+   "version": "UP 2024-06-26",
+   "doc": "UP",
+   "date": "2024-06-26",
+   "c1": false,
+   "c2": true,
+   "research": false,
+   "c1_changed": false,
+   "c2_changed": false
+  },
+  {
+   "version": "UP 2025-09-15",
+   "doc": "UP",
+   "date": "2025-09-15",
+   "c1": false,
+   "c2": true,
+   "research": false,
+   "c1_changed": false,
+   "c2_changed": true
+  },
+  {
+   "version": "UP 2026-11-12",
+   "doc": "UP",
+   "date": "2026-11-12",
+   "c1": false,
+   "c2": true,
+   "research": false,
+   "c1_changed": false,
+   "c2_changed": true
+  },
+  {
+   "version": "UP 2026-12-08",
+   "doc": "UP",
+   "date": "2026-12-08",
+   "c1": false,
+   "c2": true,
+   "research": false,
+   "c1_changed": false,
+   "c2_changed": false
+  },
+  {
+   "version": "CT console 2023-06-09",
+   "doc": "CT",
+   "date": "2023-06-09",
+   "c1": true,
+   "c2": true,
+   "research": false,
+   "c1_changed": false,
+   "c2_changed": false
+  },
+  {
+   "version": "CT console v4.0 2023-09-06",
+   "doc": "CT",
+   "date": "2023-09-06",
+   "c1": true,
+   "c2": true,
+   "research": false,
+   "c1_changed": true,
+   "c2_changed": true
+  },
+  {
+   "version": "CT 2024-01-03",
+   "doc": "CT",
+   "date": "2024-01-03",
+   "c1": true,
+   "c2": true,
+   "research": false,
+   "c1_changed": true,
+   "c2_changed": true
+  },
+  {
+   "version": "CT 2024-03-04",
+   "doc": "CT",
+   "date": "2024-03-04",
+   "c1": true,
+   "c2": true,
+   "research": false,
+   "c1_changed": false,
+   "c2_changed": false
+  },
+  {
+   "version": "CT 2024-05-01",
+   "doc": "CT",
+   "date": "2024-05-01",
+   "c1": true,
+   "c2": true,
+   "research": false,
+   "c1_changed": false,
+   "c2_changed": false
+  },
+  {
+   "version": "CT 2024-05-14",
+   "doc": "CT",
+   "date": "2024-05-14",
+   "c1": true,
+   "c2": true,
+   "research": false,
+   "c1_changed": false,
+   "c2_changed": false
+  },
+  {
+   "version": "CT 2025-02-24",
+   "doc": "CT",
+   "date": "2025-02-24",
+   "c1": true,
+   "c2": true,
+   "research": false,
+   "c1_changed": true,
+   "c2_changed": true
+  },
+  {
+   "version": "CT 2025-06-17",
+   "doc": "CT",
+   "date": "2025-06-17",
+   "c1": true,
+   "c2": true,
+   "research": false,
+   "c1_changed": false,
+   "c2_changed": false
+  }
+ ]
+}

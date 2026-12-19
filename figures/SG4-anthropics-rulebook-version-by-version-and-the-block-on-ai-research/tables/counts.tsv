@@ -1,0 +1,20 @@
+count	value	computed_from
+versions	15	build/derive.py over tables/versions.tsv and tables/clauses.tsv
+up_versions	7	build/derive.py over tables/versions.tsv and tables/clauses.tsv
+ct_versions	8	build/derive.py over tables/versions.tsv and tables/clauses.tsv
+captures_counted_once	1	build/derive.py over tables/versions.tsv and tables/clauses.tsv
+with_competing	8	build/derive.py over tables/versions.tsv and tables/clauses.tsv
+with_training	15	build/derive.py over tables/versions.tsv and tables/clauses.tsv
+with_either	15	build/derive.py over tables/versions.tsv and tables/clauses.tsv
+with_research	0	build/derive.py over tables/versions.tsv and tables/clauses.tsv
+live_with_research	0	build/derive.py over tables/versions.tsv and tables/clauses.tsv
+control_terms_found_dec18	9	build/derive.py over tables/versions.tsv and tables/clauses.tsv
+control_pretraining_count_dec18	4	build/derive.py over tables/versions.tsv and tables/clauses.tsv
+changes_training	6	build/derive.py over tables/versions.tsv and tables/clauses.tsv
+changes_competing	3	build/derive.py over tables/versions.tsv and tables/clauses.tsv
+first_year	2023	build/derive.py over tables/versions.tsv and tables/clauses.tsv
+customers_40m	40 million	build/derive.py over tables/versions.tsv and tables/clauses.tsv
+customers_100k	11,900	build/derive.py over tables/versions.tsv and tables/clauses.tsv
+up_names	['Acceptable Use Policy', 'Usage Policy']	build/derive.py over tables/versions.tsv and tables/clauses.tsv
+up_first_name	Acceptable Use Policy	build/derive.py over tables/versions.tsv and tables/clauses.tsv
+pct_violation	5% to 7%	build/derive.py over tables/versions.tsv and tables/clauses.tsv

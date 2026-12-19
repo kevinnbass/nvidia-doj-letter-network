@@ -1,0 +1,79 @@
+document	version	effective_as_printed	clause	status	wording_word_for_word
+Usage Policy	UP 2023-07-08	July 8, 2023	competing	first held	none in text
+Usage Policy	UP 2023-07-08	July 8, 2023	training on outputs	first held	Utilize prompts and results to train an AI model (e.g., “model scraping”)
+Usage Policy	UP 2023-07-08	July 8, 2023	AI research (search)	0 lines on AI research; raw term counts 	none in text
+Usage Policy	UP 2023-07-08	July 8, 2023	competing	same	none in text
+Usage Policy	UP 2023-07-08	July 8, 2023	training on outputs	same	Utilize prompts and results to train an AI model (e.g., “model scraping”)
+Usage Policy	UP 2023-07-08	July 8, 2023	AI research (search)	0 lines on AI research; raw term counts 	none in text
+Usage Policy	UP 2023-09-15	Sep 15, 2023	competing	same	none in text
+Usage Policy	UP 2023-09-15	Sep 15, 2023	training on outputs	same	Utilize prompts and results to train an AI model (e.g., “model scraping”)
+Usage Policy	UP 2023-09-15	Sep 15, 2023	AI research (search)	0 lines on AI research; raw term counts 	none in text
+Usage Policy	UP 2024-06-06	Jun 6, 2024	competing	same	none in text
+Usage Policy	UP 2024-06-06	Jun 6, 2024	training on outputs	CHANGED	Unauthorized utilization of prompts and completions to train an AI model (e.g., “model scraping”)
+Usage Policy	UP 2024-06-06	Jun 6, 2024	AI research (search)	0 lines on AI research; raw term counts 	none in text
+Usage Policy	UP 2024-06-26	Jun 26, 2024	competing	same	none in text
+Usage Policy	UP 2024-06-26	Jun 26, 2024	training on outputs	same	Unauthorized utilization of prompts and completions to train an AI model (e.g., “model scraping”)
+Usage Policy	UP 2024-06-26	Jun 26, 2024	AI research (search)	0 lines on AI research; raw term counts 	none in text
+Usage Policy	UP 2025-09-15	Sep 15, 2025	competing	same	none in text
+Usage Policy	UP 2025-09-15	Sep 15, 2025	training on outputs	CHANGED	Utilization of inputs and outputs to train an AI model (e.g., “model scraping” or “model distillation”) without prior authorization from Anthropic
+Usage Policy	UP 2025-09-15	Sep 15, 2025	AI research (search)	0 lines on AI research; raw term counts 	none in text
+Usage Policy	UP 2026-11-12	Nov 12, 2026	competing	same	none in text
+Usage Policy	UP 2026-11-12	Nov 12, 2026	training on outputs	CHANGED	Use outputs to train an AI model (e.g., “model scraping” or “model distillation”) without prior authorization from Anthropic
+Usage Policy	UP 2026-11-12	Nov 12, 2026	AI research (search)	0 lines on AI research; raw term counts 	none in text
+Usage Policy	UP 2026-12-08	Dec 8, 2026	competing	same	none in text
+Usage Policy	UP 2026-12-08	Dec 8, 2026	training on outputs	same	Use outputs to train an AI model (e.g., “model scraping” or “model distillation”) without prior authorization from Anthropic
+Usage Policy	UP 2026-12-08	Dec 8, 2026	AI research (search)	0 lines on AI research; raw term counts 	none in text
+Usage Policy	live	Dec 8, 2026	competing	live page: same as last version	none in text
+Usage Policy	live	Dec 8, 2026	training on outputs	live page: same as last version	Use outputs to train an AI model (e.g., “model scraping” or “model distillation”) without prior authorization from Anthropic
+Usage Policy	live	Dec 8, 2026	AI research (search)	0 lines on AI research; raw term counts 	none in text
+Commercial Terms	CT console 2023-06-09	not printed on the capture	competing	first held	To develop any products or services that compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models.
+Commercial Terms	CT console 2023-06-09	not printed on the capture	training on outputs	first held	To develop any products or services that compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models.
+Commercial Terms	CT console 2023-06-09	not printed on the capture	AI research (search)	0 lines on AI research; raw term counts 	none in text
+Commercial Terms	CT console v4.0 2023-09-06	September 6, 2023	competing	CHANGED	To develop any products or services that supplant or compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models.
+Commercial Terms	CT console v4.0 2023-09-06	September 6, 2023	training on outputs	CHANGED	To develop any products or services that supplant or compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models.
+Commercial Terms	CT console v4.0 2023-09-06	September 6, 2023	AI research (search)	0 lines on AI research; raw term counts 	none in text
+Commercial Terms	CT 2024-01-03	Jan 3, 2024	competing	CHANGED	Customer may not and must not attempt to (a) access the Services to build a competing product or service, including to train competing AI models except as expressly approved by Anthropic;
+Commercial Terms	CT 2024-01-03	Jan 3, 2024	training on outputs	CHANGED	Customer may not and must not attempt to (a) access the Services to build a competing product or service, including to train competing AI models except as expressly approved by Anthropic;
+Commercial Terms	CT 2024-01-03	Jan 3, 2024	AI research (search)	0 lines on AI research; raw term counts 	none in text
+Commercial Terms	CT 2024-03-04	Mar 4, 2024	competing	same	Customer may not and must not attempt to (a) access the Services to build a competing product or service, including to train competing AI models except as expressly approved by Anthropic;
+Commercial Terms	CT 2024-03-04	Mar 4, 2024	training on outputs	same	Customer may not and must not attempt to (a) access the Services to build a competing product or service, including to train competing AI models except as expressly approved by Anthropic;
+Commercial Terms	CT 2024-03-04	Mar 4, 2024	AI research (search)	0 lines on AI research; raw term counts 	none in text
+Commercial Terms	CT 2024-05-01	May 1, 2024	competing	same	Customer may not and must not attempt to (a) access the Services to build a competing product or service, including to train competing AI models except as expressly approved by Anthropic;
+Commercial Terms	CT 2024-05-01	May 1, 2024	training on outputs	same	Customer may not and must not attempt to (a) access the Services to build a competing product or service, including to train competing AI models except as expressly approved by Anthropic;
+Commercial Terms	CT 2024-05-01	May 1, 2024	AI research (search)	0 lines on AI research; raw term counts 	none in text
+Commercial Terms	CT 2024-05-14	May 14, 2024	competing	same	Customer may not and must not attempt to (a) access the Services to build a competing product or service, including to train competing AI models except as expressly approved by Anthropic;
+Commercial Terms	CT 2024-05-14	May 14, 2024	training on outputs	same	Customer may not and must not attempt to (a) access the Services to build a competing product or service, including to train competing AI models except as expressly approved by Anthropic;
+Commercial Terms	CT 2024-05-14	May 14, 2024	AI research (search)	0 lines on AI research; raw term counts 	none in text
+Commercial Terms	CT 2025-02-24	Feb 24, 2025	competing	CHANGED	Customer may not and must not attempt to (a) access the Services to build a competing product or service, including to train competing AI models or resell the Services except as expressly approved by Anthropic;
+Commercial Terms	CT 2025-02-24	Feb 24, 2025	training on outputs	CHANGED	Customer may not and must not attempt to (a) access the Services to build a competing product or service, including to train competing AI models or resell the Services except as expressly approved by Anthropic;
+Commercial Terms	CT 2025-02-24	Feb 24, 2025	AI research (search)	0 lines on AI research; raw term counts 	none in text
+Commercial Terms	CT 2025-06-17	Jun 17, 2025	competing	same	Customer may not and must not attempt to (a) access the Services to build a competing product or service, including to train competing AI models or resell the Services except as expressly approved by Anthropic;
+Commercial Terms	CT 2025-06-17	Jun 17, 2025	training on outputs	same	Customer may not and must not attempt to (a) access the Services to build a competing product or service, including to train competing AI models or resell the Services except as expressly approved by Anthropic;
+Commercial Terms	CT 2025-06-17	Jun 17, 2025	AI research (search)	0 lines on AI research; raw term counts 	none in text
+Commercial Terms	live	Jun 17, 2025	competing	live page: same as last version	Customer may not and must not attempt to (a) access the Services to build a competing product or service, including to train competing AI models or resell the Services except as expressly approved by Anthropic;
+Commercial Terms	live	Jun 17, 2025	training on outputs	live page: same as last version	Customer may not and must not attempt to (a) access the Services to build a competing product or service, including to train competing AI models or resell the Services except as expressly approved by Anthropic;
+Commercial Terms	live	Jun 17, 2025	AI research (search)	0 lines on AI research; raw term counts 	none in text
+Consumer Terms (side line, not counted)	CON 2024-02-03	Feb 3, 2024	competing	first held	To develop any products or services that compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models.
+Consumer Terms (side line, not counted)	CON 2024-02-03	Feb 3, 2024	training on outputs	first held	To develop any products or services that compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models.
+Consumer Terms (side line, not counted)	CON 2024-02-03	Feb 3, 2024	AI research (search)	0 lines on AI research; raw term counts 	none in text
+Consumer Terms (side line, not counted)	CON 2024-04-15	Apr 15, 2024	competing	same	To develop any products or services that compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models.
+Consumer Terms (side line, not counted)	CON 2024-04-15	Apr 15, 2024	training on outputs	same	To develop any products or services that compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models.
+Consumer Terms (side line, not counted)	CON 2024-04-15	Apr 15, 2024	AI research (search)	0 lines on AI research; raw term counts 	none in text
+Consumer Terms (side line, not counted)	CON 2024-05-01	May 1, 2024	competing	same	To develop any products or services that compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models.
+Consumer Terms (side line, not counted)	CON 2024-05-01	May 1, 2024	training on outputs	same	To develop any products or services that compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models.
+Consumer Terms (side line, not counted)	CON 2024-05-01	May 1, 2024	AI research (search)	0 lines on AI research; raw term counts 	none in text
+Consumer Terms (side line, not counted)	CON 2024-06-13	Jun 13, 2024	competing	same	To develop any products or services that compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models.
+Consumer Terms (side line, not counted)	CON 2024-06-13	Jun 13, 2024	training on outputs	same	To develop any products or services that compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models.
+Consumer Terms (side line, not counted)	CON 2024-06-13	Jun 13, 2024	AI research (search)	0 lines on AI research; raw term counts 	none in text
+Consumer Terms (side line, not counted)	CON 2025-02-19	Feb 19, 2025	competing	CHANGED	To develop any products or services that compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models or resell the Services.
+Consumer Terms (side line, not counted)	CON 2025-02-19	Feb 19, 2025	training on outputs	CHANGED	To develop any products or services that compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models or resell the Services.
+Consumer Terms (side line, not counted)	CON 2025-02-19	Feb 19, 2025	AI research (search)	0 lines on AI research; raw term counts 	none in text
+Consumer Terms (side line, not counted)	CON 2025-04-15	Apr 15, 2025	competing	same	To develop any products or services that compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models or resell the Services.
+Consumer Terms (side line, not counted)	CON 2025-04-15	Apr 15, 2025	training on outputs	same	To develop any products or services that compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models or resell the Services.
+Consumer Terms (side line, not counted)	CON 2025-04-15	Apr 15, 2025	AI research (search)	0 lines on AI research; raw term counts 	none in text
+Consumer Terms (side line, not counted)	CON 2025-05-01	May 1, 2025	competing	same	To develop any products or services that compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models or resell the Services.
+Consumer Terms (side line, not counted)	CON 2025-05-01	May 1, 2025	training on outputs	same	To develop any products or services that compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models or resell the Services.
+Consumer Terms (side line, not counted)	CON 2025-05-01	May 1, 2025	AI research (search)	0 lines on AI research; raw term counts 	none in text
+Consumer Terms (side line, not counted)	CON 2025-10-08	Oct 8, 2025	competing	same	To develop any products or services that compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models or resell the Services.
+Consumer Terms (side line, not counted)	CON 2025-10-08	Oct 8, 2025	training on outputs	same	To develop any products or services that compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models or resell the Services.
+Consumer Terms (side line, not counted)	CON 2025-10-08	Oct 8, 2025	AI research (search)	0 lines on AI research; raw term counts 	none in text

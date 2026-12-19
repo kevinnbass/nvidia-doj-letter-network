@@ -1,0 +1,14 @@
+id	quote	source	where_kept
+Q1	Utilize prompts and results to train an AI model (e.g., “model scraping”).	wb_console_aup_20230711.txt	outside (record/third_party_pages.tsv)
+Q2	Utilization of inputs and outputs to train an AI model (e.g., “model scraping” or “model distillation”) without prior authorization from Anthropic	aup_v20250915_archive/spans.txt	outside
+Q3	Starting with our next Opus model, we’ll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes.	dec18/text.txt	outside
+Q4	The blocks will apply to all users by default	dec18/text.txt	outside
+Q5	in June, we launched a safeguard that weakened Claude’s responses without telling users when it affected their requests.	dec18/text.txt	outside
+Q6	We went with invisible safeguards for this reason—and that was the wrong tradeoff.	x/2064949876463645026.json	outside
+Q7	encountering a block does not by itself indicate a violation of the Usage Policy	aup_v20261112_archive/text.txt	outside
+Q8	approximately 40 million customers, each with less than $100,000 of revenue on a TTM basis	pages/sec_424b4_anthropic_pp148-151.txt	in this repository
+Q9	approximately 5% to 7% of our revenue for the nine months ended September 30, 2026	pages/sec_424b4_anthropic_pp148-151.txt	in this repository
+Q10	To develop any products or services that compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models.	wb_console_terms_20230609.html	outside
+Q11	we will block research on pretraining	dec18/text.txt	outside
+Q12	Customer may not and must not attempt to (a) access the Services to build a competing product or service, including to train competing AI models except as expressly approved by Anthropic	ct_v20240103_archive/text.txt	outside
+Q13	Use outputs to train an AI model (e.g., “model scraping” or “model distillation”) without prior authorization from Anthropic	aup_v20261112_archive/text.txt	outside
