@@ -1,0 +1,22 @@
+{
+ "crop": "c2_b_source",
+ "card": 2,
+ "label": "(b) Senate Rules Committee, Office of Senate Floor Analyses, third reading, of the print amended May 23, 2025; PDF page {p} of the rendering",
+ "source_file": "pages/california/sb53/ANALYSIS__2025-05-23__Sen_Floor_Analyses__id_387496.docx",
+ "source_sha256": "02a8418f050a5a420bfbf77e66d26bb8dcd4cf47cd1f06c59b874ba0d8545e70",
+ "rendering_sha256": "ddc845ed2d00217bc8e77fcc167b50c77691e59946f035bdf50efddf9e619d27",
+ "page_of_rendering": 1,
+ "printed_lines": 3,
+ "passage": "SOURCE: Economic Security California Action Encode Secure AI Project",
+ "marked": [
+  "Economic Security California Action",
+  "Encode",
+  "Secure AI Project"
+ ],
+ "long_lines_in_two_parts": false,
+ "x_height_px_as_cut": 27,
+ "how_cut": "the Legislature's .docx file as filed, rendered unchanged to PDF by LibreOffice headless, then pdftoppm at 300 dpi; ONE rectangle of the rendered page holding the passage's printed lines, as printed, on the page's own ground; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "c2_b_source.png",
+ "width_px": 1197,
+ "height_px": 232
+}

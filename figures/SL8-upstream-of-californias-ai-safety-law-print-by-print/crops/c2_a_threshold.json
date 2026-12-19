@@ -1,0 +1,21 @@
+{
+ "crop": "c2_a_threshold",
+ "card": 2,
+ "label": "(a) Assembly Committee on Privacy and Consumer Protection, analysis for the hearing of July 16, 2025, of the print amended July 8, 2025; PDF page {p} of the rendering",
+ "source_file": "pages/california/sb53/ANALYSIS__2025-07-08__Assembly_Privacy_and_Consumer_Protection__id_390544.docx",
+ "source_sha256": "71403ba9e2cfcf85943ec947523b89bccc325f5fc2923b10acf45ef6ef4acf21",
+ "rendering_sha256": "a1daf7b5599004263d7b3eca0de89fb380827bc7e123707fa942c4217f64bc39",
+ "page_of_rendering": 26,
+ "printed_lines": 4,
+ "passage": "In response to these concerns, the author has agreed to amendments that add a second threshold to better define the intended scope. Under the amendments, a “large developer” must also have annual gross revenues exceeding $100,000,000, a threshold recently referenced by Anthropic in its description of their transparency framework.",
+ "marked": [
+  "the author has agreed to amendments",
+  "a threshold recently referenced by Anthropic in its description of their transparency framework"
+ ],
+ "long_lines_in_two_parts": true,
+ "x_height_px_as_cut": 23,
+ "how_cut": "the Legislature's .docx file as filed, rendered unchanged to PDF by LibreOffice headless, then pdftoppm at 300 dpi; the passage's printed lines, each cut ONCE in two at the word gap that makes the wider part narrowest (a line too long to read at 390 px), the parts in the order printed; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "c2_a_threshold.png",
+ "width_px": 1040,
+ "height_px": 492
+}

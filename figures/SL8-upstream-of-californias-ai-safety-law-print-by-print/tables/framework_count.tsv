@@ -1,0 +1,10 @@
+measure	count	points
+drawn verdict: IN THE LAW	8	II.A II.B II.C.2 II.C.3 III.A.1 III.A.2 IV.A IV.B
+drawn verdict: IN THE LAW IN PART	7	I.A I.B II.C.1 II.C.5 II.C.7 III.A.3 III.B
+drawn verdict: NOT IN THE LAW	3	II.C.4 II.C.6 IV.C
+drawn verdict: THE LAW GOES ANOTHER WAY	0	
+held, first standing in the print dated 2025-02-27 (P02)	2	II.B II.C.5
+held, first standing in the print dated 2025-07-08 (P05)	7	II.A II.C.2 II.C.7 III.A.1 III.A.2 III.B IV.B
+held, first standing in the print dated 2025-07-17 (P06)	3	I.A I.B IV.A
+held, first standing in the print dated 2025-09-05 (P08)	3	II.C.1 II.C.3 III.A.3
+points where the two readers differ	3	II.C.3 II.C.6 III.A.3

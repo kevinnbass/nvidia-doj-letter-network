@@ -1,0 +1,131 @@
+card	kind	x	y	size	text
+card1	text	135	110	70	CALIFORNIA'S AI SAFETY LAW, PRINT BY PRINT
+card1	text	135	250	100	July 7, 2025: Anthropic posts a two-page framework for an AI
+card1	text	135	358	100	law. July 8: California's bill is amended. 7 of the framework's
+card1	text	135	466	100	18 points first stand in that print.
+card1	text	181	600	170	15 of 18
+card1	text	902	624	70	of the framework's points are in the law as signed, 8 whole
+card1	text	902	701	70	and 7 in part. Each square below is one point.
+card1	text	1850	833	70	Framework points
+card1	text	1850	907	70	first here
+card1	text	2450	833	70	Law's
+card1	text	2450	907	70	sentences
+card1	text	2450	981	70	first here
+card1	text	135	1085	70	Jan. 7
+card1	text	525	1085	70	The bill is introduced
+card1	bar	2450	1103	0	P01:law units first here=0
+card1	text	2450	1083	70	0
+card1	text	135	1169	70	Feb. 27
+card1	text	525	1169	70	Print amended in the Senate
+card1	squares	1850	1173	2	P02:framework points first here=2
+card1	text	2000	1167	70	2
+card1	bar	2450	1187	70	P02:law units first here=35
+card1	text	2536	1167	70	35
+card1	text	135	1253	70	Mar. 27
+card1	text	525	1253	70	Print amended in the Senate
+card1	bar	2450	1271	4	P03:law units first here=2
+card1	text	2470	1251	70	2
+card1	text	135	1337	70	May 23
+card1	text	525	1337	70	Print amended in the Senate
+card1	bar	2450	1355	8	P04:law units first here=4
+card1	text	2474	1335	70	4
+card1	text	135	1421	70	June 17
+card1	text	525	1421	70	The Governor's working group
+card1	text	525	1495	70	publishes its report; it holds 8 or 9 of
+card1	text	525	1569	70	the 18 points (two readers), 4 of them
+card1	text	525	1643	70	among the 7 that first stand on July 8
+card1	text	135	1727	70	July 7
+card1	text	525	1727	70	Anthropic posts a two-page framework
+card1	text	525	1801	70	for a transparency law: 18 points
+card1	text	135	1885	70	July 8
+card1	text	525	1885	70	Print amended in the Assembly
+card1	squares	1850	1889	7	P05:framework points first here=7
+card1	text	2350	1883	70	7
+card1	bar	2450	1903	72	P05:law units first here=36
+card1	text	2538	1883	70	36
+card1	text	135	1969	70	July 16
+card1	text	525	1969	70	An Assembly committee's analysis: the
+card1	text	525	2043	70	author agreed to add a revenue line, "a
+card1	text	525	2117	70	threshold recently referenced by
+card1	text	525	2191	70	Anthropic"
+card1	text	135	2275	70	July 17
+card1	text	525	2275	70	Print amended in the Assembly; the
+card1	text	525	2349	70	revenue line first stands here
+card1	squares	1850	2279	3	P06:framework points first here=3
+card1	text	2070	2273	70	3
+card1	bar	2450	2293	16	P06:law units first here=8
+card1	text	2482	2273	70	8
+card1	text	135	2433	70	Sept. 2
+card1	text	525	2433	70	Print amended in the Assembly
+card1	bar	2450	2451	0	P07:law units first here=0
+card1	text	2450	2431	70	0
+card1	text	135	2517	70	Sept. 5
+card1	text	525	2517	70	Print amended in the Assembly
+card1	squares	1850	2521	3	P08:framework points first here=3
+card1	text	2070	2515	70	3
+card1	bar	2450	2535	245	P08:law units first here=122
+card1	text	2711	2515	70	122
+card1	text	135	2601	70	Sept. 8
+card1	text	525	2601	70	Anthropic endorses the bill
+card1	text	135	2685	70	Sept. 17
+card1	text	525	2685	70	Enrolled print
+card1	bar	2450	2703	0	P09:law units first here=0
+card1	text	2450	2683	70	0
+card1	text	135	2769	70	Sept. 29
+card1	text	525	2769	70	The Governor approves it; the chaptered
+card1	text	525	2843	70	print
+card1	bar	2450	2787	0	P10:law units first here=0
+card1	text	2450	2767	70	0
+card1	text	135	2949	70	Never
+card1	text	525	2949	70	Not in the law: a named responsible
+card1	text	525	3023	70	officer; a separate confirmation before
+card1	text	525	3097	70	deployment; a 30-day right to cure
+card1	squares	1850	2953	3	not in the law=3
+card1	text	2070	2947	70	3
+card1	text	135	3223	70	Dates as printed. A date shows order, not who wrote what. The framework's wording is not
+card1	text	135	3301	70	the law's: no run of six words is shared. Two readers matched the points by a fixed rule;
+card1	text	135	3379	70	the later print and the weaker verdict are drawn. Grey bars: the law's 207 sentences and
+card1	text	135	3457	70	numbered items, by first print. Prints: the Legislature's official files.
+card2	text	135	110	70	CALIFORNIA'S AI SAFETY LAW: THE LEGISLATURE'S ANALYSES
+card2	text	135	250	104	A California Assembly committee, on the bill's revenue line:
+card2	text	135	362	104	"a threshold recently referenced by Anthropic"
+card2	text	135	484	70	Three passages, as the committees' files print them. Shaded: the words this card is about.
+card2	text	135	594	70	(a) Assembly Committee on Privacy and Consumer Protection, analysis for the hearing
+card2	text	135	669	70	of July 16, 2025, of the print amended July 8, 2025; PDF page 26 of the rendering
+card2	crop	138	753	1791	c2_a_threshold|In response to these concerns, the author has agreed to amen|h=847
+card2	text	135	1621	72	The line first stands in the print of July 17, 2025: "annual gross revenues in excess
+card2	text	135	1700	72	of one hundred million dollars ($100,000,000)"; the print of July 8 does not hold it.
+card2	text	135	1813	70	(b) Senate Rules Committee, Office of Senate Floor Analyses, third reading, of the print
+card2	text	135	1888	70	amended May 23, 2025; PDF page 1 of the rendering
+card2	crop	138	1972	1756	c2_b_source|SOURCE: Economic Security California Action Encode Secure AI|h=340
+card2	text	135	2349	70	(c) The same Assembly committee analysis as (a), hearing of July 16, 2025; PDF page
+card2	text	135	2424	70	2 of the rendering
+card2	crop	138	2508	1774	c2_c_implement|This bill seeks to implement the recommendations of the Work|h=255
+card2	text	135	2802	70	The analyses are the Legislature's own .docx files, rendered to PDF unchanged; the
+card2	text	135	2880	70	footnote number in (a) is the analysis's own. (b): the same three names stand under
+card2	text	135	2958	70	SOURCE in the later Senate floor analysis that prints "Amended: 9/29/25". Long printed
+card2	text	135	3036	70	lines shown in two parts.
+card3	text	135	110	70	CALIFORNIA'S AI SAFETY LAW: POINT AND SENTENCE
+card3	text	135	250	104	The framework's point, and the bill's sentence.
+card3	text	135	372	70	Two of the 18 points, each above the print in which both readers find it first. Shaded: the
+card3	text	135	450	70	words compared.
+card3	text	135	560	70	Anthropic, "Proposed Frontier Model Transparency Framework", point IV.A, PDF page
+card3	text	135	635	70	2
+card3	crop	138	719	1469	c3_a_framework|Prohibit intentionally false or materially misleading statem|h=302
+card3	text	135	1038	70	California's bill (SB 53) as amended in the Assembly July 17, 2025, § 22757.12(e),
+card3	text	135	1113	70	rendered from the Legislature's official XML
+card3	crop	138	1197	1912	c3_a_bill|A large developer shall not make a materially false or misle|h=653
+card3	text	135	1889	70	Anthropic, "Proposed Frontier Model Transparency Framework", point IV.C, PDF page
+card3	text	135	1964	70	2
+card3	crop	138	2048	820	c3_b_framework|30-day right to cure|h=120
+card3	text	135	2185	70	California's bill (SB 53) as amended in the Assembly July 17, 2025, § 22757.16(a)(1)(B)(i),
+card3	text	135	2260	70	rendered from the Legislature's official XML
+card3	crop	138	2344	1840	c3_b_bill|If the violation is a first violation subject to a civil pen|h=639
+card3	text	135	2998	72	Gone from the print of Sept. 5, 2025; not in the law.
+card3	text	135	3111	70	The print of July 8 already holds a bar on a "materially false or misleading statement about
+card3	text	135	3189	70	catastrophic risk"; the words on the developer's own protocol ("its implementation of or
+card3	text	135	3267	70	compliance with its safety and security protocol") first stand on July 17: the point is drawn
+card3	text	135	3345	70	at July 17 by both readers. The framework is cut from its PDF as printed; the bill is
+card3	text	135	3423	70	rendered from the Legislature's official XML, which holds no page or line (set here one
+card3	text	135	3501	70	sentence to a line). The two say it in different words: a point is matched, not a sentence.
+card3	text	135	3579	70	Long printed lines shown in two parts.

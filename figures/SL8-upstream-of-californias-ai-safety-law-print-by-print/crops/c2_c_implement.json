@@ -1,0 +1,18 @@
+{
+ "crop": "c2_c_implement",
+ "card": 2,
+ "label": "(c) The same Assembly committee analysis as (a), hearing of July 16, 2025; PDF page {p} of the rendering",
+ "source_file": "pages/california/sb53/ANALYSIS__2025-07-08__Assembly_Privacy_and_Consumer_Protection__id_390544.docx",
+ "source_sha256": "71403ba9e2cfcf85943ec947523b89bccc325f5fc2923b10acf45ef6ef4acf21",
+ "rendering_sha256": "a1daf7b5599004263d7b3eca0de89fb380827bc7e123707fa942c4217f64bc39",
+ "page_of_rendering": 2,
+ "printed_lines": 1,
+ "passage": "This bill seeks to implement the recommendations of the Working Group Report.",
+ "marked": "seeks to implement the recommendations of the Working Group Report",
+ "long_lines_in_two_parts": true,
+ "x_height_px_as_cut": 23,
+ "how_cut": "the Legislature's .docx file as filed, rendered unchanged to PDF by LibreOffice headless, then pdftoppm at 300 dpi; the passage's printed lines, each cut ONCE in two at the word gap that makes the wider part narrowest (a line too long to read at 390 px), the parts in the order printed; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "c2_c_implement.png",
+ "width_px": 1030,
+ "height_px": 148
+}

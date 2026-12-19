@@ -1,0 +1,18 @@
+{
+ "crop": "c3_b_framework",
+ "card": 3,
+ "label": "Anthropic, \"Proposed Frontier Model Transparency Framework\", point IV.C, PDF page {p}",
+ "source_file": "https://assets.claude.com/19cc4bf9eb6a94f9762ac67368f3322cf82b09fe.pdf",
+ "source_sha256": "4020e85931c1a2f22f720d56416d2dcc99e112ced7d21272777d7ea2eeb83c66",
+ "rendering_sha256": "4020e85931c1a2f22f720d56416d2dcc99e112ced7d21272777d7ea2eeb83c66",
+ "page_of_rendering": 2,
+ "printed_lines": 1,
+ "passage": "30-day right to cure",
+ "marked": "30-day right to cure",
+ "long_lines_in_two_parts": false,
+ "x_height_px_as_cut": 24,
+ "how_cut": "the saved PDF as printed, rendered by pdftoppm at 300 dpi; ONE rectangle of the rendered page holding the passage's printed lines, as printed, on the page's own ground; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "c3_b_framework.png",
+ "width_px": 497,
+ "height_px": 73
+}

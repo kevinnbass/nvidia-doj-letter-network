@@ -1,0 +1,9 @@
+C0 chaptered units: 207; same texts as the record parse_sb53: True; same as the pack units_sb53.tsv (207 rows): True
+C0b processing instructions removed per print: P01 0, P02 13, P03 10, P04 60, P05 139, P06 133, P07 37, P08 514, P09 0, P10 0
+C1 chaptered vs itself: minimum share 1.000 (must be 1.000): PASS
+C2 chaptered shuffled: units >=90% = 0 (must be 0), median 0.000 (must be 0): PASS
+C3 S. 5856 against the chaptered print: median 0.000 (must be under 0.10): PASS
+C4 every chaptered unit has a first print (the chaptered print itself at most): True
+units: framework 20 (points 24), report 1103 (with citations kept 1041), SB 1047 enrolled 242, S. 5856 616
+inputs sha256: framework 4020e85931c1a2f22f720d56416d2dcc99e112ced7d21272777d7ea2eeb83c66 report 4f7bcf74c9b48f513670a9d695f1466c982388941e2186c603063bd92a9349ad sb1047 c6cfb763be5b92b3868ee7e821980e63d3e8e019ef225e674ed03b4d97f7985e s5856 6c61abb5f432ed269aec8397b0bf574c78ef20f7d19b858c0575a94ed06fe6be chaptered 20c44f4865db314fae2747d998189d47e70bf4cafb4add7be2294d0a73562b3c
+copies sha256: overlap.py bec09210ed91e780f4301b75ce9b94834874878419e73e3b36f6a9c95260d4d1

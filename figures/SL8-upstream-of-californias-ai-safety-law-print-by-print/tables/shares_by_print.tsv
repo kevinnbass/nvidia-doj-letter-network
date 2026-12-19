@@ -1,0 +1,58 @@
+print	date	kind	against	document_date	document_dated_before_the_print	print_units	the_same_words_ge90	mostly_50_90	partly_20_50	its_own_lt20	share_ge80	median_share_pct
+P01	2025-01-07	Introduced	framework	2025-07-07	no	1	0	0	0	1	0	0.0
+P01	2025-01-07	Introduced	report	2025-06-17	no	1	0	0	0	1	0	15.8
+P01	2025-01-07	Introduced	sb1047	2024-09-03	yes	1	0	0	0	1	0	0.0
+P01	2025-01-07	Introduced	control_s5856	later	no	1	0	0	0	1	0	0.0
+P02	2025-02-27	Amended Senate	framework	2025-07-07	no	62	0	0	0	62	0	0.0
+P02	2025-02-27	Amended Senate	report	2025-06-17	no	62	0	0	0	62	0	0.0
+P02	2025-02-27	Amended Senate	sb1047	2024-09-03	yes	62	26	8	6	22	28	67.5
+P02	2025-02-27	Amended Senate	control_s5856	later	no	62	1	2	0	59	1	0.0
+P03	2025-03-27	Amended Senate	framework	2025-07-07	no	64	0	0	0	64	0	0.0
+P03	2025-03-27	Amended Senate	report	2025-06-17	no	64	0	0	0	64	0	0.0
+P03	2025-03-27	Amended Senate	sb1047	2024-09-03	yes	64	26	8	6	24	28	66.7
+P03	2025-03-27	Amended Senate	control_s5856	later	no	64	1	2	0	61	1	0.0
+P04	2025-05-23	Amended Senate	framework	2025-07-07	no	71	0	0	0	71	0	0.0
+P04	2025-05-23	Amended Senate	report	2025-06-17	no	71	0	0	0	71	0	0.0
+P04	2025-05-23	Amended Senate	sb1047	2024-09-03	yes	71	24	9	6	32	26	37.5
+P04	2025-05-23	Amended Senate	control_s5856	later	no	71	1	2	0	68	1	0.0
+P05	2025-07-08	Amended Assembly	framework	2025-07-07	yes	149	0	0	0	149	0	0.0
+P05	2025-07-08	Amended Assembly	report	2025-06-17	yes	149	3	4	0	142	5	0.0
+P05	2025-07-08	Amended Assembly	sb1047	2024-09-03	yes	149	25	21	14	89	31	0.0
+P05	2025-07-08	Amended Assembly	control_s5856	later	no	149	4	4	3	138	5	0.0
+P06	2025-07-17	Amended Assembly	framework	2025-07-07	yes	179	0	0	0	179	0	0.0
+P06	2025-07-17	Amended Assembly	report	2025-06-17	yes	179	3	4	0	172	5	0.0
+P06	2025-07-17	Amended Assembly	sb1047	2024-09-03	yes	179	27	22	18	112	33	0.0
+P06	2025-07-17	Amended Assembly	control_s5856	later	no	179	4	6	9	160	5	0.0
+P07	2025-09-02	Amended Assembly	framework	2025-07-07	yes	170	0	0	0	170	0	0.0
+P07	2025-09-02	Amended Assembly	report	2025-06-17	yes	170	3	4	0	163	5	0.0
+P07	2025-09-02	Amended Assembly	sb1047	2024-09-03	yes	170	27	22	17	104	33	0.0
+P07	2025-09-02	Amended Assembly	control_s5856	later	no	170	4	6	8	152	5	0.0
+P08	2025-09-05	Amended Assembly	framework	2025-07-07	yes	207	0	0	0	207	0	0.0
+P08	2025-09-05	Amended Assembly	report	2025-06-17	yes	207	1	4	5	197	2	0.0
+P08	2025-09-05	Amended Assembly	sb1047	2024-09-03	yes	207	26	18	21	142	31	0.0
+P08	2025-09-05	Amended Assembly	control_s5856	later	no	207	8	9	12	178	9	0.0
+P09	2025-09-17	Enrolled	framework	2025-07-07	yes	207	0	0	0	207	0	0.0
+P09	2025-09-17	Enrolled	report	2025-06-17	yes	207	1	4	5	197	2	0.0
+P09	2025-09-17	Enrolled	sb1047	2024-09-03	yes	207	26	18	21	142	31	0.0
+P09	2025-09-17	Enrolled	control_s5856	later	no	207	8	9	12	178	9	0.0
+P10	2025-09-29	Chaptered	framework	2025-07-07	yes	207	0	0	0	207	0	0.0
+P10	2025-09-29	Chaptered	report	2025-06-17	yes	207	1	4	5	197	2	0.0
+P10	2025-09-29	Chaptered	sb1047	2024-09-03	yes	207	26	18	21	142	31	0.0
+P10	2025-09-29	Chaptered	control_s5856	later	no	207	8	9	12	178	9	0.0
+P10	2025-09-29	Chaptered	CONTROL chaptered vs itself			207	207	0	0	0	207	100.0
+P10	2025-09-29	Chaptered	CONTROL chaptered shuffled vs chaptered			207	0	0	0	207	0	0.0
+P01	2025-01-07	Introduced	SENSITIVITY report with bracketed citations kept	2025-06-17		1	0	0	0	1	0	15.8
+P04	2025-05-23	Amended Senate	SENSITIVITY report with bracketed citations kept	2025-06-17		71	0	0	0	71	0	0.0
+P05	2025-07-08	Amended Assembly	SENSITIVITY report with bracketed citations kept	2025-06-17		149	3	4	0	142	5	0.0
+P10	2025-09-29	Chaptered	SENSITIVITY report with bracketed citations kept	2025-06-17		207	1	4	5	197	2	0.0
+REVERSE			framework units against the chaptered law			20	0	0	0	20		
+REVERSE	2025-01-07	Introduced	framework units against P01			20	0	0	0	20		
+REVERSE	2025-02-27	Amended Senate	framework units against P02			20	0	0	0	20		
+REVERSE	2025-03-27	Amended Senate	framework units against P03			20	0	0	0	20		
+REVERSE	2025-05-23	Amended Senate	framework units against P04			20	0	0	0	20		
+REVERSE	2025-07-08	Amended Assembly	framework units against P05			20	0	0	0	20		
+REVERSE	2025-07-17	Amended Assembly	framework units against P06			20	0	0	0	20		
+REVERSE	2025-09-02	Amended Assembly	framework units against P07			20	0	0	0	20		
+REVERSE	2025-09-05	Amended Assembly	framework units against P08			20	0	0	0	20		
+REVERSE	2025-09-17	Enrolled	framework units against P09			20	0	0	0	20		
+REVERSE	2025-09-29	Chaptered	framework units against P10			20	0	0	0	20		

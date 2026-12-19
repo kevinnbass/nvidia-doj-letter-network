@@ -1,0 +1,12 @@
+Anthropic in a SOURCE/sponsor line: hits=0 [] | control "Encode" hits=13 | planted control hits=0
+Anthropic in a support list: hits=1 ['2025-09-05 Assembly Privacy and Consumer Protection'] | control "Encode" hits=8 | planted control hits=0
+Anthropic in an opposition / oppose-unless-amended list: hits=0 [] | control "TechNet|Technet" hits=4 | planted control hits=0
+OpenAI|Open Ai in any list: hits=0 [] | control "Anthropic" hits=1 | planted control hits=0
+Google in any list: hits=0 [] | control "Anthropic" hits=1 | planted control hits=0
+\bMeta\b in any list: hits=0 [] | control "Anthropic" hits=1 | planted control hits=0
+xAI|X-Ai in any list: hits=0 [] | control "Anthropic" hits=1 | planted control hits=0
+Microsoft in any list: hits=0 [] | control "Anthropic" hits=1 | planted control hits=0
+TechNet in any list: hits=4 ['2025-07-08 Assembly Privacy and Consumer Protection', '2025-09-05 Assembly Privacy and Consumer Protection', '2025-09-29 Sen. Floor Analyses'] | control "Anthropic" hits=1 | planted control hits=0
+Encode in any list: hits=8 ['2025-02-27 Senate Governmental Organization', '2025-03-27 Senate Judiciary', '2025-05-23 Assembly Judiciary', '2025-05-23 Sen. Floor Analyses', '2025-07-08 Assembly Privacy and Consumer Protection', '2025-09-05 Assembly Privacy and Consumer Protection', '2025-09-29 Sen. Floor Analyses'] | control "Anthropic" hits=1 | planted control hits=0
+Encode/Secure AI Project/ESCA in a SOURCE/sponsor line: hits=28 ['2025-02-27 Senate Governmental Organization', '2025-03-27 Senate Judiciary', '2025-05-23 Assembly Judiciary', '2025-05-23 Sen. Floor Analyses', '2025-07-08 Assembly Privacy and Consumer Protection', '2025-07-17 Assembly Appropriations', '2025-09-02 ASSEMBLY FLOOR ANALYSIS', '2025-09-05 ASSEMBLY FLOOR ANALYSIS', '2025-09-05 Assembly Privacy and Consumer Protection', '2025-09-29 Sen. Floor Analyses'] | control "Anthropic" hits=0 | planted control hits=0
+"transparency framework" in any analysis sentence: hits=9 ['2025-07-08 Assembly Privacy and Consumer Protection', '2025-09-05 Assembly Privacy and Consumer Protection'] | control "Working Group" hits=40 | planted control hits=0

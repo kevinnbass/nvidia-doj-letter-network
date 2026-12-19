@@ -1,0 +1,21 @@
+{
+ "crop": "c3_a_bill",
+ "card": 3,
+ "label": "California's bill (SB 53) as amended in the Assembly July 17, 2025, § 22757.12(e), rendered from the Legislature's official XML",
+ "source_file": "pages/california/sb53/PRINT__2025-07-17__Amended_Assembly__version_94.xml",
+ "source_sha256": "acd26ae1b81bdb3143e6160b1b73a4f0b460a385c8b1f6b5a1b81cf61b47c273",
+ "rendering_sha256": "fef77177f802f1b35edd3bdeb7ac2031a18bf92949b2eb30a3338053deb0702b",
+ "page_of_rendering": 8,
+ "printed_lines": 5,
+ "passage": "A large developer shall not make a materially false or misleading statement about catastrophic risk from its foundation models, its management of catastrophic risk, or its implementation of or compliance with its safety and security protocol.",
+ "marked": [
+  "materially false or misleading statement",
+  "its implementation of or compliance with its safety and security protocol"
+ ],
+ "long_lines_in_two_parts": false,
+ "x_height_px_as_cut": 23,
+ "how_cut": "the print's official XML (its processing instructions, which hold the struck-out matter, removed) set as plain HTML (build/plain_print.py; the XML holds no line breaks, so each sentence is set to start a line), printed to PDF by headless Chrome, rendered by pdftoppm at 300 dpi; ONE rectangle of the rendered page holding the passage's printed lines, as printed, on the page's own ground; the marked words under a translucent band multiplied over the pixels (every letter as dark as printed)",
+ "file": "c3_a_bill.png",
+ "width_px": 1110,
+ "height_px": 379
+}

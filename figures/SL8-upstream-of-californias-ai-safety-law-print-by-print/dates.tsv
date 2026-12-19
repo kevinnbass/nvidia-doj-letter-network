@@ -1,0 +1,19 @@
+date	what	kind_of_date	document	where
+2024-09-03	SB 1047 enrolled	the print's date in the Legislature's version table	pages/california/CA-SB1047-2024-ENR.xml	pages/INDEX.tsv
+2025-01-07	SB 53 introduced	print date (version table)	pages/california/sb53/PRINT__2025-01-07__Introduced__version_99.xml	VERSION_ROWS.dat
+2025-02-27	SB 53 amended in the Senate	print date	pages/california/sb53/PRINT__2025-02-27__Amended_Senate__version_98.xml	VERSION_ROWS.dat
+2025-03-27	SB 53 amended in the Senate	print date	pages/california/sb53/PRINT__2025-03-27__Amended_Senate__version_97.xml	VERSION_ROWS.dat
+2025-05-23	SB 53 amended in the Senate	print date	pages/california/sb53/PRINT__2025-05-23__Amended_Senate__version_96.xml	VERSION_ROWS.dat
+2025-05-27	Senate floor analysis of the May 23 print (prints SOURCE: the three groups)	analysis date (analysis table)	ANALYSIS__2025-05-23__Sen_Floor_Analyses__id_387496.docx	ANALYSIS_ROWS.dat
+2025-06-17	The California Report on Frontier AI Policy	the report's own date	pages/california/california_report_on_frontier_ai_policy_20250617.pdf	cover
+2025-07-07	Anthropic posts "The need for transparency in Frontier AI" and its framework	posting date as the page prints it ("Published Jul 7, 2025")	record/company_documents.tsv	claims.tsv Q-P1
+2025-07-08	SB 53 amended in the Assembly ("From committee with author's amendments. Read second time and amended.")	print date and history row	pages/california/sb53/PRINT__2025-07-08__Amended_Assembly__version_95.xml	HISTORY_ROWS.dat
+2025-07-16	Assembly Privacy and Consumer Protection hearing (analysis of the July 8 print)	"Date of Hearing" printed in the analysis	ANALYSIS__2025-07-08__Assembly_Privacy_and_Consumer_Protection__id_390544.docx	its first line
+2025-07-17	SB 53 amended in the Assembly (adds the $100,000,000 revenue line and the 30-day cure)	print date	pages/california/sb53/PRINT__2025-07-17__Amended_Assembly__version_94.xml	VERSION_ROWS.dat
+2025-08-20	Assembly Appropriations hearing (analysis of the July 17 print)	"Date of Hearing" printed	ANALYSIS__2025-07-17__Assembly_Appropriations__id_391061.docx	its first line
+2025-09-02	SB 53 amended in the Assembly ($500,000,000)	print date	pages/california/sb53/PRINT__2025-09-02__Amended_Assembly__version_93.xml	VERSION_ROWS.dat
+2025-09-05	SB 53 amended in the Assembly (the cure gone)	print date	pages/california/sb53/PRINT__2025-09-05__Amended_Assembly__version_92.xml	VERSION_ROWS.dat
+2025-09-08	Anthropic, "Anthropic is endorsing SB 53"	posting date as the page prints it ("Published Sep 8, 2025")	record/company_documents.tsv	claims.tsv Q-E2
+2025-09-11	Assembly Privacy and Consumer Protection hearing (lists "Anthropic Pbc" in support)	"Date of Hearing" printed	ANALYSIS__2025-09-05__Assembly_Privacy_and_Consumer_Protection__id_393225.docx	its first line
+2025-09-17	SB 53 enrolled	print date	pages/california/sb53/PRINT__2025-09-17__Enrolled__version_91.xml	VERSION_ROWS.dat
+2025-09-29	Approved by the Governor; chaptered (Chapter 138, Statutes of 2025)	history rows	pages/california/sb53/HISTORY_ROWS.dat	HISTORY_ROWS.dat

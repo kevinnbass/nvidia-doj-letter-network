@@ -1,0 +1,17 @@
+what SB 53 as chaptered holds	section	framework control (word searched in the framework's body.txt: hits)
+Critical safety incidents reported to the Office of Emergency Services within 15 days; within 24 hours to an authority where there is imminent risk of death or serious physical injury; an OES reporting mechanism also open to the public	Bus. & Prof. Code 22757.13(a), (c)	"incident": 0 (control "SDF": 12)
+Summaries of assessments of catastrophic risk from INTERNAL use of frontier models sent to OES every three months or on a schedule the developer sets; the framework must address internal-use risk	22757.12(a)(10), 22757.12(d), 22757.13(b)	"internal": 0
+Framework must describe use of third parties to assess risks and mitigations; transparency report must summarize third-party evaluators' involvement	22757.12(a)(5), (c)(2)(C)	"third": 0
+Framework must describe cybersecurity practices to secure unreleased model weights	22757.12(a)(7)	"cyber": 0; "weight": 0
+Framework must describe identifying and responding to critical safety incidents	22757.12(a)(8)	"incident": 0
+Yearly review of the framework; modified framework published with justification within 30 days	22757.12(b)(1), (b)(2)	"annual": 2 (both about revenue or R&D thresholds, I.A and I.B)
+Basic transparency report (website, contact, release date, languages, output modalities, intended uses, use restrictions) for EVERY frontier developer, under the revenue line too	22757.12(c)(1)	the framework covers only companies over its thresholds (I.B)
+No false or misleading statement about catastrophic risk or its management (not only about framework compliance), for every frontier developer	22757.12(e)(1)(A)	IV.A is limited to "statements related to SDF compliance"
+Anonymized yearly OES report on incidents; yearly Attorney General report on whistleblower reports	22757.13(g), 22757.14(d)	"incident": 0
+Federal-equivalence route: OES may designate federal rules; compliance with them deemed compliance with incident reporting	22757.13(h)-(j)	-
+Department of Technology yearly recommendations on the definitions of frontier model, frontier developer, large frontier developer	22757.14(a)-(c)	-
+Exemption of incident reports, internal-use reports and employee reports from the California Public Records Act	22757.13(f); SEC. 6	-
+Whistleblower rules in full: notice to employees, disclosure to AG and federal authorities, burden of proof, injunctive relief, attorney's fees	Lab. Code 1107.1(a)-(j)	framework II.C.5 asks only that the SDF describe processes and protections
+CalCompute consortium and its report by Jan. 1, 2027	Gov. Code 11546.8	"compute": 0
+Preemption of local rules adopted on or after Jan. 1, 2025 on frontier developers' management of catastrophic risk	SEC. 5(f)	"preempt": 0
+Severity line in the definition of catastrophic risk (more than 50 people or $1 billion) and its exclusions	22757.11(c)	II.B has no severity line
