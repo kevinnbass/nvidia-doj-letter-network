@@ -1,0 +1,22 @@
+element	kind	content	claim_ids
+source	text	CALIFORNIA ASSEMBLY FLOOR ANALYSIS	heading
+date	text	SEPT. 11, 2025	date
+masthead	rule	rule	decoration
+headline	text	Anthropic's case for SB 53	heading speaker
+closing_label	text	Last	closing
+closing_unit	text	sentence	closing
+closing_bar	bar	accent	decoration
+closing_1	text	"But with SB 53, developers can compete	closing
+closing_2	text	while ensuring they remain transparent about	closing
+closing_3	text	AI capabilities that pose risks to public safety,	closing
+closing_4	text	creating a level playing field."	closing
+separator	rule	rule	decoration
+opening_label	text	First	opening
+opening_unit	text	sentence	opening
+opening_bar	bar	accent	decoration
+opening_1	text	"These requirements would formalize	opening
+opening_2	text	practices that Anthropic and many other	opening
+opening_3	text	frontier AI companies already follow."	opening
+paragraph	crop	evidence/paragraph53_marked.png	paragraph marks
+section	text	"Arguments in Support"	speaker
+caption	text	Full paragraph  ·  Extended render, p. 4  ·  Marked	paragraph marks

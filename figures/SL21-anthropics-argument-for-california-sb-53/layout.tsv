@@ -1,0 +1,22 @@
+card	kind	x	y	size_or_width	text	w	h	role
+card_anthropic_sb53.png	text	135	68	74	CALIFORNIA ASSEMBLY FLOOR ANALYSIS	1816	55	source
+card_anthropic_sb53.png	text	2275	68	74	SEPT. 11, 2025	590	67	date
+card_anthropic_sb53.png	rule	135	170	2730	rule	2730	4	masthead
+card_anthropic_sb53.png	text	135	204	217	Anthropic's case for SB 53	2609	209	headline
+card_anthropic_sb53.png	text	135	464	75	Last	152	57	closing_label
+card_anthropic_sb53.png	text	135	559	75	sentence	330	52	closing_unit
+card_anthropic_sb53.png	bar	499	466	17	accent	17	479	closing_bar
+card_anthropic_sb53.png	text	565	464	106	"But with SB 53, developers can compete	2044	101	closing_1
+card_anthropic_sb53.png	text	565	591	106	while ensuring they remain transparent about	2232	102	closing_2
+card_anthropic_sb53.png	text	565	717	106	AI capabilities that pose risks to public safety,	2249	102	closing_3
+card_anthropic_sb53.png	text	565	843	106	creating a level playing field."	1485	104	closing_4
+card_anthropic_sb53.png	rule	135	977	2730	rule	2730	4	separator
+card_anthropic_sb53.png	text	135	1009	75	First	159	59	opening_label
+card_anthropic_sb53.png	text	135	1106	75	sentence	330	52	opening_unit
+card_anthropic_sb53.png	bar	499	1013	17	accent	17	352	opening_bar
+card_anthropic_sb53.png	text	565	1010	106	"These requirements would formalize	1845	102	opening_1
+card_anthropic_sb53.png	text	565	1138	106	practices that Anthropic and many other	1983	101	opening_2
+card_anthropic_sb53.png	text	565	1264	106	frontier AI companies already follow."	1866	102	opening_3
+card_anthropic_sb53.png	crop	190	1430	2620	evidence/paragraph53_marked.png	2620	1367	paragraph
+card_anthropic_sb53.png	text	135	2857	76	"Arguments in Support"	860	75	section
+card_anthropic_sb53.png	text	1137	2859	76	Full paragraph  ·  Extended render, p. 4  ·  Marked	1728	73	caption

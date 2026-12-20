@@ -1,0 +1,15 @@
+id	statement	source	location
+heading	California Assembly floor analysis of SB 53	record/BILL_ANALYSIS_TBL.dat	393377, fields 1 to 6
+date	September 11, 2025	record/BILL_ANALYSIS_TBL.dat	field 8, analysis date
+version	September 5, 2025	record/BILL_ANALYSIS_TBL.dat	field 9, amendment date
+speaker	Anthropic, writes in support:	record.tsv	43 to 44
+scope	SB 53 would require large companies developing the most powerful AI systems to:	record.tsv	47 to 52
+closing	But with SB 53, developers can compete while ensuring they remain transparent about AI capabilities that pose risks to public safety, creating a level playing field.	record.tsv	53, last sentence
+opening	These requirements would formalize practices that Anthropic and many other frontier AI companies already follow.	record.tsv	53, first sentence
+context	Company statement continues through the call for passage	record.tsv	54 to 55
+exemptions	Company defends exemptions for smaller firms	record.tsv	53, sentence 6
+pressure	Company describes incentives to reduce safety and disclosure	record.tsv	53, sentence 9
+opposition	Three associations oppose unless amended and question the size test	record.tsv	55 to 56 and 59 to 61
+differences	Different reporting requirements by developer	record.tsv	9, 23 and 32
+paragraph	Full paragraph with its original line breaks	evidence/coordinates.json	crop.lines
+marks	First and last sentences highlighted	evidence/coordinates.json	marking.crop_relative
