@@ -1,0 +1,14 @@
+{
+ "bill": {
+  "address": "https://www.govinfo.gov/content/pkg/BILLS-119s5105is/xml/BILLS-119s5105is.xml",
+  "saved_copy_sha256": "13a6d761252332b36b8857488080d247b99c01cf202a470efdb897cc64ccdeb6"
+ },
+ "report": {
+  "address": "https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/",
+  "saved_copy_sha256": "aed1ed64fc012677ec815509b63b0a13734405e5130c70a7ea72815ba1ff1cbe"
+ },
+ "prospectus": {
+  "address": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+  "saved_copy_sha256": "8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696"
+ }
+}

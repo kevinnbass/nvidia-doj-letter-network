@@ -1,0 +1,31 @@
+{
+ "file": "c1_prospectus_p101.png",
+ "name": "c1_prospectus_p101",
+ "document": "prospectus",
+ "document_address": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+ "document_sha256": "8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696",
+ "document_in_pages": null,
+ "rendered_pdf_sha256": "0558f146bace724c5d393f308387d20e39fe24e41941654964a962436a47cd94",
+ "how_rendered": "the filing's two page blocks cut out of its saved HTML unchanged, printed offline by headless Chrome at their own size, 300 dpi",
+ "pdf_page_index": 0,
+ "printed_lines": [
+  "non-U.S. competition authorities. We have proposed public efforts to work with the U.S. government and other"
+ ],
+ "marked": [
+  "We have proposed public efforts to work with the U.S. government and other"
+ ],
+ "label": "page 101, last line, beginning with the end of a preceding sentence",
+ "rect_at_300dpi": [
+  319,
+  3039,
+  2264,
+  3094
+ ],
+ "size": [
+  1047,
+  112
+ ],
+ "x_height_px_as_cut": 18,
+ "long_lines_in_two_parts": true,
+ "printed_page": 101
+}

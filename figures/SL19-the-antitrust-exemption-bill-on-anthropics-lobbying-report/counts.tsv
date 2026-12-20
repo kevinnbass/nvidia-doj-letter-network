@@ -1,0 +1,26 @@
+count	value	table
+prospectus sentences that hold the word antitrust	12	tables/prospectus_sentences_antitrust_safe_harbor_pace.tsv
+of them, sentences on the proposal and the exemption or safe harbor	1	tables/prospectus_sentences_antitrust_safe_harbor_pace.tsv
+Anthropic federal lobbying filings read (all registrants, registrations included)	80	tables/every_anthropic_federal_report_read.tsv
+of them, filings naming S. 5105	1	tables/every_anthropic_federal_report_read.tsv
+issue lines of that filing naming S. 5105	3	tables/the_report_lines_naming_s5105.tsv
+items on the CPI issue line that names S. 5105	28	tables/the_report_lines_naming_s5105.tsv
+endorsers on the sponsor release	14	tables/sponsors_release_endorsers_as_printed.tsv
+Anthropic among the endorsers	0	tables/sponsors_release_endorsers_as_printed.tsv
+comparison client prefix groups, registrations excluded	4	tables/mirror_client_groups.tsv
+comparison filings naming S. 5105 by number	0	tables/mirror_client_groups.tsv
+comparison filings naming the full bill title	0	tables/mirror_client_groups.tsv
+comparison filings with a title beginning Collaboration on Adversarial	1	tables/mirror_client_groups.tsv
+sponsor and original cosponsor	2	tables/bill_s5105_status.tsv
+indexed company and CEO sources	21	record/company_bill_search.tsv
+supplemental renders	3	record/company_bill_search.tsv
+Anthropic registrations and registration amendments	11	tables/every_anthropic_federal_report_read.tsv
+Anthropic filings excluding registration forms	69	tables/every_anthropic_federal_report_read.tsv
+position on the CPI issue line	17	tables/the_report_lines_naming_s5105.tsv
+position on the Defense issue line	8	tables/the_report_lines_naming_s5105.tsv
+items on the Defense issue line	20	tables/the_report_lines_naming_s5105.tsv
+all comparison filings in the four prefix groups	1010	tables/mirror_client_groups.tsv
+2026 Microsoft control filings by number	12	tables/mirror_client_groups.tsv
+2026 Microsoft control filings with periods	10	tables/mirror_client_groups.tsv
+printed bill number in the Senate	5105	pages/govinfo/BILLSTATUS-119s5105.xml
+printed House number in the status file	9914	pages/govinfo/BILLSTATUS-119s5105.xml

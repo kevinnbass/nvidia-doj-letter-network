@@ -1,0 +1,9 @@
+position	display_date	source	body	treatment	claims	accent
+dated	June 13,|2023	Anthropic · Charting a path to AI accountability	Regulators should issue guidance on permissible AI industry safety coordination given current antitrust laws.	whole sentence	C08	no
+dated	June 2026	Anthropic's Advanced AI Framework, p. 14	Anthropic proposed antitrust carve-outs for governments and developers to exchange chemical, biological, radiological and nuclear threat intelligence.	paraphrase	C09 C58	no
+dated	July 23,|2026	S. 5105 introduced · Sens. Adam Schiff and Jim Banks	Two or more non-Federal entities could claim an antitrust defense for joint delays exclusively to reduce covered AI security risks, with advance written notice.	paraphrase	C12 C15 C18 C34	yes
+dated	Sept.|2026	Anthropic's 2026 Public Benefit Report, p. 9	Anthropic called for pacing AI development.	paraphrase	C29	no
+dated	Oct. 20,|2026	Anthropic filed its July–September lobbying report	3 issue codes list S. 5105 without stating a position.	paraphrase	C19	yes
+dated	Nov. 18,|2026	Anthropic's prospectus, pp. 101–102	Anthropic reported its earlier suggestion that public work on safety standards with the U.S. government and other frontier developers may warrant a narrow antitrust exemption.	paraphrase of an earlier, undated suggestion	C01 C55	yes
+separate	Nov.|2026	Dario Amodei · We Must Pace the Frontier, Part 2	Anthropic's chief executive recalled a plan for democratic governments and industry to govern the pace of AI together.	paraphrase of step 2	C11	no
+separate	2026	Anthropic's Public Benefit Report, p. 10	Anthropic said antitrust law limits how closely AI developers can work together on safety.	paraphrase	C10	no

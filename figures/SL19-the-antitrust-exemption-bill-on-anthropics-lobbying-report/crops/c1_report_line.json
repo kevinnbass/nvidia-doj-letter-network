@@ -1,0 +1,32 @@
+{
+ "file": "c1_report_line.png",
+ "name": "c1_report_line",
+ "document": "report",
+ "document_address": "https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/",
+ "document_sha256": "aed1ed64fc012677ec815509b63b0a13734405e5130c70a7ea72815ba1ff1cbe",
+ "document_in_pages": null,
+ "rendered_pdf_sha256": "1daf5c5da1e25a01e2e4e1687c9537beba2bf865c76c1feb5f47b191dcb0ca61",
+ "how_rendered": "the Senate's saved print page, printed offline by headless Chrome at a 3.2-inch page (one @page rule added to a scratch copy), 300 dpi",
+ "pdf_page_index": 1,
+ "printed_lines": [
+  "S.5105 - Collaboration on Adversarial Threats and",
+  "Security Risks Act; provisions related to Artificial",
+  "Intelligence"
+ ],
+ "marked": [
+  "S.5105 - Collaboration on Adversarial Threats and Security Risks Act"
+ ],
+ "label": "issue code CPI (Computer Industry), item 17 of the 28 the line lists",
+ "rect_at_300dpi": [
+  79,
+  1933,
+  774,
+  2059
+ ],
+ "size": [
+  695,
+  126
+ ],
+ "x_height_px_as_cut": 14,
+ "long_lines_in_two_parts": false
+}

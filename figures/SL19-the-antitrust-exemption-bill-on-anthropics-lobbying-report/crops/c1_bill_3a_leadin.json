@@ -1,0 +1,31 @@
+{
+ "file": "c1_bill_3a_leadin.png",
+ "name": "c1_bill_3a_leadin",
+ "document": "bill",
+ "document_address": "https://www.govinfo.gov/content/pkg/BILLS-119s5105is/xml/BILLS-119s5105is.xml",
+ "document_sha256": "13a6d761252332b36b8857488080d247b99c01cf202a470efdb897cc64ccdeb6",
+ "document_in_pages": "pages/govinfo/BILLS-119s5105is.xml",
+ "rendered_pdf_sha256": "4c1aaf4038a312867da4ad55760fcc69964dbdf1004946bc4f322bdb4480a192",
+ "how_rendered": "rendered from the Government Publishing Office's XML (set into plain HTML, printed offline by headless Chrome, 300 dpi)",
+ "pdf_page_index": 0,
+ "printed_lines": [
+  "(a) In general It shall not be considered a violation of any provision of",
+  "the antitrust laws for—"
+ ],
+ "marked": [
+  "the antitrust laws"
+ ],
+ "label": "S. 5105, section 3 (headed \"Antitrust exemption\"), subsection (a), its opening words",
+ "rect_at_300dpi": [
+  165,
+  7075,
+  1597,
+  7220
+ ],
+ "size": [
+  1432,
+  145
+ ],
+ "x_height_px_as_cut": 23,
+ "long_lines_in_two_parts": false
+}

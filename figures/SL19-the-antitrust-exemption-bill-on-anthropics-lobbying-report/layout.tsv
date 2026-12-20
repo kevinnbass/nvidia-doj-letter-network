@@ -1,0 +1,89 @@
+card	kind	x	y	size_or_width	text	left	top	right	bottom	color
+card_1_the_antitrust_exemption_three_documents.png	text	130	70	72	ANTHROPIC   ·   THREE DOCUMENTS   ·   2026	130	70	1649	124	#77736a
+card_1_the_antitrust_exemption_three_documents.png	text	2743	70	72	1 / 2	2743	70	2870	133	#77736a
+card_1_the_antitrust_exemption_three_documents.png	text	178	240	205	S. 5105	178	240	903	391	#9a3e20
+card_1_the_antitrust_exemption_three_documents.png	text	988	216	106	The antitrust bill on	988	216	1933	294	#141413
+card_1_the_antitrust_exemption_three_documents.png	text	988	328	106	Anthropic's lobbying report	987	328	2294	432	#141413
+card_1_the_antitrust_exemption_three_documents.png	text	130	451	75	The filing gives no position on S. 5105. Anthropic separately said public work on	130	451	2700	523	#4a4843
+card_1_the_antitrust_exemption_three_documents.png	text	130	538	75	safety standards may warrant a narrow exemption.	130	538	1769	608	#4a4843
+card_1_the_antitrust_exemption_three_documents.png	text	130	669	77	July 23, 2026	130	669	612	743	#9a3e20
+card_1_the_antitrust_exemption_three_documents.png	text	664	672	74	Senate bill as introduced, §3(a), then §3(a)(2)	664	672	2157	740	#4a4843
+card_1_the_antitrust_exemption_three_documents.png	crop	133	768	2419	c1_bill_3a_leadin|scale=1.689|xh390=5.05|h=245	133	768	2552	1013	#e1dcd0
+card_1_the_antitrust_exemption_three_documents.png	crop	133	1029	2387	c1_bill_3a2|scale=1.689|xh390=5.05|h=1042	133	1029	2520	2071	#e1dcd0
+card_1_the_antitrust_exemption_three_documents.png	crop	133	2107	1963	c1_report_line|scale=2.824|xh390=5.14|h=356	133	2107	2096	2463	#e1dcd0
+card_1_the_antitrust_exemption_three_documents.png	text	2126	2109	72	Oct. 20, 2026	2126	2109	2573	2172	#9a3e20
+card_1_the_antitrust_exemption_three_documents.png	text	2126	2197	72	July–Sept. filing	2126	2197	2643	2265	#4a4843
+card_1_the_antitrust_exemption_three_documents.png	text	2126	2285	72	Computer Industry	2126	2285	2714	2353	#4a4843
+card_1_the_antitrust_exemption_three_documents.png	text	2126	2373	72	Item 17 of 28	2126	2373	2525	2427	#4a4843
+card_1_the_antitrust_exemption_three_documents.png	text	130	2492	77	Nov. 18, 2026	130	2492	598	2562	#9a3e20
+card_1_the_antitrust_exemption_three_documents.png	text	650	2495	74	Anthropic's prospectus, pages 101–102	650	2495	1943	2566	#4a4843
+card_1_the_antitrust_exemption_three_documents.png	crop	133	2591	2260	c1_prospectus_p101|scale=2.158|xh390=5.05|h=242	133	2591	2393	2833	#e1dcd0
+card_1_the_antitrust_exemption_three_documents.png	text	2430	2653	72	p. 101	2430	2653	2605	2721	#4a4843
+card_1_the_antitrust_exemption_three_documents.png	crop	133	2849	2350	c1_prospectus_p102|scale=2.158|xh390=5.05|h=630	133	2849	2483	3479	#e1dcd0
+card_1_the_antitrust_exemption_three_documents.png	text	2520	2911	72	p. 102	2520	2911	2710	2979	#4a4843
+card_1_the_antitrust_exemption_three_documents.png	text	130	3532	70	Bill rendered from U.S. Government Publishing Office XML, §3(a)(1) omitted.	130	3532	2411	3600	#77736a
+card_1_the_antitrust_exemption_three_documents.png	text	130	3613	70	Senate print, field 16. SEC HTML, long lines split in two. Adjacent text cut.	130	3613	2339	3679	#77736a
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	130	70	72	ANTHROPIC   ·   ANTITRUST AND AI   ·   SELECTED DATES	130	70	2026	124	#77736a
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	2728	70	72	2 / 2	2728	70	2870	133	#77736a
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	130	216	118	How Anthropic described the pace of AI	130	216	2218	330	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	130	349	77	If governments set industry-wide standards for using AI to accelerate AI	130	349	2515	422	#4a4843
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	130	438	77	development, progress could be faster or slower. Prospectus, p. 241.	130	438	2387	511	#4a4843
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	130	566	83	June 13,	130	566	448	640	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	130	653	83	2023	130	653	339	713	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	685	564	73	Anthropic · Charting a path to AI accountability	685	564	2230	635	#4a4843
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	685	649	74	"Regulators should issue guidance on permissible AI industry safety	685	649	2850	719	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	685	734	74	coordination given current antitrust laws."	685	734	2008	804	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	130	849	83	June 2026	130	849	531	910	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	685	847	73	Anthropic's Advanced AI Framework, p. 14	685	847	2070	916	#4a4843
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	685	932	74	Anthropic proposed antitrust carve-outs for governments and	685	932	2653	1002	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	685	1017	74	developers to exchange chemical, biological, radiological and	685	1017	2633	1087	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	685	1102	74	nuclear threat intelligence.	685	1102	1527	1172	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	130	1217	83	July 23,	130	1217	427	1298	#9a3e20
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	130	1304	83	2026	130	1304	339	1365	#9a3e20
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	685	1215	73	S. 5105 introduced · Sens. Adam Schiff and Jim Banks	685	1215	2450	1271	#4a4843
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	685	1300	74	Two or more non-Federal entities could claim an antitrust defense	685	1300	2784	1355	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	685	1385	74	for joint delays exclusively to reduce covered AI security risks, with	685	1385	2809	1454	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	685	1470	74	advance written notice.	685	1470	1429	1525	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	130	1585	83	Sept.	130	1585	322	1665	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	130	1672	83	2026	130	1672	339	1733	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	685	1583	73	Anthropic's 2026 Public Benefit Report, p. 9	685	1583	2122	1653	#4a4843
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	685	1668	74	Anthropic called for pacing AI development.	685	1668	2083	1738	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	130	1787	83	Oct. 20,	130	1787	430	1861	#9a3e20
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	130	1874	83	2026	130	1874	339	1935	#9a3e20
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	685	1785	73	Anthropic filed its July–September lobbying report	685	1785	2346	1855	#4a4843
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	685	1870	74	3 issue codes list S. 5105 without stating a position.	685	1870	2330	1941	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	130	1989	83	Nov. 18,	130	1989	438	2063	#9a3e20
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	130	2076	83	2026	130	2076	339	2137	#9a3e20
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	685	1987	73	Anthropic's prospectus, pp. 101–102	685	1987	1859	2057	#4a4843
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	685	2072	74	Anthropic reported its earlier suggestion that public work on safety	685	2072	2813	2142	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	685	2157	74	standards with the U.S. government and other frontier developers	685	2157	2774	2228	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	685	2242	74	may warrant a narrow antitrust exemption.	685	2242	2031	2311	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	130	2356	72	Other passages · exact order unknown	130	2356	1379	2424	#9a3e20
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	130	2461	83	Nov.	130	2461	297	2520	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	130	2548	83	2026	130	2548	339	2609	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	685	2459	73	Dario Amodei · We Must Pace the Frontier, Part 2	685	2459	2279	2525	#4a4843
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	685	2544	74	Anthropic's chief executive recalled a plan for democratic	685	2544	2510	2613	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	685	2629	74	governments and industry to govern the pace of AI together.	685	2629	2611	2699	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	130	2744	83	2026	130	2744	339	2805	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	685	2742	73	Anthropic's Public Benefit Report, p. 10	685	2742	1959	2812	#4a4843
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	685	2827	74	Anthropic said antitrust law limits how closely AI developers can	685	2827	2727	2896	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	685	2912	74	work together on safety.	685	2912	1458	2982	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	130	3037	76	1 of 12 prospectus sentences with "antitrust" mentions a narrow exemption.	130	3037	2713	3108	#141413
+card_2_antitrust_and_the_pace_of_ai_by_date.png	mark	130	3129	109	sentence 1 p. 57 antitrust, other	130	3129	239	3238	#4a4843
+card_2_antitrust_and_the_pace_of_ai_by_date.png	mark	261	3129	109	sentence 2 p. 78 antitrust, other	261	3129	370	3238	#4a4843
+card_2_antitrust_and_the_pace_of_ai_by_date.png	mark	392	3129	109	sentence 3 p. 86 antitrust, other	392	3129	501	3238	#4a4843
+card_2_antitrust_and_the_pace_of_ai_by_date.png	mark	523	3129	109	sentence 4 p. 101 pace	523	3129	632	3238	#4a4843
+card_2_antitrust_and_the_pace_of_ai_by_date.png	mark	654	3129	109	sentence 5 p. 101 antitrust, other	654	3129	763	3238	#4a4843
+card_2_antitrust_and_the_pace_of_ai_by_date.png	mark	785	3129	109	sentence 6 p. 101 antitrust, other	785	3129	894	3238	#4a4843
+card_2_antitrust_and_the_pace_of_ai_by_date.png	mark	916	3129	109	sentence 7 p. 101 the proposal and the exemption	916	3129	1025	3238	#c96442
+card_2_antitrust_and_the_pace_of_ai_by_date.png	mark	1047	3129	109	sentence 10 p. 107 antitrust, other	1047	3129	1156	3238	#4a4843
+card_2_antitrust_and_the_pace_of_ai_by_date.png	mark	1178	3129	109	sentence 15 p. 246 antitrust, other	1178	3129	1287	3238	#4a4843
+card_2_antitrust_and_the_pace_of_ai_by_date.png	mark	1309	3129	109	sentence 16 p. 247 antitrust, other	1309	3129	1418	3238	#4a4843
+card_2_antitrust_and_the_pace_of_ai_by_date.png	mark	1440	3129	109	sentence 17 p. 280 antitrust, other	1440	3129	1549	3238	#4a4843
+card_2_antitrust_and_the_pace_of_ai_by_date.png	mark	1571	3129	109	sentence 18 p. 280 antitrust, other	1571	3129	1680	3238	#4a4843
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	1740	3153	72	In orange · pp. 101–102	1740	3153	2462	3221	#9a3e20
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	130	3279	70	For delays, S. 5105 calls for prior written notice of risk and scope to DOJ's antitrust chief.	130	3279	2794	3345	#4a4843
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	130	3360	70	Claimants must prove good faith and exclusive purpose. For both branches, §2(7) allows at	130	3360	2863	3432	#4a4843
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	130	3441	70	most an insubstantial part for other purposes. §3(d)(1) bars reading §3(a)(1) on information	130	3441	2840	3509	#4a4843
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	130	3522	70	or assistance to allow boycotts. §3(d)(2) preserves private suits for nonexempt violations.	130	3522	2806	3590	#4a4843
+card_2_antitrust_and_the_pace_of_ai_by_date.png	text	130	3609	70	Sen. Schiff's July 23 list of endorsers omits Anthropic.	130	3609	1832	3674	#77736a
