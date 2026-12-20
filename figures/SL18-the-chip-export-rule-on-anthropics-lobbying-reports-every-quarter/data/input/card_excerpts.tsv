@@ -1,0 +1,8 @@
+claim_id	quotation
+P04	Anthropic's submission recommends strengthening the rule in three key areas:
+X01	We suggest allowing countries in Tier 2 with robust data center security to obtain more chips through government-to-government agreements that prevent smuggling and align technology controls.
+X02	These steps are voluntary. We would prefer them not to be: we support laws that would apply to every frontier developer, including us, with waiting periods of perhaps 60-90 days and government power to block training runs or model releases.
+X07	Adjust the tiering system.
+X08	Reduce the no-license compute threshold for Tier 2 countries
+X09	Increase funding for export enforcement.
+R4	BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls

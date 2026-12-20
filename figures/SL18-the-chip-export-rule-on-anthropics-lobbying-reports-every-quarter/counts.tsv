@@ -1,0 +1,43 @@
+count	value	how
+measures_named	52	tables/the_52_bills_rules_executive_orders_and_other_measures_on_its_reports.tsv rows
+measures_before_companions_joined	68	data/input/measures_by_report.tsv distinct measure
+numbered_labels	50	measure begins with a House, Senate, amendment, rule, executive order or public law identifier
+named_labels	18	measure begins with a name, including names followed by a number
+positions_company_publications	7	public statements on the company site
+positions_ceo_essay	3	the three House links in one November 2026 essay
+positions_sponsor_release	1	a bill sponsor names the company as an endorser
+rule_reports_including_amendments	8	unique filings with the rule, including the 2025 Q2 amendment
+filings_held	80	data/input/filings.tsv rows
+quarterly_reports_and_amendments	69	data/input/filings.tsv type not RR or RA
+registrations	11	data/input/filings.tsv type RR or RA
+positions_found_in_print	11	tables/the_11_positions_found_in_print.tsv rows
+named_without_a_position_found	41	measures_named minus positions_found_in_print
+reports_naming_at_least_one_measure	40	quarterly reports and amendments with a row in measures_by_report.tsv
+reports_naming_no_measure	29	quarterly reports and amendments with no row in measures_by_report.tsv
+chip_rules_with_a_position	4	positions, kind CHIPS
+bills_urged_to_pass	3	positions, verb urged Congress to pass
+moratorium_oppositions	2	positions, verbs respectfully disagreed or continue to oppose
+preemption_with_a_position	3	positions, kind PREEMPTION
+liability_clause_bills	6	data/input/LIABILITY_BILLS.tsv, federal bills
+liability_clause_bills_with_a_position	1	all six bills, before assigning mutually exclusive chart rows
+diffusion_rule_quarters_named	7	tables, BIS-2025-0001 quarters
+quarters_in_period	15	2023 Q1 to 2026 Q3
+rule_quarters_named	7	tables/the_rule_by_quarter_with_the_words_each_report_prints.tsv rows (2025 Q1 to 2026 Q3, in a row)
+rule_quarters_ending_after_the_announcement	6	rows whose quarter ends after 2025-05-13: 2025 Q2 (it holds the announcement; its report covers April to June) to 2026 Q3
+rule_quarters_starting_after_the_announcement	5	rows whose quarter starts after 2025-05-13: 2025 Q3 to 2026 Q3
+rule_quarters_named_in_a_row	7	the rows are consecutive quarters
+most_quarters_any_chip_bill	3	the chip bills other than the rule: most quarters named
+most_quarters_any_other_measure	6	every measure other than the rule: most quarters named
+days_page_to_announcement	13	2025-04-30 to 2025-05-13
+days_announcement_to_compliance_date	2	2025-05-13 to 2025-05-15
+days_publication_to_compliance_date	120	2025-01-15 to 2025-05-15
+kind_chips	5	tables, kind_on_card
+kind_chips_with_position	4	positions, kind_on_card
+kind_preemption	3	tables, kind_on_card
+kind_preemption_with_position	3	positions, kind_on_card
+kind_frontier_ai_safety_and_transparency	5	tables, kind_on_card
+kind_frontier_ai_safety_and_transparency_with_position	0	positions, kind_on_card
+kind_liability_clause	4	tables, kind_on_card
+kind_liability_clause_with_position	1	positions, kind_on_card
+kind_other	35	tables, kind_on_card
+kind_other_with_position	3	positions, kind_on_card

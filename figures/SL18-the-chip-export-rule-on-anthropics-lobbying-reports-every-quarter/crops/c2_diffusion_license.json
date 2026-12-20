@@ -1,0 +1,31 @@
+{
+ "crop": "c2_diffusion_license",
+ "x_height_px_as_cut": 17,
+ "file": "c2_diffusion_license.png",
+ "document_in_pages": "pages/govinfo/FR-2025-01-15_2025-00636.pdf",
+ "document_sha256": "0ec0f7fc1016b9654ea0559819e821d1baee1814efe1e0048a10d5df9230f86c",
+ "rendered_page": 3,
+ "dpi": 300,
+ "rectangle_px": [
+  1651,
+  2467,
+  2371,
+  2673
+ ],
+ "how_rendered": "the PDF held whole in pages/govinfo/ drawn at 300 dpi by pdftoppm; one rectangle of whole printed lines cut once in one column; marked words under a translucent band multiplied over the pixels",
+ "printed_lines": [
+  "This rule requires a license to export,",
+  "reexport, or transfer (in-country)",
+  "advanced computing ICs or the model",
+  "weights of the most advanced AI models",
+  "to any end user in any destination. The"
+ ],
+ "passage": "This rule requires a license to export, reexport, or transfer (in-country) advanced computing ICs or the model weights of the most advanced AI models to any end user in any destination. The",
+ "marked": [
+  "advanced computing ICs",
+  "model weights of the most advanced AI models"
+ ],
+ "label": "Federal Register, Jan. 15, 2025, PDF p. 3 · Regulations.gov ID BIS-2025-0001",
+ "width_px": 720,
+ "height_px": 206
+}

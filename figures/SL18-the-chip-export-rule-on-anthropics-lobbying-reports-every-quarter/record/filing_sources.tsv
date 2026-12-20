@@ -1,0 +1,6 @@
+address	utc	status	bytes	sha256	file
+https://lda.gov/api/v1/filings/?client_name=anthropic&filing_year=2023&page_size=25	2026-12-19T21:58:15Z	200	33348	40c2f1e63b0b3d1fdea9e7664c143d3edb65aa64826556d523f654f345340b98	lda_api/anthropic_2023_p1.json
+https://lda.gov/api/v1/filings/?client_name=anthropic&filing_year=2024&page_size=25	2026-12-19T21:58:17Z	200	46356	b20c1020c316061ba09c87fc1653f17863345429c5f8c0faf367209a4d604857	lda_api/anthropic_2024_p1.json
+https://lda.gov/api/v1/filings/?client_name=anthropic&filing_year=2025&page_size=25	2026-12-19T21:58:20Z	200	98099	b6c4b2e2eeed64b9b46f538fa27983c6a80daf26fe78030e1e64ac430036dcf8	lda_api/anthropic_2025_p1.json
+https://lda.gov/api/v1/filings/?client_name=anthropic&filing_year=2026&page_size=25	2026-12-19T21:58:23Z	200	120756	998ab088c1e1c548a66a1342265c3ddb41cf9c41a60d30b1317e1a90cf01d033	lda_api/anthropic_2026_p1.json
+https://lda.gov/api/v1/filings/?client_name=anthropic&filing_year=2026&page=2&page_size=25	2026-12-19T21:58:25Z	200	46742	3d705866150a9f9eb983c213970a991e69a34481aae6c8963604a58774b5aa0a	lda_api/anthropic_2026_p2.json

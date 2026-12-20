@@ -1,0 +1,26 @@
+{
+ "crop": "c1_bis_dateline",
+ "x_height_px_as_cut": 33,
+ "file": "c1_bis_dateline.png",
+ "document_in_pages": "pages/bis/bis_press_release_2025-05-13__printed_offline.pdf",
+ "document_sha256": "78e92aaf65bb31210f23ce88d6d5b45384bdd5dd9b78775331631f273f93d241",
+ "rendered_page": 1,
+ "dpi": 300,
+ "rectangle_px": [
+  88,
+  5415,
+  1439,
+  5482
+ ],
+ "how_rendered": "the saved press release pages/bis/bis_press_release_2025-05-13.html printed to PDF offline by headless Chrome with every host name blocked (--host-resolver-rules MAP * ~NOTFOUND), one CSS rule added to a copy: @page{size:5.5in 30in;margin:0.25in}; that PDF drawn at 300 dpi by pdftoppm; one rectangle of whole printed lines cut once in one column; marked words under a translucent band multiplied over the pixels",
+ "printed_lines": [
+  "FOR IMMEDIATE RELEASE | May 13, 2025 | Media Contact:"
+ ],
+ "passage": "FOR IMMEDIATE RELEASE | May 13, 2025 | Media Contact:",
+ "marked": [
+  "May 13, 2025"
+ ],
+ "label": "Bureau of Industry and Security, press release, May 13, 2025: its dateline",
+ "width_px": 1351,
+ "height_px": 67
+}

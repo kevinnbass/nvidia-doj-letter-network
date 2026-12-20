@@ -1,0 +1,35 @@
+{
+ "crop": "c2_overwatch_b1",
+ "x_height_px_as_cut": 24,
+ "file": "c2_overwatch_b1.png",
+ "document_in_pages": "pages/govinfo/BILLS-119hr6875ih.pdf",
+ "document_sha256": "c824f84ebb4686e790c220ec23f2c5c47e0d7682ac0dd28d492fe65598611f7d",
+ "rendered_page": 6,
+ "dpi": 300,
+ "rectangle_px": [
+  513,
+  1062,
+  2037,
+  1570
+ ],
+ "how_rendered": "the PDF held whole in pages/govinfo/ drawn at 300 dpi by pdftoppm; one rectangle of whole printed lines cut once in one column; marked words under a translucent band multiplied over the pixels",
+ "printed_lines": [
+  "Committee for Export Policy, shall require a license",
+  "9",
+  "for the export, reexport, or in-country transfer of a",
+  "10",
+  "covered integrated circuit to an entity that is located",
+  "11",
+  "or headquartered in, or the ultimate parent company",
+  "12",
+  "of which is headquartered in, a country of concern."
+ ],
+ "passage": "Committee for Export Policy, shall require a license 9 for the export, reexport, or in-country transfer of a 10 covered integrated circuit to an entity that is located 11 or headquartered in, or the ultimate parent company 12 of which is headquartered in, a country of concern.",
+ "marked": [
+  "shall require a license for the export",
+  "country of concern"
+ ],
+ "label": "H.R. 6875, AI OVERWATCH Act, as introduced, the new section's subsection (b)(1), page 6",
+ "width_px": 1524,
+ "height_px": 508
+}

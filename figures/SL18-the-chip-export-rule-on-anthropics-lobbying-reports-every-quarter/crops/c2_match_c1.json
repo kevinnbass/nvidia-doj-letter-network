@@ -1,0 +1,41 @@
+{
+ "crop": "c2_match_c1",
+ "x_height_px_as_cut": 25,
+ "file": "c2_match_c1.png",
+ "document_in_pages": "pages/govinfo/BILLS-119hr8170ih.pdf",
+ "document_sha256": "0a04c19a6eceaf312c7e0584f8c15f3d5e62f5a131068ab4bbd98f5ca013e6e0",
+ "rendered_page": 6,
+ "dpi": 300,
+ "rectangle_px": [
+  513,
+  1062,
+  2037,
+  1895
+ ],
+ "how_rendered": "the PDF held whole in pages/govinfo/ drawn at 300 dpi by pdftoppm; one rectangle of whole printed lines cut once in one column; marked words under a translucent band multiplied over the pixels",
+ "printed_lines": [
+  "annually thereafter, the covered agency heads shall",
+  "9",
+  "publish regulations that—",
+  "10",
+  "(A) ensure all U.S. countrywide controls",
+  "11",
+  "include all U.S.-origin covered semiconductor",
+  "12",
+  "manufacturing equipment; and",
+  "13",
+  "(B) ensure all covered facilities in coun-",
+  "14",
+  "tries of concern are subject to comprehensive",
+  "15",
+  "U.S. restrictions."
+ ],
+ "passage": "annually thereafter, the covered agency heads shall 9 publish regulations that— 10 (A) ensure all U.S. countrywide controls 11 include all U.S.-origin covered semiconductor 12 manufacturing equipment; and 13 (B) ensure all covered facilities in coun- 14 tries of concern are subject to comprehensive 15 U.S. restrictions.",
+ "marked": [
+  "covered semiconductor manufacturing equipment",
+  "covered facilities in countries of concern"
+ ],
+ "label": "H.R. 8170, MATCH Act, as introduced, section 3(c)(1), page 6",
+ "width_px": 1524,
+ "height_px": 833
+}

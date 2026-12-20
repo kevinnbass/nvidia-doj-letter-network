@@ -1,0 +1,33 @@
+{
+ "crop": "c2_chip_security_3a1",
+ "x_height_px_as_cut": 25,
+ "file": "c2_chip_security_3a1.png",
+ "document_in_pages": "pages/govinfo/BILLS-119hr3447ih.pdf",
+ "document_sha256": "9c0cd2294d3360c2ddb02958064afbcb2eedacad977fab4bed2a70b2007e9afb",
+ "rendered_page": 5,
+ "dpi": 300,
+ "rectangle_px": [
+  513,
+  937,
+  2038,
+  1337
+ ],
+ "how_rendered": "the PDF held whole in pages/govinfo/ drawn at 300 dpi by pdftoppm; one rectangle of whole printed lines cut once in one column; marked words under a translucent band multiplied over the pixels",
+ "printed_lines": [
+  "after the date of the enactment of this Act, the Sec-",
+  "8",
+  "retary shall require any covered integrated circuit",
+  "9",
+  "product to be outfitted with chip security mecha-",
+  "10",
+  "nisms that implement location verification, using"
+ ],
+ "passage": "after the date of the enactment of this Act, the Sec- 8 retary shall require any covered integrated circuit 9 product to be outfitted with chip security mecha- 10 nisms that implement location verification, using",
+ "marked": [
+  "the Secretary shall require any covered integrated circuit product",
+  "location verification"
+ ],
+ "label": "H.R. 3447, Chip Security Act, as introduced, section 4(a)(1), page 5",
+ "width_px": 1525,
+ "height_px": 400
+}

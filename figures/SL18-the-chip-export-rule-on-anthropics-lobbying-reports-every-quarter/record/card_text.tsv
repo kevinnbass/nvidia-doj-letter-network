@@ -1,0 +1,78 @@
+id	card	text	source
+C1.01	1	Anthropic kept listing the chip export rule in its lobbying reports	R4, Q01, Q02
+C1.02	1	7	R4, Q01
+C1.03	1	consecutive quarters, from early 2025 through September 2026	R4, Q01
+C1.04	1	Jan. 15, 2025	R1, R2d
+C1.05	1	Commerce published its chip export rule.	R1, R2d
+C1.06	1	April 30, 2025	P04
+C1.07	1	Anthropic said its submission "recommends strengthening the rule".	P04
+C1.08	1	May 13, 2025	R2a, R2b, R2e
+C1.09	1	Commerce "announced a rescission" and said a replacement rule would follow.	R2a, R2b, R2e
+C1.10	1	6 quarters ended after May 13. 5 began after it. The April–June report covered both sides of that date.	Q01, R2e
+C1.11	1	All 8 filings, including the April–June amendment, list "BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls".	R4, Q02, the rule-by-quarter table
+C1.12	1	In-house filing d0b9f104 · July–September 2026	R4
+C1.13	1	Bureau of Industry and Security · May 13, 2025 · press release, p. 1 of the saved print. Highlights added.	R2b, R2e
+C1.14	1	The filings identify the topic. They leave open what Anthropic asked for after the announcement.	R1, R2a, R2b, P04, R4, Q01, Q02
+C1.15	1	Senate lobbying disclosures · Federal Register, Jan. 15, 2025 · Anthropic, April 30, 2025 · Commerce, May 13, 2025.	R1, R2a, R2b, P04, R4, Q01, Q02
+C2.01	2	Anthropic asked for stronger chip export controls	P04, X07, X08, X09
+C2.02	2	The January rule covered advanced chips and certain AI model weights. It also provided exceptions.	B04, R1scope, R1ex4, R1open, R1ex11, R1ex12
+C2.03	2	Open-weight models were exempt. Some exports also qualified for a license exception under security conditions.	R1open, R1ex4, R1ex11, R1security, R1ex12
+C2.04	2	Federal Register, Jan. 15, 2025, PDF p. 3 · Regulations.gov ID BIS-2025-0001. Exceptions on pp. 4 and 11–12. Highlights added.	B04, R1id, R1ex4, R1ex11, R1ex12
+C2.05	2	3	P04, X07, X08, X09
+C2.06	2	changes Anthropic recommended on April 30, 2025	P04, X07, X08, X09
+C2.07	2	"Anthropic's submission recommends strengthening the rule in three key areas:"	P04
+C2.08	2	Adjust the tiering system.	X07
+C2.09	2	Reduce the no-license compute threshold for Tier 2 countries.	X08
+C2.10	2	Increase funding for export enforcement.	X09
+C2.11	2	The first change would allow more chips for some Tier 2 countries.	X01, X07
+C2.12	2	"We suggest allowing countries in Tier 2 with robust data center security to obtain more chips through government-to-government agreements that prevent smuggling and align technology controls."	X01
+C2.13	2	The proposal tied those extra chips to agreements between governments.	P04, X01, X07, X08, X09, B04, R1ex4, R1ex11, R1ex12
+C2.14	2	Anthropic, April 30, 2025 · Framework for Artificial Intelligence Diffusion, Federal Register, Jan. 15, 2025.	P04, X01, X07, X08, X09, B04, R1ex4, R1ex11, R1ex12
+C3.01	3	11 of 52	Q03
+C3.02	3	bills, rules, executive orders and other measures matched to a public position.	Q03
+C3.03	3	Sources include Anthropic, its CEO and one sponsor’s release.	Q03, P01–P11, E01
+C3.04	3	Chip Security Act · H.R. 3447 · S. 1705	P01, tables/the_11_positions_found_in_print.tsv
+C3.05	3	Amodei urged passage. Chip location checks.	P01, B01, E01
+C3.06	3	AI OVERWATCH Act · H.R. 6875 · S. 4456	P02, tables/the_11_positions_found_in_print.tsv
+C3.07	3	Amodei urged passage. Chip export licenses.	P02, B02, E01
+C3.08	3	MATCH Act · H.R. 8170 · S. 4281	P03, tables/the_11_positions_found_in_print.tsv
+C3.09	3	Amodei urged passage. Chipmaking equipment.	P03, B03, E01
+C3.10	3	Chip export rule · BIS-2025-0001	P04, tables/the_11_positions_found_in_print.tsv
+C3.11	3	Recommended stronger export controls.	P04, X07, X08, X09
+C3.12	3	Proposed amendment · H.R. 1 · state AI laws	P05, tables/the_11_positions_found_in_print.tsv
+C3.13	3	"respectfully disagreed" with the ten-year moratorium.	P05, T09
+C3.14	3	AI moratorium · Policy position · July 2025	P06, tables/the_11_positions_found_in_print.tsv
+C3.15	3	"continue to oppose" limits on states "if the federal government fails to act".	P06, T10
+C3.16	3	Federal AI framework · Policy position	P07, tables/the_11_positions_found_in_print.tsv
+C3.17	3	A "uniform federal approach is preferable".	P07, T11
+C3.18	3	U.S. AI Action Plan · Participation	P08, tables/the_11_positions_found_in_print.tsv
+C3.19	3	"aligned" on sharing the benefits of AI widely.	P08
+C3.20	3	AI use policy · Department of War	P09, tables/the_11_positions_found_in_print.tsv
+C3.21	3	Two uses "should not be included" in its contracts.	P09
+C3.22	3	Supply chain risk · Designation	P10, tables/the_11_positions_found_in_print.tsv
+C3.23	3	Said it would "challenge it in court".	P10
+C3.24	3	S. 3741 · Biosecurity · Nov. 18, 2026	P11, tables/the_11_positions_found_in_print.tsv
+C3.25	3	Sen. Cotton’s release listed Anthropic as an endorser.	P11, T01–T07, B11
+C3.26	3	Bars mark report quarters from Q1 2025 to Q3 2026. Amodei linked the House bills. Senate companions share their rows.	E01, P01–P03 and the 11-row table
+C3.27	3	Anthropic, Dec. 18, 2026 · "These steps are voluntary. We would prefer them not to be: we support laws that would apply to every frontier developer, including us, with waiting periods of perhaps 60-90 days and government power to block training runs or model releases."	X02
+C3.28	3	Other large AI companies’ reports name the same chip bills.	Q03, E01, T01–T07, X02, data/input/BASE_RATE_SAME_BILL_ON_RIVAL_REPORTS.tsv
+C3.29	3	Senate disclosures · Most sponsors’ releases fell outside the review.	Q03, E01, T01–T07, X02, data/input/BASE_RATE_SAME_BILL_ON_RIVAL_REPORTS.tsv
+C4.01	4	First mentions by quarter	Q03, the 52-row table
+C4.02	4	52	Q03
+C4.03	4	bills, rules, executive orders and other measures, with companion bills grouped.	Q03
+C4.04	4	A public position can predate or follow the first mention.	Q01, P06, T10, P11, T01, T07
+C4.05	4	11 with a public position	Q03
+C4.06	4	41 without a match	Q03
+C4.07	4	Chip exports	the 52-row table, kind_on_card
+C4.08	4	Chip exports · 4 of 5	counts.tsv kind_chips and the corresponding _with_position row
+C4.09	4	Moratorium or federal framework	the 52-row table, kind_on_card
+C4.10	4	Moratorium or federal framework · 3 of 3	counts.tsv kind_preemption and the corresponding _with_position row
+C4.11	4	Reporting, checks and AI safety	the 52-row table, kind_on_card
+C4.12	4	Reporting, checks and AI safety · 0 of 5	counts.tsv kind_frontier_ai_safety_and_transparency and the corresponding _with_position row
+C4.13	4	Liability clauses	the 52-row table, kind_on_card
+C4.14	4	Liability clauses · 1 of 4	counts.tsv kind_liability_clause and the corresponding _with_position row
+C4.15	4	Other	the 52-row table, kind_on_card
+C4.16	4	Other · 3 of 35	counts.tsv kind_other and the corresponding _with_position row
+C4.17	4	S. 3741 is the ring in the liability row. The bill’s sponsor, Sen. Cotton, listed Anthropic as an endorser on Nov. 18, 2026.	P11, T01–T07, Q04
+C4.18	4	Two more bills with liability clauses appear under reporting and checks.	L01–L06, Q03, Q04, E01, the 52-row table
+C4.19	4	69 reports and amendments · Senate disclosures, Q1 2023 to Q3 2026.	L01–L06, Q03, Q04, E01, the 52-row table

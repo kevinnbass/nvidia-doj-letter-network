@@ -1,0 +1,298 @@
+# RULE: one row per measure per issue line, excluding registrations. See pages/lda_filings_rows.tsv and record/filing_sources.tsv.
+measure	year	period	type	registrant	issue_code	filing_uuid	saved_page
+FY24 NDAA (H.R.2670/S.2226)	2023	first_quarter	Q1	AQUIA GROUP INC.	DEF	d336367a-b4c0-4ef7-98a4-71f4cd844d76	pages/lda_filings_rows.tsv
+FY24 CJS Appropriations (S.2321)	2023	first_quarter	Q1	AQUIA GROUP INC.	SCI	d336367a-b4c0-4ef7-98a4-71f4cd844d76	pages/lda_filings_rows.tsv
+FY24 CJS Appropriations (S.2321)	2023	first_quarter	Q1	TOWER 19	SCI	5db34ca2-7ffb-415d-8052-f58363d4dc50	pages/lda_filings_rows.tsv
+FY24 CJS Appropriations (S.2321)	2023	second_quarter	Q2	TOWER 19	SCI	b660ab90-acc4-43df-8c79-b37f1906a92a	pages/lda_filings_rows.tsv
+FY24 CJS Appropriations (S.2321)	2023	second_quarter	Q2	AQUIA GROUP INC.	SCI	fb186278-c30e-468f-ab11-d6a8b4d03323	pages/lda_filings_rows.tsv
+S.2321	2023	second_quarter	Q2	AQUIA GROUP INC.	SCI	fb186278-c30e-468f-ab11-d6a8b4d03323	pages/lda_filings_rows.tsv
+FY24 NDAA (H.R.2670/S.2226)	2023	second_quarter	Q2	AQUIA GROUP INC.	DEF	fb186278-c30e-468f-ab11-d6a8b4d03323	pages/lda_filings_rows.tsv
+H.R.2670	2023	second_quarter	Q2	AQUIA GROUP INC.	DEF	fb186278-c30e-468f-ab11-d6a8b4d03323	pages/lda_filings_rows.tsv
+S.2226	2023	second_quarter	Q2	AQUIA GROUP INC.	DEF	fb186278-c30e-468f-ab11-d6a8b4d03323	pages/lda_filings_rows.tsv
+CREATE AI Act (unnumbered mention)	2023	third_quarter	Q3	AQUIA GROUP INC.	SCI	0698f7f0-5485-46a6-893f-83e1004e1249	pages/lda_filings_rows.tsv
+FY24 CJS Appropriations (S.2321)	2023	third_quarter	Q3	AQUIA GROUP INC.	SCI	0698f7f0-5485-46a6-893f-83e1004e1249	pages/lda_filings_rows.tsv
+H.R.5077	2023	third_quarter	Q3	AQUIA GROUP INC.	SCI	0698f7f0-5485-46a6-893f-83e1004e1249	pages/lda_filings_rows.tsv
+S.2321	2023	third_quarter	Q3	AQUIA GROUP INC.	SCI	0698f7f0-5485-46a6-893f-83e1004e1249	pages/lda_filings_rows.tsv
+S.2714	2023	third_quarter	Q3	AQUIA GROUP INC.	SCI	0698f7f0-5485-46a6-893f-83e1004e1249	pages/lda_filings_rows.tsv
+FY24 NDAA (H.R.2670/S.2226)	2023	third_quarter	Q3	AQUIA GROUP INC.	DEF	0698f7f0-5485-46a6-893f-83e1004e1249	pages/lda_filings_rows.tsv
+H.R.2670	2023	third_quarter	Q3	AQUIA GROUP INC.	DEF	0698f7f0-5485-46a6-893f-83e1004e1249	pages/lda_filings_rows.tsv
+S.2226	2023	third_quarter	Q3	AQUIA GROUP INC.	DEF	0698f7f0-5485-46a6-893f-83e1004e1249	pages/lda_filings_rows.tsv
+FY24 CJS Appropriations (S.2321)	2023	third_quarter	Q3	TOWER 19	SCI	005a6c86-a73c-4b92-9b5a-1d4591ea4960	pages/lda_filings_rows.tsv
+CREATE AI Act (unnumbered mention)	2023	fourth_quarter	Q4	AQUIA GROUP INC.	SCI	f1b3cf6b-21d4-4f8b-a0e1-675ecb15ca9c	pages/lda_filings_rows.tsv
+FY24 CJS Appropriations (S.2321)	2023	fourth_quarter	Q4	AQUIA GROUP INC.	SCI	f1b3cf6b-21d4-4f8b-a0e1-675ecb15ca9c	pages/lda_filings_rows.tsv
+H.R.5077	2023	fourth_quarter	Q4	AQUIA GROUP INC.	SCI	f1b3cf6b-21d4-4f8b-a0e1-675ecb15ca9c	pages/lda_filings_rows.tsv
+S.2321	2023	fourth_quarter	Q4	AQUIA GROUP INC.	SCI	f1b3cf6b-21d4-4f8b-a0e1-675ecb15ca9c	pages/lda_filings_rows.tsv
+S.2714	2023	fourth_quarter	Q4	AQUIA GROUP INC.	SCI	f1b3cf6b-21d4-4f8b-a0e1-675ecb15ca9c	pages/lda_filings_rows.tsv
+FY24 NDAA (H.R.2670/S.2226)	2023	fourth_quarter	Q4	AQUIA GROUP INC.	DEF	f1b3cf6b-21d4-4f8b-a0e1-675ecb15ca9c	pages/lda_filings_rows.tsv
+H.R.2670	2023	fourth_quarter	Q4	AQUIA GROUP INC.	DEF	f1b3cf6b-21d4-4f8b-a0e1-675ecb15ca9c	pages/lda_filings_rows.tsv
+S.2226	2023	fourth_quarter	Q4	AQUIA GROUP INC.	DEF	f1b3cf6b-21d4-4f8b-a0e1-675ecb15ca9c	pages/lda_filings_rows.tsv
+FY24 CJS Appropriations (S.2321)	2023	fourth_quarter	Q4	TOWER 19	SCI	c397a154-4413-4d66-bb8d-0ba5ef49e59a	pages/lda_filings_rows.tsv
+Commerce Justice and Science Appropriations (unnumbered)	2024	first_quarter	Q1	ANTHROPIC	SCI	79e6b861-17cd-48ab-9df8-f7bc4d45589f	pages/lda_filings_rows.tsv
+CREATE AI Act (unnumbered mention)	2024	first_quarter	Q1	AQUIA GROUP INC.	SCI	0f064ecf-ce2e-47be-b7ab-fc5a8f7cc217	pages/lda_filings_rows.tsv
+CREATE AI Act (unnumbered mention)	2024	first_quarter	Q1	TOWER 19	SCI	24706f2c-6477-4c12-b61c-344abc140c4f	pages/lda_filings_rows.tsv
+CREATE AI Act (unnumbered mention)	2024	second_quarter	Q2	AQUIA GROUP INC.	SCI	8261f60c-7ed9-4e84-8d7c-30d8628a0874	pages/lda_filings_rows.tsv
+Commerce Justice and Science Appropriations (unnumbered)	2024	second_quarter	Q2	ANTHROPIC	SCI	7f6e8694-cfc1-4ea2-b798-e54b7575afdb	pages/lda_filings_rows.tsv
+CREATE AI Act (unnumbered mention)	2024	third_quarter	Q3	ANTHROPIC	CPI	7faf57ef-0e44-46c9-811e-072803e04924	pages/lda_filings_rows.tsv
+H.R.5077	2024	third_quarter	Q3	ANTHROPIC	CPI	7faf57ef-0e44-46c9-811e-072803e04924	pages/lda_filings_rows.tsv
+H.R.9497	2024	third_quarter	Q3	ANTHROPIC	CPI	7faf57ef-0e44-46c9-811e-072803e04924	pages/lda_filings_rows.tsv
+S.2714	2024	third_quarter	Q3	ANTHROPIC	CPI	7faf57ef-0e44-46c9-811e-072803e04924	pages/lda_filings_rows.tsv
+S.4178	2024	third_quarter	Q3	ANTHROPIC	CPI	7faf57ef-0e44-46c9-811e-072803e04924	pages/lda_filings_rows.tsv
+CREATE AI Act (unnumbered mention)	2024	third_quarter	Q3	ANTHROPIC	SCI	7faf57ef-0e44-46c9-811e-072803e04924	pages/lda_filings_rows.tsv
+H.R.5077	2024	third_quarter	Q3	ANTHROPIC	SCI	7faf57ef-0e44-46c9-811e-072803e04924	pages/lda_filings_rows.tsv
+H.R.9497	2024	third_quarter	Q3	ANTHROPIC	SCI	7faf57ef-0e44-46c9-811e-072803e04924	pages/lda_filings_rows.tsv
+S.2714	2024	third_quarter	Q3	ANTHROPIC	SCI	7faf57ef-0e44-46c9-811e-072803e04924	pages/lda_filings_rows.tsv
+S.4178	2024	third_quarter	Q3	ANTHROPIC	SCI	7faf57ef-0e44-46c9-811e-072803e04924	pages/lda_filings_rows.tsv
+CREATE AI Act (unnumbered mention)	2024	third_quarter	Q3	AQUIA GROUP INC.	SCI	b2c9b667-ca08-41e4-a098-a435a8407c32	pages/lda_filings_rows.tsv
+CREATE AI Act (unnumbered mention)	2024	fourth_quarter	Q4	ANTHROPIC	CPI	1c17fdd1-10f1-465f-8368-06fa84557e1d	pages/lda_filings_rows.tsv
+H.R.5077	2024	fourth_quarter	Q4	ANTHROPIC	CPI	1c17fdd1-10f1-465f-8368-06fa84557e1d	pages/lda_filings_rows.tsv
+H.R.9497	2024	fourth_quarter	Q4	ANTHROPIC	CPI	1c17fdd1-10f1-465f-8368-06fa84557e1d	pages/lda_filings_rows.tsv
+S.2714	2024	fourth_quarter	Q4	ANTHROPIC	CPI	1c17fdd1-10f1-465f-8368-06fa84557e1d	pages/lda_filings_rows.tsv
+S.4178	2024	fourth_quarter	Q4	ANTHROPIC	CPI	1c17fdd1-10f1-465f-8368-06fa84557e1d	pages/lda_filings_rows.tsv
+CREATE AI Act (unnumbered mention)	2024	fourth_quarter	Q4	ANTHROPIC	SCI	1c17fdd1-10f1-465f-8368-06fa84557e1d	pages/lda_filings_rows.tsv
+H.R.5077	2024	fourth_quarter	Q4	ANTHROPIC	SCI	1c17fdd1-10f1-465f-8368-06fa84557e1d	pages/lda_filings_rows.tsv
+H.R.9497	2024	fourth_quarter	Q4	ANTHROPIC	SCI	1c17fdd1-10f1-465f-8368-06fa84557e1d	pages/lda_filings_rows.tsv
+S.2714	2024	fourth_quarter	Q4	ANTHROPIC	SCI	1c17fdd1-10f1-465f-8368-06fa84557e1d	pages/lda_filings_rows.tsv
+S.4178	2024	fourth_quarter	Q4	ANTHROPIC	SCI	1c17fdd1-10f1-465f-8368-06fa84557e1d	pages/lda_filings_rows.tsv
+CREATE AI Act (unnumbered mention)	2024	fourth_quarter	Q4	AQUIA GROUP INC.	SCI	e6eb1ed6-321e-4b77-ae7b-0426a7da2113	pages/lda_filings_rows.tsv
+BIS-2025-0001	2025	first_quarter	Q1	ANTHROPIC	CPI	1fc93141-c0f8-4174-98dd-850afbed1b12	pages/lda_filings_rows.tsv
+BIS-2025-0001	2025	first_quarter	Q1	ANTHROPIC	SCI	1fc93141-c0f8-4174-98dd-850afbed1b12	pages/lda_filings_rows.tsv
+BIS-2025-0001	2025	second_quarter	Q2	ANTHROPIC	CPI	3021d048-40e2-4dd5-9ed9-1e44b7b1219b	pages/lda_filings_rows.tsv
+Commerce Justice and Science Appropriations (unnumbered)	2025	second_quarter	Q2	ANTHROPIC	CPI	3021d048-40e2-4dd5-9ed9-1e44b7b1219b	pages/lda_filings_rows.tsv
+Federal AI Framework (unnumbered)	2025	second_quarter	Q2	ANTHROPIC	CPI	3021d048-40e2-4dd5-9ed9-1e44b7b1219b	pages/lda_filings_rows.tsv
+H.R.1	2025	second_quarter	Q2	ANTHROPIC	CPI	3021d048-40e2-4dd5-9ed9-1e44b7b1219b	pages/lda_filings_rows.tsv
+BIS-2025-0001	2025	second_quarter	Q2	ANTHROPIC	SCI	3021d048-40e2-4dd5-9ed9-1e44b7b1219b	pages/lda_filings_rows.tsv
+Commerce Justice and Science Appropriations (unnumbered)	2025	second_quarter	Q2	ANTHROPIC	SCI	3021d048-40e2-4dd5-9ed9-1e44b7b1219b	pages/lda_filings_rows.tsv
+Federal AI Framework (unnumbered)	2025	second_quarter	Q2	ANTHROPIC	SCI	3021d048-40e2-4dd5-9ed9-1e44b7b1219b	pages/lda_filings_rows.tsv
+H.R.1	2025	second_quarter	Q2	ANTHROPIC	SCI	3021d048-40e2-4dd5-9ed9-1e44b7b1219b	pages/lda_filings_rows.tsv
+BIS-2025-0001	2025	second_quarter	2A	ANTHROPIC	CPI	df03939f-9d1d-4d6f-8798-54d9204993d7	pages/lda_filings_rows.tsv
+Commerce Justice and Science Appropriations (unnumbered)	2025	second_quarter	2A	ANTHROPIC	CPI	df03939f-9d1d-4d6f-8798-54d9204993d7	pages/lda_filings_rows.tsv
+Federal AI Framework (unnumbered)	2025	second_quarter	2A	ANTHROPIC	CPI	df03939f-9d1d-4d6f-8798-54d9204993d7	pages/lda_filings_rows.tsv
+H.R.1	2025	second_quarter	2A	ANTHROPIC	CPI	df03939f-9d1d-4d6f-8798-54d9204993d7	pages/lda_filings_rows.tsv
+BIS-2025-0001	2025	second_quarter	2A	ANTHROPIC	SCI	df03939f-9d1d-4d6f-8798-54d9204993d7	pages/lda_filings_rows.tsv
+Commerce Justice and Science Appropriations (unnumbered)	2025	second_quarter	2A	ANTHROPIC	SCI	df03939f-9d1d-4d6f-8798-54d9204993d7	pages/lda_filings_rows.tsv
+Federal AI Framework (unnumbered)	2025	second_quarter	2A	ANTHROPIC	SCI	df03939f-9d1d-4d6f-8798-54d9204993d7	pages/lda_filings_rows.tsv
+H.R.1	2025	second_quarter	2A	ANTHROPIC	SCI	df03939f-9d1d-4d6f-8798-54d9204993d7	pages/lda_filings_rows.tsv
+BIS-2025-0001	2025	third_quarter	Q3	ANTHROPIC	CPI	ba2fc44f-6b7a-42c0-abc8-a833ef824d69	pages/lda_filings_rows.tsv
+E.O.14277	2025	third_quarter	Q3	ANTHROPIC	CPI	ba2fc44f-6b7a-42c0-abc8-a833ef824d69	pages/lda_filings_rows.tsv
+E.O.14318	2025	third_quarter	Q3	ANTHROPIC	CPI	ba2fc44f-6b7a-42c0-abc8-a833ef824d69	pages/lda_filings_rows.tsv
+E.O.14319	2025	third_quarter	Q3	ANTHROPIC	CPI	ba2fc44f-6b7a-42c0-abc8-a833ef824d69	pages/lda_filings_rows.tsv
+E.O.14320	2025	third_quarter	Q3	ANTHROPIC	CPI	ba2fc44f-6b7a-42c0-abc8-a833ef824d69	pages/lda_filings_rows.tsv
+S.Amdt.3505toS.2296	2025	third_quarter	Q3	ANTHROPIC	CPI	ba2fc44f-6b7a-42c0-abc8-a833ef824d69	pages/lda_filings_rows.tsv
+BIS-2025-0001	2025	third_quarter	Q3	ANTHROPIC	SCI	ba2fc44f-6b7a-42c0-abc8-a833ef824d69	pages/lda_filings_rows.tsv
+E.O.14277	2025	third_quarter	Q3	ANTHROPIC	SCI	ba2fc44f-6b7a-42c0-abc8-a833ef824d69	pages/lda_filings_rows.tsv
+E.O.14318	2025	third_quarter	Q3	ANTHROPIC	SCI	ba2fc44f-6b7a-42c0-abc8-a833ef824d69	pages/lda_filings_rows.tsv
+E.O.14319	2025	third_quarter	Q3	ANTHROPIC	SCI	ba2fc44f-6b7a-42c0-abc8-a833ef824d69	pages/lda_filings_rows.tsv
+E.O.14320	2025	third_quarter	Q3	ANTHROPIC	SCI	ba2fc44f-6b7a-42c0-abc8-a833ef824d69	pages/lda_filings_rows.tsv
+S.Amdt.3505toS.2296	2025	third_quarter	Q3	ANTHROPIC	SCI	ba2fc44f-6b7a-42c0-abc8-a833ef824d69	pages/lda_filings_rows.tsv
+AI Moratorium (unnumbered)	2025	fourth_quarter	Q4	FIERCE GOVERNMENT RELATIONS	CPI	b0e6f976-3cb6-499d-885e-9ae42150c81e	pages/lda_filings_rows.tsv
+America's AI Action Plan	2025	fourth_quarter	Q4	FIERCE GOVERNMENT RELATIONS	CPI	b0e6f976-3cb6-499d-885e-9ae42150c81e	pages/lda_filings_rows.tsv
+Federal AI Framework (unnumbered)	2025	fourth_quarter	Q4	FIERCE GOVERNMENT RELATIONS	CPI	b0e6f976-3cb6-499d-885e-9ae42150c81e	pages/lda_filings_rows.tsv
+Promote AI EO (unnumbered)	2025	fourth_quarter	Q4	FIERCE GOVERNMENT RELATIONS	CPI	b0e6f976-3cb6-499d-885e-9ae42150c81e	pages/lda_filings_rows.tsv
+S.1071	2025	fourth_quarter	Q4	FIERCE GOVERNMENT RELATIONS	CPI	b0e6f976-3cb6-499d-885e-9ae42150c81e	pages/lda_filings_rows.tsv
+S.3150	2025	fourth_quarter	Q4	FIERCE GOVERNMENT RELATIONS	CPI	b0e6f976-3cb6-499d-885e-9ae42150c81e	pages/lda_filings_rows.tsv
+BIS-2025-0001	2025	fourth_quarter	Q4	ANTHROPIC	CPI	f1f12efe-e53f-4396-886b-2fb674e4e22e	pages/lda_filings_rows.tsv
+Commerce Justice and Science Appropriations (unnumbered)	2025	fourth_quarter	Q4	ANTHROPIC	CPI	f1f12efe-e53f-4396-886b-2fb674e4e22e	pages/lda_filings_rows.tsv
+H.R.4776	2025	fourth_quarter	Q4	ANTHROPIC	CPI	f1f12efe-e53f-4396-886b-2fb674e4e22e	pages/lda_filings_rows.tsv
+H.R.5885	2025	fourth_quarter	Q4	ANTHROPIC	CPI	f1f12efe-e53f-4396-886b-2fb674e4e22e	pages/lda_filings_rows.tsv
+BIS-2025-0001	2025	fourth_quarter	Q4	ANTHROPIC	SCI	f1f12efe-e53f-4396-886b-2fb674e4e22e	pages/lda_filings_rows.tsv
+Commerce Justice and Science Appropriations (unnumbered)	2025	fourth_quarter	Q4	ANTHROPIC	SCI	f1f12efe-e53f-4396-886b-2fb674e4e22e	pages/lda_filings_rows.tsv
+H.R.4776	2025	fourth_quarter	Q4	ANTHROPIC	SCI	f1f12efe-e53f-4396-886b-2fb674e4e22e	pages/lda_filings_rows.tsv
+H.R.5885	2025	fourth_quarter	Q4	ANTHROPIC	SCI	f1f12efe-e53f-4396-886b-2fb674e4e22e	pages/lda_filings_rows.tsv
+GAIN AI Act (unnumbered)	2025	fourth_quarter	Q4	AQUIA GROUP INC.	SCI	7d16065c-e4c6-465e-8b1b-1dc1e0bd3105	pages/lda_filings_rows.tsv
+FY2027 Appropriations (unnumbered)	2026	first_quarter	Q1	AQUIA GROUP INC.	SCI	342832c2-08e4-49cf-99d3-8c0a79549a6c	pages/lda_filings_rows.tsv
+FY2027 NDAA (unnumbered)	2026	first_quarter	Q1	AQUIA GROUP INC.	SCI	342832c2-08e4-49cf-99d3-8c0a79549a6c	pages/lda_filings_rows.tsv
+H.R.6875	2026	first_quarter	Q1	AQUIA GROUP INC.	SCI	342832c2-08e4-49cf-99d3-8c0a79549a6c	pages/lda_filings_rows.tsv
+FY2027 Appropriations (unnumbered)	2026	first_quarter	Q1	KOUNTOUPES DENHAM CARR & REID, LLC	BUD	2af89927-4a25-4f9b-86d4-d63de40bb85c	pages/lda_filings_rows.tsv
+AI Moratorium (unnumbered)	2026	first_quarter	Q1	FIERCE GOVERNMENT RELATIONS	CPI	8fa765f2-dcfb-4741-8fd7-9b0856c5b417	pages/lda_filings_rows.tsv
+DOW AI Acceptable Use Policy	2026	first_quarter	Q1	FIERCE GOVERNMENT RELATIONS	CPI	8fa765f2-dcfb-4741-8fd7-9b0856c5b417	pages/lda_filings_rows.tsv
+Federal AI Framework (unnumbered)	2026	first_quarter	Q1	FIERCE GOVERNMENT RELATIONS	CPI	8fa765f2-dcfb-4741-8fd7-9b0856c5b417	pages/lda_filings_rows.tsv
+Kids Safety (unnumbered)	2026	first_quarter	Q1	FIERCE GOVERNMENT RELATIONS	CPI	8fa765f2-dcfb-4741-8fd7-9b0856c5b417	pages/lda_filings_rows.tsv
+Ratepayer Protection Pledge	2026	first_quarter	Q1	FIERCE GOVERNMENT RELATIONS	CPI	8fa765f2-dcfb-4741-8fd7-9b0856c5b417	pages/lda_filings_rows.tsv
+Supply Chain Risk Designations	2026	first_quarter	Q1	FIERCE GOVERNMENT RELATIONS	CPI	8fa765f2-dcfb-4741-8fd7-9b0856c5b417	pages/lda_filings_rows.tsv
+DOW AI Acceptable Use Policy	2026	first_quarter	Q1	AVENUE SOLUTIONS	DEF	c6733db4-0079-4046-9e73-2755bb4f4879	pages/lda_filings_rows.tsv
+BIS-2025-0001	2026	first_quarter	Q1	ANTHROPIC	CPI	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	pages/lda_filings_rows.tsv
+DOW AI Acceptable Use Policy	2026	first_quarter	Q1	ANTHROPIC	CPI	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	pages/lda_filings_rows.tsv
+FY2027 Appropriations (unnumbered)	2026	first_quarter	Q1	ANTHROPIC	CPI	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	pages/lda_filings_rows.tsv
+FY2027 NDAA (unnumbered)	2026	first_quarter	Q1	ANTHROPIC	CPI	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	pages/lda_filings_rows.tsv
+H.R.6875	2026	first_quarter	Q1	ANTHROPIC	CPI	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	pages/lda_filings_rows.tsv
+H.R.7757	2026	first_quarter	Q1	ANTHROPIC	CPI	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	pages/lda_filings_rows.tsv
+Kids Safety (unnumbered)	2026	first_quarter	Q1	ANTHROPIC	CPI	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	pages/lda_filings_rows.tsv
+S.4046	2026	first_quarter	Q1	ANTHROPIC	CPI	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	pages/lda_filings_rows.tsv
+Supply Chain Risk Designations	2026	first_quarter	Q1	ANTHROPIC	CPI	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	pages/lda_filings_rows.tsv
+BIS-2025-0001	2026	first_quarter	Q1	ANTHROPIC	SCI	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	pages/lda_filings_rows.tsv
+DOW AI Acceptable Use Policy	2026	first_quarter	Q1	ANTHROPIC	SCI	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	pages/lda_filings_rows.tsv
+FY2027 Appropriations (unnumbered)	2026	first_quarter	Q1	ANTHROPIC	SCI	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	pages/lda_filings_rows.tsv
+FY2027 NDAA (unnumbered)	2026	first_quarter	Q1	ANTHROPIC	SCI	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	pages/lda_filings_rows.tsv
+H.R.6875	2026	first_quarter	Q1	ANTHROPIC	SCI	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	pages/lda_filings_rows.tsv
+H.R.7757	2026	first_quarter	Q1	ANTHROPIC	SCI	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	pages/lda_filings_rows.tsv
+Kids Safety (unnumbered)	2026	first_quarter	Q1	ANTHROPIC	SCI	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	pages/lda_filings_rows.tsv
+S.4046	2026	first_quarter	Q1	ANTHROPIC	SCI	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	pages/lda_filings_rows.tsv
+Supply Chain Risk Designations	2026	first_quarter	Q1	ANTHROPIC	SCI	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	pages/lda_filings_rows.tsv
+BIS-2025-0001	2026	first_quarter	Q1	ANTHROPIC	DEF	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	pages/lda_filings_rows.tsv
+DOW AI Acceptable Use Policy	2026	first_quarter	Q1	ANTHROPIC	DEF	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	pages/lda_filings_rows.tsv
+FY2027 Appropriations (unnumbered)	2026	first_quarter	Q1	ANTHROPIC	DEF	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	pages/lda_filings_rows.tsv
+FY2027 NDAA (unnumbered)	2026	first_quarter	Q1	ANTHROPIC	DEF	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	pages/lda_filings_rows.tsv
+H.R.6875	2026	first_quarter	Q1	ANTHROPIC	DEF	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	pages/lda_filings_rows.tsv
+Supply Chain Risk Designations	2026	first_quarter	Q1	ANTHROPIC	DEF	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	pages/lda_filings_rows.tsv
+FY2027 Appropriations (unnumbered)	2026	second_quarter	Q2	KOUNTOUPES DENHAM CARR & REID, LLC	BUD	038ace8c-a981-4a85-91b2-a1bc556ab8dd	pages/lda_filings_rows.tsv
+FY2027 Appropriations (unnumbered)	2026	second_quarter	Q2	AQUIA GROUP INC.	SCI	eae91755-71b5-4876-89fa-b65a1e0fb75a	pages/lda_filings_rows.tsv
+FY2027 NDAA (unnumbered)	2026	second_quarter	Q2	AQUIA GROUP INC.	SCI	eae91755-71b5-4876-89fa-b65a1e0fb75a	pages/lda_filings_rows.tsv
+H.R.6875	2026	second_quarter	Q2	AQUIA GROUP INC.	SCI	eae91755-71b5-4876-89fa-b65a1e0fb75a	pages/lda_filings_rows.tsv
+DOW AI Acceptable Use Policy	2026	second_quarter	Q2	FIERCE GOVERNMENT RELATIONS	CPI	9389667a-a5ea-4572-bf77-a71207627990	pages/lda_filings_rows.tsv
+Defense Production Act (P.L.115-232 as printed)	2026	second_quarter	Q2	FIERCE GOVERNMENT RELATIONS	CPI	9389667a-a5ea-4572-bf77-a71207627990	pages/lda_filings_rows.tsv
+H.R.3447	2026	second_quarter	Q2	FIERCE GOVERNMENT RELATIONS	CPI	9389667a-a5ea-4572-bf77-a71207627990	pages/lda_filings_rows.tsv
+H.R.6875	2026	second_quarter	Q2	FIERCE GOVERNMENT RELATIONS	CPI	9389667a-a5ea-4572-bf77-a71207627990	pages/lda_filings_rows.tsv
+H.R.8170	2026	second_quarter	Q2	FIERCE GOVERNMENT RELATIONS	CPI	9389667a-a5ea-4572-bf77-a71207627990	pages/lda_filings_rows.tsv
+P.L.115-232	2026	second_quarter	Q2	FIERCE GOVERNMENT RELATIONS	CPI	9389667a-a5ea-4572-bf77-a71207627990	pages/lda_filings_rows.tsv
+S.1705	2026	second_quarter	Q2	FIERCE GOVERNMENT RELATIONS	CPI	9389667a-a5ea-4572-bf77-a71207627990	pages/lda_filings_rows.tsv
+S.4281	2026	second_quarter	Q2	FIERCE GOVERNMENT RELATIONS	CPI	9389667a-a5ea-4572-bf77-a71207627990	pages/lda_filings_rows.tsv
+S.4456	2026	second_quarter	Q2	FIERCE GOVERNMENT RELATIONS	CPI	9389667a-a5ea-4572-bf77-a71207627990	pages/lda_filings_rows.tsv
+DOW AI Acceptable Use Policy	2026	second_quarter	Q2	AVENUE SOLUTIONS	DEF	4ebe1bae-e70b-4df7-83d1-bd39890b565c	pages/lda_filings_rows.tsv
+AI National Security Safeguards Act (unnumbered)	2026	second_quarter	Q2	ANTHROPIC	CPI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+BIS-2025-0001	2026	second_quarter	Q2	ANTHROPIC	CPI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+DOW AI Acceptable Use Policy	2026	second_quarter	Q2	ANTHROPIC	CPI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+Defense Production Act (P.L.115-232 as printed)	2026	second_quarter	Q2	ANTHROPIC	CPI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+FY2027 Appropriations (unnumbered)	2026	second_quarter	Q2	ANTHROPIC	CPI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+FY2027 NDAA (unnumbered)	2026	second_quarter	Q2	ANTHROPIC	CPI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+H.R.6875	2026	second_quarter	Q2	ANTHROPIC	CPI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+H.R.7757	2026	second_quarter	Q2	ANTHROPIC	CPI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+H.R.8170	2026	second_quarter	Q2	ANTHROPIC	CPI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+Kids Safety (unnumbered)	2026	second_quarter	Q2	ANTHROPIC	CPI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.1705	2026	second_quarter	Q2	ANTHROPIC	CPI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.3062	2026	second_quarter	Q2	ANTHROPIC	CPI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.3108	2026	second_quarter	Q2	ANTHROPIC	CPI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.4046	2026	second_quarter	Q2	ANTHROPIC	CPI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.4476	2026	second_quarter	Q2	ANTHROPIC	CPI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.4615	2026	second_quarter	Q2	ANTHROPIC	CPI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.4656	2026	second_quarter	Q2	ANTHROPIC	CPI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.4707	2026	second_quarter	Q2	ANTHROPIC	CPI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.4728	2026	second_quarter	Q2	ANTHROPIC	CPI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+Supply Chain Risk Designations	2026	second_quarter	Q2	ANTHROPIC	CPI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+AI National Security Safeguards Act (unnumbered)	2026	second_quarter	Q2	ANTHROPIC	SCI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+BIS-2025-0001	2026	second_quarter	Q2	ANTHROPIC	SCI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+DOW AI Acceptable Use Policy	2026	second_quarter	Q2	ANTHROPIC	SCI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+Defense Production Act (P.L.115-232 as printed)	2026	second_quarter	Q2	ANTHROPIC	SCI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+FY2027 Appropriations (unnumbered)	2026	second_quarter	Q2	ANTHROPIC	SCI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+FY2027 NDAA (unnumbered)	2026	second_quarter	Q2	ANTHROPIC	SCI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+H.R.6875	2026	second_quarter	Q2	ANTHROPIC	SCI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+H.R.7757	2026	second_quarter	Q2	ANTHROPIC	SCI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+H.R.8170	2026	second_quarter	Q2	ANTHROPIC	SCI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+Kids Safety (unnumbered)	2026	second_quarter	Q2	ANTHROPIC	SCI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.1705	2026	second_quarter	Q2	ANTHROPIC	SCI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.3062	2026	second_quarter	Q2	ANTHROPIC	SCI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.3108	2026	second_quarter	Q2	ANTHROPIC	SCI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.4046	2026	second_quarter	Q2	ANTHROPIC	SCI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.4476	2026	second_quarter	Q2	ANTHROPIC	SCI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.4615	2026	second_quarter	Q2	ANTHROPIC	SCI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.4656	2026	second_quarter	Q2	ANTHROPIC	SCI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.4707	2026	second_quarter	Q2	ANTHROPIC	SCI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.4728	2026	second_quarter	Q2	ANTHROPIC	SCI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+Supply Chain Risk Designations	2026	second_quarter	Q2	ANTHROPIC	SCI	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+AI National Security Safeguards Act (unnumbered)	2026	second_quarter	Q2	ANTHROPIC	DEF	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+BIS-2025-0001	2026	second_quarter	Q2	ANTHROPIC	DEF	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+DOW AI Acceptable Use Policy	2026	second_quarter	Q2	ANTHROPIC	DEF	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+Defense Production Act (P.L.115-232 as printed)	2026	second_quarter	Q2	ANTHROPIC	DEF	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+FY2027 Appropriations (unnumbered)	2026	second_quarter	Q2	ANTHROPIC	DEF	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+FY2027 NDAA (unnumbered)	2026	second_quarter	Q2	ANTHROPIC	DEF	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+H.R.6875	2026	second_quarter	Q2	ANTHROPIC	DEF	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+H.R.8170	2026	second_quarter	Q2	ANTHROPIC	DEF	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.1705	2026	second_quarter	Q2	ANTHROPIC	DEF	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.4615	2026	second_quarter	Q2	ANTHROPIC	DEF	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.4656	2026	second_quarter	Q2	ANTHROPIC	DEF	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.4707	2026	second_quarter	Q2	ANTHROPIC	DEF	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.4728	2026	second_quarter	Q2	ANTHROPIC	DEF	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+Supply Chain Risk Designations	2026	second_quarter	Q2	ANTHROPIC	DEF	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+H.R.7757	2026	second_quarter	Q2	ANTHROPIC	CSP	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+Kids Safety (unnumbered)	2026	second_quarter	Q2	ANTHROPIC	CSP	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.3062	2026	second_quarter	Q2	ANTHROPIC	CSP	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.3108	2026	second_quarter	Q2	ANTHROPIC	LBR	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.4046	2026	second_quarter	Q2	ANTHROPIC	LBR	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+S.4476	2026	second_quarter	Q2	ANTHROPIC	LBR	812e5787-90df-48ef-a801-500468d63047	pages/lda_filings_rows.tsv
+FY2027 Appropriations (unnumbered)	2026	third_quarter	Q3	KOUNTOUPES DENHAM CARR & REID, LLC	BUD	53c96e3d-6604-4e42-91bb-12f51686106c	pages/lda_filings_rows.tsv
+FY2027 Appropriations (unnumbered)	2026	third_quarter	Q3	AQUIA GROUP INC.	SCI	7c921e66-2c9a-4838-afc6-82fc4633c673	pages/lda_filings_rows.tsv
+FY2027 NDAA (unnumbered)	2026	third_quarter	Q3	AQUIA GROUP INC.	SCI	7c921e66-2c9a-4838-afc6-82fc4633c673	pages/lda_filings_rows.tsv
+H.R.3447	2026	third_quarter	Q3	AQUIA GROUP INC.	SCI	7c921e66-2c9a-4838-afc6-82fc4633c673	pages/lda_filings_rows.tsv
+H.R.6875	2026	third_quarter	Q3	AQUIA GROUP INC.	SCI	7c921e66-2c9a-4838-afc6-82fc4633c673	pages/lda_filings_rows.tsv
+H.R.8170	2026	third_quarter	Q3	AQUIA GROUP INC.	SCI	7c921e66-2c9a-4838-afc6-82fc4633c673	pages/lda_filings_rows.tsv
+S.1705	2026	third_quarter	Q3	AQUIA GROUP INC.	SCI	7c921e66-2c9a-4838-afc6-82fc4633c673	pages/lda_filings_rows.tsv
+S.4281	2026	third_quarter	Q3	AQUIA GROUP INC.	SCI	7c921e66-2c9a-4838-afc6-82fc4633c673	pages/lda_filings_rows.tsv
+H.R.3447	2026	third_quarter	Q3	FIERCE GOVERNMENT RELATIONS	CPI	2cc797fa-e091-4272-96a3-bc0f11dc1c3e	pages/lda_filings_rows.tsv
+H.R.6875	2026	third_quarter	Q3	FIERCE GOVERNMENT RELATIONS	CPI	2cc797fa-e091-4272-96a3-bc0f11dc1c3e	pages/lda_filings_rows.tsv
+H.R.8170	2026	third_quarter	Q3	FIERCE GOVERNMENT RELATIONS	CPI	2cc797fa-e091-4272-96a3-bc0f11dc1c3e	pages/lda_filings_rows.tsv
+H.R.8800	2026	third_quarter	Q3	FIERCE GOVERNMENT RELATIONS	CPI	2cc797fa-e091-4272-96a3-bc0f11dc1c3e	pages/lda_filings_rows.tsv
+S.1705	2026	third_quarter	Q3	FIERCE GOVERNMENT RELATIONS	CPI	2cc797fa-e091-4272-96a3-bc0f11dc1c3e	pages/lda_filings_rows.tsv
+S.4281	2026	third_quarter	Q3	FIERCE GOVERNMENT RELATIONS	CPI	2cc797fa-e091-4272-96a3-bc0f11dc1c3e	pages/lda_filings_rows.tsv
+S.4456	2026	third_quarter	Q3	FIERCE GOVERNMENT RELATIONS	CPI	2cc797fa-e091-4272-96a3-bc0f11dc1c3e	pages/lda_filings_rows.tsv
+Thune/Klobuchar Draft AI Safety Legislation	2026	third_quarter	Q3	FIERCE GOVERNMENT RELATIONS	CPI	2cc797fa-e091-4272-96a3-bc0f11dc1c3e	pages/lda_filings_rows.tsv
+DOW AI Acceptable Use Policy	2026	third_quarter	Q3	AVENUE SOLUTIONS	DEF	19b2d9ce-3a3c-4892-823a-d38a680c48a7	pages/lda_filings_rows.tsv
+AI National Security Safeguards Act (unnumbered)	2026	third_quarter	Q3	ANTHROPIC	CPI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+BIS-2025-0001	2026	third_quarter	Q3	ANTHROPIC	CPI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+E.O.14409	2026	third_quarter	Q3	ANTHROPIC	CPI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+E.O.14434	2026	third_quarter	Q3	ANTHROPIC	CPI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+H.R.5360	2026	third_quarter	Q3	ANTHROPIC	CPI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+H.R.6875	2026	third_quarter	Q3	ANTHROPIC	CPI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+H.R.7688	2026	third_quarter	Q3	ANTHROPIC	CPI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+H.R.8170	2026	third_quarter	Q3	ANTHROPIC	CPI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+H.R.8800	2026	third_quarter	Q3	ANTHROPIC	CPI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+H.R.9340	2026	third_quarter	Q3	ANTHROPIC	CPI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+H.R.9925	2026	third_quarter	Q3	ANTHROPIC	CPI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.1705	2026	third_quarter	Q3	ANTHROPIC	CPI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.1748	2026	third_quarter	Q3	ANTHROPIC	CPI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.3062	2026	third_quarter	Q3	ANTHROPIC	CPI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.3741	2026	third_quarter	Q3	ANTHROPIC	CPI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.4281	2026	third_quarter	Q3	ANTHROPIC	CPI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.4784	2026	third_quarter	Q3	ANTHROPIC	CPI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.5028	2026	third_quarter	Q3	ANTHROPIC	CPI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.5051	2026	third_quarter	Q3	ANTHROPIC	CPI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.5061	2026	third_quarter	Q3	ANTHROPIC	CPI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.5105	2026	third_quarter	Q3	ANTHROPIC	CPI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.5252	2026	third_quarter	Q3	ANTHROPIC	CPI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.Amdt.6561toS.4784	2026	third_quarter	Q3	ANTHROPIC	CPI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+AI National Security Safeguards Act (unnumbered)	2026	third_quarter	Q3	ANTHROPIC	SCI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+BIS-2025-0001	2026	third_quarter	Q3	ANTHROPIC	SCI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+E.O.14409	2026	third_quarter	Q3	ANTHROPIC	SCI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+E.O.14434	2026	third_quarter	Q3	ANTHROPIC	SCI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+H.R.5360	2026	third_quarter	Q3	ANTHROPIC	SCI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+H.R.6875	2026	third_quarter	Q3	ANTHROPIC	SCI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+H.R.7688	2026	third_quarter	Q3	ANTHROPIC	SCI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+H.R.8170	2026	third_quarter	Q3	ANTHROPIC	SCI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+H.R.8800	2026	third_quarter	Q3	ANTHROPIC	SCI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+H.R.9340	2026	third_quarter	Q3	ANTHROPIC	SCI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+H.R.9925	2026	third_quarter	Q3	ANTHROPIC	SCI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.1705	2026	third_quarter	Q3	ANTHROPIC	SCI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.1748	2026	third_quarter	Q3	ANTHROPIC	SCI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.3062	2026	third_quarter	Q3	ANTHROPIC	SCI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.3741	2026	third_quarter	Q3	ANTHROPIC	SCI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.4281	2026	third_quarter	Q3	ANTHROPIC	SCI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.4784	2026	third_quarter	Q3	ANTHROPIC	SCI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.5028	2026	third_quarter	Q3	ANTHROPIC	SCI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.5051	2026	third_quarter	Q3	ANTHROPIC	SCI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.5061	2026	third_quarter	Q3	ANTHROPIC	SCI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.5105	2026	third_quarter	Q3	ANTHROPIC	SCI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.5252	2026	third_quarter	Q3	ANTHROPIC	SCI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.Amdt.6561toS.4784	2026	third_quarter	Q3	ANTHROPIC	SCI	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+AI National Security Safeguards Act (unnumbered)	2026	third_quarter	Q3	ANTHROPIC	DEF	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+BIS-2025-0001	2026	third_quarter	Q3	ANTHROPIC	DEF	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+E.O.14409	2026	third_quarter	Q3	ANTHROPIC	DEF	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+E.O.14434	2026	third_quarter	Q3	ANTHROPIC	DEF	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+H.R.6875	2026	third_quarter	Q3	ANTHROPIC	DEF	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+H.R.7688	2026	third_quarter	Q3	ANTHROPIC	DEF	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+H.R.8170	2026	third_quarter	Q3	ANTHROPIC	DEF	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+H.R.8800	2026	third_quarter	Q3	ANTHROPIC	DEF	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.1705	2026	third_quarter	Q3	ANTHROPIC	DEF	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.4281	2026	third_quarter	Q3	ANTHROPIC	DEF	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.4784	2026	third_quarter	Q3	ANTHROPIC	DEF	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.5061	2026	third_quarter	Q3	ANTHROPIC	DEF	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.5105	2026	third_quarter	Q3	ANTHROPIC	DEF	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.5252	2026	third_quarter	Q3	ANTHROPIC	DEF	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.Amdt.6561toS.4784	2026	third_quarter	Q3	ANTHROPIC	DEF	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.1748	2026	third_quarter	Q3	ANTHROPIC	CSP	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.3062	2026	third_quarter	Q3	ANTHROPIC	CSP	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+H.R.9340	2026	third_quarter	Q3	ANTHROPIC	ENG	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+S.5028	2026	third_quarter	Q3	ANTHROPIC	ENG	d0b9f104-2212-4fcc-8304-5c978c366768	pages/lda_filings_rows.tsv
+Defense Production Act (P.L.115-232 as printed)	2026	third_quarter	Q3	NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC)	CPI	7b077098-cf19-45e1-a46c-f609c31f41de	pages/lda_filings_rows.tsv
+H.R.8800	2026	third_quarter	Q3	NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC)	CPI	7b077098-cf19-45e1-a46c-f609c31f41de	pages/lda_filings_rows.tsv
+S.4784	2026	third_quarter	Q3	NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC)	CPI	7b077098-cf19-45e1-a46c-f609c31f41de	pages/lda_filings_rows.tsv
+Defense Production Act (P.L.115-232 as printed)	2026	third_quarter	Q3	NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC)	SCI	7b077098-cf19-45e1-a46c-f609c31f41de	pages/lda_filings_rows.tsv
+H.R.8800	2026	third_quarter	Q3	NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC)	SCI	7b077098-cf19-45e1-a46c-f609c31f41de	pages/lda_filings_rows.tsv
+S.4784	2026	third_quarter	Q3	NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC)	SCI	7b077098-cf19-45e1-a46c-f609c31f41de	pages/lda_filings_rows.tsv
