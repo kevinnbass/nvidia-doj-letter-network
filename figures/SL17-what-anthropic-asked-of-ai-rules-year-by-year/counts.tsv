@@ -1,0 +1,75 @@
+count	value	table
+total class ASKED TO ADD	45	tables/by_class.tsv
+total class ENDORSED	12	tables/by_class.tsv
+total class ASKED TO CUT	18	tables/by_class.tsv
+total class OPPOSED	6	tables/by_class.tsv
+2023 additions or endorsements concerning government alone	6	tables/asks_2023_2024_both_readers.tsv
+positions from legislative analyses	4	tables/annual_positions.tsv
+distinct documents counted	22	tables/annual_positions.tsv
+July 23 letter changes	17	tables/letter_changes_and_sentences.tsv
+July 23 letter changes cut	15	tables/letter_changes_and_sentences.tsv
+July 23 letter changes add	1	tables/letter_changes_and_sentences.tsv
+July 23 letter changes disputed	1	tables/letter_changes_and_sentences.tsv
+July 23 letter sentences	16	tables/letter_changes_and_sentences.tsv
+July 23 letter sentences cut	14	tables/letter_changes_and_sentences.tsv
+July 23 letter sentences add	1	tables/letter_changes_and_sentences.tsv
+July 23 letter sentences disputed	1	tables/letter_changes_and_sentences.tsv
+2023 asked to add or endorsed	17	tables/by_year.tsv
+2023 asked to cut or opposed	0	tables/by_year.tsv
+2024 asked to add or endorsed	6	tables/by_year.tsv
+2024 asked to cut or opposed	15	tables/by_year.tsv
+2025 asked to add or endorsed	20	tables/by_year.tsv
+2025 asked to cut or opposed	5	tables/by_year.tsv
+2026 asked to add or endorsed	14	tables/by_year.tsv
+2026 asked to cut or opposed	4	tables/by_year.tsv
+2025 rows drawn ASKED TO CUT	3	tables/asks_2025_2026_from_the_ledger.tsv
+2025 rows drawn OPPOSED	2	tables/asks_2025_2026_from_the_ledger.tsv
+2026 rows drawn ASKED TO CUT	0	tables/asks_2025_2026_from_the_ledger.tsv
+2026 rows drawn OPPOSED	4	tables/asks_2025_2026_from_the_ledger.tsv
+total asked to add or endorsed	57	tables/by_year.tsv
+total asked to cut or opposed	24	tables/by_year.tsv
+total with a direction	81	tables/by_year.tsv
+charting_20230613 add	10	tables/by_document_2023_2024.tsv
+charting_20230613 cut	0	tables/by_document_2023_2024.tsv
+testimony_20230725 add	7	tables/by_document_2023_2024.tsv
+testimony_20230725 cut	0	tables/by_document_2023_2024.tsv
+sia_letter_20240723 add	1	tables/by_document_2023_2024.tsv
+sia_letter_20240723 cut	14	tables/by_document_2023_2024.tsv
+letter_newsom_20240821 add	1	tables/by_document_2023_2024.tsv
+letter_newsom_20240821 cut	1	tables/by_document_2023_2024.tsv
+targeted_regulation_20241031 add	4	tables/by_document_2023_2024.tsv
+targeted_regulation_20241031 cut	0	tables/by_document_2023_2024.tsv
+cuts in the letter of July 23, 2024 on which both readers agree	14	tables/asks_2023_2024_both_readers.tsv
+changes the letter of July 23, 2024 asked for, as reader 2 rows them	17	data/input/reader_2_asks.tsv
+letter cuts listed under: detailed list of changes	6	tables/asks_2023_2024_both_readers.tsv
+letter cuts listed under: minor changes	8	tables/asks_2023_2024_both_readers.tsv
+2023-2024 units classed differently	3	tables/asks_2023_2024_readers_differ_or_one_only.tsv
+2023-2024 rows one reader alone holds with a direction	2	tables/asks_2023_2024_readers_differ_or_one_only.tsv
+2023-2024 rows with no direction printed (both readers, or one alone)	15	tables/rows_counted_apart.tsv
+2023 reader 1 alone add	20	data/input/reader_1_asks.tsv
+2023 reader 1 alone cut	1	data/input/reader_1_asks.tsv
+2023 reader 2 alone add	17	data/input/reader_2_asks.tsv
+2023 reader 2 alone cut	0	data/input/reader_2_asks.tsv
+2024 reader 1 alone add	8	data/input/reader_1_asks.tsv
+2024 reader 1 alone cut	17	data/input/reader_1_asks.tsv
+2024 reader 2 alone add	8	data/input/reader_2_asks.tsv
+2024 reader 2 alone cut	16	data/input/reader_2_asks.tsv
+ledger rows of 2025 and 2026 and with no year: no direction printed	78	tables/rows_counted_apart.tsv
+ledger rows without ISO year: reporting period	51	tables/rows_counted_apart.tsv
+ledger rows without ISO year: undated	1	tables/rows_counted_apart.tsv
+ledger rows kept apart: contribution	1	tables/rows_counted_apart.tsv
+ledger rows replaced by five documents	30	tables/ledger_disposition.tsv
+ledger rows of 2025 and 2026: its own acts	10	tables/rows_counted_apart.tsv
+after 2024: asked to cut or opposed	9	tables/after_2024_asked_to_cut_or_opposed.tsv
+after 2024: opposed federal preemption of State AI laws	5	tables/after_2024_asked_to_cut_or_opposed.tsv
+after 2024: the Illinois liability shield	1	tables/after_2024_asked_to_cut_or_opposed.tsv
+after 2024: points of the framework of July 7, 2025	3	tables/after_2024_asked_to_cut_or_opposed.tsv
+2026 add rows: State bills and laws it endorsed	6	tables/adds_of_2026_by_group.tsv
+2026 add rows: a government power to block training runs or releases, or a waiting period	4	tables/adds_of_2026_by_group.tsv
+2026 add rows: chips	1	tables/adds_of_2026_by_group.tsv
+2026 add rows: that liability under existing law stay	3	tables/adds_of_2026_by_group.tsv
+2025 rows that are points of the framework of July 7, 2025	18	tables/asks_2025_2026_from_the_ledger.tsv
+revenue in millions as printed, Year Ended December 31, 2023	41	tables/revenue_by_year_as_its_prospectus_prints_it.tsv
+revenue in millions as printed, Year Ended December 31, 2024	386	tables/revenue_by_year_as_its_prospectus_prints_it.tsv
+revenue in millions as printed, Year Ended December 31, 2025	4,585	tables/revenue_by_year_as_its_prospectus_prints_it.tsv
+revenue in millions as printed, Nine Months Ended September 30, 2026	33,242	tables/revenue_by_year_as_its_prospectus_prints_it.tsv

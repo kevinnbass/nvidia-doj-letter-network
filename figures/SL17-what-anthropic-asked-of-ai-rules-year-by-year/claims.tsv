@@ -1,0 +1,62 @@
+id	used_in	claim	document_key	words_as_searched	found_again
+C01	card 3	the letter's heading as printed	sia_letter_20240723	RE: SB 1047 (Wiener) - SUPPORT IF AMENDED	True
+C02	source context	the letter's first sentence on its position	sia_letter_20240723	Anthropic does not support SB 1047 in its current form.	True
+C03	card 3	the heading of the letter's second list	sia_letter_20240723	We also call for a number of minor changes, such as:	True
+C04	card 3	one of those minor changes, whole	sia_letter_20240723	Removing mentions of criminal penalties or legal terms like "perjury" which are not essential to achieving the primary objectives of the legislation.	True
+C05	card 3	an ask of the detailed list, whole	sia_letter_20240723	Narrow Section 22607 to focus on whistleblowing by employees that relates to false statements or noncompliance with the company's SSP.	True
+C06	card 3	the letter on its liability proposal	sia_letter_20240723	The third point is the core of the proposal and gets at one of the key ways AI is different from other technologies.	True
+C07	card 3	the letter's heading of the detailed list	sia_letter_20240723	To implement the deterrence vision described above and to pare the bill down to its safety core, we propose the following specific changes:	True
+C08	card 2	the framework's title	transparency_framework_pdf_20250707	Proposed Frontier Model Transparency Framework	True
+C09	card 2	the framework's point I.B (a fragment of the point, as the point is printed)	transparency_framework_pdf_20250707	Should not apply to start-ups and very small companies, based on either an annual revenue or aggregate R&D expenditure threshold.	True
+C10	source context	its endorsement of SB 53	endorsing_sb53_20250908	Anthropic is endorsing SB 53	True
+C11	card 2	the Dec. 18, 2026 page, whole sentence	safeguards_20261218	We would prefer them not to be: we support laws that would apply to every frontier developer, including us, with waiting periods of perhaps 60-90 days and government power to block training runs or model releases.	True
+C12	card 2	the Risk Report on the Illinois bill	risk_report_aug2026	publicly opposed a competing bill that would have shielded developers from liability	True
+C13	card 3	the letter to the Governor	letter_newsom_20240821	In our assessment the new SB 1047 is substantially improved, to the point where we believe its benefits likely outweigh its costs.	True
+C14	card 3	the next sentence of that letter	letter_newsom_20240821	However, we are not certain of this	True
+C15	source context	its prospectus to investors	sec_424b4_20261119	would apply to us	True
+C16	source context	Amodei's essay of November 2026 on liability	pace2_202611	AI regulation should not be a substitute for, and should not weaken, existing tort liability	True
+C17	source context	the letter's addressee as printed	sia_letter_20240723	Chair, California Assembly Appropriations Committee	True
+P01	planted control	a sentence that is not in the letter	sia_letter_20240723	Anthropic opposes SB 1047 in every form.	False
+P02	planted control	a sentence that is not on the Dec. 18 page	safeguards_20261218	we oppose laws that would apply to every frontier developer	False
+P03	planted control	a sentence that is not on the endorsement page	endorsing_sb53_20250908	Anthropic is opposing SB 53	False
+C18	card 3	the letter's words for the first minor change on critical harms (cut at 25 words)	sia_letter_20240723	Modifying the "critical harms" definition to clarify that military or intelligence operations in line with the national security objectives of the United States are excluded	True
+C19	card 3	the letter's words for the second (the same sentence goes on)	sia_letter_20240723	and also to remove a vague catch-all critical harm provision.	True
+C20	card 3	the letter's words on contractors	sia_letter_20240723	Removing all whistleblower requirements that refer to "any contractor or subcontractor" of the developer of a covered model.	True
+C21	card 2	the sentence before C11 on the Dec. 18, 2026 page	safeguards_20261218	These steps are voluntary.	True
+C22	card 1	the revenue row of the Results of Operations table, as printed	sec_424b4_20261119	Revenue $ 41 $ 386 $ 4,585 $ 2,545 $ 33,242	True
+C23	card 1	the column heads of that table, as printed	sec_424b4_20261119	Year Ended December 31, Nine Months Ended September 30, (in millions) 2023 2024 2025 2025 2026 Revenue $ 41	True
+P04	planted control	a revenue row that is not in the filing	sec_424b4_20261119	Revenue $ 41 $ 386 $ 4,585 $ 2,545 $ 33,243	False
+C24	card 3	the essay of Oct. 31, 2024, an ask to add	targeted_regulation_20241031	require companies to have and publish RSP-like policies	True
+C25	card 3	the essay of Oct. 31, 2024, a second ask to add	targeted_regulation_20241031	Companies should also be required to publish a set of risk evaluations	True
+C26	card 1	the written Senate testimony of July 25, 2023	testimony_20230725	Second, we recommend a "testing and auditing regime" for new and more powerful models.	True
+C27	source context	the Senate Judiciary analysis of SB 1047, Mar. 20, 2024, on what the bill would do	sb1047_senate_judiciary_20240320	This bill seeks to establish guardrails for the most powerful AI models to avoid the more catastrophic possibilities	True
+C28	card 3	an ask of the letter, opening words	sia_letter_20240723	Eliminate the Frontier Model Division	True
+C29	card 3	a minor change of the letter, opening words	sia_letter_20240723	Removing mentions of criminal penalties	True
+C30	card 3	Shared liability after a catastrophe, subject to the plan falling short of best practices or relevant standards and that shortfall materially contributing, July letter p. 4	sia_letter_20240723	However, if an actual catastrophic incident occurs, and a company’s SSP falls short of best practices or relevant standards, in a way that materially contributed to the catastrophe, then the developer should also share liability, even if the catastrophe was partly precipitated by a downstream actor.	True
+C31	card 1	the testimony as printed: who wrote it	testimony_20230725	Co-Founder and CEO, Anthropic	True
+P05	planted control	a sentence that is not in the essay	targeted_regulation_20241031	Companies should never be required to publish a set of risk evaluations	False
+P06	planted control	a sentence that is not in the testimony	testimony_20230725	Second, we recommend no "testing and auditing regime" for new and more powerful models.	False
+C32	card 3	Condition on sharing liability, p. 4	sia_letter_20240723	materially contributed to the catastrophe	True
+C33	card 3	Narrow implementation if signed into law, p. 4	letter_newsom_20240821	If SB 1047 were signed into law, we would urge the government to avoid overreach in these areas in particular, to maintain a laser focus on catastrophic risks, and to resist the temptation to commandeer SB 1047’s provisions to accomplish unrelated goals.	True
+C34	rows kept apart	Contribution announcement, ledger R801	pfa_20260212	Anthropic is contributing $20 million to Public First Action	True
+C35	card 2	Chip export controls, ledger R802	pfa_20260212	Supporting smart export controls on AI chips that will keep America ahead of its authoritarian adversaries	True
+C36	card 2	Risk Report, PDF p. 170, R013	risk_report_aug2026	opposing what we felt were premature and overly blunt attempts to implement federal preemption of state AI regulation	True
+C37	card 3	Critical harms, two changes in one sentence, p. 6	sia_letter_20240723	Modifying the “critical harms” definition to clarify that military or intelligence operations in line with the national security objectives of the United States are excluded, and also to remove a vague catch-all critical harm provision.	True
+C38	card 1	Government research funding, June 2023	charting_20230613	Increase funding for AI model evaluation research.	True
+C39	card 3	Conditional support, July letter p. 7	sia_letter_20240723	We are committed to supporting the bill if all of our proposed amendments are made.	True
+C40	card 3	Plan quality and reasonable care, p. 5	sia_letter_20240723	the quality of the company’s SSP should be a factor in determining whether the developer exercised “reasonable care.”	True
+C41	card 3	Not counted because the two readers disagreed, p. 6	sia_letter_20240723	in place of filing SSPs	True
+P07	planted control	Altered condition	sia_letter_20240723	in a way that never contributed to the catastrophe	False
+P08	planted control	Altered implementation	letter_newsom_20240821	we would urge the government to encourage overreach in these areas	False
+P09	planted control	Altered export policy	pfa_20260212	Opposing smart export controls on AI chips	False
+P10	planted control	Altered contribution	pfa_20260212	Anthropic is contributing $21 million to Public First Action	False
+C42	card 2	Support list for AB 1864, R602, August Senate Floor analysis	AB1864_analysis_404140_2026-08-17	SUPPORT:(Verified8/14/26) Encode AI Corporation (co-source) Secure AI Project (co-source) American Nurses Association\California Anthropic	True
+C43	card 2	Support list for AB 1405, R603	AB1405_analysis_405655_2026-08-27	SUPPORT:(Verified8/25/26) A-LIGN Anthropic	True
+C44	card 2	Proposed federal transparency framework section III.B	transparency_framework_pdf_20250707	Any redactions or omissions shall be briefly identified and justified in the public version.	True
+C45	card 2	Proposed federal transparency framework section IV.C	transparency_framework_pdf_20250707	30-day right to cure	True
+P11	planted control	Altered support list for AB 1405	AB1405_analysis_405655_2026-08-27	OPPOSITION:(Verified8/25/26) A-LIGN Anthropic	False
+C46	card 2	Moratorium, July 23, 2025, R014	action_plan_20250723	our stated belief that a ten-year moratorium on state AI laws is too blunt an instrument	True
+C47	card 2	Same moratorium, Oct. 21, 2025, R015	statement_20251021	the 10-year moratorium on state-level AI laws, which would have blocked any action without offering a federal alternative	True
+C48	card 2	Condition on opposition to preemption, Feb. 12, 2026, R016	pfa_20260212	opposing preemption of state laws unless Congress enacts stronger safeguards	True
+C49	card 2	Condition on opposition to preemption, framework of June 2026, R017	aaif_page_undated	We do not believe Congress should preempt state law unless it enacts a federal law that is at least as strong as the framework we are proposing today.	True
+P12	planted control	Reversed condition on preemption	aaif_page_undated	We believe Congress should preempt state law even if it enacts a weaker law	False

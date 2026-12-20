@@ -1,0 +1,27 @@
+{
+  "name": "testing",
+  "card": "1",
+  "claim": "C26",
+  "page": "5",
+  "phrase": "“testing and auditing regime”",
+  "underline": "testing and auditing regime",
+  "label": "Dario Amodei, Senate testimony, July 25, 2023, p. 5",
+  "document_key": "testimony_20230725",
+  "address": "https://www.judiciary.senate.gov/imo/media/doc/2023-07-26_-_testimony_-_amodei.pdf",
+  "document_sha256": "2f76f9360f8dc743aa83bc1e621777bcd7151622cb45fa91f1d90a13b7ca23b0",
+  "dpi": 600,
+  "crop_xywh_pixels": [
+    1984,
+    1934,
+    1299,
+    107
+  ],
+  "underline_xyxy_pixels": [
+    6,
+    108,
+    1293,
+    114
+  ],
+  "original_rgb_sha256": "037833e02b701ca8bb2bd8b5cde2de7fa6c71c99fdc6cb5836aa642cef669459",
+  "png_sha256": "ff0f456da6fedacb70f696a130d4fa9bd54e5fef7a3f3454106d16d61ce8b98b"
+}

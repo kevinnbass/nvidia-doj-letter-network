@@ -1,0 +1,278 @@
+card	kind	x	y	size_or_width	text	width	height	ref
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	135	84	72	ANTHROPIC   /   SELECTED AI POLICY POSITIONS   /   2023–26	2064	63	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	2704	84	72	1  /  3	161	63	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	rule	135	188	4	#e1dcd0	2730	4	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	135	246	153	Only 2024 had more cuts than additions	2718	149	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	accent	135	442	18	#c96442	18	208	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	200	446	246	14 of 24	948	184	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	1195	450	86	requests for cuts or objections came in	1491	79	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	1195	546	86	one letter on California’s AI bill, SB 1047.	1508	75	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	key	135	721	64	#31736b	64	64	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	229	720	86	57 additions or endorsements	1172	63	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	key	1585	721	64	#b04130	64	64	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	1679	720	86	24 cuts or objections	827	80	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	rule	135	848	4	#e1dcd0	2730	4	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	135	900	94	2023	230	72	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	135	1020	167	17	207	119	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	359	1042	104	/	34	91	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	446	1020	167	0	103	119	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	145	1202	83	#31736b	83	83	Y01
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	256	1202	83	#31736b	83	83	Y02
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	367	1202	83	#31736b	83	83	Y03
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	478	1202	83	#31736b	83	83	Y04
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	589	1202	83	#31736b	83	83	Y05
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	145	1313	83	#31736b	83	83	Y06
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	256	1313	83	#31736b	83	83	Y07
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	367	1313	83	#31736b	83	83	Y08
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	478	1313	83	#31736b	83	83	Y09
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	589	1313	83	#31736b	83	83	Y10
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	145	1424	83	#31736b	83	83	Y11
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	256	1424	83	#31736b	83	83	Y12
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	367	1424	83	#31736b	83	83	Y13
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	478	1424	83	#31736b	83	83	Y14
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	589	1424	83	#31736b	83	83	Y15
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	145	1535	83	#31736b	83	83	Y16
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	256	1535	83	#31736b	83	83	Y17
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	831	900	94	2024	232	71	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	831	1020	167	6	103	121	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	1055	1042	104	/	34	91	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	1142	1020	167	15	207	121	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	832	1193	83	#b04130 outlined	101	101	Y18
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	943	1193	83	#b04130 outlined	101	101	Y20
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1054	1193	83	#b04130 outlined	101	101	Y21
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1165	1193	83	#b04130 outlined	101	101	Y22
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1276	1193	83	#b04130 outlined	101	101	Y23
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	832	1304	83	#b04130 outlined	101	101	Y24
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	943	1304	83	#b04130 outlined	101	101	Y25
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1054	1304	83	#b04130 outlined	101	101	Y26
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1165	1304	83	#b04130 outlined	101	101	Y27
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1276	1304	83	#b04130 outlined	101	101	Y28
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	832	1415	83	#b04130 outlined	101	101	Y29
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	943	1415	83	#b04130 outlined	101	101	Y30
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1054	1415	83	#b04130 outlined	101	101	Y31
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1165	1415	83	#b04130 outlined	101	101	Y32
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1285	1424	83	#b04130	83	83	Y33
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	841	1535	83	#31736b	83	83	Y19
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	952	1535	83	#31736b	83	83	Y34
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1063	1535	83	#31736b	83	83	Y35
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1174	1535	83	#31736b	83	83	Y36
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1285	1535	83	#31736b	83	83	Y37
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	841	1646	83	#31736b	83	83	Y38
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	1527	900	94	2025	228	71	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	1527	1020	167	20	207	121	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	1751	1042	104	/	34	91	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	1838	1020	167	5	103	121	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1537	1202	83	#31736b	83	83	R005
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1648	1202	83	#31736b	83	83	R201
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1759	1202	83	#31736b	83	83	R203
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1870	1202	83	#31736b	83	83	R204
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1981	1202	83	#31736b	83	83	R205
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1537	1313	83	#31736b	83	83	R206
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1648	1313	83	#31736b	83	83	R207
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1759	1313	83	#31736b	83	83	R208
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1870	1313	83	#31736b	83	83	R209
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1981	1313	83	#31736b	83	83	R210
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1537	1424	83	#31736b	83	83	R211
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1648	1424	83	#31736b	83	83	R212
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1759	1424	83	#31736b	83	83	R213
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1870	1424	83	#31736b	83	83	R214
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1981	1424	83	#31736b	83	83	R216
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1537	1535	83	#31736b	83	83	R217
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1648	1535	83	#31736b	83	83	R004
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1759	1535	83	#31736b	83	83	R601
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1870	1535	83	#31736b	83	83	R006
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1981	1535	83	#31736b	83	83	R007
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1537	1646	83	#b04130	83	83	R202
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1648	1646	83	#b04130	83	83	R215
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1759	1646	83	#b04130	83	83	R218
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1870	1646	83	#b04130	83	83	R014
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	1981	1646	83	#b04130	83	83	R015
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	2223	900	94	2026	230	71	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	2223	1020	167	14	207	115	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	2447	1042	104	/	34	91	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	2534	1020	167	4	103	115	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	2233	1202	83	#31736b	83	83	R802
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	2344	1202	83	#31736b	83	83	R018
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	2455	1202	83	#31736b	83	83	R1001
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	2566	1202	83	#31736b	83	83	R1002
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	2677	1202	83	#31736b	83	83	R602
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	2233	1313	83	#31736b	83	83	R010
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	2344	1313	83	#31736b	83	83	R012
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	2455	1313	83	#31736b	83	83	R603
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	2566	1313	83	#31736b	83	83	R604
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	2677	1313	83	#31736b	83	83	R020
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	2233	1424	83	#31736b	83	83	R021
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	2344	1424	83	#31736b	83	83	R1003
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	2455	1424	83	#31736b	83	83	R704
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	2566	1424	83	#31736b	83	83	R022
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	2677	1424	83	#b04130	83	83	R016
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	2233	1535	83	#b04130	83	83	R017
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	2344	1535	83	#b04130	83	83	R011
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	mark	2455	1535	83	#b04130	83	83	R013
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	135	1796	78	Each square is one position. The 14 outlined cuts are from July 23, 2024.	2513	74	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	rule	135	1908	4	#e1dcd0	2730	4	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	135	1958	80	Anthropic’s revenue	730	74	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	1642	1961	74	2026 covers nine months to Sept. 30	1223	70	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	135	2074	77	$41 million	364	74	C22 C23
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	831	2074	77	$386 million	429	74	C22 C23
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	1527	2074	77	$4,585 million	490	76	C22 C23
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	2223	2074	77	$33,242 million	537	76	C22 C23
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	rule	135	2201	4	#e1dcd0	2730	4	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	135	2249	78	2023   Of 17 positions, 6 concerned government alone, including funding.	2531	74	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	135	2360	72	Amodei’s July 25 testimony, p. 5	1029	68	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	135	2449	78	For more powerful models	934	73	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	crop	1470	2363	1395	“testing and auditing regime”	1395	130	testing
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	135	2580	78	2024   The Oct. 31 essay supplied 4 of the 6 additions.	1881	74	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	135	2688	78	2025   The July 7 framework supplied 18 positions, including 3 cuts.	2343	74	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	135	2796	78	2026   It opposed federal preemption 3 times and a liability shield once.	2475	74	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	rule	135	2921	4	#e1dcd0	2730	4	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	135	2964	72	81 selected positions in 22 documents. For 2023–24, two readers had to agree on a	2664	68	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	135	3050	72	sentence from a set of five documents. For 2025–26 two others classified ledger	2585	68	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	135	3136	72	entries, including four from California bill analyses.	1611	68	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	135	3228	72	Excluded were 15 early and 78 ledger entries without an agreed direction, 10 internal or	2691	68	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	135	3314	72	customer rules, one contribution and five unmatched or disputed sentences.	2368	67	
+card_1_what_anthropic_asked_of_ai_rules_year_by_year.png	text	135	3403	72	Revenue from Anthropic’s prospectus, Form 424B4, Nov. 18, 2026, p. 153.	2284	68	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	135	84	72	ANTHROPIC   /   SELECTED AI POLICY POSITIONS   /   2023–26	2064	63	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	2689	84	72	2  /  3	176	63	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	rule	135	188	4	#e1dcd0	2730	4	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	133	244	160	What Anthropic opposed after 2024	2576	154	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	accent	135	452	18	#c96442	18	208	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	200	456	246	5 of 9	644	185	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	1055	460	86	cuts or objections concerned federal	1405	79	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	1055	556	86	limits on states’ power to regulate AI.	1411	80	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	rule	135	730	4	#e1dcd0	2730	4	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	135	764	89	5   Opposed federal preemption of state AI laws	1924	84	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	mark	137	878	53	#b04130	53	53	R014
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	230	872	77	July 23, 2025	470	74	R014
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	770	872	79	A 10-year moratorium on state AI laws	1345	75	R014
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	mark	137	982	53	#b04130	53	53	R015
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	230	976	77	Oct. 21, 2025	451	69	R015
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	770	976	79	The same moratorium	777	59	R015
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	mark	137	1086	53	#b04130	53	53	R016
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	230	1080	77	Feb. 12, 2026	457	69	R016
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	770	1080	79	Preemption unless Congress enacts stronger safeguards	2006	76	R016
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	mark	137	1190	53	#b04130	53	53	R017
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	230	1184	77	June 2026	374	59	R017
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	770	1184	79	Preemption if U.S. rules fall short of its framework	1735	75	R017
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	mark	137	1294	53	#b04130	53	53	R013
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	230	1288	77	Aug. 2026	360	74	R013
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	770	1288	79	Attempts it called “premature and overly blunt”	1648	74	R013
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	135	1417	78	Risk Report	411	73	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	135	1512	72	Aug. 2026, PDF p. 170	703	68	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	crop	1012	1411	1853	federal preemption of state AI regulation	1853	144	preemption
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	rule	135	1604	4	#e1dcd0	2730	4	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	135	1638	89	1   Other objection, from the August 2026 Risk Report, p. 170	2421	85	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	mark	137	1752	53	#b04130	53	53	R011
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	230	1746	77	Aug. 2026	360	74	R011
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	770	1746	79	An Illinois bill to shield developers from liability	1631	74	R011
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	rule	135	1865	4	#e1dcd0	2730	4	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	135	1899	89	3   Requested cuts in the July 7, 2025 transparency framework	2524	84	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	mark	137	2013	53	#b04130	53	53	R202
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	238	2007	79	Exempt start-ups and very small companies	1552	74	R202
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	mark	137	2117	53	#b04130	53	53	R215
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	238	2111	79	Allow specified redactions with a public explanation	1821	74	R215
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	mark	137	2221	53	#b04130	53	53	R218
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	238	2215	79	Give companies 30 days to correct a violation	1608	75	R218
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	rule	135	2334	4	#e1dcd0	2730	4	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	135	2379	92	14   Additions or endorsements in 2026	1637	70	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	mark	137	2495	55	#31736b	55	55	R602
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	mark	216	2495	55	#31736b	55	55	R010
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	mark	295	2495	55	#31736b	55	55	R012
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	mark	374	2495	55	#31736b	55	55	R603
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	mark	453	2495	55	#31736b	55	55	R604
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	mark	532	2495	55	#31736b	55	55	R704
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	668	2489	86	6	53	64	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	770	2489	80	State bills and laws, three in legislative analyses	1701	76	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	mark	137	2606	55	#31736b	55	55	R018
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	mark	216	2606	55	#31736b	55	55	R020
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	mark	295	2606	55	#31736b	55	55	R021
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	mark	374	2606	55	#31736b	55	55	R022
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	668	2600	86	4	56	63	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	770	2600	80	Power to block training or release, or waiting periods	1862	75	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	mark	137	2717	55	#31736b	55	55	R1001
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	mark	216	2717	55	#31736b	55	55	R1002
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	mark	295	2717	55	#31736b	55	55	R1003
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	668	2711	86	3	53	64	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	770	2711	80	Preserve liability under existing law	1256	75	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	mark	137	2828	55	#31736b	55	55	R802
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	668	2822	86	1	33	62	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	770	2822	80	Endorse export controls on AI chips	1269	74	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	rule	135	2957	4	#e1dcd0	2730	4	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	135	3002	80	Anthropic on its voluntary safeguards, Dec. 18, 2026	1900	76	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	135	3102	72	“These steps are voluntary. We would prefer them not to be: we support laws that	2529	67	C21 C11
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	135	3188	72	would apply to every frontier developer, including us, with waiting periods of perhaps	2623	67	C21 C11
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	135	3274	72	60-90 days and government power to block training runs or model releases.”	2385	68	C21 C11
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	135	3380	72	From Anthropic’s statements, reports and filings, Amodei’s essays and California	2477	68	
+card_2_after_2024_what_it_opposed_and_what_it_asked_for.png	text	135	3466	72	legislative analyses. Repeated positions count on each date.	1866	67	
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	135	84	72	ANTHROPIC   /   SELECTED AI POLICY POSITIONS   /   2023–26	2064	63	
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	2687	84	72	3  /  3	178	63	
+card_3_2024_the_letter_and_the_rest_of_the_year.png	rule	135	188	4	#e1dcd0	2730	4	
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	135	245	159	14 sentences in one letter sought cuts	2601	157	
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	135	425	84	July 23, 2024   /   California SB 1047   /   “SUPPORT IF AMENDED”	2456	81	C01
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	135	535	119	17 changes	591	117	
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	1084	546	90	15 cuts	288	67	
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	1495	546	88	·   1 addition   ·   1 disputed	995	83	
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	135	664	119	16 sentences	681	85	
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	1084	675	90	14 cuts	293	67	
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	1495	675	88	·   1 addition   ·   1 disputed	995	83	
+card_3_2024_the_letter_and_the_rest_of_the_year.png	rule	135	793	4	#e1dcd0	2730	4	
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	135	824	80	Detailed list, p. 5    /    6 sentences asking for cuts	1770	78	
+card_3_2024_the_letter_and_the_rest_of_the_year.png	mark	136	929	44	#b04130	44	44	Y18
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	210	923	74	Enforcement	441	55	Y2R2-23
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	1006	923	75	“Greatly narrow the scope of pre-harm enforcement”	1712	71	Y2R2-23
+card_3_2024_the_letter_and_the_rest_of_the_year.png	mark	136	1017	44	#b04130	44	44	Y20
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	210	1011	74	State agency	449	70	Y2R2-25
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	1006	1011	75	“Eliminate the Frontier Model Division”	1230	56	Y2R2-25
+card_3_2024_the_letter_and_the_rest_of_the_year.png	mark	136	1105	44	#b04130	44	44	Y21
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	210	1099	74	Covered models	552	55	Y2R2-26
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	1006	1099	75	“further narrow the scope of covered models”	1472	70	Y2R2-26
+card_3_2024_the_letter_and_the_rest_of_the_year.png	mark	136	1193	44	#b04130	44	44	Y22
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	210	1187	74	Uniform pricing	525	70	Y2R2-27
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	1006	1187	75	“Eliminate Section 22605”	847	57	Y2R2-27
+card_3_2024_the_letter_and_the_rest_of_the_year.png	mark	136	1281	44	#b04130	44	44	Y23
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	210	1275	74	Customer checks	598	55	Y2R2-28
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	1006	1275	75	“Eliminate Section 22604”	851	57	Y2R2-28
+card_3_2024_the_letter_and_the_rest_of_the_year.png	mark	136	1369	44	#b04130	44	44	Y24
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	210	1363	74	Whistleblowers	527	55	Y2R2-29
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	1006	1363	75	“Narrow Section 22607”	782	57	Y2R2-29
+card_3_2024_the_letter_and_the_rest_of_the_year.png	rule	135	1460	4	#e1dcd0	2730	4	
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	135	1491	80	“Minor changes,” pp. 6–7    /    8 sentences asking for cuts	2076	78	
+card_3_2024_the_letter_and_the_rest_of_the_year.png	mark	136	1596	44	#b04130	44	44	Y25
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	210	1590	74	Testing procedures	653	70	Y2R2-30
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	1006	1590	75	“Lowering the expectations”	909	71	Y2R2-30
+card_3_2024_the_letter_and_the_rest_of_the_year.png	mark	136	1684	44	#b04130	44	44	Y26
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	210	1678	74	Outside testing	519	70	Y2R2-31
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	1006	1678	75	“Removing a potential catch-22”	1047	72	Y2R2-31
+card_3_2024_the_letter_and_the_rest_of_the_year.png	mark	136	1772	44	#b04130	44	44	Y27
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	210	1766	74	Penalties	311	55	Y2R2-32
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	1006	1766	75	“Removing mentions of criminal penalties”	1362	71	Y2R2-32
+card_3_2024_the_letter_and_the_rest_of_the_year.png	mark	136	1860	44	#b04130	44	44	Y28
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	210	1854	74	Critical harms	474	55	Y2R2-33
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	1006	1854	75	“Modifying the ‘critical harms’ definition”	1290	71	Y2R2-33
+card_3_2024_the_letter_and_the_rest_of_the_year.png	mark	136	1948	44	#b04130	44	44	Y29
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	210	1942	74	Whistleblowers	527	55	Y2R2-36
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	1006	1942	75	“any contractor or subcontractor”	1076	70	Y2R2-36
+card_3_2024_the_letter_and_the_rest_of_the_year.png	mark	136	2036	44	#b04130	44	44	Y30
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	210	2030	74	Fine-tuning	395	70	Y2R2-37
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	1006	2030	75	“a more objective and predictable threshold”	1436	70	Y2R2-37
+card_3_2024_the_letter_and_the_rest_of_the_year.png	mark	136	2124	44	#b04130	44	44	Y31
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	210	2118	74	Model weights	497	70	Y2R2-38
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	1006	2118	75	“Replacing deletion of model weights”	1225	71	Y2R2-38
+card_3_2024_the_letter_and_the_rest_of_the_year.png	mark	136	2212	44	#b04130	44	44	Y32
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	210	2206	74	Incident reports	539	69	Y2R2-39
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	1006	2206	75	“from 72 hours to 15 days”	846	71	Y2R2-39
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	135	2303	74	Two cuts in one sentence, p. 6. Exempt certain military or intelligence uses …	2513	71	C37
+card_3_2024_the_letter_and_the_rest_of_the_year.png	crop	135	2393	2730	and also to remove a vague catch-all critical harm provision.	2730	145	critical_harms
+card_3_2024_the_letter_and_the_rest_of_the_year.png	rule	135	2576	4	#e1dcd0	2730	4	
+card_3_2024_the_letter_and_the_rest_of_the_year.png	mark	136	2621	48	#31736b	48	48	Y19
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	214	2614	74	The proposal on p. 4 called for shared liability if a developer’s safety plan fell	2501	69	C30 C32 C40
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	214	2703	74	short of best practices or relevant standards and that shortfall “materially	2407	69	C30 C32 C40
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	214	2792	74	contributed to the catastrophe”.	1046	69	C30 C32 C40
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	135	2886	73	Excluded as disputed / Publish a redacted plan in place of filing it.	2058	73	C41
+card_3_2024_the_letter_and_the_rest_of_the_year.png	rule	135	2993	4	#e1dcd0	2730	4	
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	135	3030	79	Aug. 21 letter, pp. 1, 4–5   /   1 addition, 1 cut for narrow implementation	2481	78	
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	135	3129	73	“benefits likely outweigh its costs” but “we are not certain of this”	2040	70	C13 C14 C33
+card_3_2024_the_letter_and_the_rest_of_the_year.png	crop	135	3215	1770	urge the government to avoid overreach	1770	140	implementation
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	135	3382	79	Oct. 31 essay    /    4 additions	1043	77	
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	135	3473	74	“require companies to have and publish RSP-like policies” and “Companies should	2618	70	C24 C25
+card_3_2024_the_letter_and_the_rest_of_the_year.png	text	135	3562	74	also be required to publish a set of risk evaluations”	1634	69	C24 C25

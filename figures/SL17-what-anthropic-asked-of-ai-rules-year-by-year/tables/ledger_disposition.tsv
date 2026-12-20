@@ -1,0 +1,163 @@
+row_id	a_date	date_basis	class	disposition
+R001	2024-07-23	dated	ASKED TO CUT	replaced by five documents
+R002	2024-08-21	dated	LOBBIED, NO POSITION PRINTED	replaced by five documents
+R003	2024-10-31	dated	SAID IT WORKED ON	replaced by five documents
+R004	2025-09-08	dated	ENDORSED	counted
+R005	2025-07-07	dated	ASKED TO ADD	counted
+R006	2025-10-21	dated	ENDORSED	counted
+R007	2025-12-19	dated	ENDORSED	counted
+R008	no date printed	undated	SAID IT WORKED ON	no direction printed
+R009	2026 (no day printed)	dated	SAID IT WORKED ON	no direction printed
+R010	2026-08 (month only)	dated	ENDORSED	counted
+R011	2026-08 (month only)	dated	OPPOSED	counted
+R012	2026-08 (month only)	dated	ENDORSED	counted
+R013	2026-08 (month only)	dated	OPPOSED	counted
+R014	2025-07-23	dated	OPPOSED	counted
+R015	2025-10-21	dated	OPPOSED	counted
+R016	2026-02-12	dated	OPPOSED	counted
+R017	2026-06 (framework PDF cover; page undated)	dated	OPPOSED	counted
+R018	2026-06 (framework PDF cover; page undated)	dated	ASKED TO ADD	counted
+R019	2026-12-07	dated	SAID IT WORKED ON	no direction printed
+R020	2026-11 (month only)	dated	ASKED TO ADD	counted
+R021	2026-11 (month only)	dated	ASKED TO ADD	counted
+R022	2026-12-18	dated	ASKED TO ADD	counted
+R023	2026-06 (month only)	dated	SAID IT WORKED ON	no direction printed
+R024	2026-12-18	dated	ADOPTED FOR ITSELF	its own act
+R025	2026-12-18	dated	ADOPTED FOR ITSELF	its own act
+R026	2026-11 (month only)	dated	READERS DIFFER, NO DIRECTION DRAWN	no direction printed
+R027	2023-06-13	dated	ASKED TO ADD	replaced by five documents
+R028	2023-07-25	dated	ASKED TO ADD	replaced by five documents
+R101	2024-07-23	dated	ASKED TO CUT	replaced by five documents
+R102	2024-07-23	dated	ASKED TO ADD	replaced by five documents
+R103	2024-07-23	dated	ASKED TO CUT	replaced by five documents
+R104	2024-07-23	dated	ASKED TO CUT	replaced by five documents
+R105	2024-07-23	dated	ASKED TO CUT	replaced by five documents
+R106	2024-07-23	dated	ASKED TO CUT	replaced by five documents
+R107	2024-07-23	dated	ASKED TO CUT	replaced by five documents
+R108	2024-07-23	dated	ASKED TO CUT	replaced by five documents
+R109	2024-07-23	dated	ASKED TO CUT	replaced by five documents
+R110	2024-07-23	dated	ASKED TO CUT	replaced by five documents
+R111	2024-07-23	dated	ASKED TO CUT	replaced by five documents
+R112	2024-07-23	dated	ASKED TO CUT	replaced by five documents
+R113	2024-07-23	dated	ASKED TO CUT	replaced by five documents
+R114	2024-07-23	dated	ASKED TO CUT	replaced by five documents
+R115	2024-07-23	dated	ASKED TO CUT	replaced by five documents
+R116	2024-07-23	dated	ASKED TO CUT	replaced by five documents
+R117	2024-07-23	dated	ASKED TO CUT	replaced by five documents
+R118	2024-07-23	dated	ASKED TO CUT	replaced by five documents
+R120	2024-07-23	dated	ASKED TO ADD	replaced by five documents
+R201	2025-07-07	dated	ASKED TO ADD	counted
+R202	2025-07-07	dated	ASKED TO CUT	counted
+R203	2025-07-07	dated	ASKED TO ADD	counted
+R204	2025-07-07	dated	ASKED TO ADD	counted
+R205	2025-07-07	dated	ASKED TO ADD	counted
+R206	2025-07-07	dated	ASKED TO ADD	counted
+R207	2025-07-07	dated	ASKED TO ADD	counted
+R208	2025-07-07	dated	ASKED TO ADD	counted
+R209	2025-07-07	dated	ASKED TO ADD	counted
+R210	2025-07-07	dated	ASKED TO ADD	counted
+R211	2025-07-07	dated	ASKED TO ADD	counted
+R212	2025-07-07	dated	ASKED TO ADD	counted
+R213	2025-07-07	dated	ASKED TO ADD	counted
+R214	2025-07-07	dated	ASKED TO ADD	counted
+R215	2025-07-07	dated	ASKED TO CUT	counted
+R216	2025-07-07	dated	ASKED TO ADD	counted
+R217	2025-07-07	dated	ASKED TO ADD	counted
+R218	2025-07-07	dated	ASKED TO CUT	counted
+R301	2023-07-08	dated	CONDUCT RULE ON ITS CUSTOMERS (A)	replaced by five documents
+R302	2024-06-06	dated	CONDUCT RULE ON ITS CUSTOMERS (A)	replaced by five documents
+R303	2025-09-15	dated	CONDUCT RULE ON ITS CUSTOMERS (A)	its own act
+R304	2026-11-12	dated	CONDUCT RULE ON ITS CUSTOMERS (A)	its own act
+R305	2023-06-09	dated	CONDUCT RULE ON ITS CUSTOMERS (A)	replaced by five documents
+R306	2023-09-06	dated	CONDUCT RULE ON ITS CUSTOMERS (A)	replaced by five documents
+R307	2024-01-03	dated	CONDUCT RULE ON ITS CUSTOMERS (A)	replaced by five documents
+R308	2025-02-24	dated	CONDUCT RULE ON ITS CUSTOMERS (A)	its own act
+R309	2024-02-03	dated	CONDUCT RULE ON ITS CUSTOMERS (A)	replaced by five documents
+R310	2025-02-19	dated	CONDUCT RULE ON ITS CUSTOMERS (A)	its own act
+R401	2026-06 (month only, as its page of 2026-12-18 prints it)	dated	PRODUCT LIMIT FOR EVERY CUSTOMER (B)	its own act
+R402	2026 (since the launch of Claude Fable 5.2; the month is not printed on the page)	dated	PRODUCT LIMIT FOR EVERY CUSTOMER (B)	its own act
+R403	2026-12-18	dated	PRODUCT LIMIT FOR EVERY CUSTOMER (B)	its own act
+R501	CA period from 7/1/2024 to 9/30/2024 (filed 10/30/2024)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R502	CA period from 7/1/2024 to 9/30/2024 (filed 10/30/2024)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R503	CA period from 1/1/2025 to 3/31/2025 (filed 4/28/2025)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R504	CA period from 1/1/2025 to 3/31/2025 (filed 4/28/2025)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R505	CA period from 1/1/2025 to 3/31/2025 (filed 4/28/2025)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R506	CA period from 4/1/2025 to 6/30/2025 (filed 7/29/2025)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R507	CA period from 7/1/2025 to 9/30/2025 (filed 10/30/2025)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R508	CA period from 10/1/2025 to 12/31/2025 (filed 1/30/2026)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R509	CA period from 1/1/2026 to 3/31/2026 (filed 4/30/2026)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R510	CA period from 1/1/2026 to 3/31/2026 (filed 4/30/2026)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R511	CA period from 1/1/2026 to 3/31/2026 (filed 4/30/2026)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R512	CA period from 4/1/2026 to 6/30/2026 (filed 7/30/2026)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R513	CA period from 4/1/2026 to 6/30/2026 (filed 7/30/2026)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R514	CA period from 4/1/2026 to 6/30/2026 (filed 7/30/2026)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R515	CA period from 4/1/2026 to 6/30/2026 (filed 7/30/2026)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R516	CA period from 4/1/2026 to 6/30/2026 (filed 7/30/2026)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R517	CA period from 4/1/2026 to 6/30/2026 (filed 7/30/2026)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R518	CA period from 7/1/2026 to 9/30/2026 (filed 10/30/2026)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R519	CA period from 7/1/2026 to 9/30/2026 (filed 10/30/2026)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R520	CA period from 7/1/2026 to 9/30/2026 (filed 10/30/2026)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R521	CA period from 7/1/2026 to 9/30/2026 (filed 10/30/2026)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R522	CA period from 7/1/2026 to 9/30/2026 (filed 10/30/2026)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R523	CA period from 7/1/2026 to 9/30/2026 (filed 10/30/2026)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R524	CA period from 7/1/2026 to 9/30/2026 (filed 10/30/2026)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R525	CA period from 7/1/2026 to 9/30/2026 (filed 10/30/2026)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R526	NY period from 2025 May/June to  (filed Original)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R527	NY period from 2025 May/June to  (filed Original)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R528	NY period from 2025 July/Aug to  (filed Original)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R529	NY period from 2025 July/Aug to  (filed Original)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R530	NY period from 2025 Sep/Oct to  (filed Original)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R531	NY period from 2025 Sep/Oct to  (filed Original)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R532	NY period from 2025 Nov/Dec to  (filed Original)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R533	NY period from 2025 July/Aug to  (filed Amendment)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R534	NY period from 2025 Sep/Oct to  (filed Original)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R535	NY period from 2025 Nov/Dec to  (filed Original)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R536	NY period from 2026 Jan/Feb to  (filed Original)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R537	NY period from 2026 Jan/Feb to  (filed Original)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R538	NY period from 2026 Jan/Feb to  (filed Original)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R539	NY period from 2026 May/June to  (filed Original)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R540	NY period from 2026 May/June to  (filed Original)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R541	NY period from 2026 July/Aug to  (filed Amendment)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R542	NY period from 2026 Jan/Feb to  (filed Original)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R543	NY period from 2026 Jan/Feb to  (filed Original)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R544	NY period from 2026 Jan/Feb to  (filed Original)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R545	NY period from 2026 Mar/Apr to  (filed Original)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R546	NY period from 2026 Mar/Apr to  (filed Original)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R547	NY period from 2026 Mar/Apr to  (filed Original)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R548	NY period from 2026 Mar/Apr to  (filed Original)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R549	NY period from 2026 Mar/Apr to  (filed Original)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R550	NY period from 2026 May/June to  (filed Original)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R551	NY period from 2026 July/Aug to  (filed Original)	reporting period	LOBBIED, NO POSITION PRINTED	no direction printed
+R601	2025-09-10 (analysis date as T2 gives it; the analysis is of the print of 2025-09-05)	dated	ENDORSED	counted
+R602	2026-06-08	dated	ENDORSED	counted
+R603	2026-08-27	dated	ENDORSED	counted
+R604	2026-09-22	dated	ENDORSED	counted
+R701	2026-11-18	dated	SAID IT WORKED ON	no direction printed
+R702	2026-11-18	dated	SAID IT WORKED ON	no direction printed
+R703	2026-11-18	dated	SAID IT WORKED ON	no direction printed
+R704	2026-11-18	dated	ENDORSED	counted
+R705	2026-11-18	dated	ADOPTED FOR ITSELF	its own act
+R801	2026-02-12	dated	PAID FOR SPEECH	contribution
+R802	2026-02-12	dated	ENDORSED	counted
+R803	2026-02-12	dated	READERS DIFFER, NO DIRECTION DRAWN	no direction printed
+R901	2025-Q1 (quarter; no day)	dated	LOBBIED, NO POSITION PRINTED	no direction printed
+R902	2025-Q2 (quarter; no day)	dated	LOBBIED, NO POSITION PRINTED	no direction printed
+R903	2025-Q2 (quarter; no day)	dated	LOBBIED, NO POSITION PRINTED	no direction printed
+R904	2025-Q3 (quarter; no day)	dated	LOBBIED, NO POSITION PRINTED	no direction printed
+R905	2025-Q4 (quarter; no day)	dated	LOBBIED, NO POSITION PRINTED	no direction printed
+R906	2026-Q1 (quarter; no day)	dated	LOBBIED, NO POSITION PRINTED	no direction printed
+R907	2026-Q2 (quarter; no day)	dated	LOBBIED, NO POSITION PRINTED	no direction printed
+R908	2026-Q3 (quarter; no day)	dated	LOBBIED, NO POSITION PRINTED	no direction printed
+R909	2026-Q2 (quarter; no day)	dated	LOBBIED, NO POSITION PRINTED	no direction printed
+R910	2026-Q3 (quarter; no day)	dated	LOBBIED, NO POSITION PRINTED	no direction printed
+R911	2026-Q3 (quarter; no day)	dated	LOBBIED, NO POSITION PRINTED	no direction printed
+R912	2026-Q3 (quarter; no day)	dated	LOBBIED, NO POSITION PRINTED	no direction printed
+R913	2026-Q2 (quarter; no day)	dated	LOBBIED, NO POSITION PRINTED	no direction printed
+R914	2026-Q2 (quarter; no day)	dated	LOBBIED, NO POSITION PRINTED	no direction printed
+R915	2025-Q4 (quarter; no day)	dated	LOBBIED, NO POSITION PRINTED	no direction printed
+R916	2025-Q2 (quarter; no day)	dated	LOBBIED, NO POSITION PRINTED	no direction printed
+R917	2025-Q2 (quarter; no day)	dated	LOBBIED, NO POSITION PRINTED	no direction printed
+R1001	2026-06 (framework PDF cover)	dated	ASKED TO ADD	counted
+R1002	2026-06 (framework PDF cover)	dated	ASKED TO ADD	counted
+R1003	2026-11 (month only)	dated	ASKED TO ADD	counted
+R1004	2026-11 (month only)	dated	SAID IT WORKED ON	no direction printed

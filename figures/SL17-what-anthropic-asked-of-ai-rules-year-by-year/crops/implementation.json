@@ -1,0 +1,27 @@
+{
+  "name": "implementation",
+  "card": "3",
+  "claim": "C33",
+  "page": "4",
+  "phrase": "urge the government to avoid overreach",
+  "underline": "avoid overreach",
+  "label": "Anthropic, Aug. 21, 2024 letter, p. 4",
+  "document_key": "letter_newsom_20240821",
+  "address": "https://cdn.sanity.io/files/4zrzovbb/website/6a3b14a98a781a6b69b9a3c5b65da26a44ecddc6.pdf",
+  "document_sha256": "52f1277021d18c15319acd4f2db8746c5bf8e200b248037b8fcd0f056098bacc",
+  "dpi": 600,
+  "crop_xywh_pixels": [
+    879,
+    1698,
+    1724,
+    122
+  ],
+  "underline_xyxy_pixels": [
+    1040,
+    123,
+    1718,
+    129
+  ],
+  "original_rgb_sha256": "b5c81ded5e16714a03412956918e47b7328318dcad41d374220a6ca388ba86d8",
+  "png_sha256": "b685be43c6554060880a3866a8a3a1925b75800fff0a92bb836d2ce196ff5e35"
+}

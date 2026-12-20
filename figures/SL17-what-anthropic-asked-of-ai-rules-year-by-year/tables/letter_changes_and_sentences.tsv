@@ -1,0 +1,18 @@
+change_reader_2	page_or_section	policy_change	reader_1_rows_for_sentence	sentence_first_row	direction	count_id	annual_weight
+Y2R2-23	p.5, "Detailed list of changes to the bill", item 1	Narrow pre-harm enforcement to three grounds	S02	Y2R2-23	cut	Y18	1
+Y2R2-24	p.5, detailed list, item 2	After a catastrophe, SSP quality counts toward reasonable care (liability)	S03	Y2R2-24	add	Y19	1
+Y2R2-25	p.5, detailed list, item 3	Eliminate the Frontier Model Division	S04	Y2R2-25	cut	Y20	1
+Y2R2-26	p.5, detailed list, item 3 (second ask in the item)	Agency power only to raise the covered-model threshold	S05	Y2R2-26	cut	Y21	1
+Y2R2-27	p.5, detailed list, item 4	Eliminate the uniform-pricing section	S06	Y2R2-27	cut	Y22	1
+Y2R2-28	p.5, detailed list, item 5	Eliminate know-your-customer duty for cloud compute	S07	Y2R2-28	cut	Y23	1
+Y2R2-29	p.5, detailed list, item 6	Narrow whistleblower protections to SSP-related reports	S08	Y2R2-29	cut	Y24	1
+Y2R2-30	p.6, minor changes, item 1	Loosen precise, reproducible testing-procedure requirements	S09	Y2R2-30	cut	Y25	1
+Y2R2-31	p.6, minor changes, item 2	Remove text that could block external testing	S10	Y2R2-31	cut	Y26	1
+Y2R2-32	p.6, minor changes, item 3	Remove criminal penalties and perjury terms	S11	Y2R2-32	cut	Y27	1
+Y2R2-33	p.6, minor changes, item 4 (first ask)	Exclude authorized military/intelligence use from critical harms	S12 S13	Y2R2-33	cut	Y28	1
+Y2R2-34	p.6, minor changes, item 4 (second ask)	Remove the catch-all critical-harm provision	S12 S13	Y2R2-33	cut	Y28	0
+Y2R2-35	p.6, minor changes, item 5	Publish a redacted public SSP, keep five years, instead of filing	S14 S15	Y2R2-35	disputed		0
+Y2R2-36	p.6, minor changes, item 6	Drop whistleblower duties covering contractors and subcontractors	S16	Y2R2-36	cut	Y29	1
+Y2R2-37	p.6, minor changes, item 7	Fine-tuning counts as new model only above $10M or 10%	S17	Y2R2-37	cut	Y30	1
+Y2R2-38	p.7, minor changes, item 8	Replace weight-deletion remedy with "Full Securing"	S18	Y2R2-38	cut	Y31	1
+Y2R2-39	p.7, minor changes, item 9	Incident reporting deadline from 72 hours to 15 days	S19	Y2R2-39	cut	Y32	1

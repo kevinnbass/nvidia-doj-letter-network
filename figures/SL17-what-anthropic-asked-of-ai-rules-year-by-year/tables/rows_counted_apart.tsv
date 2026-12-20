@@ -1,0 +1,105 @@
+row_ids	year	date	class	counted_apart_as	from	date_basis
+R008	no ISO date	no date printed	SAID IT WORKED ON	no direction printed	the ledger	undated
+R009	2026	2026 (no day printed)	SAID IT WORKED ON	no direction printed	the ledger	dated
+R019	2026	2026-12-07	SAID IT WORKED ON	no direction printed	the ledger	dated
+R023	2026	2026-06 (month only)	SAID IT WORKED ON	no direction printed	the ledger	dated
+R024	2026	2026-12-18	ADOPTED FOR ITSELF	its own act	the ledger	dated
+R025	2026	2026-12-18	ADOPTED FOR ITSELF	its own act	the ledger	dated
+R026	2026	2026-11 (month only)	READERS DIFFER, NO DIRECTION DRAWN	no direction printed	the ledger	dated
+R303	2025	2025-09-15	CONDUCT RULE ON ITS CUSTOMERS (A)	its own act	the ledger	dated
+R304	2026	2026-11-12	CONDUCT RULE ON ITS CUSTOMERS (A)	its own act	the ledger	dated
+R308	2025	2025-02-24	CONDUCT RULE ON ITS CUSTOMERS (A)	its own act	the ledger	dated
+R310	2025	2025-02-19	CONDUCT RULE ON ITS CUSTOMERS (A)	its own act	the ledger	dated
+R401	2026	2026-06 (month only, as its page of 2026-12-18 prints it)	PRODUCT LIMIT FOR EVERY CUSTOMER (B)	its own act	the ledger	dated
+R402	2026	2026 (since the launch of Claude Fable 5.2; the month is not printed on the page)	PRODUCT LIMIT FOR EVERY CUSTOMER (B)	its own act	the ledger	dated
+R403	2026	2026-12-18	PRODUCT LIMIT FOR EVERY CUSTOMER (B)	its own act	the ledger	dated
+R501	no ISO date	CA period from 7/1/2024 to 9/30/2024 (filed 10/30/2024)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R502	no ISO date	CA period from 7/1/2024 to 9/30/2024 (filed 10/30/2024)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R503	no ISO date	CA period from 1/1/2025 to 3/31/2025 (filed 4/28/2025)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R504	no ISO date	CA period from 1/1/2025 to 3/31/2025 (filed 4/28/2025)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R505	no ISO date	CA period from 1/1/2025 to 3/31/2025 (filed 4/28/2025)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R506	no ISO date	CA period from 4/1/2025 to 6/30/2025 (filed 7/29/2025)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R507	no ISO date	CA period from 7/1/2025 to 9/30/2025 (filed 10/30/2025)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R508	no ISO date	CA period from 10/1/2025 to 12/31/2025 (filed 1/30/2026)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R509	no ISO date	CA period from 1/1/2026 to 3/31/2026 (filed 4/30/2026)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R510	no ISO date	CA period from 1/1/2026 to 3/31/2026 (filed 4/30/2026)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R511	no ISO date	CA period from 1/1/2026 to 3/31/2026 (filed 4/30/2026)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R512	no ISO date	CA period from 4/1/2026 to 6/30/2026 (filed 7/30/2026)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R513	no ISO date	CA period from 4/1/2026 to 6/30/2026 (filed 7/30/2026)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R514	no ISO date	CA period from 4/1/2026 to 6/30/2026 (filed 7/30/2026)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R515	no ISO date	CA period from 4/1/2026 to 6/30/2026 (filed 7/30/2026)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R516	no ISO date	CA period from 4/1/2026 to 6/30/2026 (filed 7/30/2026)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R517	no ISO date	CA period from 4/1/2026 to 6/30/2026 (filed 7/30/2026)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R518	no ISO date	CA period from 7/1/2026 to 9/30/2026 (filed 10/30/2026)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R519	no ISO date	CA period from 7/1/2026 to 9/30/2026 (filed 10/30/2026)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R520	no ISO date	CA period from 7/1/2026 to 9/30/2026 (filed 10/30/2026)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R521	no ISO date	CA period from 7/1/2026 to 9/30/2026 (filed 10/30/2026)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R522	no ISO date	CA period from 7/1/2026 to 9/30/2026 (filed 10/30/2026)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R523	no ISO date	CA period from 7/1/2026 to 9/30/2026 (filed 10/30/2026)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R524	no ISO date	CA period from 7/1/2026 to 9/30/2026 (filed 10/30/2026)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R525	no ISO date	CA period from 7/1/2026 to 9/30/2026 (filed 10/30/2026)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R526	no ISO date	NY period from 2025 May/June to  (filed Original)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R527	no ISO date	NY period from 2025 May/June to  (filed Original)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R528	no ISO date	NY period from 2025 July/Aug to  (filed Original)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R529	no ISO date	NY period from 2025 July/Aug to  (filed Original)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R530	no ISO date	NY period from 2025 Sep/Oct to  (filed Original)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R531	no ISO date	NY period from 2025 Sep/Oct to  (filed Original)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R532	no ISO date	NY period from 2025 Nov/Dec to  (filed Original)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R533	no ISO date	NY period from 2025 July/Aug to  (filed Amendment)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R534	no ISO date	NY period from 2025 Sep/Oct to  (filed Original)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R535	no ISO date	NY period from 2025 Nov/Dec to  (filed Original)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R536	no ISO date	NY period from 2026 Jan/Feb to  (filed Original)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R537	no ISO date	NY period from 2026 Jan/Feb to  (filed Original)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R538	no ISO date	NY period from 2026 Jan/Feb to  (filed Original)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R539	no ISO date	NY period from 2026 May/June to  (filed Original)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R540	no ISO date	NY period from 2026 May/June to  (filed Original)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R541	no ISO date	NY period from 2026 July/Aug to  (filed Amendment)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R542	no ISO date	NY period from 2026 Jan/Feb to  (filed Original)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R543	no ISO date	NY period from 2026 Jan/Feb to  (filed Original)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R544	no ISO date	NY period from 2026 Jan/Feb to  (filed Original)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R545	no ISO date	NY period from 2026 Mar/Apr to  (filed Original)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R546	no ISO date	NY period from 2026 Mar/Apr to  (filed Original)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R547	no ISO date	NY period from 2026 Mar/Apr to  (filed Original)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R548	no ISO date	NY period from 2026 Mar/Apr to  (filed Original)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R549	no ISO date	NY period from 2026 Mar/Apr to  (filed Original)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R550	no ISO date	NY period from 2026 May/June to  (filed Original)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R551	no ISO date	NY period from 2026 July/Aug to  (filed Original)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	reporting period
+R701	2026	2026-11-18	SAID IT WORKED ON	no direction printed	the ledger	dated
+R702	2026	2026-11-18	SAID IT WORKED ON	no direction printed	the ledger	dated
+R703	2026	2026-11-18	SAID IT WORKED ON	no direction printed	the ledger	dated
+R705	2026	2026-11-18	ADOPTED FOR ITSELF	its own act	the ledger	dated
+R801	2026	2026-02-12	PAID FOR SPEECH	contribution	the ledger	dated
+R803	2026	2026-02-12	READERS DIFFER, NO DIRECTION DRAWN	no direction printed	the ledger	dated
+R901	2025	2025-Q1 (quarter; no day)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	dated
+R902	2025	2025-Q2 (quarter; no day)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	dated
+R903	2025	2025-Q2 (quarter; no day)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	dated
+R904	2025	2025-Q3 (quarter; no day)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	dated
+R905	2025	2025-Q4 (quarter; no day)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	dated
+R906	2026	2026-Q1 (quarter; no day)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	dated
+R907	2026	2026-Q2 (quarter; no day)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	dated
+R908	2026	2026-Q3 (quarter; no day)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	dated
+R909	2026	2026-Q2 (quarter; no day)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	dated
+R910	2026	2026-Q3 (quarter; no day)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	dated
+R911	2026	2026-Q3 (quarter; no day)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	dated
+R912	2026	2026-Q3 (quarter; no day)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	dated
+R913	2026	2026-Q2 (quarter; no day)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	dated
+R914	2026	2026-Q2 (quarter; no day)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	dated
+R915	2025	2025-Q4 (quarter; no day)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	dated
+R916	2025	2025-Q2 (quarter; no day)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	dated
+R917	2025	2025-Q2 (quarter; no day)	LOBBIED, NO POSITION PRINTED	no direction printed	the ledger	dated
+R1004	2026	2026-11 (month only)	SAID IT WORKED ON	no direction printed	the ledger	dated
+C11 Y2R2-10	2023	Jun 13, 2023	NO DIRECTION (both readers, or one reader alone)	no direction printed	the two readers	dated
+T01 Y2R2-21	2023	July 25th, 2023	NO DIRECTION (both readers, or one reader alone)	no direction printed	the two readers	dated
+S01 Y2R2-22	2024	July 23, 2024	NO DIRECTION (both readers, or one reader alone)	no direction printed	the two readers	dated
+N01 Y2R2-40	2024	August 21, 2024	NO DIRECTION (both readers, or one reader alone)	no direction printed	the two readers	dated
+N03 Y2R2-42	2024	August 21, 2024	NO DIRECTION (both readers, or one reader alone)	no direction printed	the two readers	dated
+N07 Y2R2-45	2024	August 21, 2024	NO DIRECTION (both readers, or one reader alone)	no direction printed	the two readers	dated
+Y2R2-50	2024	Oct 31, 2024	NO DIRECTION (both readers, or one reader alone)	no direction printed	the two readers	dated
+E06 Y2R2-51	2024	Oct 31, 2024	NO DIRECTION (both readers, or one reader alone)	no direction printed	the two readers	dated
+E07 Y2R2-52	2024	Oct 31, 2024	NO DIRECTION (both readers, or one reader alone)	no direction printed	the two readers	dated
+E08 Y2R2-53	2024	Oct 31, 2024	NO DIRECTION (both readers, or one reader alone)	no direction printed	the two readers	dated
+E09 Y2R2-54	2024	Oct 31, 2024	NO DIRECTION (both readers, or one reader alone)	no direction printed	the two readers	dated
+E10 Y2R2-55	2024	Oct 31, 2024	NO DIRECTION (both readers, or one reader alone)	no direction printed	the two readers	dated
+E11 Y2R2-56	2024	Oct 31, 2024	NO DIRECTION (both readers, or one reader alone)	no direction printed	the two readers	dated
+N04	2024	August 21, 2024	NO DIRECTION (both readers, or one reader alone)	no direction printed	the two readers	dated
+E01	2024	Oct 31, 2024	NO DIRECTION (both readers, or one reader alone)	no direction printed	the two readers	dated

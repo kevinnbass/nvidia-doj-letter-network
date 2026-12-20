@@ -1,0 +1,82 @@
+count_id	year	document_key	side	class	source_unit	outlined
+Y01	2023	charting_20230613	add	ASKED TO ADD	sentence	no
+Y02	2023	charting_20230613	add	ASKED TO ADD	sentence	no
+Y03	2023	charting_20230613	add	ASKED TO ADD	sentence	no
+Y04	2023	charting_20230613	add	ASKED TO ADD	sentence	no
+Y05	2023	charting_20230613	add	ASKED TO ADD	sentence	no
+Y06	2023	charting_20230613	add	ASKED TO ADD	sentence	no
+Y07	2023	charting_20230613	add	ASKED TO ADD	sentence	no
+Y08	2023	charting_20230613	add	ASKED TO ADD	sentence	no
+Y09	2023	charting_20230613	add	ASKED TO ADD	sentence	no
+Y10	2023	charting_20230613	add	ASKED TO ADD	sentence	no
+Y11	2023	testimony_20230725	add	ASKED TO ADD	sentence	no
+Y12	2023	testimony_20230725	add	ASKED TO ADD	sentence	no
+Y13	2023	testimony_20230725	add	ASKED TO ADD	sentence	no
+Y14	2023	testimony_20230725	add	ASKED TO ADD	sentence	no
+Y15	2023	testimony_20230725	add	ASKED TO ADD	sentence	no
+Y16	2023	testimony_20230725	add	ASKED TO ADD	sentence	no
+Y17	2023	testimony_20230725	add	ENDORSED	sentence	no
+Y18	2024	sia_letter_20240723	cut	ASKED TO CUT	sentence	yes
+Y20	2024	sia_letter_20240723	cut	ASKED TO CUT	sentence	yes
+Y21	2024	sia_letter_20240723	cut	ASKED TO CUT	sentence	yes
+Y22	2024	sia_letter_20240723	cut	ASKED TO CUT	sentence	yes
+Y23	2024	sia_letter_20240723	cut	ASKED TO CUT	sentence	yes
+Y24	2024	sia_letter_20240723	cut	ASKED TO CUT	sentence	yes
+Y25	2024	sia_letter_20240723	cut	ASKED TO CUT	sentence	yes
+Y26	2024	sia_letter_20240723	cut	ASKED TO CUT	sentence	yes
+Y27	2024	sia_letter_20240723	cut	ASKED TO CUT	sentence	yes
+Y28	2024	sia_letter_20240723	cut	ASKED TO CUT	sentence	yes
+Y29	2024	sia_letter_20240723	cut	ASKED TO CUT	sentence	yes
+Y30	2024	sia_letter_20240723	cut	ASKED TO CUT	sentence	yes
+Y31	2024	sia_letter_20240723	cut	ASKED TO CUT	sentence	yes
+Y32	2024	sia_letter_20240723	cut	ASKED TO CUT	sentence	yes
+Y33	2024	letter_newsom_20240821	cut	ASKED TO CUT	sentence	no
+Y19	2024	sia_letter_20240723	add	ASKED TO ADD	sentence	no
+Y34	2024	letter_newsom_20240821	add	ASKED TO ADD	sentence	no
+Y35	2024	targeted_regulation_20241031	add	ASKED TO ADD	sentence	no
+Y36	2024	targeted_regulation_20241031	add	ASKED TO ADD	sentence	no
+Y37	2024	targeted_regulation_20241031	add	ASKED TO ADD	sentence	no
+Y38	2024	targeted_regulation_20241031	add	ASKED TO ADD	sentence	no
+R005	2025	transparency_20250707	add	ASKED TO ADD	ledger position	no
+R201	2025	transparency_framework_pdf_20250707	add	ASKED TO ADD	ledger position	no
+R203	2025	transparency_framework_pdf_20250707	add	ASKED TO ADD	ledger position	no
+R204	2025	transparency_framework_pdf_20250707	add	ASKED TO ADD	ledger position	no
+R205	2025	transparency_framework_pdf_20250707	add	ASKED TO ADD	ledger position	no
+R206	2025	transparency_framework_pdf_20250707	add	ASKED TO ADD	ledger position	no
+R207	2025	transparency_framework_pdf_20250707	add	ASKED TO ADD	ledger position	no
+R208	2025	transparency_framework_pdf_20250707	add	ASKED TO ADD	ledger position	no
+R209	2025	transparency_framework_pdf_20250707	add	ASKED TO ADD	ledger position	no
+R210	2025	transparency_framework_pdf_20250707	add	ASKED TO ADD	ledger position	no
+R211	2025	transparency_framework_pdf_20250707	add	ASKED TO ADD	ledger position	no
+R212	2025	transparency_framework_pdf_20250707	add	ASKED TO ADD	ledger position	no
+R213	2025	transparency_framework_pdf_20250707	add	ASKED TO ADD	ledger position	no
+R214	2025	transparency_framework_pdf_20250707	add	ASKED TO ADD	ledger position	no
+R216	2025	transparency_framework_pdf_20250707	add	ASKED TO ADD	ledger position	no
+R217	2025	transparency_framework_pdf_20250707	add	ASKED TO ADD	ledger position	no
+R004	2025	endorsing_sb53_20250908	add	ENDORSED	ledger position	no
+R601	2025	SB53_analysis_393225_2025-09-10	add	ENDORSED	legislative analysis	no
+R006	2025	statement_20251021	add	ENDORSED	ledger position	no
+R007	2025	compliance_sb53_20251219	add	ENDORSED	ledger position	no
+R202	2025	transparency_framework_pdf_20250707	cut	ASKED TO CUT	ledger position	no
+R215	2025	transparency_framework_pdf_20250707	cut	ASKED TO CUT	ledger position	no
+R218	2025	transparency_framework_pdf_20250707	cut	ASKED TO CUT	ledger position	no
+R014	2025	action_plan_20250723	cut	OPPOSED	ledger position	no
+R015	2025	statement_20251021	cut	OPPOSED	ledger position	no
+R802	2026	pfa_20260212	add	ENDORSED	ledger position	no
+R018	2026	aaif_page_undated	add	ASKED TO ADD	ledger position	no
+R1001	2026	aaif_pdf_june2026	add	ASKED TO ADD	ledger position	no
+R1002	2026	aaif_pdf_june2026	add	ASKED TO ADD	ledger position	no
+R602	2026	AB1864_analysis_404140_2026-08-17	add	ENDORSED	legislative analysis	no
+R010	2026	risk_report_aug2026	add	ENDORSED	ledger position	no
+R012	2026	risk_report_aug2026	add	ENDORSED	ledger position	no
+R603	2026	AB1405_analysis_405655_2026-08-27	add	ENDORSED	legislative analysis	no
+R604	2026	SB813_analysis_406214_2026-09-22	add	ENDORSED	legislative analysis	no
+R020	2026	pace2_202611	add	ASKED TO ADD	ledger position	no
+R021	2026	pace2_202611	add	ASKED TO ADD	ledger position	no
+R1003	2026	pace2_202611	add	ASKED TO ADD	ledger position	no
+R704	2026	sec_424b4_20261119	add	ENDORSED	ledger position	no
+R022	2026	safeguards_20261218	add	ASKED TO ADD	ledger position	no
+R016	2026	pfa_20260212	cut	OPPOSED	ledger position	no
+R017	2026	aaif_page_undated	cut	OPPOSED	ledger position	no
+R011	2026	risk_report_aug2026	cut	OPPOSED	ledger position	no
+R013	2026	risk_report_aug2026	cut	OPPOSED	ledger position	no

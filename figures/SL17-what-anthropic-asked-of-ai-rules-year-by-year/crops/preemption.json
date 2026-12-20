@@ -1,0 +1,27 @@
+{
+  "name": "preemption",
+  "card": "2",
+  "claim": "C36",
+  "page": "170",
+  "phrase": "federal preemption of state AI regulation",
+  "underline": "preemption of state AI regulation",
+  "label": "Anthropic, Risk Report, August 2026, PDF p. 170",
+  "document_key": "risk_report_aug2026",
+  "address": "https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf",
+  "document_sha256": "d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4",
+  "dpi": 600,
+  "crop_xywh_pixels": [
+    1377,
+    4376,
+    1744,
+    122
+  ],
+  "underline_xyxy_pixels": [
+    325,
+    123,
+    1739,
+    129
+  ],
+  "original_rgb_sha256": "28ed49567b52010458a8aa1bfb3cba806b464a9c2b899f18247c506c323db9aa",
+  "png_sha256": "901c0c3ab0495dfee6b577876a335526cdc5f59c3cb5eb3df72f94c55999633e"
+}

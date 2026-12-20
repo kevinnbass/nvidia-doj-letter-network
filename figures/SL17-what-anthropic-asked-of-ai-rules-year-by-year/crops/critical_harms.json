@@ -1,0 +1,27 @@
+{
+  "name": "critical_harms",
+  "card": "3",
+  "claim": "C37",
+  "page": "6",
+  "phrase": "and also to remove a vague catch-all critical harm provision.",
+  "underline": "remove a vague catch-all critical harm provision.",
+  "label": "Anthropic, July 23, 2024 letter, p. 6",
+  "document_key": "sia_letter_20240723",
+  "address": "https://s3.documentcloud.org/documents/25003075/sia-sb-1047-anthropic.pdf",
+  "document_sha256": "51e63bc94b0112be991e95bb06fc68dad2abdfb25c78174aa4cd0e651fcccdae",
+  "dpi": 600,
+  "crop_xywh_pixels": [
+    1326,
+    3161,
+    2573,
+    123
+  ],
+  "underline_xyxy_pixels": [
+    493,
+    124,
+    2567,
+    130
+  ],
+  "original_rgb_sha256": "fa06e5f82ee8f21a8d1f7f9c7baa3c341cd3fa86e749b1f8aa9979ad5ecaf714",
+  "png_sha256": "37e19a8cacd50b098f95e43c65737ced84f22e7c555076fe2239e0403e44436c"
+}

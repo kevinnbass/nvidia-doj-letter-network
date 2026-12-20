@@ -1,0 +1,24 @@
+row_id	card	date_label	label	quote	source_ref
+R014	2	July 23, 2025	A 10-year moratorium on state AI laws		C46
+R015	2	Oct. 21, 2025	The same moratorium		C47
+R016	2	Feb. 12, 2026	Preemption unless Congress enacts stronger safeguards		C48
+R017	2	June 2026	Preemption if U.S. rules fall short of its framework		C49
+R013	2	Aug. 2026	Attempts it called “premature and overly blunt”	premature and overly blunt	C36
+R011	2	Aug. 2026	An Illinois bill to shield developers from liability		C12
+R202	2	July 7, 2025	Exempt start-ups and very small companies		C09
+R215	2	July 7, 2025	Allow specified redactions with a public explanation		C44
+R218	2	July 7, 2025	Give companies 30 days to correct a violation		C45
+Y2R2-23	3		Enforcement	Greatly narrow the scope of pre-harm enforcement	Y2R2-23
+Y2R2-25	3		State agency	Eliminate the Frontier Model Division	Y2R2-25
+Y2R2-26	3		Covered models	further narrow the scope of covered models	Y2R2-26
+Y2R2-27	3		Uniform pricing	Eliminate Section 22605	Y2R2-27
+Y2R2-28	3		Customer checks	Eliminate Section 22604	Y2R2-28
+Y2R2-29	3		Whistleblowers	Narrow Section 22607	Y2R2-29
+Y2R2-30	3		Testing procedures	Lowering the expectations	Y2R2-30
+Y2R2-31	3		Outside testing	Removing a potential catch-22	Y2R2-31
+Y2R2-32	3		Penalties	Removing mentions of criminal penalties	Y2R2-32
+Y2R2-33	3		Critical harms	Modifying the “critical harms” definition	Y2R2-33
+Y2R2-36	3		Whistleblowers	any contractor or subcontractor	Y2R2-36
+Y2R2-37	3		Fine-tuning	a more objective and predictable threshold	Y2R2-37
+Y2R2-38	3		Model weights	Replacing deletion of model weights	Y2R2-38
+Y2R2-39	3		Incident reports	from 72 hours to 15 days	Y2R2-39
