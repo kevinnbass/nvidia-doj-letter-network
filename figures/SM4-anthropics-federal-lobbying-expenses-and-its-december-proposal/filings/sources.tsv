@@ -1,0 +1,4 @@
+quarter	filing_uuid	print_url	saved_utc	source_file	source_sha256
+Q1	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	https://lda.gov/filings/public/filing/90cc74f3-1bd5-40c1-bba0-8d6e00fbb200/print/	2026-12-20T05:33:25Z	ld2_q1.html	42c5bc5cdff009dad753b25c4129e54088c7fdb7f29b2d13dbe6373f274dc517
+Q2	812e5787-90df-48ef-a801-500468d63047	https://lda.gov/filings/public/filing/812e5787-90df-48ef-a801-500468d63047/print/	2026-12-20T05:33:25Z	ld2_q2.html	6a30586c65c26d269efc2136126b84ce4bca0558861d91c5a20d666710354a91
+Q3	d0b9f104-2212-4fcc-8304-5c978c366768	https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/	2026-12-20T05:33:26Z	ld2_q3.html	83fc3c63cd7f4f30821d542b4f2a7929444503efb08dca9ed081582fc631a067

@@ -1,0 +1,34 @@
+element	kind	claim_ids	content
+filing_location	text	Q1 Q2 Q3	LD-2 REPORTS · PAGE 1, LINE 13
+period	text	TOTAL	JAN–SEP 2026
+header_rule	rule		
+headline	text	Q1 Q2 Q3 TOTAL	Anthropic’s federal lobbying
+total_accent	rule		
+total	text	TOTAL	$5,640,000
+scope	text	TOTAL BASIS	Expenses Anthropic reported · All issues
+Q1_rule	rule		
+Q1_period	text	Q1	Jan–Mar
+Q1_bar	bar	Q1	1560000
+Q1_track	rule		
+Q1_amount	crop	Q1	$1,560,000.00
+Q1_underline	underline	Q1	
+Q2_rule	rule		
+Q2_period	text	Q2	Apr–Jun
+Q2_bar	bar	Q2	1970000
+Q2_track	rule		
+Q2_amount	crop	Q2	$1,970,000.00
+Q2_underline	underline	Q2	
+Q3_rule	rule		
+Q3_period	text	Q3	Jul–Sep
+Q3_bar	bar	Q3	2110000
+Q3_amount	crop	Q3	$2,110,000.00
+Q3_underline	underline	Q3	
+qualification	text	BASIS	The reports give no dollar amount for the later proposal.
+section_rule	rule		
+section	text	DEC PROPOSAL	Anthropic’s proposal
+date	text	DEC	DEC. 18, 2026
+defense	text	REASON	Anthropic wrote, "We also use AI to build AI, and the same risks apply to our own work."
+proposal	crop	PROPOSAL LINK	These steps are voluntary. We would prefer them not to be: we support laws that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases.
+credit_rule	rule		
+article_credit	text	DEC	Sam McCandlish, "Expanding our safeguards on AI research"
+article_locator	text	DEC PROPOSAL	Anthropic · "What about our own work?" · Reflowed excerpt

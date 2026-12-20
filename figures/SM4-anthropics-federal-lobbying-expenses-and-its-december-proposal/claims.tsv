@@ -1,0 +1,17 @@
+id	statement	source	location
+Q1	Anthropic reported $1,560,000 in federal lobbying expenses for Q1 2026.	filings/ld2_q1.pdf	Page 1, lines 1, 7, 8, 13 and 14
+Q1_DEF	Matters related to Artificial Intelligence Legislation, Regulations and Standards	filings/ld2_q1.pdf	Defense activity, lines 15 to 17, page 4
+Q2	Anthropic reported $1,970,000 in federal lobbying expenses for Q2 2026.	filings/ld2_q2.pdf	Page 1, lines 1, 7, 8, 13 and 14
+Q2_DEF	Matters related to Artificial Intelligence Legislation, Regulations and Standards	filings/ld2_q2.pdf	Defense activity, lines 15 to 17, page 4
+Q3	Anthropic reported $2,110,000 in federal lobbying expenses for Q3 2026.	filings/ld2_q3.pdf	Page 1, lines 1, 7, 8, 13 and 14
+Q3_DEF	Matters related to Artificial Intelligence Legislation, Regulations and Standards	filings/ld2_q3.pdf	Defense activity, lines 15 to 17, page 6
+TOTAL	Anthropic reported $5,640,000 across all issues from January through September 2026.	record.tsv	Sum of the three expenses_usd values
+BASIS	The returns give one expense per quarter and no amount for the later proposal.	filings/filings.tsv	Lines 13 and 15 to 17 of all three filings
+CHAMBERS	The defense sections name the House and the Senate. The entries cover multiple topics.	filings/def_activity.json	Each line_16 and line_17
+NOV	Dario Amodei set out principles for legislation in November 2026.	article/record.json	sources.essay
+TEST	The government should have the ability to block both commercial model releases and internal frontier training/deployments if they present an unacceptable risk to the public, although such decisions should be subject to a well-defined administrative process to avoid arbitrary, secretive judgement calls.	article/record.json	quotes.risk_process, second principle
+INTENT	I do not yet know what will ultimately turn out to be politically feasible, but I intend to make it one of my top priorities as Anthropic’s CEO to advocate for passing as much of items 1-5 as possible, ideally at the federal level, with states largely free to adopt stronger protections.	article/record.json	quotes.advocacy, final paragraph of Proposed Principles
+DEC	Sam McCandlish wrote the statement published by Anthropic on December 18, 2026.	article/record.json	sources.article
+REASON	We also use AI to build AI, and the same risks apply to our own work.	article/record.json	quotes.defense, first paragraph under What about our own work?
+PROPOSAL	These steps are voluntary. We would prefer them not to be: we support laws that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases.	article/record.json	quotes.proposal, fourth paragraph of the same section
+LINK	The words “support laws” link to the November principles.	article/record.json	link

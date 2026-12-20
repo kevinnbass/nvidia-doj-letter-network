@@ -1,0 +1,13 @@
+{
+  "year": 2026,
+  "quarters": [
+    "Q1",
+    "Q2",
+    "Q3"
+  ],
+  "period": "2026-01-01/2026-09-30",
+  "scope": "Anthropic’s own federal lobbying expenses across all issues, LD-2 line 13, method A",
+  "total_usd": "5640000.00",
+  "issue_specific_amounts_disclosed": false,
+  "calculation": "Sum of one line 13 amount per filing."
+}

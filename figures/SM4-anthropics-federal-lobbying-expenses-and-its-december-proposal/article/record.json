@@ -1,0 +1,228 @@
+{
+  "sources": {
+    "article": {
+      "title": "Expanding our safeguards on AI research",
+      "date": "Dec 18, 2026",
+      "datetime": "2026-12-18",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research#what-about-our-own-work",
+      "heading": "What about our own work?",
+      "byline": "By Sam McCandlish, Co-Founder and Responsible Scaling Officer",
+      "sha256": "5b305a6c1b8b9bd4e36080be3a810126594ccbc5fd652d19e4c3d766db2fac94",
+      "bytes": 170142,
+      "index_row": 3,
+      "read_utc": "2026-12-19T05:32:21Z",
+      "http_status": 200
+    },
+    "essay": {
+      "title": "We Must Pace the Frontier, Part 2",
+      "date": "November 2026",
+      "datetime": "2026-11-30",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2#proposed-principles-for-ai-legislation",
+      "heading": "Proposed Principles for AI Legislation",
+      "author": "Dario Amodei",
+      "sha256": "e287f9492b6815a088513da5e9543d299f4e59321d626fe38c2c9117cd569222",
+      "bytes": 106321,
+      "index_row": 18,
+      "read_utc": "2026-12-05T18:00:00Z",
+      "http_status": 200
+    },
+    "index": {
+      "sha256": "6b636c638cabae8e7675b79108dca3430d678b48324a1e20e0d8d233f35f8006",
+      "description": "Saved acquisition index. Times are its read_utc fields."
+    },
+    "print": {
+      "sha256": "b1e2eba4a058edf4955747ed4e7c62c7a3480914634e214b36b4f99e09380ef2",
+      "bytes": 104831,
+      "page": 4
+    }
+  },
+  "link": {
+    "label": "support laws",
+    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2#proposed-principles-for-ai-legislation"
+  },
+  "quotes": {
+    "defense": "We also use AI to build AI, and the same risks apply to our own work.",
+    "proposal": "These steps are voluntary. We would prefer them not to be: we support laws that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases.",
+    "advocacy": "I do not yet know what will ultimately turn out to be politically feasible, but I intend to make it one of my top priorities as Anthropic’s CEO to advocate for passing as much of items 1-5 as possible, ideally at the federal level, with states largely free to adopt stronger protections.",
+    "risk_process": "The government should have the ability to block both commercial model releases and internal frontier training/deployments if they present an unacceptable risk to the public, although such decisions should be subject to a well-defined administrative process to avoid arbitrary, secretive judgement calls."
+  },
+  "fragments": {
+    "proposal": "<p class=\"PA4F1q_reading-column post-text\">These steps are voluntary. We would prefer them not to be: we <a id=\"base-ui-_R_3torninpfiv9kcnnb_\" data-base-ui-tooltip-trigger=\"\" href=\"https://darioamodei.com/post/we-must-pace-the-frontier-part-2#proposed-principles-for-ai-legislation\">support laws</a> that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases.</p>",
+    "defense": "<p class=\"PA4F1q_reading-column post-text\">We also use AI to build AI, and the same risks apply to our own work.</p>"
+  },
+  "views": {
+    "proposal": {
+      "clip": {
+        "x": 0,
+        "y": 0,
+        "width": 2700,
+        "height": 771,
+        "scale": 1
+      },
+      "underline": "government power to block training runs or model releases.",
+      "marks": [
+        [
+          749,
+          598,
+          1833,
+          8
+        ],
+        [
+          18,
+          745,
+          812,
+          8
+        ]
+      ],
+      "lines": [
+        "These steps are voluntary. We would prefer them not to be:",
+        "we support laws that would apply to every frontier",
+        "developer, including us, with waiting periods of perhaps",
+        "60–90 days and government power to block training runs",
+        "or model releases."
+      ],
+      "image": "proposal.png",
+      "sha256": "439753f5e3a67b22c6a28ae2f837a9459e7a5a9dd0826627511175c198300f19"
+    },
+    "defense": {
+      "clip": {
+        "x": 0,
+        "y": 771,
+        "width": 2700,
+        "height": 330,
+        "scale": 1
+      },
+      "underline": "same risks apply to our own work.",
+      "marks": [
+        [
+          18,
+          304,
+          1547,
+          8
+        ]
+      ],
+      "lines": [
+        "We also use AI to build AI, and the",
+        "same risks apply to our own work."
+      ],
+      "image": "defense.png",
+      "sha256": "27c557f18537a93ec92dbc7d8a136ef860951deab2aa0c33bfbd7d7c79971c9d"
+    }
+  },
+  "render": {
+    "paper": "#ffffff",
+    "mark": "#c96442",
+    "family": "Liberation Serif",
+    "width": 2700,
+    "fontSize": 112,
+    "lineHeight": 147,
+    "padding": 18,
+    "underlineWidth": 8,
+    "chrome": "Chrome/159.0.8154.112"
+  },
+  "print": {
+    "page": 4,
+    "size_points": [
+      612,
+      792
+    ],
+    "dpi": 432,
+    "crop_xywh_points": [
+      29,
+      716,
+      539,
+      50
+    ],
+    "crop_xywh_pixels": [
+      174,
+      4296,
+      3234,
+      300
+    ],
+    "matches": {
+      "proposal": {
+        "word_indexes": [
+          635,
+          675
+        ],
+        "line_boxes_points": [
+          [
+            33.749999,
+            721.306611,
+            562.306617,
+            734.595672
+          ],
+          [
+            33.749999,
+            734.80661,
+            557.490211,
+            748.095672
+          ],
+          [
+            33.749999,
+            748.306609,
+            144.380854,
+            761.595671
+          ]
+        ],
+        "text_match_after_whitespace_normalization": true
+      },
+      "defense": {
+        "word_indexes": [
+          432,
+          448
+        ],
+        "line_boxes_points": [
+          [
+            33.749999,
+            523.306619,
+            370.400376,
+            536.595681
+          ]
+        ],
+        "text_match_after_whitespace_normalization": true
+      }
+    },
+    "renderer": "pdftoppm version 26.01.0",
+    "image": "proposal-print-p4.png",
+    "sha256": "07ae9aa674de8396c91c1521e0fe7a381328f58d1ddb0fa04df34e72de030142"
+  },
+  "locators": {
+    "defense": {
+      "source": "article",
+      "position": "Paragraph 1, sentence 1",
+      "bytes": [
+        42200,
+        42269
+      ],
+      "content": "UTF-8 text"
+    },
+    "proposal": {
+      "source": "article",
+      "position": "Paragraph 4, in full, including its link",
+      "bytes": [
+        44042,
+        44513
+      ],
+      "content": "HTML paragraph"
+    },
+    "risk_process": {
+      "source": "essay",
+      "position": "Item 2, Testing and Auditing, sentence on government authority",
+      "bytes": [
+        16571,
+        16874
+      ],
+      "content": "UTF-8 text"
+    },
+    "advocacy": {
+      "source": "essay",
+      "position": "Last paragraph before Voluntary Actions Taken by Anthropic Towards These Principles",
+      "bytes": [
+        27604,
+        27893
+      ],
+      "content": "UTF-8 text"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+quarter	year	period	signed	registrant	client	line	method	expenses_usd	scope	filing_uuid	pdf	defense_page
+Q1	2026	1/1 - 3/31	2026-04-20	Anthropic	Anthropic	13	A	1560000.00	All issues	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	filings/ld2_q1.pdf	4
+Q2	2026	4/1 - 6/30	2026-07-20	Anthropic	Anthropic	13	A	1970000.00	All issues	812e5787-90df-48ef-a801-500468d63047	filings/ld2_q2.pdf	4
+Q3	2026	7/1 - 9/30	2026-10-20	Anthropic	Anthropic	13	A	2110000.00	All issues	d0b9f104-2212-4fcc-8304-5c978c366768	filings/ld2_q3.pdf	6

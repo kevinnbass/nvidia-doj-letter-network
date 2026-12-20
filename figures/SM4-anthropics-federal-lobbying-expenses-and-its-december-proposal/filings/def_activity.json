@@ -1,0 +1,248 @@
+[
+  {
+    "quarter": "Q1",
+    "filing_uuid": "90cc74f3-1bd5-40c1-bba0-8d6e00fbb200",
+    "pdf_file": "ld2_q1.pdf",
+    "pdf_page": 4,
+    "line_15": "DEF",
+    "line_16": [
+      "Matters related to Artificial Intelligence Reliability, Infrastructure and National Security",
+      "Matters related to Export Controls and Distillation",
+      "Matters related to Artificial Intelligence Legislation, Regulations and Standards",
+      "Matters related to Artificial Intelligence Energy Infrastructure",
+      "Matters related to Artificial Intelligence Supply Chain, Interconnection, Permitting",
+      "BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls",
+      "Matters related to Artificial Intelligence Procurement, DOW Procurement, Supply Chain Risk and Acceptable Use Policy",
+      "Matters related to Artificial Intelligence and National Security",
+      "H.R.6875 - AI OVERWATCH Act; matters related to export controls and model distillation",
+      "FY2027 National Defense Authorization Act and Defense Appropriations; provisions related to Artificial Intelligence national security and DOW acceptable use policy",
+      "FY2027 U.S. Government Budget; matters related to U.S. Census Bureau, Food and Drug Administration, Bureau of Labor Statistics, and DoE Genesis Mission Funding"
+    ],
+    "line_17": "U.S. SENATE, U.S. HOUSE OF REPRESENTATIVES, White House Office",
+    "line_18": [
+      {
+        "first": "Mary",
+        "last": "Croghan",
+        "suffix": "",
+        "covered_position": "",
+        "new_checked": false
+      },
+      {
+        "first": "Leah",
+        "last": "Graham",
+        "suffix": "",
+        "covered_position": "",
+        "new_checked": false
+      },
+      {
+        "first": "Jared",
+        "last": "Powell",
+        "suffix": "",
+        "covered_position": "",
+        "new_checked": false
+      },
+      {
+        "first": "Brian",
+        "last": "Peters",
+        "suffix": "",
+        "covered_position": "",
+        "new_checked": false
+      },
+      {
+        "first": "Anthony",
+        "last": "Cimino",
+        "suffix": "",
+        "covered_position": "Financial Services Committee (Aug 2007-Feb 2012)",
+        "new_checked": true
+      },
+      {
+        "first": "Benjamin",
+        "last": "Merkel",
+        "suffix": "",
+        "covered_position": "Special Asst, President and Senate Liaison (Jan 2024 - Jan 2025); Leg Director, Sen. Murray (May 2019 - Feb 2024); Leg Asst, Sen. Murray (Mar 2015 - Apr 2019); Leg Aide, Sen. Murray (June 2012 - Feb 2015); Staff Asst, Sen. Murray (Feb 2012-June 2012)",
+        "new_checked": true
+      },
+      {
+        "first": "Justin",
+        "last": "Maturo",
+        "suffix": "",
+        "covered_position": "DepCOS RepTran(Jan25Jan26);SpAsst USDOD(May24Jan25);DepCOS RepTakano(Jun23May24);LDir RepTakano(Aug18Jun23);LAsst RepJohnson(Sep15Aug18);LAsst RepJohnson(Aug11Jun14);SAsst RepJohnson(Feb11Aug11);Int USHouseCmte(Jan10May10);Int RepEngel(Aug07Apr08)",
+        "new_checked": true
+      }
+    ]
+  },
+  {
+    "quarter": "Q2",
+    "filing_uuid": "812e5787-90df-48ef-a801-500468d63047",
+    "pdf_file": "ld2_q2.pdf",
+    "pdf_page": 4,
+    "line_15": "DEF",
+    "line_16": [
+      "Matters related to Artificial Intelligence, Reliability, Cybersecurity, Infrastructure and National Security",
+      "Matters related to Artificial Intelligence Legislation, Regulations and Standards",
+      "Matters related to Export Controls and Distillation",
+      "Matters related to Artificial Intelligence Energy Infrastructure",
+      "Matters related to Artificial Intelligence Procurement, DOW Procurement, Supply Chain Risk and Acceptable Use Policy",
+      "Matters related to Artificial Intelligence Oversight",
+      "Matters related to Artificial Intelligence Distillation",
+      "BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls",
+      "H.R.8170 - MATCH Act; matters related to export controls",
+      "H.R.6875 - AI OVERWATCH Act; matters related to export controls and distillation",
+      "FY2027 National Defense Authorization Act; provisions related to Artificial Intelligence, national security, export controls, Defense Production Act reauthorization",
+      "FY2027 U.S. Government Budget; provisions related to Artificial Intelligence, DoE Genesis Funding",
+      "S.4707 - Responsible Artificial Intelligence Defense Act of 2026; matters related to Artificial Intelligence",
+      "S.4656 - Secure and Accountable Military AI Act of 2026; provisions related to Artificial Intelligence",
+      "S.4615 - Intelligence Authorization Act for Fiscal Year 2027; provisions related to Artificial Intelligence",
+      "S.1705 - Chip Security Act; provisions related to Artificial Intelligence",
+      "S. 4728 - Combat Emerging Threats to Critical Infrastructure Act; provisions related to Artificial Intelligence",
+      "AI National Security Safeguards Act; provisions related to Artificial Intelligence"
+    ],
+    "line_17": "U.S. SENATE, U.S. HOUSE OF REPRESENTATIVES, White House Office, Commerce - Dept of (DOC), Treasury - Dept of",
+    "line_18": [
+      {
+        "first": "Mary",
+        "last": "Croghan",
+        "suffix": "",
+        "covered_position": "",
+        "new_checked": false
+      },
+      {
+        "first": "Benjamin",
+        "last": "Merkel",
+        "suffix": "",
+        "covered_position": "",
+        "new_checked": false
+      },
+      {
+        "first": "Justin",
+        "last": "Maturo",
+        "suffix": "",
+        "covered_position": "",
+        "new_checked": false
+      },
+      {
+        "first": "Leah",
+        "last": "Graham",
+        "suffix": "",
+        "covered_position": "",
+        "new_checked": false
+      },
+      {
+        "first": "Jared",
+        "last": "Powell",
+        "suffix": "",
+        "covered_position": "",
+        "new_checked": false
+      },
+      {
+        "first": "Anthony",
+        "last": "Cimino",
+        "suffix": "",
+        "covered_position": "",
+        "new_checked": false
+      },
+      {
+        "first": "Brian",
+        "last": "Peters",
+        "suffix": "",
+        "covered_position": "",
+        "new_checked": false
+      }
+    ]
+  },
+  {
+    "quarter": "Q3",
+    "filing_uuid": "d0b9f104-2212-4fcc-8304-5c978c366768",
+    "pdf_file": "ld2_q3.pdf",
+    "pdf_page": 6,
+    "line_15": "DEF",
+    "line_16": [
+      "H.R.6875 - AI OVERWATCH Act; provisions related to export controls and distillation",
+      "H.R.7688 - DPA Modernization Act of 2026; provisions related to Artificial Intelligence",
+      "H.R.8170 - MATCH Act; provisions related to export controls",
+      "H.R.8800 - National Defense Authorization Act for Fiscal Year 2027; provisions related to Artificial Intelligence",
+      "S.4281 - Multilateral Alignment of Technology Controls on Hardware (MATCH) Act; provisions related to export controls",
+      "S.4784 - National Defense Authorization Act for Fiscal Year 2027; provisions related to Artificial Intelligence",
+      "S.5061 - Secure A.I. Development Act of 2026; provisions related to Artificial Intelligence",
+      "S.5105 - Collaboration on Adversarial Threats and Security Risks Act; provisions related to Artificial Intelligence",
+      "S.5252 - BLADE Act; provisions related to Artificial Intelligence",
+      "S.1705 - Chip Security Act; provisions related to Artificial Intelligence",
+      "S.Amdt.6561 to S.4784; provisions related to Artificial Intelligence",
+      "Artificial Intelligence National Security Safeguards Act; provisions related to Artificial Intelligence",
+      "BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls",
+      "Executive Order 14409 - Promoting Advanced Artificial Intelligence Innovation and Security",
+      "Executive Order 14434 - Inaugurating the Era of Super Intelligence",
+      "Matters related to Artificial Intelligence, Reliability, Cybersecurity, Infrastructure and National Security",
+      "Matters related to Artificial Intelligence Legislation, Regulations and Standards",
+      "Matters related to Export Controls and Distillation",
+      "Matters related to Artificial Intelligence Procurement",
+      "Matters related to Artificial Intelligence Safeguards and Security"
+    ],
+    "line_17": "U.S. SENATE, U.S. HOUSE OF REPRESENTATIVES, White House Office",
+    "line_18": [
+      {
+        "first": "Mary",
+        "last": "Croghan",
+        "suffix": "",
+        "covered_position": "",
+        "new_checked": false
+      },
+      {
+        "first": "Benjamin",
+        "last": "Merkel",
+        "suffix": "",
+        "covered_position": "",
+        "new_checked": false
+      },
+      {
+        "first": "Justin",
+        "last": "Maturo",
+        "suffix": "",
+        "covered_position": "",
+        "new_checked": false
+      },
+      {
+        "first": "Leah",
+        "last": "Graham",
+        "suffix": "",
+        "covered_position": "",
+        "new_checked": false
+      },
+      {
+        "first": "Jared",
+        "last": "Powell",
+        "suffix": "",
+        "covered_position": "",
+        "new_checked": false
+      },
+      {
+        "first": "Anthony",
+        "last": "Cimino",
+        "suffix": "",
+        "covered_position": "",
+        "new_checked": false
+      },
+      {
+        "first": "Brian",
+        "last": "Peters",
+        "suffix": "",
+        "covered_position": "",
+        "new_checked": false
+      },
+      {
+        "first": "Holli",
+        "last": "Pandol",
+        "suffix": "",
+        "covered_position": "Intern; Sen Boozman Feb2011-May2011 Staff; Rep Griffin Jun2012-Jan2014 Staff; House Comm on Financial Services May2017-Jan2018 Staff; Rep Hill; Jan2015-May2017 Staff; Rep Griffin; Jul2014-Jan2015 Staff; US Securities&Exchange Comm Jan2018-Mar2021",
+        "new_checked": true
+      },
+      {
+        "first": "Brianne",
+        "last": "Miller",
+        "suffix": "",
+        "covered_position": "Staff; Sen Martinez Jan2005-Sep2007 Staff; House Rep Conf Sep2007-Dec2008 Staff; Rep Olson Jan2009-Dec2009 Staff; Rep Hastings Jan2010-Nov2011 Staff; Sen Risch Nov2011-Feb2015 Staff; US Senate Cmte on Energy&Natural Resources Feb2015-Jul2020",
+        "new_checked": true
+      }
+    ]
+  }
+]
