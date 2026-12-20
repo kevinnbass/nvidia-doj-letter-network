@@ -1,0 +1,40 @@
+{
+ "crop": "c1_statement_2025_exempt_and_early_version",
+ "card": 1,
+ "label": "Anthropic, A statement from Dario Amodei on Anthropic's commitment to American AI leadership, Oct. 21, 2025 (its news page, saved copy rendered offline, network blocked)",
+ "source_file": "https://www.anthropic.com/news/statement-dario-amodei-american-ai-leadership",
+ "source_sha256": "21ceaca186b10d08e7d5f4c2fd57e7ff36ae98bc99640ef9f25c3fe92a7a1e9f",
+ "how_rendered": "the saved HTML printed to PDF by headless Chrome with every host name blocked (--host-resolver-rules MAP * ~NOTFOUND), one CSS rule added to a copy: @page{size:5.5in 40in;margin:0.25in}",
+ "page": 1,
+ "first": "This bill, SB 53,",
+ "last": "early version of it.",
+ "marks": [
+  "is written to exempt any company with an annual gross revenue below $500M",
+  "in fact proposed an early version of it."
+ ],
+ "mark_prefix_last": true,
+ "sentence_trim": true,
+ "claims": [
+  "S1",
+  "S2"
+ ],
+ "x_height_px_as_cut": 11,
+ "median_word_box_height_px300": 46.0,
+ "passage_text_layer": "including Anthropic. This bill, SB 53, requires the largest AI developers to make their frontier model safety protocols public and is written to exempt any company with an annual gross revenue below $500M—therefore only applying to the very largest AI companies. Anthropic supported this exemption to protect startups and in fact proposed an early version of it.",
+ "printed_lines": 5,
+ "marked": [
+  "is written to exempt any company with an annual gross revenue below $500M",
+  "in fact proposed an early version of it."
+ ],
+ "box_px_at_300dpi": [
+  183,
+  6030,
+  1554,
+  6276
+ ],
+ "file": "c1_statement_2025_exempt_and_early_version.png",
+ "width_px": 1371,
+ "height_px": 246,
+ "rendering_sha256": "d4e59b30a86f8b0726457480e46d64df54af7334a68f8e1be7e200be222e58ee",
+ "how_cut": "pdftoppm at 300 dpi; ONE rectangle of whole printed lines, cut once; marked words under a translucent band multiplied over the pixels; left of the first word, the descenders of the words before it (which the next line band reaches) are covered in the page colour; each printed line in its printed place; the first line begins at the first word of the first sentence and the last line ends at the last word of the last sentence (the words of other sentences on those two lines are not cut)"
+}

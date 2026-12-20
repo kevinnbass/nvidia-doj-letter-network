@@ -1,0 +1,62 @@
+id	value	unit	table	how
+CA_both_every_covered_developer	11	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+CA_both_only_over_the_revenue_line	9	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+CA_matched_rows	33	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+CA_matched_classed_differently	0	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+CA_matched_classed_differently_touching_every_or_large	0	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+CA_x1_only_rows	1	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+CA_x2_only_rows	17	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+CA_x1_every	12	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+CA_x2_every	11	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+CA_x1_large	9	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+CA_x2_large	9	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+NY_both_every_covered_developer	7	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+NY_both_only_over_the_revenue_line	11	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+NY_matched_rows	26	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+NY_matched_classed_differently	0	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+NY_matched_classed_differently_touching_every_or_large	0	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+NY_x1_only_rows	2	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+NY_x2_only_rows	13	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+NY_x1_every	8	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+NY_x2_every	7	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+NY_x1_large	12	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+NY_x2_large	13	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+IL_both_every_covered_developer	10	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+IL_both_only_over_the_revenue_line	19	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+IL_matched_rows	41	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+IL_matched_classed_differently	1	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+IL_matched_classed_differently_touching_every_or_large	1	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+IL_x1_only_rows	1	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+IL_x2_only_rows	16	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+IL_x1_every	10	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+IL_x2_every	11	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+IL_x1_large	20	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+IL_x2_large	25	sentences of the print that put a duty on a developer (a sentence with its list counted once)	tables/both_readers_counts.tsv	route 1 (build/tools/match_count.py)
+CA_both_every_covered_developer_route2	11	sentences	tables/recount_route_2.tsv	route 2 (build/tools/recount.py)
+CA_both_only_over_the_revenue_line_route2	9	sentences	tables/recount_route_2.tsv	route 2 (build/tools/recount.py)
+CA_pairs_route2	33	sentences	tables/recount_route_2.tsv	route 2 (build/tools/recount.py)
+NY_both_every_covered_developer_route2	7	sentences	tables/recount_route_2.tsv	route 2 (build/tools/recount.py)
+NY_both_only_over_the_revenue_line_route2	11	sentences	tables/recount_route_2.tsv	route 2 (build/tools/recount.py)
+NY_pairs_route2	26	sentences	tables/recount_route_2.tsv	route 2 (build/tools/recount.py)
+IL_both_every_covered_developer_route2	10	sentences	tables/recount_route_2.tsv	route 2 (build/tools/recount.py)
+IL_both_only_over_the_revenue_line_route2	19	sentences	tables/recount_route_2.tsv	route 2 (build/tools/recount.py)
+IL_pairs_route2	41	sentences	tables/recount_route_2.tsv	route 2 (build/tools/recount.py)
+revenue_line|PRINT__2025-07-08__Amended_Assembly__version_95.xml	0	million dollars a year (0 = no revenue line)	tables/revenue_line_print_by_print.tsv	search counts in the print
+revenue_line|PRINT__2025-07-17__Amended_Assembly__version_94.xml	100	million dollars a year (0 = no revenue line)	tables/revenue_line_print_by_print.tsv	search counts in the print
+revenue_line|PRINT__2025-09-02__Amended_Assembly__version_93.xml	500	million dollars a year (0 = no revenue line)	tables/revenue_line_print_by_print.tsv	search counts in the print
+revenue_line|PRINT__2025-09-05__Amended_Assembly__version_92.xml	500	million dollars a year (0 = no revenue line)	tables/revenue_line_print_by_print.tsv	search counts in the print
+revenue_line|CA-SB53-2025-CHP.xml	500	million dollars a year (0 = no revenue line)	tables/revenue_line_print_by_print.tsv	search counts in the print
+duties_under_revenue_line|PRINT__2025-07-17__Amended_Assembly__version_94.xml	0	duty sentences	tables/duties_under_the_revenue_line_print_by_print.tsv	build/tools/duties_by_print.py
+duties_over_revenue_line_only|PRINT__2025-07-17__Amended_Assembly__version_94.xml	18	duty sentences	tables/duties_under_the_revenue_line_print_by_print.tsv	build/tools/duties_by_print.py
+duties_under_revenue_line|PRINT__2025-09-02__Amended_Assembly__version_93.xml	0	duty sentences	tables/duties_under_the_revenue_line_print_by_print.tsv	build/tools/duties_by_print.py
+duties_over_revenue_line_only|PRINT__2025-09-02__Amended_Assembly__version_93.xml	15	duty sentences	tables/duties_under_the_revenue_line_print_by_print.tsv	build/tools/duties_by_print.py
+duties_under_revenue_line|PRINT__2025-09-05__Amended_Assembly__version_92.xml	11	duty sentences	tables/duties_under_the_revenue_line_print_by_print.tsv	build/tools/duties_by_print.py
+duties_over_revenue_line_only|PRINT__2025-09-05__Amended_Assembly__version_92.xml	7	duty sentences	tables/duties_under_the_revenue_line_print_by_print.tsv	build/tools/duties_by_print.py
+duties_under_revenue_line|CA-SB53-2025-CHP.xml	11	duty sentences	tables/duties_under_the_revenue_line_print_by_print.tsv	build/tools/duties_by_print.py
+duties_over_revenue_line_only|CA-SB53-2025-CHP.xml	7	duty sentences	tables/duties_under_the_revenue_line_print_by_print.tsv	build/tools/duties_by_print.py
+CA_duties_of_conduct	8	duty sentences	tables/stricter_count_duties_of_conduct.tsv	build/tools/stricter_count.py
+NY_duties_of_conduct	5	duty sentences	tables/stricter_count_duties_of_conduct.tsv	build/tools/stricter_count.py
+IL_duties_of_conduct	8	duty sentences	tables/stricter_count_duties_of_conduct.tsv	build/tools/stricter_count.py
+small_company_words|CA	0	hits outside findings-only words (smaller compan counted apart: 2)	tables/small_company_words_search.tsv	control frontier developer 97; planted 0
+small_company_words|NY	0	hits outside findings-only words (smaller compan counted apart: 0)	tables/small_company_words_search.tsv	control frontier developer 64; planted 0
+small_company_words|IL	0	hits outside findings-only words (smaller compan counted apart: 0)	tables/small_company_words_search.tsv	control frontier developer 91; planted 0

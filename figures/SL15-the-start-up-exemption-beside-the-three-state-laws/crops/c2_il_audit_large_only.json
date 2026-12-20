@@ -1,0 +1,36 @@
+{
+ "crop": "c2_il_audit_large_only",
+ "card": 3,
+ "label": "Illinois, Public Act 104-0538 (approved July 6, 2026), Section 10(d), page 8 (the sentence runs on)",
+ "source_file": "pages/illinois/IL-PA-104-0538.pdf",
+ "source_sha256": "f10cd7d854d5a6e1ab2c5e982e458d744abbfbdafde97f897ae03d1d8069f71f",
+ "page": 8,
+ "first": "(d) Beginning on January 1, 2028",
+ "last": "whichever is later, a large frontier developer shall annually",
+ "marks": [
+  "a large frontier developer shall annually"
+ ],
+ "claims": [
+  "D-IL-AUDIT"
+ ],
+ "split_lines": true,
+ "split_tight": true,
+ "x_height_px_as_cut": 5,
+ "median_word_box_height_px300": 39.9,
+ "passage_text_layer": "(d) Beginning on January 1, 2028 or 90 days after a developer first qualifies as a large frontier developer, whichever is later, a large frontier developer shall annually",
+ "printed_lines": 3,
+ "marked": [
+  "a large frontier developer shall annually"
+ ],
+ "box_px_at_300dpi": [
+  361,
+  1230,
+  2225,
+  1476
+ ],
+ "file": "c2_il_audit_large_only.png",
+ "width_px": 1021,
+ "height_px": 318,
+ "rendering_sha256": "eceecd89151f0ea303ad732fda21aaf563ae5e0664acd7805da026744538a95a",
+ "how_cut": "pdftoppm at 300 dpi; ONE rectangle of whole printed lines, cut once; marked words under a translucent band multiplied over the pixels; then each printed line cut ONCE in two at the word gap that makes the wider part narrowest, the parts in the order printed (long printed lines shown in two parts)"
+}

@@ -1,0 +1,42 @@
+{
+ "crop": "c2_ca_committee_threshold_and_next_sentence",
+ "card": 2,
+ "label": "California Assembly Privacy and Consumer Protection Committee, analysis of SB 53 for the hearing of July 16, 2025 (the Legislature's second copy, id 390563), page 26 of its LibreOffice rendering",
+ "source_file": "pages/california/sb53_prints_2025/ANALYSIS__2025-07-08__Assembly_Privacy_and_Consumer_Protection__id_390563.docx",
+ "source_sha256": "6f52e3849a2082410d34c54dcd95cc4d5d0a3c14d0fa045e50b6229962bd2a28",
+ "how_rendered": "the Legislature's .docx as filed, converted unchanged to PDF by LibreOffice headless (round 1's rendering)",
+ "page": 26,
+ "first": "In response to these concerns,",
+ "last": "smaller startups.",
+ "marks": [
+  "a threshold recently referenced by Anthropic"
+ ],
+ "sentence_trim": true,
+ "split_lines": true,
+ "line_tol_pt": 5.0,
+ "claims": [
+  "Q-A1p",
+  "Q-A1",
+  "Q-A2"
+ ],
+ "trim_top_frac": 0.22,
+ "trim_bottom_frac": -0.02,
+ "x_height_px_as_cut": 14,
+ "median_word_box_height_px300": 55.3,
+ "passage_text_layer": "In response to these concerns, the author has agreed to amendments that add a second threshold to better define the intended scope. Under the amendments, a “large developer” must also have annual gross revenues exceeding $100,000,000, a threshold recently referenced by Anthropic in its description of their transparency framework. 45 This change ensures that the bill’s requirements apply only to major developers and do not place undue burdens on smaller startups.",
+ "printed_lines": 5,
+ "marked": [
+  "a threshold recently referenced by Anthropic"
+ ],
+ "box_px_at_300dpi": [
+  284,
+  2192,
+  2265,
+  2490
+ ],
+ "file": "c2_ca_committee_threshold_and_next_sentence.png",
+ "width_px": 1021,
+ "height_px": 598,
+ "rendering_sha256": "5f775b707d6e62d19befefbce92114a4d06b41316e30378d41f21776e18df0f7",
+ "how_cut": "pdftoppm at 300 dpi; ONE rectangle of whole printed lines, cut once; marked words under a translucent band multiplied over the pixels; then each printed line cut ONCE in two at the word gap that makes the wider part narrowest, the parts in the order printed; the first line begins at the first word of the first sentence and the last line ends at the last word of the last sentence (the words of other sentences on those two lines are not cut)"
+}

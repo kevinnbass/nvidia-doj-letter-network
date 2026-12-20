@@ -1,0 +1,89 @@
+[
+ {
+  "crop": "c1_statement_2025_exempt_and_early_version",
+  "card": 1,
+  "label": "Anthropic, A statement from Dario Amodei on Anthropic's commitment to American AI leadership, Oct. 21, 2025 (its news page, saved copy rendered offline, network blocked)",
+  "pdf": "sources_kept_outside_the_entry/renderings/statement_20251021.rendered_5.5in.pdf",
+  "source_file": "https://www.anthropic.com/news/statement-dario-amodei-american-ai-leadership",
+  "source_sha256": "21ceaca186b10d08e7d5f4c2fd57e7ff36ae98bc99640ef9f25c3fe92a7a1e9f",
+  "how_rendered": "the saved HTML printed to PDF by headless Chrome with every host name blocked (--host-resolver-rules MAP * ~NOTFOUND), one CSS rule added to a copy: @page{size:5.5in 40in;margin:0.25in}",
+  "page": 1,
+  "first": "This bill, SB 53,",
+  "last": "early version of it.",
+  "marks": [
+   "is written to exempt any company with an annual gross revenue below $500M",
+   "in fact proposed an early version of it."
+  ],
+  "mark_prefix_last": true,
+  "sentence_trim": true,
+  "claims": [
+   "S1",
+   "S2"
+  ]
+ },
+ {
+  "crop": "c2_ca_committee_threshold_and_next_sentence",
+  "card": 2,
+  "label": "California Assembly Privacy and Consumer Protection Committee, analysis of SB 53 for the hearing of July 16, 2025 (the Legislature's second copy, id 390563), page 26 of its LibreOffice rendering",
+  "pdf": "sources_kept_outside_the_entry/renderings/ANALYSIS__2025-07-08__Assembly_Privacy_and_Consumer_Protection__id_390563.pdf",
+  "source_file": "pages/california/sb53_prints_2025/ANALYSIS__2025-07-08__Assembly_Privacy_and_Consumer_Protection__id_390563.docx",
+  "source_sha256": "6f52e3849a2082410d34c54dcd95cc4d5d0a3c14d0fa045e50b6229962bd2a28",
+  "how_rendered": "the Legislature's .docx as filed, converted unchanged to PDF by LibreOffice headless (round 1's rendering)",
+  "page": 26,
+  "first": "In response to these concerns,",
+  "last": "smaller startups.",
+  "marks": [
+   "a threshold recently referenced by Anthropic"
+  ],
+  "sentence_trim": true,
+  "split_lines": true,
+  "line_tol_pt": 5.0,
+  "claims": [
+   "Q-A1p",
+   "Q-A1",
+   "Q-A2"
+  ],
+  "trim_top_frac": 0.22,
+  "trim_bottom_frac": -0.02
+ },
+ {
+  "crop": "c2_ny_incident_72_hours",
+  "card": 3,
+  "label": "New York, S8828 (signed March 27, 2026), section 1422(3)(a), page 6, lines 8 to 10 (the sentence runs on)",
+  "pdf": "pack/SL15-the-start-up-exemption-beside-the-three-state-laws/pages/new_york/S8828.pdf",
+  "source_file": "pages/new_york/S8828.pdf",
+  "source_sha256": "28fd1308dfae93ece389b411fda528871bc0b9aaba3b3c7d94e5aed192bb0a4e",
+  "page": 6,
+  "first": "3. (a) Subject to paragraph (b)",
+  "last": "of its frontier models to the office within seventy-two hours from a",
+  "marks": [
+   "a frontier devel-",
+   "oper",
+   "seventy-two hours"
+  ],
+  "claims": [
+   "D-NY-INCIDENT"
+  ],
+  "split_lines": true,
+  "split_tight": true
+ },
+ {
+  "crop": "c2_il_audit_large_only",
+  "card": 3,
+  "label": "Illinois, Public Act 104-0538 (approved July 6, 2026), Section 10(d), page 8 (the sentence runs on)",
+  "pdf": "pack/SL15-the-start-up-exemption-beside-the-three-state-laws/pages/illinois/IL-PA-104-0538.pdf",
+  "source_file": "pages/illinois/IL-PA-104-0538.pdf",
+  "source_sha256": "f10cd7d854d5a6e1ab2c5e982e458d744abbfbdafde97f897ae03d1d8069f71f",
+  "page": 8,
+  "first": "(d) Beginning on January 1, 2028",
+  "last": "whichever is later, a large frontier developer shall annually",
+  "marks": [
+   "a large frontier developer shall annually"
+  ],
+  "claims": [
+   "D-IL-AUDIT"
+  ],
+  "split_lines": true,
+  "split_tight": true
+ }
+]

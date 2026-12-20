@@ -1,0 +1,40 @@
+{
+ "crop": "c2_ny_incident_72_hours",
+ "card": 3,
+ "label": "New York, S8828 (signed March 27, 2026), section 1422(3)(a), page 6, lines 8 to 10 (the sentence runs on)",
+ "source_file": "pages/new_york/S8828.pdf",
+ "source_sha256": "28fd1308dfae93ece389b411fda528871bc0b9aaba3b3c7d94e5aed192bb0a4e",
+ "page": 6,
+ "first": "3. (a) Subject to paragraph (b)",
+ "last": "of its frontier models to the office within seventy-two hours from a",
+ "marks": [
+  "a frontier devel-",
+  "oper",
+  "seventy-two hours"
+ ],
+ "claims": [
+  "D-NY-INCIDENT"
+ ],
+ "split_lines": true,
+ "split_tight": true,
+ "x_height_px_as_cut": 7,
+ "median_word_box_height_px300": 34.4,
+ "passage_text_layer": "8 3. (a) Subject to paragraph (b) of this subdivision, a frontier devel- 9 oper shall report any critical safety incident pertaining to one or more 10 of its frontier models to the office within seventy-two hours from a",
+ "printed_lines": 3,
+ "marked": [
+  "a frontier devel-",
+  "oper",
+  "seventy-two hours"
+ ],
+ "box_px_at_300dpi": [
+  212,
+  577,
+  2240,
+  720
+ ],
+ "file": "c2_ny_incident_72_hours.png",
+ "width_px": 1106,
+ "height_px": 280,
+ "rendering_sha256": "ea973804b14d0992071660ba69759698559a7a123022eb4048fe7c00bab32ea5",
+ "how_cut": "pdftoppm at 300 dpi; ONE rectangle of whole printed lines, cut once; marked words under a translucent band multiplied over the pixels; then each printed line cut ONCE in two at the word gap that makes the wider part narrowest, the parts in the order printed (long printed lines shown in two parts)"
+}
