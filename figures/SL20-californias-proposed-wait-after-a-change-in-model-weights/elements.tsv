@@ -1,0 +1,20 @@
+id	kind	text	emphasis	record_ids
+tag	kicker	FRONTIER AI   ·   TWO PROPOSALS		B0 B1 E0 E1
+right	kicker	SB 27 AS INTRODUCED		B0 B1
+headline	headline	California's bill would make some labs wait to use AI to improve AI.		B0 B1 B6 B7 B11 B13 B14 B15
+billname	source	Sen. Becker's SB 27		B0 B1 B2
+billdate	dateline	Dec. 7, 2026  ·  §22757.22(b)		B1 B13
+billvalue	interval	____ days	____ days	B13
+billcrop	marked crop	during the first ____ days after its model weights were last changed:	____ days	B13
+billrule	condition	The bill leaves the number blank. It counts from the last change to a frontier model's weights, even if performance falls.		B1 B7 B8 B13
+essayname	source	Dario Amodei's essay		E0 E2
+essaydate	dateline	Nov. 2026  ·  Proposal 4		E1 E2
+essayvalue	interval	60 to 90 days	60 to 90 days	E2
+essaycrop	marked crop	impose a “waiting period” — set at perhaps 60 to 90 days initially,	perhaps 60 to 90 days initially,	E2
+essayrule	condition	He suggests this initial wait before using a significantly more capable frontier model to improve future frontier models.		E1 E2
+who	row	Who would wait under SB 27? A very large frontier developer. With its affiliates, it spent over $1 billion in the preceding 12 months on work contributing to frontier model research or development.	Who would wait under SB 27? | over $1 billion	B4 B6 B7 B11 B13
+when	row	The rule would start on April 1, 2027, or the first day of the second calendar month after the developer qualifies, whichever is later.	The rule would start	B13
+allowed	row	During the wait, it could run the model only to train or test it, serve certain customers or do specified safety and security work.	During the wait,	B9 B10 B13 B14
+paused	row	It could not use information the model generates in those activities to materially improve frontier model architectures or training processes.	It could not | materially improve	B13 B14 B15
+caveat	foot	Amodei suggests narrow exceptions and letting a qualified agency extend the wait.		E0 E2 E3
+credit	foot	Renderings · SB 27 XML, p. 7 (saved Dec. 19) · Amodei's essay, p. 3 (saved Dec. 5)		B0 B1 B13 E0 E1 E2

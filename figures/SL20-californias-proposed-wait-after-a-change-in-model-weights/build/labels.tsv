@@ -1,0 +1,20 @@
+id	kind	record_ids	wording
+tag	kicker	B0 B1 E0 E1	FRONTIER AI   ·   TWO PROPOSALS
+right	kicker	B0 B1	{bill} AS INTRODUCED
+headline	headline	B0 B1 B6 B7 B11 B13 B14 B15	California's bill would make some labs wait to use AI to improve AI.
+billname	source	B0 B1 B2	Sen. Becker's {bill}
+essayname	source	E0 E2	{author}'s essay
+billdate	dateline	B1 B13	{intro}  ·  {section}
+essaydate	dateline	E1 E2	{essay_date}  ·  Proposal 4
+billvalue	interval	B13	{blank}
+essayvalue	interval	E2	{period}
+billcrop	crop	B13	bill
+essaycrop	crop	E2	essay
+billrule	condition	B1 B7 B8 B13	The bill leaves the number blank. It counts from the last change to a frontier model's weights, even if performance falls.
+essayrule	condition	E1 E2	He suggests this initial wait before using a significantly more capable frontier model to improve future frontier models.
+who	row	B4 B6 B7 B11 B13	Who would wait under {bill}? A very large frontier developer. With its affiliates, it spent over {threshold} in the preceding {months} months on work contributing to frontier model research or development.
+when	row	B13	The rule would start on {start}, or the first day of the second calendar month after the developer qualifies, whichever is later.
+allowed	row	B9 B10 B13 B14	During the wait, it could run the model only to train or test it, serve certain customers or do specified safety and security work.
+paused	row	B13 B14 B15	It could not use information the model generates in those activities to materially improve frontier model architectures or training processes.
+caveat	foot	E0 E2 E3	Amodei suggests narrow exceptions and letting a qualified agency extend the wait.
+credit	foot	B0 B1 B13 E0 E1 E2	Renderings · {bill} XML, p. {bill_page} (saved {bill_saved}) · Amodei's essay, p. {essay_page} (saved {essay_saved})

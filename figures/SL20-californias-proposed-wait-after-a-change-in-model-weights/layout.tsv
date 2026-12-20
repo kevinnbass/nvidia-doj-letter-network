@@ -1,0 +1,32 @@
+id	x	y	width	height	font_px	text
+tag	135	72	1407	58	73	FRONTIER AI   ·   TWO PROPOSALS
+right	1934	72	931	58	73	SB 27 AS INTRODUCED
+headline	135	208	2496	110	148	California's bill would make some labs
+headline	135	358	1884	143	148	wait to use AI to improve AI.
+billname	135	530	1012	81	108	Sen. Becker's SB 27
+billdate	135	647	1004	73	77	Dec. 7, 2026  ·  §22757.22(b)
+billvalue	199	757	734	186	189	____ days
+billcrop	135	975	1307	226	0	during the first ____ days after its model weights were last changed:
+billrule	135	1246	1247	63	84	The bill leaves the number blank.
+billrule	135	1343	1295	80	84	It counts from the last change to a
+billrule	135	1440	1209	80	84	frontier model's weights, even if
+billrule	135	1537	685	79	84	performance falls.
+essayname	1558	530	1105	102	108	Dario Amodei's essay
+essaydate	1558	647	846	74	77	Nov. 2026  ·  Proposal 4
+essayvalue	1622	757	1167	186	189	60 to 90 days
+essaycrop	1558	975	1307	236	0	impose a “waiting period” — set at perhaps 60 to 90 days initially,
+essayrule	1558	1246	1299	80	84	He suggests this initial wait before
+essayrule	1558	1343	1292	80	84	using a significantly more capable
+essayrule	1558	1440	1203	79	84	frontier model to improve future
+essayrule	1558	1537	595	63	84	frontier models.
+who	135	1687	2643	83	83	Who would wait under SB 27? A very large frontier developer. With its
+who	135	1782	2543	83	83	affiliates, it spent over $1 billion in the preceding 12 months on work
+who	135	1877	2074	83	83	contributing to frontier model research or development.
+when	135	2026	2495	83	83	The rule would start on April 1, 2027, or the first day of the second
+when	135	2121	2363	83	83	calendar month after the developer qualifies, whichever is later.
+allowed	135	2270	2496	83	83	During the wait, it could run the model only to train or test it, serve
+allowed	135	2365	2225	83	83	certain customers or do specified safety and security work.
+paused	135	2514	2601	83	83	It could not use information the model generates in those activities to
+paused	135	2609	2616	83	83	materially improve frontier model architectures or training processes.
+caveat	135	2758	2697	69	70	Amodei suggests narrow exceptions and letting a qualified agency extend the wait.
+credit	135	2850	2594	72	70	Renderings · SB 27 XML, p. 7 (saved Dec. 19) · Amodei's essay, p. 3 (saved Dec. 5)

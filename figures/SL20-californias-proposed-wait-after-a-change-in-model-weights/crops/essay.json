@@ -1,0 +1,23 @@
+{
+  "source": "P",
+  "location": "We Must Pace the Frontier, Part 2, proposed principle 4",
+  "rendered_page": 3,
+  "text": "impose a “waiting period” — set at perhaps 60 to 90 days initially,",
+  "first_line": "impose a “waiting period” — set at",
+  "second_line": "perhaps 60 to 90 days initially,",
+  "split_px": 2751,
+  "mark_px": [
+    2765,
+    5141
+  ],
+  "marked": "perhaps 60 to 90 days initially,",
+  "dpi": 1152,
+  "xywh_px": [
+    3060,
+    6704,
+    5149,
+    214
+  ],
+  "png_sha256": "8b1771ae3adb106dd968424db5da78e0d88dc409c3777f7a85748a14b6b47b77",
+  "pdf_sha256": "63163bc3fe8c28e7749a647647437a08a641e49422b19f8261cd66bd5c1d53a3"
+}

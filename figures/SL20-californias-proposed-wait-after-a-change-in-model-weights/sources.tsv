@@ -1,0 +1,5 @@
+id	document	address	as_dated	saved_utc	sha256	bytes	location_or_member
+B	California SB 27 as introduced	https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27	2026-12-07	2026-12-19T20:01:15Z	6177c5c9d8c41c5475fa13727fc2592567a5b6a1b729d118e829eb8b58496e7d	44931	pages/PRINT__2026-12-07__Introduced__version_99.xml
+Z	California legislative bulk archive for 2027–28	https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip	2026-12-14 Last-Modified	2026-12-19T20:01:15Z	0d1459ab1ba68b440dc49b20d393703a7cb8a29660898c9ac03988355543707d	134272327	BILL_VERSION_TBL_110.lob and the table rows in pages/SOURCE.tsv
+E	Dario Amodei, "We Must Pace the Frontier, Part 2" (essay)	https://darioamodei.com/post/we-must-pace-the-frontier-part-2	November 2026	2026-12-05T18:00:00Z	e287f9492b6815a088513da5e9543d299f4e59321d626fe38c2c9117cd569222	106321	Excerpts only in record/third_party_pages.tsv
+P	Offline print of E	https://darioamodei.com/post/we-must-pace-the-frontier-part-2	November 2026	not recorded	63163bc3fe8c28e7749a647647437a08a641e49422b19f8261cd66bd5c1d53a3	138927	Passage from rendering p. 3 in crops/essay.png

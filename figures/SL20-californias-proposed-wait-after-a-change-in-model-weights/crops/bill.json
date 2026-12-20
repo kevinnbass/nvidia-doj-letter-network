@@ -1,0 +1,23 @@
+{
+  "source": "B",
+  "location": "SB 27 as introduced, §22757.22(b)",
+  "rendered_page": 7,
+  "text": "during the first ____ days after its model weights were last changed:",
+  "first_line": "during the first ____ days after",
+  "second_line": "its model weights were last changed:",
+  "split_px": 2415,
+  "mark_px": [
+    1197,
+    2002
+  ],
+  "marked": "____ days",
+  "dpi": 1152,
+  "xywh_px": [
+    2499,
+    10712,
+    5289,
+    214
+  ],
+  "png_sha256": "f9f1507af3a2fa63a5893f4fa7ba1c6701b19b1298d7732e4ea549e858e2b06b",
+  "pdf_sha256": "087278a2fb0efd1b269130c09e926f562a9755386a8912484bdf4dc29ec09d74"
+}

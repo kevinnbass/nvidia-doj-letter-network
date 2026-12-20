@@ -1,0 +1,7 @@
+file	sha256	bytes	member	what	date	table_row
+PRINT__2026-12-07__Introduced__version_99.xml	6177c5c9d8c41c5475fa13727fc2592567a5b6a1b729d118e829eb8b58496e7d	44931	BILL_VERSION_TBL_110.lob	print: Introduced	2026-12-07	20270SB2799INT | 202720280SB27 | 99 | 2026-12-07 00:00:00 | Introduced | NULL | Very large frontier developers: research and development reports. | Two Thirds | No | Yes | No | NULL | Yes | No | BILL_VERSION_TBL_110.lob | Y | LEG_ESI | 2026-12-07 18:03:52
+HISTORY_ROWS.dat	a30517e3af70c23c8d077299244490e54c71bbf094d185eed751e2319466e1ae	402	BILL_HISTORY_TBL.dat (the rows of this bill, unmodified lines)	table rows		2 rows
+AUTHORS_ROWS.dat	471f22d6cb64011a444a7ffad3b2add45ecbfe7c8fd7ef0d1c15b009e56f4037	105	BILL_VERSION_AUTHORS_TBL.dat (the rows of this bill, unmodified lines)	table rows		1 rows
+BILL_ROW.dat	2c2ca4409c550eaa82ad48bed52e5ea27dcd9f7b97454d2a7edc40d573aa3857	183	BILL_TBL.dat (the rows of this bill, unmodified lines)	table rows		1 rows
+VERSION_ROWS.dat	ccd52282d5a59e1da52c4b3e83bbf2852748bb336ee33600fdff9fbfea353385	246	BILL_VERSION_TBL.dat (the rows of this bill, unmodified lines)	table rows		1 rows
+ANALYSIS_ROWS.dat	01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b	1	BILL_ANALYSIS_TBL.dat (the rows of this bill, unmodified lines)	table rows		0 rows
