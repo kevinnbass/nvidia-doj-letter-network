@@ -1,0 +1,144 @@
+filing_uuid	status	activity_index	issue	bill	chamber	number	printed	start	introduced	quarter_ended_before_introduction	text_near_reference
+8bf838ae-f273-46ed-aafc-1b5a0043bd8e	current	0	SCI	chip	HR	3447	H.R. 3447	247	2025-05-15	0	I-Related Job Impacts Clarity Act; H.R. 3447 Chip Security Act; H.R. 6879 RESTRICT Act; S. 3374 SAFE Chips Act)
+7c2d3b55-65c6-458c-870b-36ec667bc7ce	current	0	SCI	chip	HR	3447	H.R. 3447	248	2025-05-15	0	I-Related Job Impacts Clarity Act; H.R. 3447 Chip Security Act; H.R. 6879 RESTRICT Act; S. 3374 SAFE Chips Act)
+59145146-9408-4b0f-95de-b83ec495f856	current	0	SCI	chip	HR	3447	H.R. 3447	479	2025-05-15	0	Chips Act; H.R. 7985, CHATBOT Act; H.R. 3447, Chip Security Act; H.R. 6875, AI OVERWATCH Act; H.R. 8170, MATCH A
+59145146-9408-4b0f-95de-b83ec495f856	current	0	SCI	overwatch	HR	6875	H.R. 6875	509	2025-12-18	0	Act; H.R. 3447, Chip Security Act; H.R. 6875, AI OVERWATCH Act; H.R. 8170, MATCH Act
+59145146-9408-4b0f-95de-b83ec495f856	current	0	SCI	match	HR	8170	H.R. 8170	538	2026-04-02	1	 Act; H.R. 6875, AI OVERWATCH Act; H.R. 8170, MATCH Act
+1f26f976-b0d8-4c00-b145-fe85448b144d	current	0	SCI	chip	HR	3447	H.R. 3447	248	2025-05-15	0	I-Related Job Impacts Clarity Act; H.R. 3447 Chip Security Act; H.R. 6879 RESTRICT Act; S. 3374 SAFE Chips Act)
+2816115c-eedd-49e7-90fa-0feb9f31b6c7	current	0	SCI	chip	S	1705	S. 1705	117	2025-05-08	0	t controls (Executive Order 14409; S. 1705/H.R. 3447, Chip Security Act; S. 4560/H.R. 6875, AI Overwatch Act; 
+2816115c-eedd-49e7-90fa-0feb9f31b6c7	current	0	SCI	chip	HR	3447	H.R. 3447	125	2025-05-15	0	ls (Executive Order 14409; S. 1705/H.R. 3447, Chip Security Act; S. 4560/H.R. 6875, AI Overwatch Act; H.R. 8170,
+2816115c-eedd-49e7-90fa-0feb9f31b6c7	current	0	SCI	overwatch	HR	6875	H.R. 6875	163	2025-12-18	0	. 3447, Chip Security Act; S. 4560/H.R. 6875, AI Overwatch Act; H.R. 8170, MATCH Act; S. 3062/H.R. 8623, GUARD A
+2816115c-eedd-49e7-90fa-0feb9f31b6c7	current	0	SCI	match	HR	8170	H.R. 8170	192	2026-04-02	0	 4560/H.R. 6875, AI Overwatch Act; H.R. 8170, MATCH Act; S. 3062/H.R. 8623, GUARD Act; S. 4683, WARP Act; S. 411
+9b15d16f-ede2-4b89-b7e2-61bd5ccaf8e6	current	0	SCI	chip	HR	3447	H.R. 3447	248	2025-05-15	0	I-Related Job Impacts Clarity Act; H.R. 3447 Chip Security Act; H.R. 6879 RESTRICT Act; S. 3374 SAFE Chips Act)
+23b0531b-ce6b-47b4-8ae8-45961674d97e	current	0	CPI	match	S	4281	S. 4281	587	2026-04-13	0	P Act; S. 4113, AI Guardrails Act; S. 4281/H.R. 8170, MATCH Act; S. 1705/H.R. 3447, Chip Security Act; H.R. 68
+23b0531b-ce6b-47b4-8ae8-45961674d97e	current	0	CPI	match	HR	8170	H.R. 8170	595	2026-04-02	0	. 4113, AI Guardrails Act; S. 4281/H.R. 8170, MATCH Act; S. 1705/H.R. 3447, Chip Security Act; H.R. 6875, AI OVE
+23b0531b-ce6b-47b4-8ae8-45961674d97e	current	0	CPI	chip	S	1705	S. 1705	617	2025-05-08	0	Act; S. 4281/H.R. 8170, MATCH Act; S. 1705/H.R. 3447, Chip Security Act; H.R. 6875, AI OVERWATCH Act; S. 2177/
+23b0531b-ce6b-47b4-8ae8-45961674d97e	current	0	CPI	chip	HR	3447	H.R. 3447	625	2025-05-15	0	4281/H.R. 8170, MATCH Act; S. 1705/H.R. 3447, Chip Security Act; H.R. 6875, AI OVERWATCH Act; S. 2177/H.R. 4142,
+23b0531b-ce6b-47b4-8ae8-45961674d97e	current	0	CPI	overwatch	HR	6875	H.R. 6875	655	2025-12-18	0	1705/H.R. 3447, Chip Security Act; H.R. 6875, AI OVERWATCH Act; S. 2177/H.R. 4142, No Adversarial AI Act; S. 395
+3806e311-8f28-4f35-8747-551c33e41115	current	0	SCI	chip	S	1705	S.1705	1243	2025-05-08	0	Defense Authorization Act of 2024; S.1705 Chips Security Act / H.R. 3447 Chips Security Act; H.R. 3919 Advanc
+3806e311-8f28-4f35-8747-551c33e41115	current	0	SCI	chip	HR	3447	H.R. 3447	1271	2025-05-15	0	 2024; S.1705 Chips Security Act / H.R. 3447 Chips Security Act; H.R. 3919 Advanced AI Security Readiness Act; S
+cb6ba0b6-4f60-49dc-a5d5-e32634efa39e	current	0	SCI	chip	S	1705	S.1705	1243	2025-05-08	0	Defense Authorization Act of 2024; S.1705 Chips Security Act / H.R. 3447 Chips Security Act; H.R. 3919 Advanc
+cb6ba0b6-4f60-49dc-a5d5-e32634efa39e	current	0	SCI	chip	HR	3447	H.R. 3447	1271	2025-05-15	0	 2024; S.1705 Chips Security Act / H.R. 3447 Chips Security Act; H.R. 3919 Advanced AI Security Readiness Act; S
+c03b4b0f-a5bd-4133-8549-e828e811a3d9	current	0	SCI	chip	S	1705	S.1705	1197	2025-05-08	0	Defense Authorization Act of 2024; S.1705 Chips Security Act / H.R. 3447 Chips Security Act; H.R. 3919 Advanc
+c03b4b0f-a5bd-4133-8549-e828e811a3d9	current	0	SCI	chip	HR	3447	H.R. 3447	1225	2025-05-15	0	 2024; S.1705 Chips Security Act / H.R. 3447 Chips Security Act; H.R. 3919 Advanced AI Security Readiness Act; S
+671082a0-5c40-4c78-8006-6531d6f495aa	current	0	SCI	chip	S	1705	S.1705	1197	2025-05-08	0	Defense Authorization Act of 2026; S.1705 Chips Security Act; H.R. 3447 Chips Security Act; H.R. 3919 Advance
+671082a0-5c40-4c78-8006-6531d6f495aa	current	0	SCI	chip	HR	3447	H.R. 3447	1224	2025-05-15	0	f 2026; S.1705 Chips Security Act; H.R. 3447 Chips Security Act; H.R. 3919 Advanced AI Security Readiness Act; S
+671082a0-5c40-4c78-8006-6531d6f495aa	current	0	SCI	match	HR	8170	H.R. 8170	1385	2026-04-02	1	 AI Terrorism Risk Assessment Act; H.R. 8170 MATCH Act.
+f0f851b0-7e4e-4e1a-9405-fa81b95b037c	current	0	SCI	chip	S	1705	S.1705	1197	2025-05-08	0	Defense Authorization Act of 2026; S.1705 Chips Security Act; H.R. 3447 Chips Security Act; H.R. 3919 Advance
+f0f851b0-7e4e-4e1a-9405-fa81b95b037c	current	0	SCI	chip	HR	3447	H.R. 3447	1224	2025-05-15	0	f 2026; S.1705 Chips Security Act; H.R. 3447 Chips Security Act; H.R. 3919 Advanced AI Security Readiness Act; S
+f0f851b0-7e4e-4e1a-9405-fa81b95b037c	current	0	SCI	match	HR	8170	H.R. 8170	1385	2026-04-02	0	 AI Terrorism Risk Assessment Act; H.R. 8170 MATCH Act
+c3c85631-d04b-4aff-be88-b6cb9451cae1	current	0	SCI	chip	S	1705	S.1705	755	2025-05-08	0	Defense Authorization Act of 2026; S.1705 Chips Security Act; H.R. 3447 Chips Security Act; H.R. 3919 Advance
+c3c85631-d04b-4aff-be88-b6cb9451cae1	current	0	SCI	chip	HR	3447	H.R. 3447	782	2025-05-15	0	f 2026; S.1705 Chips Security Act; H.R. 3447 Chips Security Act; H.R. 3919 Advanced AI Security Readiness Act; S
+c3c85631-d04b-4aff-be88-b6cb9451cae1	current	0	SCI	match	HR	8170	H.R. 8170	943	2026-04-02	0	 AI Terrorism Risk Assessment Act; H.R. 8170 MATCH Act; S. 5252, BLADE Act; H.R. 8283, Deterring American AI Mod
+c3c85631-d04b-4aff-be88-b6cb9451cae1	current	0	SCI	overwatch	S	4456	S. 4456	1155	2026-04-30	0	rization Act for Fiscal Year 2027; S. 4456/H.R. 6875, AI OVERWATCH Act; S. 4407, CHATBOT Act; S. 1748/H.R. 648
+c3c85631-d04b-4aff-be88-b6cb9451cae1	current	0	SCI	overwatch	HR	6875	H.R. 6875	1163	2025-12-18	0	 Act for Fiscal Year 2027; S. 4456/H.R. 6875, AI OVERWATCH Act; S. 4407, CHATBOT Act; S. 1748/H.R. 6484, Kids On
+90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	current	0	CPI	overwatch	HR	6875	H.R.6875	984	2025-12-18	0	s related to economy of the future H.R.6875 - AI OVERWATCH Act; matters related to export controls and model di
+90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	current	1	SCI	overwatch	HR	6875	H.R.6875	984	2025-12-18	0	s related to economy of the future H.R.6875 - AI OVERWATCH Act; matters related to export controls and model di
+90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	current	2	DEF	overwatch	HR	6875	H.R.6875	633	2025-12-18	0	Intelligence and National Security H.R.6875 - AI OVERWATCH Act; matters related to export controls and model di
+342832c2-08e4-49cf-99d3-8c0a79549a6c	current	0	SCI	overwatch	HR	6875	H.R.6875	96	2025-12-18	0	 FY27 NDAA Export Control issues - H.R.6875 - AI OVERWATCH Act
+812e5787-90df-48ef-a801-500468d63047	current	0	CPI	match	HR	8170	H.R.8170	731	2026-04-02	0	Diffusion Rule and Export Controls H.R.8170 - MATCH Act; matters related to export controls H.R.6875 - AI OVERW
+812e5787-90df-48ef-a801-500468d63047	current	0	CPI	overwatch	HR	6875	H.R.6875	788	2025-12-18	0	matters related to export controls H.R.6875 - AI OVERWATCH Act; matters related to export controls and distilla
+812e5787-90df-48ef-a801-500468d63047	current	0	CPI	chip	S	1705	S.1705	1616	2025-05-08	0	related to Artificial Intelligence S.1705 - Chip Security Act; provisions related to Artificial Intelligence 
+812e5787-90df-48ef-a801-500468d63047	current	1	SCI	match	HR	8170	H.R.8170	731	2026-04-02	0	Diffusion Rule and Export Controls H.R.8170 - MATCH Act; matters related to export controls H.R.6875 - AI OVERW
+812e5787-90df-48ef-a801-500468d63047	current	1	SCI	overwatch	HR	6875	H.R.6875	788	2025-12-18	0	matters related to export controls H.R.6875 - AI OVERWATCH Act; matters related to export controls and distilla
+812e5787-90df-48ef-a801-500468d63047	current	1	SCI	chip	S	1705	S.1705	1616	2025-05-08	0	related to Artificial Intelligence S.1705 - Chip Security Act; provisions related to Artificial Intelligence 
+812e5787-90df-48ef-a801-500468d63047	current	2	DEF	match	HR	8170	H.R.8170	608	2026-04-02	0	Diffusion Rule and Export Controls H.R.8170 - MATCH Act; matters related to export controls H.R.6875 - AI OVERW
+812e5787-90df-48ef-a801-500468d63047	current	2	DEF	overwatch	HR	6875	H.R.6875	665	2025-12-18	0	matters related to export controls H.R.6875 - AI OVERWATCH Act; matters related to export controls and distilla
+812e5787-90df-48ef-a801-500468d63047	current	2	DEF	chip	S	1705	S.1705	1329	2025-05-08	0	related to Artificial Intelligence S.1705 - Chip Security Act; provisions related to Artificial Intelligence 
+eae91755-71b5-4876-89fa-b65a1e0fb75a	current	0	SCI	overwatch	HR	6875	H.R.6875	96	2025-12-18	0	 FY27 NDAA Export Control issues - H.R.6875 - AI OVERWATCH Act
+9389667a-a5ea-4572-bf77-a71207627990	current	0	CPI	overwatch	S	4456	S.4456	235	2026-04-30	0	table use policy; Export controls; S.4456/H.R.6875 - AI OVERWATCH Act; S.4281/H.R.8170 - The MATCH Act; S.170
+9389667a-a5ea-4572-bf77-a71207627990	current	0	CPI	overwatch	HR	6875	H.R.6875	242	2025-12-18	0	se policy; Export controls; S.4456/H.R.6875 - AI OVERWATCH Act; S.4281/H.R.8170 - The MATCH Act; S.1705/H.R.344
+9389667a-a5ea-4572-bf77-a71207627990	current	0	CPI	match	S	4281	S.4281	271	2026-04-13	0	.4456/H.R.6875 - AI OVERWATCH Act; S.4281/H.R.8170 - The MATCH Act; S.1705/H.R.3447 - Chip Security Act; Gene
+9389667a-a5ea-4572-bf77-a71207627990	current	0	CPI	match	HR	8170	H.R.8170	278	2026-04-02	0	.R.6875 - AI OVERWATCH Act; S.4281/H.R.8170 - The MATCH Act; S.1705/H.R.3447 - Chip Security Act; General busin
+9389667a-a5ea-4572-bf77-a71207627990	current	0	CPI	chip	S	1705	S.1705	304	2025-05-08	0	; S.4281/H.R.8170 - The MATCH Act; S.1705/H.R.3447 - Chip Security Act; General business issues.
+9389667a-a5ea-4572-bf77-a71207627990	current	0	CPI	chip	HR	3447	H.R.3447	311	2025-05-15	0	1/H.R.8170 - The MATCH Act; S.1705/H.R.3447 - Chip Security Act; General business issues.
+d0b9f104-2212-4fcc-8304-5c978c366768	current	0	CPI	overwatch	HR	6875	H.R.6875	68	2025-12-18	0	related to Artificial Intelligence H.R.6875 - AI OVERWATCH Act; provisions related to export controls and disti
+d0b9f104-2212-4fcc-8304-5c978c366768	current	0	CPI	match	HR	8170	H.R.8170	240	2026-04-02	0	related to Artificial Intelligence H.R.8170 - MATCH Act; provisions related to export controls H.R.8800 - Natio
+d0b9f104-2212-4fcc-8304-5c978c366768	current	0	CPI	chip	S	1705	S.1705	594	2025-05-08	0	related to Artificial Intelligence S.1705 - Chip Security Act; provisions related to Artificial Intelligence 
+d0b9f104-2212-4fcc-8304-5c978c366768	current	0	CPI	match	S	4281	S.4281	922	2026-04-13	0	related to Artificial Intelligence S.4281 - Multilateral Alignment of Technology Controls on Hardware (MATCH)
+d0b9f104-2212-4fcc-8304-5c978c366768	current	1	SCI	overwatch	HR	6875	H.R.6875	68	2025-12-18	0	related to Artificial Intelligence H.R.6875 - AI OVERWATCH Act; provisions related to export controls and disti
+d0b9f104-2212-4fcc-8304-5c978c366768	current	1	SCI	match	HR	8170	H.R.8170	240	2026-04-02	0	related to Artificial Intelligence H.R.8170 - MATCH Act; provisions related to export controls H.R.8800 - Natio
+d0b9f104-2212-4fcc-8304-5c978c366768	current	1	SCI	chip	S	1705	S.1705	594	2025-05-08	0	related to Artificial Intelligence S.1705 - Chip Security Act; provisions related to Artificial Intelligence 
+d0b9f104-2212-4fcc-8304-5c978c366768	current	1	SCI	match	S	4281	S.4281	922	2026-04-13	0	related to Artificial Intelligence S.4281 - Multilateral Alignment of Technology Controls on Hardware (MATCH)
+d0b9f104-2212-4fcc-8304-5c978c366768	current	2	DEF	overwatch	HR	6875	H.R.6875	0	2025-12-18	0	H.R.6875 - AI OVERWATCH Act; provisions related to export controls and disti
+d0b9f104-2212-4fcc-8304-5c978c366768	current	2	DEF	match	HR	8170	H.R.8170	172	2026-04-02	0	related to Artificial Intelligence H.R.8170 - MATCH Act; provisions related to export controls H.R.8800 - Natio
+d0b9f104-2212-4fcc-8304-5c978c366768	current	2	DEF	match	S	4281	S.4281	346	2026-04-13	0	related to Artificial Intelligence S.4281 - Multilateral Alignment of Technology Controls on Hardware (MATCH)
+d0b9f104-2212-4fcc-8304-5c978c366768	current	2	DEF	chip	S	1705	S.1705	850	2025-05-08	0	related to Artificial Intelligence S.1705 - Chip Security Act; provisions related to Artificial Intelligence 
+7c921e66-2c9a-4838-afc6-82fc4633c673	current	0	SCI	overwatch	HR	6875	H.R.6875	96	2025-12-18	0	 FY27 NDAA Export Control issues - H.R.6875 - AI OVERWATCH Act; The MATCH Act (Multilateral Alignment of Techno
+7c921e66-2c9a-4838-afc6-82fc4633c673	current	0	SCI	match	HR	8170	H.R. 8170	203	2026-04-02	0	chnology Controls on Hardware Act, H.R. 8170 / S. 4281; The Chip Security Act, H.R. 3447 / S. 1705
+7c921e66-2c9a-4838-afc6-82fc4633c673	current	0	SCI	match	S	4281	S. 4281	215	2026-04-13	0	trols on Hardware Act, H.R. 8170 / S. 4281; The Chip Security Act, H.R. 3447 / S. 1705
+7c921e66-2c9a-4838-afc6-82fc4633c673	current	0	SCI	chip	HR	3447	H.R. 3447	247	2025-05-15	0	 / S. 4281; The Chip Security Act, H.R. 3447 / S. 1705
+7c921e66-2c9a-4838-afc6-82fc4633c673	current	0	SCI	chip	S	1705	S. 1705	259	2025-05-08	0	The Chip Security Act, H.R. 3447 / S. 1705
+2cc797fa-e091-4272-96a3-bc0f11dc1c3e	current	0	CPI	overwatch	HR	6875	H.R.6875	187	2025-12-18	0	uchar Draft AI Safety Legislation; H.R.6875/S.4456 - AI OVERWATCH Act; H.R.8170/S.4281 - The MATCH Act; S.1705/
+2cc797fa-e091-4272-96a3-bc0f11dc1c3e	current	0	CPI	overwatch	S	4456	S.4456	196	2026-04-30	0	ft AI Safety Legislation; H.R.6875/S.4456 - AI OVERWATCH Act; H.R.8170/S.4281 - The MATCH Act; S.1705/H.R.344
+2cc797fa-e091-4272-96a3-bc0f11dc1c3e	current	0	CPI	match	HR	8170	H.R.8170	223	2026-04-02	0	.R.6875/S.4456 - AI OVERWATCH Act; H.R.8170/S.4281 - The MATCH Act; S.1705/H.R.3447 - Chip Security Act.
+2cc797fa-e091-4272-96a3-bc0f11dc1c3e	current	0	CPI	match	S	4281	S.4281	232	2026-04-13	0	.4456 - AI OVERWATCH Act; H.R.8170/S.4281 - The MATCH Act; S.1705/H.R.3447 - Chip Security Act.
+2cc797fa-e091-4272-96a3-bc0f11dc1c3e	current	0	CPI	chip	S	1705	S.1705	256	2025-05-08	0	; H.R.8170/S.4281 - The MATCH Act; S.1705/H.R.3447 - Chip Security Act.
+2cc797fa-e091-4272-96a3-bc0f11dc1c3e	current	0	CPI	chip	HR	3447	H.R.3447	263	2025-05-15	0	170/S.4281 - The MATCH Act; S.1705/H.R.3447 - Chip Security Act.
+ab9ea806-85cc-4b21-88ba-dc0a52f1c811	current	0	SCI	chip	HR	3447	H.R. 3447	111	2025-05-15	0	onal security, and export controls H.R. 3447: Chip Security Act; provisions related to U.S. competitiveness, nat
+6e9f0c72-7bfc-4dd8-b8bd-ebb5f0f614d8	current	1	TRD	chip	HR	3447	H.R. 3447	0	2025-05-15	0	H.R. 3447: Chip Security Act; all provisions H.R. 4505: Export Controls Enfor
+6e9f0c72-7bfc-4dd8-b8bd-ebb5f0f614d8	current	1	TRD	chip	S	1705	S. 1705	104	2025-05-08	0	ls Enforcement Act; all provisions S. 1705: Chip Security Act; all provisions S. Amendment 3714 (GAIN AI Act) 
+f2ac9705-c541-4afd-bcd5-e0e5bd6925db	current	1	TRD	chip	HR	3447	H.R. 3447	0	2025-05-15	0	H.R. 3447: Chip Security Act; all provisions H.R. 5885: GAIN AI Act of 2025; 
+f2ac9705-c541-4afd-bcd5-e0e5bd6925db	current	1	TRD	chip	S	1705	S. 1705	92	2025-05-08	0	AIN AI Act of 2025; all provisions S. 1705: Chip Security Act; all provisions S. 3150: GAIN AI Act of 2025; al
+fe3e8e64-0a1f-4b3f-9476-17530065e2bd	current	1	TRD	chip	HR	3447	H.R. 3447	0	2025-05-15	0	H.R. 3447: Chip Security Act; all provisions S. 1705: Chip Security Act; all 
+fe3e8e64-0a1f-4b3f-9476-17530065e2bd	current	1	TRD	chip	S	1705	S. 1705	45	2025-05-08	0	 Chip Security Act; all provisions S. 1705: Chip Security Act; all provisions Discussions regarding issues rel
+22733f13-895b-41de-a771-70314f1de096	superseded	1	TRD	chip	HR	3447	H.R. 3447	0	2025-05-15	0	H.R. 3447: Chip Security Act; provisions related to AI and national security 
+22733f13-895b-41de-a771-70314f1de096	superseded	1	TRD	chip	S	1705	S. 1705	84	2025-05-08	0	to AI and national security policy S. 1705: Chip Security Act; provisions related to AI and national security 
+c4f6abd5-ff4f-4186-a6e2-99a9a35c409e	current	2	TRD	chip	HR	3447	H.R. 3447	0	2025-05-15	0	H.R. 3447: Chip Security Act; provisions related to AI and national security 
+c4f6abd5-ff4f-4186-a6e2-99a9a35c409e	current	2	TRD	chip	S	1705	S. 1705	84	2025-05-08	0	to AI and national security policy S. 1705: Chip Security Act; provisions related to AI and national security 
+969fa4f8-9843-49f5-bcff-4cd7aa75caa7	current	7	TEC	chip	HR	3447	H.R.3447	0	2025-05-15	0	H.R.3447, S.1705 - Chip Security ActLobbying related to semiconductor supply
+969fa4f8-9843-49f5-bcff-4cd7aa75caa7	current	7	TEC	chip	S	1705	S.1705	10	2025-05-08	0	H.R.3447, S.1705 - Chip Security ActLobbying related to semiconductor supply chain s
+2d3eaa94-6dd8-48aa-a304-abc71e2f7bd6	current	8	TRD	chip	HR	3447	H.R. 3447	0	2025-05-15	0	H.R. 3447/S. 1705 Chip Security ActExport Control regulation
+2d3eaa94-6dd8-48aa-a304-abc71e2f7bd6	current	8	TRD	chip	S	1705	S. 1705	10	2025-05-08	0	H.R. 3447/S. 1705 Chip Security ActExport Control regulation
+8fcd04f0-e8e4-45de-b908-c30487fc3bc2	current	7	TRD	match	HR	8170	H.R. 8170	625	2026-04-02	0	 Act Semiconductor export controls H.R. 8170 MATCH Act Semiconductor export controls H.R. 8287 Semiconductor Con
+10b81524-adfa-4399-8a98-7c514879d8dd	current	10	TRD	chip	HR	3447	H.R. 3447	0	2025-05-15	0	H.R. 3447/S. 1705 Chip Security ActExport Control regulation
+10b81524-adfa-4399-8a98-7c514879d8dd	current	10	TRD	chip	S	1705	S. 1705	10	2025-05-08	0	H.R. 3447/S. 1705 Chip Security ActExport Control regulation
+77acb206-e3df-4e87-9d44-415d6bde9a0c	current	0	SCI	chip	HR	3447	H.R. 3447	87	2025-05-15	0	ry Dependence Act, all provisions. H.R. 3447, Chip Security Act, all provisions. H.R. 4802, Securing Infrastruct
+77acb206-e3df-4e87-9d44-415d6bde9a0c	current	0	SCI	chip	S	1705	S. 1705	253	2025-05-08	0	 866, ROUTERS Act, all provisions. S. 1705, Chip Security Act, all provisions. S. 2222, Taiwan Undersea Cable 
+91a3508e-1363-4878-b3fe-34b0f2b9d4af	superseded	0	BAN	chip	HR	3447	H.R. 3447	178	2025-05-15	0	ussia Act of 2025, all provisions. H.R. 3447, Chip Security Act, all provisions. H.R. 4291, Sanctions Lists Harm
+91a3508e-1363-4878-b3fe-34b0f2b9d4af	superseded	0	BAN	overwatch	HR	6875	H.R. 6875	1262	2025-12-18	0	ough Strength Act, all provisions. H.R. 6875, AI OVERWATCH Act, all provisions. H.R. 7094, No Aid for Russian En
+91a3508e-1363-4878-b3fe-34b0f2b9d4af	superseded	0	BAN	chip	S	1705	S. 1705	1762	2025-05-08	0	erica Act of 2025, all provisions. S. 1705, Chip Security Act, all provisions. S. 1889, Solidify Iran Sanction
+e3c014ee-2e76-4411-9cfc-f730573b9daa	current	0	BAN	chip	HR	3447	H.R. 3447	178	2025-05-15	0	ussia Act of 2025, all provisions. H.R. 3447, Chip Security Act, all provisions. H.R. 4291, Sanctions Lists Harm
+e3c014ee-2e76-4411-9cfc-f730573b9daa	current	0	BAN	overwatch	HR	6875	H.R. 6875	1262	2025-12-18	0	ough Strength Act, all provisions. H.R. 6875, AI OVERWATCH Act, all provisions. H.R. 7094, No Aid for Russian En
+e3c014ee-2e76-4411-9cfc-f730573b9daa	current	0	BAN	chip	S	1705	S. 1705	1762	2025-05-08	0	erica Act of 2025, all provisions. S. 1705, Chip Security Act, all provisions. S. 1889, Solidify Iran Sanction
+eeeb76a7-d363-4481-84a9-ca14cf8f6996	current	3	BAN	chip	HR	3447	H.R. 3447	222	2025-05-15	0	, BRAVE Burma Act, all provisions. H.R. 3447, Chip Security Act, all provisions. H.R. 4346, Preventing the Escal
+eeeb76a7-d363-4481-84a9-ca14cf8f6996	current	3	BAN	overwatch	HR	6875	H.R. 6875	723	2025-12-18	0	 Power Report Act, all provisions. H.R. 6875, AI OVERWATCH Act, all provisions. H.R. 7003, BIS STRENGTH Act, all
+eeeb76a7-d363-4481-84a9-ca14cf8f6996	current	3	BAN	chip	S	1705	S. 1705	1446	2025-05-08	0	ussia Act of 2025, all provisions. S. 1705, Chip Security Act, all provisions. S. 1739, International Nuclear 
+7f892462-d586-4f79-a9fa-8025deea583d	current	0	BAN	remote	HR	2683	H.R. 2683	119	2025-04-07	0	ctions Act (SISA), all provisions. H.R. 2683, Remote Access Security Act, all provisions. H.R. 3447, Chip Securi
+7f892462-d586-4f79-a9fa-8025deea583d	current	0	BAN	chip	HR	3447	H.R. 3447	174	2025-05-15	0	cess Security Act, all provisions. H.R. 3447, Chip Security Act, all provisions. H.R. 425, Repealing Big Brother
+7f892462-d586-4f79-a9fa-8025deea583d	current	0	BAN	overwatch	HR	6875	H.R. 6875	1137	2025-12-18	0	ction Act of 2025, all provisions. H.R. 6875, AI OVERWATCH Act, all provisions. H.R. 6996, Full AI Stack Export 
+7f892462-d586-4f79-a9fa-8025deea583d	current	0	BAN	match	HR	8170	H.R. 8170	1768	2026-04-02	0	d Enhancement Act, all provisions. H.R. 8170, Multilateral Alignment of Technology Controls on Hardware (MATCH) 
+7f892462-d586-4f79-a9fa-8025deea583d	current	0	BAN	chip	S	1705	S. 1705	2256	2025-05-08	0	HOST) Act of 2025, all provisions. S. 1705, Chip Security Act, all provisions. S. 1889, Solidify Iran Sanction
+7f892462-d586-4f79-a9fa-8025deea583d	current	0	BAN	remote	S	3519	S. 3519	2765	2025-12-17	0	ction Act of 2025, all provisions. S. 3519, Remote Access Security Act, all provisions. S. 4281, Multilateral 
+7f892462-d586-4f79-a9fa-8025deea583d	current	0	BAN	match	S	4281	S. 4281	2818	2026-04-13	0	cess Security Act, all provisions. S. 4281, Multilateral Alignment of Technology Controls on Hardware (MATCH) 
+7f892462-d586-4f79-a9fa-8025deea583d	current	0	BAN	overwatch	S	4456	S. 4456	3004	2026-04-30	0	ances (PRESS) Act, all provisions. S. 4456, AI OVERWATCH Act, all provisions. S. 4723, Eliminate PRC Organized
+51b9daea-c905-4765-80af-535f7f41d935	current	0	BAN	chip	HR	3447	H.R. 3447	63	2025-05-15	0	ctions Act (SISA), all provisions. H.R. 3447, Chip Security Act, all provisions. H.R. 5334, Lindsey O. Graham Sa
+51b9daea-c905-4765-80af-535f7f41d935	current	0	BAN	overwatch	HR	6875	H.R. 6875	501	2025-12-18	0	(ADVERSARIES) Act, all provisions. H.R. 6875, AI OVERWATCH Act, all provisions. H.R. 7003, BIS Strategic Talent 
+51b9daea-c905-4765-80af-535f7f41d935	current	0	BAN	match	HR	8170	H.R. 8170	825	2026-04-02	0	lls That Kill Act, all provisions. H.R. 8170, Multilateral Alignment of Technology Controls on Hardware (MATCH) 
+51b9daea-c905-4765-80af-535f7f41d935	current	0	BAN	chip	S	1705	S. 1705	1421	2025-05-08	0	Modernization Act, all provisions. S. 1705, Chip Security Act, all provisions. S. 1889, Solidify Iran Sanction
+51b9daea-c905-4765-80af-535f7f41d935	current	0	BAN	match	S	4281	S. 4281	1628	2026-04-13	0	tions Act of 2026, all provisions. S. 4281, Multilateral Alignment of Technology Controls on Hardware (MATCH) 
+51b9daea-c905-4765-80af-535f7f41d935	current	0	BAN	overwatch	S	4456	S. 4456	1724	2026-04-30	0	dware (MATCH) Act, all provisions. S. 4456, AI OVERWATCH Act, all provisions. S. 5025, Lindsey O. Graham Sanct
+51b9daea-c905-4765-80af-535f7f41d935	current	4	SCI	remote	HR	2683	H.R. 2683	0	2025-04-07	0	H.R. 2683, Remote Access Security Act, all provisions. H.R. 7625, Marine Tran
+51b9daea-c905-4765-80af-535f7f41d935	current	4	SCI	remote	S	3519	S. 3519	716	2025-12-17	0	olicy Act of 2026, all provisions. S. 3519, Remote Access Security Act, all provisions. S. 4429, Connected Veh
+65ea7ddf-457e-472b-8893-731f29c11339	current	2	TRD	chip	S	1705	S. 1705	372	2025-05-08	0	85, S.3374 SAFE Chips Act of 2025, S. 1705, H.R. 3447
+65ea7ddf-457e-472b-8893-731f29c11339	current	2	TRD	chip	HR	3447	H.R. 3447	381	2025-05-15	0	4 SAFE Chips Act of 2025, S. 1705, H.R. 3447
+e4a3ee49-e8ca-48cc-b58f-90872aea4959	current	2	TRD	chip	S	1705	S. 1705	348	2025-05-08	0	cy preparedness. Chip Security Act(S. 1705H.R. 3447), BIS IT Modernization Act (H.R. 4920), Stop Stealing our 
+e4a3ee49-e8ca-48cc-b58f-90872aea4959	current	2	TRD	chip	HR	3447	H.R. 3447	355	2025-05-15	0	aredness. Chip Security Act(S. 1705H.R. 3447), BIS IT Modernization Act (H.R. 4920), Stop Stealing our Chips Act
+e4a3ee49-e8ca-48cc-b58f-90872aea4959	current	2	TRD	remote	S	3519	S.3519	601	2025-12-17	0	4505), Remote Access Security Act (S.3519H.R.2683).
+e4a3ee49-e8ca-48cc-b58f-90872aea4959	current	2	TRD	remote	HR	2683	H.R.2683	607	2025-04-07	0	 Remote Access Security Act (S.3519H.R.2683).
+706c7878-74ba-415d-8e05-9b2dcf2668e7	current	1	TRD	chip	S	1705	S. 1705	348	2025-05-08	0	cy preparedness. Chip Security Act(S. 1705H.R. 3447), BIS IT Modernization Act (H.R. 4920), Stop Stealing our 
+706c7878-74ba-415d-8e05-9b2dcf2668e7	current	1	TRD	chip	HR	3447	H.R. 3447	355	2025-05-15	0	aredness. Chip Security Act(S. 1705H.R. 3447), BIS IT Modernization Act (H.R. 4920), Stop Stealing our Chips Act
+706c7878-74ba-415d-8e05-9b2dcf2668e7	current	1	TRD	remote	S	3519	S.3519	601	2025-12-17	0	4505), Remote Access Security Act (S.3519, H.R.2683), Overwatch (H.R. 6875, S.4456), MATCH Act (H.R. 8170, S.
+706c7878-74ba-415d-8e05-9b2dcf2668e7	current	1	TRD	remote	HR	2683	H.R.2683	609	2025-04-07	0	emote Access Security Act (S.3519, H.R.2683), Overwatch (H.R. 6875, S.4456), MATCH Act (H.R. 8170, S. 4281).
+706c7878-74ba-415d-8e05-9b2dcf2668e7	current	1	TRD	overwatch	HR	6875	H.R. 6875	631	2025-12-18	0	Act (S.3519, H.R.2683), Overwatch (H.R. 6875, S.4456), MATCH Act (H.R. 8170, S. 4281).
+706c7878-74ba-415d-8e05-9b2dcf2668e7	current	1	TRD	overwatch	S	4456	S.4456	642	2026-04-30	0	, H.R.2683), Overwatch (H.R. 6875, S.4456), MATCH Act (H.R. 8170, S. 4281).
+706c7878-74ba-415d-8e05-9b2dcf2668e7	current	1	TRD	match	HR	8170	H.R. 8170	662	2026-04-02	0	ch (H.R. 6875, S.4456), MATCH Act (H.R. 8170, S. 4281).
+706c7878-74ba-415d-8e05-9b2dcf2668e7	current	1	TRD	match	S	4281	S. 4281	673	2026-04-13	0	75, S.4456), MATCH Act (H.R. 8170, S. 4281).
+1aaac5db-7283-4c33-9685-2b4bda32ef08	current	1	TRD	chip	S	1705	S. 1705	348	2025-05-08	0	cy preparedness. Chip Security Act(S. 1705H.R. 3447), BIS IT Modernization Act (H.R. 4920), Stop Stealing our 
+1aaac5db-7283-4c33-9685-2b4bda32ef08	current	1	TRD	chip	HR	3447	H.R. 3447	355	2025-05-15	0	aredness. Chip Security Act(S. 1705H.R. 3447), BIS IT Modernization Act (H.R. 4920), Stop Stealing our Chips Act
+1aaac5db-7283-4c33-9685-2b4bda32ef08	current	1	TRD	remote	S	3519	S.3519	601	2025-12-17	0	4505), Remote Access Security Act (S.3519, H.R.2683), Overwatch (H.R. 6875, S.4456), MATCH Act (H.R. 8170, S.
+1aaac5db-7283-4c33-9685-2b4bda32ef08	current	1	TRD	remote	HR	2683	H.R.2683	609	2025-04-07	0	emote Access Security Act (S.3519, H.R.2683), Overwatch (H.R. 6875, S.4456), MATCH Act (H.R. 8170, S. 4281)
+1aaac5db-7283-4c33-9685-2b4bda32ef08	current	1	TRD	overwatch	HR	6875	H.R. 6875	631	2025-12-18	0	Act (S.3519, H.R.2683), Overwatch (H.R. 6875, S.4456), MATCH Act (H.R. 8170, S. 4281)
+1aaac5db-7283-4c33-9685-2b4bda32ef08	current	1	TRD	overwatch	S	4456	S.4456	642	2026-04-30	0	, H.R.2683), Overwatch (H.R. 6875, S.4456), MATCH Act (H.R. 8170, S. 4281)
+1aaac5db-7283-4c33-9685-2b4bda32ef08	current	1	TRD	match	HR	8170	H.R. 8170	662	2026-04-02	0	ch (H.R. 6875, S.4456), MATCH Act (H.R. 8170, S. 4281)
+1aaac5db-7283-4c33-9685-2b4bda32ef08	current	1	TRD	match	S	4281	S. 4281	673	2026-04-13	0	75, S.4456), MATCH Act (H.R. 8170, S. 4281)

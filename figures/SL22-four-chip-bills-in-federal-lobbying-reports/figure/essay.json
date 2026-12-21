@@ -1,0 +1,51 @@
+{
+  "author": "Dario Amodei",
+  "title": "We Must Pace the Frontier, Part 2",
+  "date": "November 2026",
+  "page": 4,
+  "html_sha256": "e287f9492b6815a088513da5e9543d299f4e59321d626fe38c2c9117cd569222",
+  "pdf_sha256": "63163bc3fe8c28e7749a647647437a08a641e49422b19f8261cd66bd5c1d53a3",
+  "address": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+  "read_utc": "2026-12-05T18:00:00Z",
+  "page_words_sha256": "9cfc8b3cc48f96e04980dc5c8ddd6b92627ee8cde7eab140e3222eb67b29c0be",
+  "origin": "top left, x y width height at stated DPI",
+  "render": "pdftocairo -f 4 -l 4 -singlefile -png -r 576 -x 248 -y 3622 -W 4152 -H 354",
+  "underlines": "first x, last x, baseline in source crop pixels",
+  "house_links": {
+    "MATCH": "8170",
+    "AI OVERWATCH": "6875",
+    "Chip Security": "3447"
+  },
+  "sentence": "I urge Congress to pass the bipartisan MATCH, AI OVERWATCH, and Chip Security acts as part of the National Defense Authorization Act, which would strengthen chip and semiconductor equipment controls.",
+  "lines": [
+    "on building more slowly and carefully, and strengthening our hand in negotiations on reducing risks. I urge",
+    "Congress to pass the bipartisan MATCH, AI OVERWATCH, and Chip Security acts as part of the National",
+    "Defense Authorization Act, which would strengthen chip and semiconductor equipment controls."
+  ],
+  "excerpt": "I urge Congress to pass the bipartisan MATCH, AI OVERWATCH, and Chip Security acts as part of the National Defense Authorization Act",
+  "crop_px": [
+    248,
+    3622,
+    4152,
+    354
+  ],
+  "dpi": 576,
+  "marks": [
+    [
+      3906,
+      4130,
+      107
+    ],
+    [
+      22,
+      4118,
+      215
+    ],
+    [
+      22,
+      3744,
+      323
+    ]
+  ],
+  "crop_sha256": "36718d424cb672ee9b25b2970830008e6e69edd4d18da388066f539af42ff597"
+}

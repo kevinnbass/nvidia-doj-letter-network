@@ -1,0 +1,16 @@
+claim	statement	source	read
+scope	109 selected latest reports across 8 client labels	tables/versions.tsv	Use current status. Check record/client_fields.tsv and tables/amendments.tsv.
+total	39 distinct matches including 8 for Anthropic	tables/matching_reports.tsv	One row per filing. Combine all four proposal columns by union.
+multiple	18 reports identify several proposals	tables/overlap.tsv	Sum reports where distinct_bills exceeds one.
+timing	H.R. 8170 appears in reports for a quarter ending before introduction	tables/timing.tsv	Read both filing dates and the introduction date.
+prior	Anthropic listed the AI Diffusion Rule and export controls in its first quarterly report of the search	tables/line16.tsv	1fc93141-c0f8-4174-98dd-850afbed1b12
+missing	The Cuneo print has populated issues absent from the API	tables/forms.tsv	b97359ae-cedb-4c1b-8aae-1c04059b2aa8
+appeal	Amodei asked for three named proposals in the defense authorization bill	record/third_party_pages.tsv	Read the labeled passage in figure/essay_marked.png.
+comparison	5 reports have all three proposals and 3 have the specific House numbers	tables/essay_comparison.tsv	Sum the proposal and chamber-specific indicators separately.
+senate	S. 6088 passed by unanimous consent	tables/legislative_sources.tsv	version, date, senate_date and senate_vote
+conditions	Licensing example and the scope of advance notice	tables/legislative_sources.tsv	license, notice, conditions, denial, committees, country, covered and restricted
+house	Only possible consideration in the dated listing	tables/legislative_sources.tsv	house_week, house_heading and house_item
+chip	Chip Security Act appears by number in 35 reports, 5 for Anthropic and 30 for the selected groups	tables/line16.tsv	Distinct current filing IDs with chip in bills. Join to tables/reports.tsv for client.
+overwatch	AI OVERWATCH Act appears by number in 18 reports, 8 for Anthropic and 10 for the selected groups	tables/line16.tsv	Distinct current filing IDs with overwatch in bills. Join to tables/reports.tsv for client.
+match	MATCH Act appears by number in 16 reports, 5 for Anthropic and 11 for the selected groups	tables/line16.tsv	Distinct current filing IDs with match in bills. Join to tables/reports.tsv for client.
+remote	Remote Access Security Act appears by number in 5 reports, 0 for Anthropic and 5 for the selected groups	tables/line16.tsv	Distinct current filing IDs with remote in bills. Join to tables/reports.tsv for client.

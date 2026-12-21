@@ -1,0 +1,172 @@
+{
+  "period": "Jan. 2025 – Sept. 2026",
+  "source": "LDA.gov, Dec. 20, 2026  ·  Dario Amodei, November 2026",
+  "headline": "Which chip bills did Anthropic’s lobbyists list?",
+  "qualification": "Reports can name several bills. A mention alone gives no position.",
+  "rows": {
+    "chip": {
+      "anthropic": 5,
+      "groups": 30
+    },
+    "overwatch": {
+      "anthropic": 8,
+      "groups": 10
+    },
+    "match": {
+      "anthropic": 5,
+      "groups": 11
+    },
+    "remote": {
+      "anthropic": 0,
+      "groups": 5
+    }
+  },
+  "total": {
+    "anthropic": 8,
+    "groups": 31
+  },
+  "report_ids": {
+    "chip": {
+      "anthropic": [
+        "2cc797fa-e091-4272-96a3-bc0f11dc1c3e",
+        "7c921e66-2c9a-4838-afc6-82fc4633c673",
+        "812e5787-90df-48ef-a801-500468d63047",
+        "9389667a-a5ea-4572-bf77-a71207627990",
+        "d0b9f104-2212-4fcc-8304-5c978c366768"
+      ],
+      "groups": [
+        "10b81524-adfa-4399-8a98-7c514879d8dd",
+        "1aaac5db-7283-4c33-9685-2b4bda32ef08",
+        "1f26f976-b0d8-4c00-b145-fe85448b144d",
+        "23b0531b-ce6b-47b4-8ae8-45961674d97e",
+        "2816115c-eedd-49e7-90fa-0feb9f31b6c7",
+        "2d3eaa94-6dd8-48aa-a304-abc71e2f7bd6",
+        "3806e311-8f28-4f35-8747-551c33e41115",
+        "51b9daea-c905-4765-80af-535f7f41d935",
+        "59145146-9408-4b0f-95de-b83ec495f856",
+        "65ea7ddf-457e-472b-8893-731f29c11339",
+        "671082a0-5c40-4c78-8006-6531d6f495aa",
+        "6e9f0c72-7bfc-4dd8-b8bd-ebb5f0f614d8",
+        "706c7878-74ba-415d-8e05-9b2dcf2668e7",
+        "77acb206-e3df-4e87-9d44-415d6bde9a0c",
+        "7c2d3b55-65c6-458c-870b-36ec667bc7ce",
+        "7f892462-d586-4f79-a9fa-8025deea583d",
+        "8bf838ae-f273-46ed-aafc-1b5a0043bd8e",
+        "969fa4f8-9843-49f5-bcff-4cd7aa75caa7",
+        "9b15d16f-ede2-4b89-b7e2-61bd5ccaf8e6",
+        "ab9ea806-85cc-4b21-88ba-dc0a52f1c811",
+        "c03b4b0f-a5bd-4133-8549-e828e811a3d9",
+        "c3c85631-d04b-4aff-be88-b6cb9451cae1",
+        "c4f6abd5-ff4f-4186-a6e2-99a9a35c409e",
+        "cb6ba0b6-4f60-49dc-a5d5-e32634efa39e",
+        "e3c014ee-2e76-4411-9cfc-f730573b9daa",
+        "e4a3ee49-e8ca-48cc-b58f-90872aea4959",
+        "eeeb76a7-d363-4481-84a9-ca14cf8f6996",
+        "f0f851b0-7e4e-4e1a-9405-fa81b95b037c",
+        "f2ac9705-c541-4afd-bcd5-e0e5bd6925db",
+        "fe3e8e64-0a1f-4b3f-9476-17530065e2bd"
+      ]
+    },
+    "overwatch": {
+      "anthropic": [
+        "2cc797fa-e091-4272-96a3-bc0f11dc1c3e",
+        "342832c2-08e4-49cf-99d3-8c0a79549a6c",
+        "7c921e66-2c9a-4838-afc6-82fc4633c673",
+        "812e5787-90df-48ef-a801-500468d63047",
+        "90cc74f3-1bd5-40c1-bba0-8d6e00fbb200",
+        "9389667a-a5ea-4572-bf77-a71207627990",
+        "d0b9f104-2212-4fcc-8304-5c978c366768",
+        "eae91755-71b5-4876-89fa-b65a1e0fb75a"
+      ],
+      "groups": [
+        "1aaac5db-7283-4c33-9685-2b4bda32ef08",
+        "23b0531b-ce6b-47b4-8ae8-45961674d97e",
+        "2816115c-eedd-49e7-90fa-0feb9f31b6c7",
+        "51b9daea-c905-4765-80af-535f7f41d935",
+        "59145146-9408-4b0f-95de-b83ec495f856",
+        "706c7878-74ba-415d-8e05-9b2dcf2668e7",
+        "7f892462-d586-4f79-a9fa-8025deea583d",
+        "c3c85631-d04b-4aff-be88-b6cb9451cae1",
+        "e3c014ee-2e76-4411-9cfc-f730573b9daa",
+        "eeeb76a7-d363-4481-84a9-ca14cf8f6996"
+      ]
+    },
+    "match": {
+      "anthropic": [
+        "2cc797fa-e091-4272-96a3-bc0f11dc1c3e",
+        "7c921e66-2c9a-4838-afc6-82fc4633c673",
+        "812e5787-90df-48ef-a801-500468d63047",
+        "9389667a-a5ea-4572-bf77-a71207627990",
+        "d0b9f104-2212-4fcc-8304-5c978c366768"
+      ],
+      "groups": [
+        "1aaac5db-7283-4c33-9685-2b4bda32ef08",
+        "23b0531b-ce6b-47b4-8ae8-45961674d97e",
+        "2816115c-eedd-49e7-90fa-0feb9f31b6c7",
+        "51b9daea-c905-4765-80af-535f7f41d935",
+        "59145146-9408-4b0f-95de-b83ec495f856",
+        "671082a0-5c40-4c78-8006-6531d6f495aa",
+        "706c7878-74ba-415d-8e05-9b2dcf2668e7",
+        "7f892462-d586-4f79-a9fa-8025deea583d",
+        "8fcd04f0-e8e4-45de-b908-c30487fc3bc2",
+        "c3c85631-d04b-4aff-be88-b6cb9451cae1",
+        "f0f851b0-7e4e-4e1a-9405-fa81b95b037c"
+      ]
+    },
+    "remote": {
+      "anthropic": [],
+      "groups": [
+        "1aaac5db-7283-4c33-9685-2b4bda32ef08",
+        "51b9daea-c905-4765-80af-535f7f41d935",
+        "706c7878-74ba-415d-8e05-9b2dcf2668e7",
+        "7f892462-d586-4f79-a9fa-8025deea583d",
+        "e4a3ee49-e8ca-48cc-b58f-90872aea4959"
+      ]
+    },
+    "total": {
+      "anthropic": [
+        "2cc797fa-e091-4272-96a3-bc0f11dc1c3e",
+        "342832c2-08e4-49cf-99d3-8c0a79549a6c",
+        "7c921e66-2c9a-4838-afc6-82fc4633c673",
+        "812e5787-90df-48ef-a801-500468d63047",
+        "90cc74f3-1bd5-40c1-bba0-8d6e00fbb200",
+        "9389667a-a5ea-4572-bf77-a71207627990",
+        "d0b9f104-2212-4fcc-8304-5c978c366768",
+        "eae91755-71b5-4876-89fa-b65a1e0fb75a"
+      ],
+      "groups": [
+        "10b81524-adfa-4399-8a98-7c514879d8dd",
+        "1aaac5db-7283-4c33-9685-2b4bda32ef08",
+        "1f26f976-b0d8-4c00-b145-fe85448b144d",
+        "23b0531b-ce6b-47b4-8ae8-45961674d97e",
+        "2816115c-eedd-49e7-90fa-0feb9f31b6c7",
+        "2d3eaa94-6dd8-48aa-a304-abc71e2f7bd6",
+        "3806e311-8f28-4f35-8747-551c33e41115",
+        "51b9daea-c905-4765-80af-535f7f41d935",
+        "59145146-9408-4b0f-95de-b83ec495f856",
+        "65ea7ddf-457e-472b-8893-731f29c11339",
+        "671082a0-5c40-4c78-8006-6531d6f495aa",
+        "6e9f0c72-7bfc-4dd8-b8bd-ebb5f0f614d8",
+        "706c7878-74ba-415d-8e05-9b2dcf2668e7",
+        "77acb206-e3df-4e87-9d44-415d6bde9a0c",
+        "7c2d3b55-65c6-458c-870b-36ec667bc7ce",
+        "7f892462-d586-4f79-a9fa-8025deea583d",
+        "8bf838ae-f273-46ed-aafc-1b5a0043bd8e",
+        "8fcd04f0-e8e4-45de-b908-c30487fc3bc2",
+        "969fa4f8-9843-49f5-bcff-4cd7aa75caa7",
+        "9b15d16f-ede2-4b89-b7e2-61bd5ccaf8e6",
+        "ab9ea806-85cc-4b21-88ba-dc0a52f1c811",
+        "c03b4b0f-a5bd-4133-8549-e828e811a3d9",
+        "c3c85631-d04b-4aff-be88-b6cb9451cae1",
+        "c4f6abd5-ff4f-4186-a6e2-99a9a35c409e",
+        "cb6ba0b6-4f60-49dc-a5d5-e32634efa39e",
+        "e3c014ee-2e76-4411-9cfc-f730573b9daa",
+        "e4a3ee49-e8ca-48cc-b58f-90872aea4959",
+        "eeeb76a7-d363-4481-84a9-ca14cf8f6996",
+        "f0f851b0-7e4e-4e1a-9405-fa81b95b037c",
+        "f2ac9705-c541-4afd-bcd5-e0e5bd6925db",
+        "fe3e8e64-0a1f-4b3f-9476-17530065e2bd"
+      ]
+    }
+  }
+}
