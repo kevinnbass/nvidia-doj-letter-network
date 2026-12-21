@@ -23,7 +23,7 @@ The same for `TN_SB2171` (25 of 115), `LA_SB474` (23 of 125), `UT_HB286S01` (22 
 - `counts.tsv`: key, value, unit, what, source ("this entry's count" or "published, copied").
 - `tables/overlap_MA_S3228_against_MA_S2630.tsv`: each unit of S.3228's part beside its closest unit of S. 2630's part (the same measure; 41 of 132 the same words).
 - `tables/second_count.tsv`: this count against the second count (a program written from the rule alone), unit by unit, with both classes.
-- `tables/second_measure.tsv`: a second measure: the share of each part's five-word sequences found anywhere in SB 53 (Massachusetts 93.6%, Tennessee 39.8%, Louisiana 35.1%, Utah 32.0%).
+- `tables/second_measure.tsv`: a second measure: the share of each part's five-word sequences found anywhere in SB 53 (Massachusetts 92.0%, Tennessee 39.8%, Louisiana 34.3%, Utah 31.9%).
 - `tables/dated_actions_from_the_ai_legislation_project.tsv`: the dated actions for Massachusetts, Louisiana and Utah (AI Legislation Project, R-360 safeguards comparison; rows marked CHECKED and releasable YES).
 - `claims.tsv` (every quotation and dated fact, its page and sha256), `dates.tsv`, `searches.tsv` (every negative with its control), `layout.tsv` (every mark drawn), `crops/` (each crop with a JSON).
 - `record/company_documents.tsv`: the company documents cited (address, date as printed, sha256); they are not in this entry.
