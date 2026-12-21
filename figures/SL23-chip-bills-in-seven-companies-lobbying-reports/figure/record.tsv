@@ -1,0 +1,115 @@
+id	value	source
+added	IonQ | Reflection AI	iti_tiles.tsv#name,date
+unchanged	79	iti_tiles.tsv#name,date
+missing	Anthropic	iti_tiles.tsv#name,date
+subject	INFORMATION TECHNOLOGY INDUSTRY COUNCIL (ITI)	letter.json#signers
+year	2026	iti_pages.tsv#date
+order	1 / 2	scope.json#pictures
+fraction	1 of 80	iti_tiles.tsv#name,ordinal,date
+title.1	names on ITI’s May 5 member list	iti_tiles.tsv#name,ordinal,date
+title.2	was missing Oct. 2. Anthropic.	iti_tiles.tsv#name,ordinal,date
+marker.1	Accenture	iti_tiles.tsv#date=2026-05-05,ordinal=1 | both
+marker.2	Adobe Systems	iti_tiles.tsv#date=2026-05-05,ordinal=2 | both
+marker.3	Advanced Micro Devices	iti_tiles.tsv#date=2026-05-05,ordinal=3 | both
+marker.4	Akamai	iti_tiles.tsv#date=2026-05-05,ordinal=4 | both
+marker.5	Amazon.com	iti_tiles.tsv#date=2026-05-05,ordinal=5 | both
+marker.6	Anthropic	iti_tiles.tsv#date=2026-05-05,ordinal=6 | May only
+marker.7	Apple, Inc.	iti_tiles.tsv#date=2026-05-05,ordinal=7 | both
+marker.8	Applied Materials	iti_tiles.tsv#date=2026-05-05,ordinal=8 | both
+marker.9	Aura	iti_tiles.tsv#date=2026-05-05,ordinal=9 | both
+marker.10	Broadcom	iti_tiles.tsv#date=2026-05-05,ordinal=10 | both
+marker.11	Canon, Inc.	iti_tiles.tsv#date=2026-05-05,ordinal=11 | both
+marker.12	Canva	iti_tiles.tsv#date=2026-05-05,ordinal=12 | both
+marker.13	CDW	iti_tiles.tsv#date=2026-05-05,ordinal=13 | both
+marker.14	Cisco Systems, Inc.	iti_tiles.tsv#date=2026-05-05,ordinal=14 | both
+marker.15	Cloudflare	iti_tiles.tsv#date=2026-05-05,ordinal=15 | both
+marker.16	Cognizant Technology Solutions	iti_tiles.tsv#date=2026-05-05,ordinal=16 | both
+marker.17	CoreWeave	iti_tiles.tsv#date=2026-05-05,ordinal=17 | both
+marker.18	Corning Incorporated	iti_tiles.tsv#date=2026-05-05,ordinal=18 | both
+marker.19	CrowdStrike	iti_tiles.tsv#date=2026-05-05,ordinal=19 | both
+marker.20	Dell, Inc.	iti_tiles.tsv#date=2026-05-05,ordinal=20 | both
+marker.21	Dropbox	iti_tiles.tsv#date=2026-05-05,ordinal=21 | both
+marker.22	Equinix	iti_tiles.tsv#date=2026-05-05,ordinal=22 | both
+marker.23	Ericsson	iti_tiles.tsv#date=2026-05-05,ordinal=23 | both
+marker.24	Fujitsu Limited	iti_tiles.tsv#date=2026-05-05,ordinal=24 | both
+marker.25	Gen	iti_tiles.tsv#date=2026-05-05,ordinal=25 | both
+marker.26	Gigamon	iti_tiles.tsv#date=2026-05-05,ordinal=26 | both
+marker.27	GitLab	iti_tiles.tsv#date=2026-05-05,ordinal=27 | both
+marker.28	Google	iti_tiles.tsv#date=2026-05-05,ordinal=28 | both
+marker.29	Hewlett Packard Enterprise	iti_tiles.tsv#date=2026-05-05,ordinal=29 | both
+marker.30	Honeywell	iti_tiles.tsv#date=2026-05-05,ordinal=30 | both
+marker.31	HP Inc.	iti_tiles.tsv#date=2026-05-05,ordinal=31 | both
+marker.32	IBM	iti_tiles.tsv#date=2026-05-05,ordinal=32 | both
+marker.33	Intel Corporation	iti_tiles.tsv#date=2026-05-05,ordinal=33 | both
+marker.34	Intuit, Inc.	iti_tiles.tsv#date=2026-05-05,ordinal=34 | both
+marker.35	Iron Mountain	iti_tiles.tsv#date=2026-05-05,ordinal=35 | both
+marker.36	Keysight Technologies	iti_tiles.tsv#date=2026-05-05,ordinal=36 | both
+marker.37	Lenovo	iti_tiles.tsv#date=2026-05-05,ordinal=37 | both
+marker.38	Logitech	iti_tiles.tsv#date=2026-05-05,ordinal=38 | both
+marker.39	Mastercard	iti_tiles.tsv#date=2026-05-05,ordinal=39 | both
+marker.40	Medtronic	iti_tiles.tsv#date=2026-05-05,ordinal=40 | both
+marker.41	Meta	iti_tiles.tsv#date=2026-05-05,ordinal=41 | both
+marker.42	Microsoft Corporation	iti_tiles.tsv#date=2026-05-05,ordinal=42 | both
+marker.43	Motorola Solutions	iti_tiles.tsv#date=2026-05-05,ordinal=43 | both
+marker.44	NetApp	iti_tiles.tsv#date=2026-05-05,ordinal=44 | both
+marker.45	Nielsen	iti_tiles.tsv#date=2026-05-05,ordinal=45 | both
+marker.46	NVIDIA	iti_tiles.tsv#date=2026-05-05,ordinal=46 | both
+marker.47	OpenAI	iti_tiles.tsv#date=2026-05-05,ordinal=47 | both
+marker.48	Palo Alto Networks	iti_tiles.tsv#date=2026-05-05,ordinal=48 | both
+marker.49	Qualcomm	iti_tiles.tsv#date=2026-05-05,ordinal=49 | both
+marker.50	Rapid7	iti_tiles.tsv#date=2026-05-05,ordinal=50 | both
+marker.51	Sage, Inc.	iti_tiles.tsv#date=2026-05-05,ordinal=51 | both
+marker.52	Salesforce	iti_tiles.tsv#date=2026-05-05,ordinal=52 | both
+marker.53	SAP	iti_tiles.tsv#date=2026-05-05,ordinal=53 | both
+marker.54	Schneider Electric	iti_tiles.tsv#date=2026-05-05,ordinal=54 | both
+marker.55	Seagate Technology	iti_tiles.tsv#date=2026-05-05,ordinal=55 | both
+marker.56	ServiceNow	iti_tiles.tsv#date=2026-05-05,ordinal=56 | both
+marker.57	Siemens	iti_tiles.tsv#date=2026-05-05,ordinal=57 | both
+marker.58	SK Americas	iti_tiles.tsv#date=2026-05-05,ordinal=58 | both
+marker.59	Snap Inc.	iti_tiles.tsv#date=2026-05-05,ordinal=59 | both
+marker.60	SoftBank Group	iti_tiles.tsv#date=2026-05-05,ordinal=60 | both
+marker.61	Spotify	iti_tiles.tsv#date=2026-05-05,ordinal=61 | both
+marker.62	SWIFT	iti_tiles.tsv#date=2026-05-05,ordinal=62 | both
+marker.63	Synopsys	iti_tiles.tsv#date=2026-05-05,ordinal=63 | both
+marker.64	Tata Consultancy Services	iti_tiles.tsv#date=2026-05-05,ordinal=64 | both
+marker.65	Tenable	iti_tiles.tsv#date=2026-05-05,ordinal=65 | both
+marker.66	Teradata Corporation	iti_tiles.tsv#date=2026-05-05,ordinal=66 | both
+marker.67	Texas Instruments	iti_tiles.tsv#date=2026-05-05,ordinal=67 | both
+marker.68	Toshiba	iti_tiles.tsv#date=2026-05-05,ordinal=68 | both
+marker.69	Trellix	iti_tiles.tsv#date=2026-05-05,ordinal=69 | both
+marker.70	TSMC	iti_tiles.tsv#date=2026-05-05,ordinal=70 | both
+marker.71	Twilio	iti_tiles.tsv#date=2026-05-05,ordinal=71 | both
+marker.72	Vantage Data Centers	iti_tiles.tsv#date=2026-05-05,ordinal=72 | both
+marker.73	VeriSign	iti_tiles.tsv#date=2026-05-05,ordinal=73 | both
+marker.74	Visa, Inc.	iti_tiles.tsv#date=2026-05-05,ordinal=74 | both
+marker.75	Western Digital	iti_tiles.tsv#date=2026-05-05,ordinal=75 | both
+marker.76	Xerox Corporation	iti_tiles.tsv#date=2026-05-05,ordinal=76 | both
+marker.77	Yahoo, Inc.	iti_tiles.tsv#date=2026-05-05,ordinal=77 | both
+marker.78	Zoom Video Communications, Inc.	iti_tiles.tsv#date=2026-05-05,ordinal=78 | both
+marker.79	Zscaler	iti_tiles.tsv#date=2026-05-05,ordinal=79 | both
+marker.80	ZT Systems	iti_tiles.tsv#date=2026-05-05,ordinal=80 | both
+dates	79 on both lists  +  2 new names  =  81 in October	iti_tiles.tsv#name,ordinal,date
+statement.source	ITI spokesperson in Axios’s Sept. 8 article	iti_statement.json#claim,author,published_utc,speaker
+statement.1	Anthropic told ITI it was leaving because the group	iti_statement.json#claim,author,published_utc,speaker
+statement.2	opposed adding these measures to the defense bill.	iti_statement.json#claim,author,published_utc,speaker
+comparison	What each side asked Congress to do	letter.json#amendments,excerpt | essay.json#house_links,excerpt
+proposal.label	Chip export bill	letter.json#amendments,excerpt | essay.json#house_links,excerpt
+letter.label	ITI + 4 groups	letter.json#signers
+essay.label	Anthropic’s CEO	essay_date.json#author_role
+Chip Security.label	Chip Security Act	letter.json#amendments,excerpt | essay.json#house_links,excerpt
+Chip Security.letter	Keep out	letter.json#amendments,excerpt
+Chip Security.essay	Include	essay.json#house_links,excerpt
+AI OVERWATCH.label	AI OVERWATCH Act	letter.json#amendments,excerpt | essay.json#house_links,excerpt
+AI OVERWATCH.letter	Keep out	letter.json#amendments,excerpt
+AI OVERWATCH.essay	Include	essay.json#house_links,excerpt
+MATCH.label	MATCH Act	letter.json#amendments,excerpt | essay.json#house_links,excerpt
+MATCH.letter	Keep out	letter.json#amendments,excerpt
+MATCH.essay	Include	essay.json#house_links,excerpt
+letter.source	ITI and four other groups  ·  Sept. 3 letter, p. 2	letter.json#page,signers,date
+letter.words	“urge you to reject inclusion”	letter.json#excerpt
+letter.crop	the undersigned associations urge you to reject inclusion of the Chip Security Act, AI OVERWATCH Act, and MATCH Act in this year’s NDAA.	letter.json#marks
+essay.source	Anthropic CEO Dario Amodei  ·  Essay shared Nov. 30, p. 4	essay.json#page,author | essay_date.json#author_role,date
+essay.words	“I urge Congress to pass”	essay.json#excerpt
+essay.crop	I urge Congress to pass the bipartisan MATCH, AI OVERWATCH, and Chip Security acts as part of the National Defense Authorization Act	essay.json#marks
+signer.scope	Only the five trade associations signed the letter.	letter.json#signers
+versions	The letter cites Senate amendments. Amodei linked House bills.	letter.json#amendments | essay.json#house_links

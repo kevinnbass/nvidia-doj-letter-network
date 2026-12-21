@@ -1,0 +1,41 @@
+filing_uuid	company	client	period	registrant	reason	current_uuid
+f8cd9ce7-878e-454a-84a3-774a9e84acf9		O.N.E. Amazon	2025 Q3	TSG ADVOCATES DC, LLC	other	f8cd9ce7-878e-454a-84a3-774a9e84acf9
+102b402a-79e2-45e6-80c8-3f8ef0a3a44b		O.N.E. Amazon	2025 Q4	TSG ADVOCATES DC, LLC	other	102b402a-79e2-45e6-80c8-3f8ef0a3a44b
+0648546c-70bb-43f9-bc0b-75fd4f4d7f91		O.N.E. Amazon	2026 Q1	TSG ADVOCATES DC, LLC	other	0648546c-70bb-43f9-bc0b-75fd4f4d7f91
+c0e762ce-e528-4fa1-8afb-e5b6a22e8ba7		O.N.E. Amazon	2026 Q2	TSG ADVOCATES DC, LLC	other	c0e762ce-e528-4fa1-8afb-e5b6a22e8ba7
+aad929ea-15cb-48e7-8d74-a9a4df15bfc4		O.N.E. Amazon	2026 Q3	TSG ADVOCATES DC, LLC	other	aad929ea-15cb-48e7-8d74-a9a4df15bfc4
+c6d3f33b-e4e2-4e2c-a0e7-a4843e51f342		Eversheds Sutherland on behalf of Amazonas Holdings LLC	2026 Q3	CHECKMATE GOVERNMENT RELATIONS	earlier version	6a7f2828-2b32-40da-874b-a9a49fed51dd
+6a7f2828-2b32-40da-874b-a9a49fed51dd		Eversheds Sutherland on behalf of Amazonas Holdings LLC	2026 Q3	CHECKMATE GOVERNMENT RELATIONS	other	6a7f2828-2b32-40da-874b-a9a49fed51dd
+40e8d3fa-b10a-4db3-b95f-ebf1323599fc	Amazon	Amazon.com Services LLC	2025 Q1	Amazon.com Services LLC	earlier version	398f753d-72fb-4dee-8c2b-eadc2f48ea7c
+549ee9c9-bce4-446e-bfbe-7eaefa00ed13	Amazon	Amazon.com services LLC	2025 Q4	Tarplin, Downs & Young, LLC	earlier version	751c8b56-72db-4b08-8165-4ca4d4fdca72
+79bbbebb-b8c9-4331-b229-9a1e7e6d02d7	Amazon	Amazon Corporate, LLC	2026 Q1	Rich Feuer Anderson	earlier version	d76cd042-7e31-42c4-a17d-e0c90ef1f098
+6b66df89-98f9-4c32-9547-c833a1246308	Anthropic	Aquia Group on behalf of Anthropic, PBC	2025 Q1	TOWER 19	intermediary	6b66df89-98f9-4c32-9547-c833a1246308
+3118d87f-23fc-4d7a-a0ea-4d5eca218088	Anthropic	Aquia Group on behalf of Anthropic, PBC	2025 Q2	TOWER 19	intermediary	3118d87f-23fc-4d7a-a0ea-4d5eca218088
+3021d048-40e2-4dd5-9ed9-1e44b7b1219b	Anthropic	Anthropic	2025 Q2	Anthropic	earlier version	df03939f-9d1d-4d6f-8798-54d9204993d7
+2c39e2b1-bf1a-4eee-9b27-d2d5ecae7471	Anthropic	Aquia Group on behalf of Anthropic, PBC	2025 Q3	TOWER 19	intermediary	2c39e2b1-bf1a-4eee-9b27-d2d5ecae7471
+436e12a5-c3b8-4499-a0b8-8e00d8d1c31e	Anthropic	Aquia Group on behalf of Anthropic, PBC	2025 Q4	TOWER 19	intermediary	436e12a5-c3b8-4499-a0b8-8e00d8d1c31e
+5bff38a9-0656-42de-a27e-7958ec1f5005	Anthropic	Aquia Group on behalf of Anthropic, PBC	2026 Q1	TOWER 19	intermediary	5bff38a9-0656-42de-a27e-7958ec1f5005
+398ea05d-8027-49d7-910d-a7d2ae768250	Anthropic	Aquia Group on behalf of Anthropic, PBC	2026 Q2	TOWER 19	intermediary	398ea05d-8027-49d7-910d-a7d2ae768250
+1643d159-7d88-4054-9411-bac151815127	Anthropic	Aquia Group on behalf of Anthropic, PBC	2026 Q3	TOWER 19	intermediary	1643d159-7d88-4054-9411-bac151815127
+09c614b0-1c0a-454e-a601-a35ebf1d2628	Google	Google Client Services	2025 Q1	Cornerstone Government Affairs, Inc.	earlier version	46ba960b-dd6b-40d5-a792-d996c941f2fd
+145db9b7-f17b-430a-bb8b-c0ae45d55c8c	Google	Google Client Services	2025 Q1	Cornerstone Government Affairs, Inc.	earlier version	46ba960b-dd6b-40d5-a792-d996c941f2fd
+4edd9163-016f-47a7-9df1-c06043654b04	Google	Google Client Services	2025 Q1	Cornerstone Government Affairs, Inc.	earlier version	46ba960b-dd6b-40d5-a792-d996c941f2fd
+a1bc2bec-7f58-4c35-87fd-d37efa44d10a	Google	Cornerstone Government Affairs obo Google Client Services LLC	2025 Q1	JGB & Associates, LLC	intermediary	a1bc2bec-7f58-4c35-87fd-d37efa44d10a
+aaaa933d-0986-4acc-91ce-f65c78326ab6	Google	Cornerstone Government Affairs obo Google Client Services LLC	2025 Q2	JGB & Associates, LLC	intermediary	aaaa933d-0986-4acc-91ce-f65c78326ab6
+a9440fbe-49ce-4832-9939-0b828e0659c7	Google	Google Client Services	2025 Q3	The Madison Group	earlier version	da9d8fab-0ed5-4933-a02c-fde3fab68b24
+4cba537b-241e-40f9-b3a4-fb472d345779	Google	Cornerstone Government Affairs obo Google Client Services LLC	2025 Q3	JGB & Associates, LLC	intermediary	4cba537b-241e-40f9-b3a4-fb472d345779
+17779cea-aee1-47c4-8124-eea899bcd802	Google	Google Public Sector (aka Google Cloud)	2025 Q4	The Roosevelt Group	earlier version	c7efb58c-e8f1-40f1-bc6c-d5b4be854a6a
+523faab9-42e2-4709-9a6f-49fc65164ec8	Google	Cornerstone Government Affairs obo Google Client Services LLC	2025 Q4	JGB & Associates, LLC	intermediary	523faab9-42e2-4709-9a6f-49fc65164ec8
+1e8368c7-b06c-4d93-843e-2f2be8211914	Google	Cornerstone Government Affairs obo Google Client Services LLC	2026 Q1	JGB & Associates, LLC	intermediary	1e8368c7-b06c-4d93-843e-2f2be8211914
+1743222d-786e-4970-a4a5-aabb85853cc3	Google	Cornerstone Government Affairs obo Google Client Services LLC	2026 Q2	JGB & Associates, LLC	intermediary	1743222d-786e-4970-a4a5-aabb85853cc3
+81e6f7a8-2f6b-49c4-a04f-f39bff79adcc	Google	Cornerstone Government Affairs obo Google Client Services LLC	2026 Q3	JGB & Associates, LLC	intermediary	81e6f7a8-2f6b-49c4-a04f-f39bff79adcc
+7dc3d0ce-1b23-4021-83b2-588f8f6eb068	Meta	Meta Platforms, Inc. and various subsidiaries	2025 Q2	Meta Platforms, Inc. and various subsidiaries	earlier version	da892c16-3566-4439-bf39-83d02e4926e0
+d42f045e-90b1-4d6f-85f0-5d609ea75550	Meta	Meta Platforms, Inc. (formerly Facebook, Inc. and various subsidiaries)	2025 Q4	S-3 Group	earlier version	34c085cc-0855-4350-828f-b588fd3f002e
+7302393a-c1fc-43e0-985a-4761c04645c5	Meta	Meta Platforms, Inc.	2025 Q4	SALINAS STRATEGIES LLC	earlier version	a5bedc8b-6849-40c3-8195-a6865a846076
+2638d832-1bbb-4c91-a318-acb27554f133	Meta	Meta Platforms, Inc. (formerly Facebook, Inc. and various subsidiaries	2026 Q2	Hollier & Associates	earlier version	6c4a1fff-30ba-4089-a165-42109baab848
+82b49638-47ba-4797-8247-c55dfe440067	Microsoft	Microsoft Corporation	2025 Q1	POLARIS GOVERNMENT RELATIONS, LLC	earlier version	55efca8d-9847-4686-8bff-ad83712cd49c
+03f54319-1364-43f3-b3b2-60d6d1a0f1e6	OpenAI	OpenAI OpCo, LLC	2025 Q2	DLA Piper LLP (US)	earlier version	db33b69f-6f99-4dff-9573-bdf2ff42f116
+6f21bfd3-2111-4f29-a223-c92098fa16f2	OpenAI	Open AI	2025 Q3	Mercury Public Affairs, LLC	earlier version	5791e34b-3df1-4912-bc87-e47f7dae46b9
+420c9fff-9682-4426-b9ab-265896a4e654	OpenAI	OPENAI OPCO, LLC	2026 Q2	OPENAI OPCO, LLC	earlier version	de4e5ed5-65c4-44dc-8006-be3a20d10ef7
+c44af3e2-1ca0-456b-98db-2533d059510b	OpenAI	Open AI	2026 Q3	Mercury Public Affairs, LLC	earlier version	62cac228-b504-4184-94fd-bffbb3e0cb0e
+30e96546-a5d5-459b-ae08-9b3efffca45b	Scale AI	Scale AI, Inc.	2025 Q4	Cornerstone Government Affairs, Inc.	earlier version	14144893-476c-4d63-b273-671a353973f2

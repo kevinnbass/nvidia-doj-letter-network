@@ -1,0 +1,169 @@
+scope	company	period	reports	any3	all3	house_any3	house_all3	alias	chip	overwatch	match	remote	any4	all4	workforce	termination	amendment	no_activity	any3_pct	all3_pct	house_any3_pct	house_all3_pct	without_labor_any3	without_labor_all3	without_labor_any3_pct
+primary	Anthropic	all	41	8	5	8	3	0	5	8	5	0	8	0	0	0	1	0	19.5	12.2	19.5	7.3	8	5	19.5
+primary	Anthropic	2025	14	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0.0	0.0	0.0	0.0	0	0	0.0
+primary	Anthropic	2026	27	8	5	8	3	0	5	8	5	0	8	0	0	0	0	0	29.6	18.5	29.6	11.1	8	5	29.6
+primary	Google	all	134	12	0	6	0	0	12	3	0	5	12	0	0	4	2	5	9.0	0.0	4.5	0.0	12	0	9.0
+primary	Google	2025	77	6	0	3	0	0	6	0	0	2	6	0	0	3	2	2	7.8	0.0	3.9	0.0	6	0	7.8
+primary	Google	2026	57	6	0	3	0	0	6	3	0	3	6	0	0	1	0	3	10.5	0.0	5.3	0.0	6	0	10.5
+primary	Amazon	all	176	1	1	1	1	7	1	1	1	1	1	1	0	3	2	1	0.6	0.6	0.6	0.6	1	1	0.6
+primary	Amazon	2025	101	0	0	0	0	4	0	0	0	0	0	0	0	1	2	0	0.0	0.0	0.0	0.0	0	0	0.0
+primary	Amazon	2026	75	1	1	1	1	3	1	1	1	1	1	1	0	2	0	1	1.3	1.3	1.3	1.3	1	1	1.3
+primary	Microsoft	all	140	2	0	2	0	0	0	0	2	0	2	0	2	5	2	10	1.4	0.0	1.4	0.0	0	0	0.0
+primary	Microsoft	2025	82	0	0	0	0	0	0	0	0	0	0	0	0	4	2	8	0.0	0.0	0.0	0.0	0	0	0.0
+primary	Microsoft	2026	58	2	0	2	0	0	0	0	2	0	2	0	2	1	0	2	3.4	0.0	3.4	0.0	0	0	0.0
+primary	Meta	all	155	0	0	0	0	0	0	0	0	0	0	0	0	2	4	2	0.0	0.0	0.0	0.0	0	0	0.0
+primary	Meta	2025	86	0	0	0	0	0	0	0	0	0	0	0	0	2	3	2	0.0	0.0	0.0	0.0	0	0	0.0
+primary	Meta	2026	69	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0.0	0.0	0.0	0.0	0	0	0.0
+primary	OpenAI	all	35	0	0	0	0	6	0	0	0	0	0	0	0	1	5	1	0.0	0.0	0.0	0.0	0	0	0.0
+primary	OpenAI	2025	20	0	0	0	0	3	0	0	0	0	0	0	0	1	3	1	0.0	0.0	0.0	0.0	0	0	0.0
+primary	OpenAI	2026	15	0	0	0	0	3	0	0	0	0	0	0	0	0	2	0	0.0	0.0	0.0	0.0	0	0	0.0
+primary	Scale AI	all	31	0	0	0	0	7	0	0	0	0	0	0	0	2	1	1	0.0	0.0	0.0	0.0	0	0	0.0
+primary	Scale AI	2025	16	0	0	0	0	4	0	0	0	0	0	0	0	0	1	0	0.0	0.0	0.0	0.0	0	0	0.0
+primary	Scale AI	2026	15	0	0	0	0	3	0	0	0	0	0	0	0	2	0	1	0.0	0.0	0.0	0.0	0	0	0.0
+primary	Total	all	712	23	6	17	4	20	18	12	8	6	23	1	2	17	17	20	3.2	0.8	2.4	0.6	21	6	2.9
+primary	Total	2025	396	6	0	3	0	11	6	0	0	2	6	0	0	11	14	13	1.5	0.0	0.8	0.0	6	0	1.5
+primary	Total	2026	316	17	6	14	4	9	12	12	8	4	17	1	2	6	3	7	5.4	1.9	4.4	1.3	15	6	4.7
+without_variant_labels	Anthropic	all	41	8	5	8	3	0	5	8	5	0	8	0	0	0	1	0	19.5	12.2	19.5	7.3	8	5	19.5
+without_variant_labels	Anthropic	2025	14	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0.0	0.0	0.0	0.0	0	0	0.0
+without_variant_labels	Anthropic	2026	27	8	5	8	3	0	5	8	5	0	8	0	0	0	0	0	29.6	18.5	29.6	11.1	8	5	29.6
+without_variant_labels	Google	all	134	12	0	6	0	0	12	3	0	5	12	0	0	4	2	5	9.0	0.0	4.5	0.0	12	0	9.0
+without_variant_labels	Google	2025	77	6	0	3	0	0	6	0	0	2	6	0	0	3	2	2	7.8	0.0	3.9	0.0	6	0	7.8
+without_variant_labels	Google	2026	57	6	0	3	0	0	6	3	0	3	6	0	0	1	0	3	10.5	0.0	5.3	0.0	6	0	10.5
+without_variant_labels	Amazon	all	169	1	1	1	1	0	1	1	1	1	1	1	0	3	2	1	0.6	0.6	0.6	0.6	1	1	0.6
+without_variant_labels	Amazon	2025	97	0	0	0	0	0	0	0	0	0	0	0	0	1	2	0	0.0	0.0	0.0	0.0	0	0	0.0
+without_variant_labels	Amazon	2026	72	1	1	1	1	0	1	1	1	1	1	1	0	2	0	1	1.4	1.4	1.4	1.4	1	1	1.4
+without_variant_labels	Microsoft	all	140	2	0	2	0	0	0	0	2	0	2	0	2	5	2	10	1.4	0.0	1.4	0.0	0	0	0.0
+without_variant_labels	Microsoft	2025	82	0	0	0	0	0	0	0	0	0	0	0	0	4	2	8	0.0	0.0	0.0	0.0	0	0	0.0
+without_variant_labels	Microsoft	2026	58	2	0	2	0	0	0	0	2	0	2	0	2	1	0	2	3.4	0.0	3.4	0.0	0	0	0.0
+without_variant_labels	Meta	all	155	0	0	0	0	0	0	0	0	0	0	0	0	2	4	2	0.0	0.0	0.0	0.0	0	0	0.0
+without_variant_labels	Meta	2025	86	0	0	0	0	0	0	0	0	0	0	0	0	2	3	2	0.0	0.0	0.0	0.0	0	0	0.0
+without_variant_labels	Meta	2026	69	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0.0	0.0	0.0	0.0	0	0	0.0
+without_variant_labels	OpenAI	all	29	0	0	0	0	0	0	0	0	0	0	0	0	1	3	1	0.0	0.0	0.0	0.0	0	0	0.0
+without_variant_labels	OpenAI	2025	17	0	0	0	0	0	0	0	0	0	0	0	0	1	2	1	0.0	0.0	0.0	0.0	0	0	0.0
+without_variant_labels	OpenAI	2026	12	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0.0	0.0	0.0	0.0	0	0	0.0
+without_variant_labels	Scale AI	all	24	0	0	0	0	0	0	0	0	0	0	0	0	2	1	1	0.0	0.0	0.0	0.0	0	0	0.0
+without_variant_labels	Scale AI	2025	12	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0.0	0.0	0.0	0.0	0	0	0.0
+without_variant_labels	Scale AI	2026	12	0	0	0	0	0	0	0	0	0	0	0	0	2	0	1	0.0	0.0	0.0	0.0	0	0	0.0
+without_variant_labels	Total	all	692	23	6	17	4	0	18	12	8	6	23	1	2	17	15	20	3.3	0.9	2.5	0.6	21	6	3.0
+without_variant_labels	Total	2025	385	6	0	3	0	0	6	0	0	2	6	0	0	11	13	13	1.6	0.0	0.8	0.0	6	0	1.6
+without_variant_labels	Total	2026	307	17	6	14	4	0	12	12	8	4	17	1	2	6	2	7	5.5	2.0	4.6	1.3	15	6	4.9
+intermediaries_only	Anthropic	all	7	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0.0	0.0	0.0	0.0	0	0	0.0
+intermediaries_only	Anthropic	2025	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0.0	0.0	0.0	0.0	0	0	0.0
+intermediaries_only	Anthropic	2026	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0.0	0.0	0.0	0.0	0	0	0.0
+intermediaries_only	Google	all	7	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0.0	0.0	0.0	0.0	0	0	0.0
+intermediaries_only	Google	2025	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0.0	0.0	0.0	0.0	0	0	0.0
+intermediaries_only	Google	2026	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0.0	0.0	0.0	0.0	0	0	0.0
+intermediaries_only	Amazon	all	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+intermediaries_only	Amazon	2025	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+intermediaries_only	Amazon	2026	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+intermediaries_only	Microsoft	all	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+intermediaries_only	Microsoft	2025	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+intermediaries_only	Microsoft	2026	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+intermediaries_only	Meta	all	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+intermediaries_only	Meta	2025	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+intermediaries_only	Meta	2026	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+intermediaries_only	OpenAI	all	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+intermediaries_only	OpenAI	2025	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+intermediaries_only	OpenAI	2026	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+intermediaries_only	Scale AI	all	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+intermediaries_only	Scale AI	2025	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+intermediaries_only	Scale AI	2026	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+intermediaries_only	Total	all	14	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0.0	0.0	0.0	0.0	0	0	0.0
+intermediaries_only	Total	2025	8	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0.0	0.0	0.0	0.0	0	0	0.0
+intermediaries_only	Total	2026	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0.0	0.0	0.0	0.0	0	0	0.0
+with_intermediaries	Anthropic	all	48	8	5	8	3	0	5	8	5	0	8	0	0	0	1	0	16.7	10.4	16.7	6.2	8	5	16.7
+with_intermediaries	Anthropic	2025	18	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0.0	0.0	0.0	0.0	0	0	0.0
+with_intermediaries	Anthropic	2026	30	8	5	8	3	0	5	8	5	0	8	0	0	0	0	0	26.7	16.7	26.7	10.0	8	5	26.7
+with_intermediaries	Google	all	141	12	0	6	0	0	12	3	0	5	12	0	0	4	2	5	8.5	0.0	4.3	0.0	12	0	8.5
+with_intermediaries	Google	2025	81	6	0	3	0	0	6	0	0	2	6	0	0	3	2	2	7.4	0.0	3.7	0.0	6	0	7.4
+with_intermediaries	Google	2026	60	6	0	3	0	0	6	3	0	3	6	0	0	1	0	3	10.0	0.0	5.0	0.0	6	0	10.0
+with_intermediaries	Amazon	all	176	1	1	1	1	7	1	1	1	1	1	1	0	3	2	1	0.6	0.6	0.6	0.6	1	1	0.6
+with_intermediaries	Amazon	2025	101	0	0	0	0	4	0	0	0	0	0	0	0	1	2	0	0.0	0.0	0.0	0.0	0	0	0.0
+with_intermediaries	Amazon	2026	75	1	1	1	1	3	1	1	1	1	1	1	0	2	0	1	1.3	1.3	1.3	1.3	1	1	1.3
+with_intermediaries	Microsoft	all	140	2	0	2	0	0	0	0	2	0	2	0	2	5	2	10	1.4	0.0	1.4	0.0	0	0	0.0
+with_intermediaries	Microsoft	2025	82	0	0	0	0	0	0	0	0	0	0	0	0	4	2	8	0.0	0.0	0.0	0.0	0	0	0.0
+with_intermediaries	Microsoft	2026	58	2	0	2	0	0	0	0	2	0	2	0	2	1	0	2	3.4	0.0	3.4	0.0	0	0	0.0
+with_intermediaries	Meta	all	155	0	0	0	0	0	0	0	0	0	0	0	0	2	4	2	0.0	0.0	0.0	0.0	0	0	0.0
+with_intermediaries	Meta	2025	86	0	0	0	0	0	0	0	0	0	0	0	0	2	3	2	0.0	0.0	0.0	0.0	0	0	0.0
+with_intermediaries	Meta	2026	69	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0.0	0.0	0.0	0.0	0	0	0.0
+with_intermediaries	OpenAI	all	35	0	0	0	0	6	0	0	0	0	0	0	0	1	5	1	0.0	0.0	0.0	0.0	0	0	0.0
+with_intermediaries	OpenAI	2025	20	0	0	0	0	3	0	0	0	0	0	0	0	1	3	1	0.0	0.0	0.0	0.0	0	0	0.0
+with_intermediaries	OpenAI	2026	15	0	0	0	0	3	0	0	0	0	0	0	0	0	2	0	0.0	0.0	0.0	0.0	0	0	0.0
+with_intermediaries	Scale AI	all	31	0	0	0	0	7	0	0	0	0	0	0	0	2	1	1	0.0	0.0	0.0	0.0	0	0	0.0
+with_intermediaries	Scale AI	2025	16	0	0	0	0	4	0	0	0	0	0	0	0	0	1	0	0.0	0.0	0.0	0.0	0	0	0.0
+with_intermediaries	Scale AI	2026	15	0	0	0	0	3	0	0	0	0	0	0	0	2	0	1	0.0	0.0	0.0	0.0	0	0	0.0
+with_intermediaries	Total	all	726	23	6	17	4	20	18	12	8	6	23	1	2	17	17	20	3.2	0.8	2.3	0.6	21	6	2.9
+with_intermediaries	Total	2025	404	6	0	3	0	11	6	0	0	2	6	0	0	11	14	13	1.5	0.0	0.7	0.0	6	0	1.5
+with_intermediaries	Total	2026	322	17	6	14	4	9	12	12	8	4	17	1	2	6	3	7	5.3	1.9	4.3	1.2	15	6	4.7
+without_no_activity	Anthropic	all	41	8	5	8	3	0	5	8	5	0	8	0	0	0	1	0	19.5	12.2	19.5	7.3	8	5	19.5
+without_no_activity	Anthropic	2025	14	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0.0	0.0	0.0	0.0	0	0	0.0
+without_no_activity	Anthropic	2026	27	8	5	8	3	0	5	8	5	0	8	0	0	0	0	0	29.6	18.5	29.6	11.1	8	5	29.6
+without_no_activity	Google	all	129	12	0	6	0	0	12	3	0	5	12	0	0	3	2	0	9.3	0.0	4.7	0.0	12	0	9.3
+without_no_activity	Google	2025	75	6	0	3	0	0	6	0	0	2	6	0	0	3	2	0	8.0	0.0	4.0	0.0	6	0	8.0
+without_no_activity	Google	2026	54	6	0	3	0	0	6	3	0	3	6	0	0	0	0	0	11.1	0.0	5.6	0.0	6	0	11.1
+without_no_activity	Amazon	all	175	1	1	1	1	7	1	1	1	1	1	1	0	3	2	0	0.6	0.6	0.6	0.6	1	1	0.6
+without_no_activity	Amazon	2025	101	0	0	0	0	4	0	0	0	0	0	0	0	1	2	0	0.0	0.0	0.0	0.0	0	0	0.0
+without_no_activity	Amazon	2026	74	1	1	1	1	3	1	1	1	1	1	1	0	2	0	0	1.4	1.4	1.4	1.4	1	1	1.4
+without_no_activity	Microsoft	all	130	2	0	2	0	0	0	0	2	0	2	0	2	4	2	0	1.5	0.0	1.5	0.0	0	0	0.0
+without_no_activity	Microsoft	2025	74	0	0	0	0	0	0	0	0	0	0	0	0	3	2	0	0.0	0.0	0.0	0.0	0	0	0.0
+without_no_activity	Microsoft	2026	56	2	0	2	0	0	0	0	2	0	2	0	2	1	0	0	3.6	0.0	3.6	0.0	0	0	0.0
+without_no_activity	Meta	all	153	0	0	0	0	0	0	0	0	0	0	0	0	1	4	0	0.0	0.0	0.0	0.0	0	0	0.0
+without_no_activity	Meta	2025	84	0	0	0	0	0	0	0	0	0	0	0	0	1	3	0	0.0	0.0	0.0	0.0	0	0	0.0
+without_no_activity	Meta	2026	69	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0.0	0.0	0.0	0.0	0	0	0.0
+without_no_activity	OpenAI	all	34	0	0	0	0	6	0	0	0	0	0	0	0	0	5	0	0.0	0.0	0.0	0.0	0	0	0.0
+without_no_activity	OpenAI	2025	19	0	0	0	0	3	0	0	0	0	0	0	0	0	3	0	0.0	0.0	0.0	0.0	0	0	0.0
+without_no_activity	OpenAI	2026	15	0	0	0	0	3	0	0	0	0	0	0	0	0	2	0	0.0	0.0	0.0	0.0	0	0	0.0
+without_no_activity	Scale AI	all	30	0	0	0	0	7	0	0	0	0	0	0	0	1	1	0	0.0	0.0	0.0	0.0	0	0	0.0
+without_no_activity	Scale AI	2025	16	0	0	0	0	4	0	0	0	0	0	0	0	0	1	0	0.0	0.0	0.0	0.0	0	0	0.0
+without_no_activity	Scale AI	2026	14	0	0	0	0	3	0	0	0	0	0	0	0	1	0	0	0.0	0.0	0.0	0.0	0	0	0.0
+without_no_activity	Total	all	692	23	6	17	4	20	18	12	8	6	23	1	2	12	17	0	3.3	0.9	2.5	0.6	21	6	3.0
+without_no_activity	Total	2025	383	6	0	3	0	11	6	0	0	2	6	0	0	8	14	0	1.6	0.0	0.8	0.0	6	0	1.6
+without_no_activity	Total	2026	309	17	6	14	4	9	12	12	8	4	17	1	2	4	3	0	5.5	1.9	4.5	1.3	15	6	4.9
+without_terminations	Anthropic	all	41	8	5	8	3	0	5	8	5	0	8	0	0	0	1	0	19.5	12.2	19.5	7.3	8	5	19.5
+without_terminations	Anthropic	2025	14	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0.0	0.0	0.0	0.0	0	0	0.0
+without_terminations	Anthropic	2026	27	8	5	8	3	0	5	8	5	0	8	0	0	0	0	0	29.6	18.5	29.6	11.1	8	5	29.6
+without_terminations	Google	all	130	12	0	6	0	0	12	3	0	5	12	0	0	0	2	4	9.2	0.0	4.6	0.0	12	0	9.2
+without_terminations	Google	2025	74	6	0	3	0	0	6	0	0	2	6	0	0	0	2	2	8.1	0.0	4.1	0.0	6	0	8.1
+without_terminations	Google	2026	56	6	0	3	0	0	6	3	0	3	6	0	0	0	0	2	10.7	0.0	5.4	0.0	6	0	10.7
+without_terminations	Amazon	all	173	1	1	1	1	7	1	1	1	1	1	1	0	0	2	1	0.6	0.6	0.6	0.6	1	1	0.6
+without_terminations	Amazon	2025	100	0	0	0	0	4	0	0	0	0	0	0	0	0	2	0	0.0	0.0	0.0	0.0	0	0	0.0
+without_terminations	Amazon	2026	73	1	1	1	1	3	1	1	1	1	1	1	0	0	0	1	1.4	1.4	1.4	1.4	1	1	1.4
+without_terminations	Microsoft	all	135	2	0	2	0	0	0	0	2	0	2	0	2	0	2	9	1.5	0.0	1.5	0.0	0	0	0.0
+without_terminations	Microsoft	2025	78	0	0	0	0	0	0	0	0	0	0	0	0	0	2	7	0.0	0.0	0.0	0.0	0	0	0.0
+without_terminations	Microsoft	2026	57	2	0	2	0	0	0	0	2	0	2	0	2	0	0	2	3.5	0.0	3.5	0.0	0	0	0.0
+without_terminations	Meta	all	153	0	0	0	0	0	0	0	0	0	0	0	0	0	4	1	0.0	0.0	0.0	0.0	0	0	0.0
+without_terminations	Meta	2025	84	0	0	0	0	0	0	0	0	0	0	0	0	0	3	1	0.0	0.0	0.0	0.0	0	0	0.0
+without_terminations	Meta	2026	69	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0.0	0.0	0.0	0.0	0	0	0.0
+without_terminations	OpenAI	all	34	0	0	0	0	6	0	0	0	0	0	0	0	0	5	0	0.0	0.0	0.0	0.0	0	0	0.0
+without_terminations	OpenAI	2025	19	0	0	0	0	3	0	0	0	0	0	0	0	0	3	0	0.0	0.0	0.0	0.0	0	0	0.0
+without_terminations	OpenAI	2026	15	0	0	0	0	3	0	0	0	0	0	0	0	0	2	0	0.0	0.0	0.0	0.0	0	0	0.0
+without_terminations	Scale AI	all	29	0	0	0	0	7	0	0	0	0	0	0	0	0	1	0	0.0	0.0	0.0	0.0	0	0	0.0
+without_terminations	Scale AI	2025	16	0	0	0	0	4	0	0	0	0	0	0	0	0	1	0	0.0	0.0	0.0	0.0	0	0	0.0
+without_terminations	Scale AI	2026	13	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0.0	0.0	0.0	0.0	0	0	0.0
+without_terminations	Total	all	695	23	6	17	4	20	18	12	8	6	23	1	2	0	17	15	3.3	0.9	2.4	0.6	21	6	3.0
+without_terminations	Total	2025	385	6	0	3	0	11	6	0	0	2	6	0	0	0	14	10	1.6	0.0	0.8	0.0	6	0	1.6
+without_terminations	Total	2026	310	17	6	14	4	9	12	12	8	4	17	1	2	0	3	5	5.5	1.9	4.5	1.3	15	6	4.8
+Meta_OpenAI_Scale	Anthropic	all	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+Meta_OpenAI_Scale	Anthropic	2025	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+Meta_OpenAI_Scale	Anthropic	2026	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+Meta_OpenAI_Scale	Google	all	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+Meta_OpenAI_Scale	Google	2025	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+Meta_OpenAI_Scale	Google	2026	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+Meta_OpenAI_Scale	Amazon	all	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+Meta_OpenAI_Scale	Amazon	2025	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+Meta_OpenAI_Scale	Amazon	2026	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+Meta_OpenAI_Scale	Microsoft	all	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+Meta_OpenAI_Scale	Microsoft	2025	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+Meta_OpenAI_Scale	Microsoft	2026	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					0	0	
+Meta_OpenAI_Scale	Meta	all	155	0	0	0	0	0	0	0	0	0	0	0	0	2	4	2	0.0	0.0	0.0	0.0	0	0	0.0
+Meta_OpenAI_Scale	Meta	2025	86	0	0	0	0	0	0	0	0	0	0	0	0	2	3	2	0.0	0.0	0.0	0.0	0	0	0.0
+Meta_OpenAI_Scale	Meta	2026	69	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0.0	0.0	0.0	0.0	0	0	0.0
+Meta_OpenAI_Scale	OpenAI	all	35	0	0	0	0	6	0	0	0	0	0	0	0	1	5	1	0.0	0.0	0.0	0.0	0	0	0.0
+Meta_OpenAI_Scale	OpenAI	2025	20	0	0	0	0	3	0	0	0	0	0	0	0	1	3	1	0.0	0.0	0.0	0.0	0	0	0.0
+Meta_OpenAI_Scale	OpenAI	2026	15	0	0	0	0	3	0	0	0	0	0	0	0	0	2	0	0.0	0.0	0.0	0.0	0	0	0.0
+Meta_OpenAI_Scale	Scale AI	all	31	0	0	0	0	7	0	0	0	0	0	0	0	2	1	1	0.0	0.0	0.0	0.0	0	0	0.0
+Meta_OpenAI_Scale	Scale AI	2025	16	0	0	0	0	4	0	0	0	0	0	0	0	0	1	0	0.0	0.0	0.0	0.0	0	0	0.0
+Meta_OpenAI_Scale	Scale AI	2026	15	0	0	0	0	3	0	0	0	0	0	0	0	2	0	1	0.0	0.0	0.0	0.0	0	0	0.0
+Meta_OpenAI_Scale	Total	all	221	0	0	0	0	13	0	0	0	0	0	0	0	5	10	4	0.0	0.0	0.0	0.0	0	0	0.0
+Meta_OpenAI_Scale	Total	2025	122	0	0	0	0	7	0	0	0	0	0	0	0	3	7	3	0.0	0.0	0.0	0.0	0	0	0.0
+Meta_OpenAI_Scale	Total	2026	99	0	0	0	0	6	0	0	0	0	0	0	0	2	3	1	0.0	0.0	0.0	0.0	0	0	0.0

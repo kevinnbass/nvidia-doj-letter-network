@@ -1,0 +1,4 @@
+date	capture_utc	origin	url	local_copy_saved_utc	sha256	tiles	selector
+2026-04-23	2026-04-23T21:18:51Z	https://www.itic.org/about/membership/iti-members	https://web.archive.org/web/20260423211851id_/https://www.itic.org/about/membership/iti-members	2026-12-21T06:46:06Z	8a51a117f3858233e8e74d3bb748daad2bdc7c710f9a8e6e9c121db1381bd58b	80	a[title]:has(.member-company__logo)
+2026-05-05	2026-05-05T19:56:44Z	https://www.itic.org/about/membership/iti-members	https://web.archive.org/web/20260505195644id_/https://www.itic.org/about/membership/iti-members	2026-12-21T06:50:03Z	bc6006ddb7a8bbd51b04ddb73d9b0b3bbbc9ca13663e438b49762677a5b930fd	80	a[title]:has(.member-company__logo)
+2026-10-02	2026-10-02T12:46:32Z	https://www.itic.org/about/membership/iti-members	https://web.archive.org/web/20261002124632id_/https://www.itic.org/about/membership/iti-members	2026-12-21T06:46:11Z	11deedb15cba73118d9358220ca288975a48368ef2c843c4c72214b39b0c52b9	81	a[title]:has(.member-company__logo)

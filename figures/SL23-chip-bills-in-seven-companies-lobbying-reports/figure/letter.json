@@ -1,0 +1,52 @@
+{
+  "title": "Letter to the House and Senate Armed Services Committees",
+  "date": "2026-09-03",
+  "address": "https://www.itic.org/documents/NDAAExportControlsLetter.pdf",
+  "read_utc": "2026-11-16T06:16:45Z",
+  "pdf_sha256": "4ea575fba51e90052e9c02493111d7f82dbdb351340a864b8097f5c094f3d2f7",
+  "page": 2,
+  "lines": [
+    "more reliable and trustworthy alternative.5 That is why the undersigned associations urge you to reject",
+    "inclusion of the Chip Security Act, AI OVERWATCH Act, and MATCH Act in this year’s NDAA."
+  ],
+  "excerpt": "the undersigned associations urge you to reject inclusion of the Chip Security Act, AI OVERWATCH Act, and MATCH Act in this year’s NDAA.",
+  "sentence": "That is why the undersigned associations urge you to reject inclusion of the Chip Security Act, AI OVERWATCH Act, and MATCH Act in this year’s NDAA.",
+  "signers_page": 3,
+  "signers": [
+    "Information Technology Industry Council (ITI)",
+    "Computer and Communications Industry Association (CCIA)",
+    "Consumer Technology Association (CTA)",
+    "Telecommunications Industry Association (TIA)",
+    "United States Council for International Business (USCIB)"
+  ],
+  "amendments_page": 1,
+  "amendments": {
+    "Chip Security": "6105",
+    "AI OVERWATCH": "6575",
+    "MATCH": "6585"
+  },
+  "crop_px": [
+    552,
+    4384,
+    3732,
+    247
+  ],
+  "dpi": 576,
+  "origin": "x, y from upper left, then width and height",
+  "render": "pdftocairo -f 2 -l 2 -singlefile -png -r 576 -x 552 -y 4384 -W 3732 -H 247",
+  "marks": [
+    [
+      2001,
+      3700,
+      108
+    ],
+    [
+      24,
+      3254,
+      216
+    ]
+  ],
+  "mark_unit": "left, right, center y in crop pixels, 9 pixels thick",
+  "crop_sha256": "3f0e5ea6d299b30728a94db1771b93efd1c1e44b270122d1b00121edf298c817",
+  "marked_sha256": "4fc7a45bce1af47d8a4b030eed68bdbb09e295ef694f8647f0ef725f9fdeec07"
+}

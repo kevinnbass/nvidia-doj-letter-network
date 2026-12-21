@@ -1,0 +1,22 @@
+company	period	reports	any3	all3	house_any3	house_all3	alias	chip	overwatch	match	remote
+Anthropic	all	41	8	5	8	3	0	5	8	5	0
+Anthropic	2025	14	0	0	0	0	0	0	0	0	0
+Anthropic	2026	27	8	5	8	3	0	5	8	5	0
+Google	all	134	12	0	6	0	0	12	3	0	5
+Google	2025	77	6	0	3	0	0	6	0	0	2
+Google	2026	57	6	0	3	0	0	6	3	0	3
+Amazon	all	176	1	1	1	1	7	1	1	1	1
+Amazon	2025	101	0	0	0	0	4	0	0	0	0
+Amazon	2026	75	1	1	1	1	3	1	1	1	1
+Microsoft	all	140	2	0	2	0	0	0	0	2	0
+Microsoft	2025	82	0	0	0	0	0	0	0	0	0
+Microsoft	2026	58	2	0	2	0	0	0	0	2	0
+Meta	all	155	0	0	0	0	0	0	0	0	0
+Meta	2025	86	0	0	0	0	0	0	0	0	0
+Meta	2026	69	0	0	0	0	0	0	0	0	0
+OpenAI	all	35	0	0	0	0	6	0	0	0	0
+OpenAI	2025	20	0	0	0	0	3	0	0	0	0
+OpenAI	2026	15	0	0	0	0	3	0	0	0	0
+Scale AI	all	31	0	0	0	0	7	0	0	0	0
+Scale AI	2025	16	0	0	0	0	4	0	0	0	0
+Scale AI	2026	15	0	0	0	0	3	0	0	0	0

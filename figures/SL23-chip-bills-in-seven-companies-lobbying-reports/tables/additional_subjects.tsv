@@ -1,0 +1,42 @@
+key	date	kind	party	position_company	basis	outside_positions	proposals	measures	source
+F01	2026-12-09	direct	Nvidia	Nvidia	party		chip	Chip Security Act	F-69baca7b09c5
+F02	2026-12-09	direct	Nvidia	Nvidia	party		overwatch	AI OVERWATCH Act	F-69baca7b09c5
+F03	2026-12-09	direct	Nvidia	Nvidia	party		match	MATCH Act	F-69baca7b09c5
+F04	2026-12-09	reported	ASML			ASML	match	MATCH Act	F-0bc682d947fc
+F05	2026-06-03	direct	Oracle	Oracle	party		remote	Remote Access Security Act (S. 3519)	F-a7d076d39c50
+F06	2026-10-14	reported	ASML			ASML	match	MATCH and limits on DUV sales to China	F-e7942d39ddc3
+J01	2026-09-23	reported	ITI and other industry groups				chip	Chip Security	J-8f6bd8d36c59
+J02	2026-09-23	reported	Dutch government and ASML			ASML	match	MATCH	J-8f6bd8d36c59
+J03	2026-08-27	reported	American Compass, Foundation for American Innovation and Heritage Action				chip overwatch match	AI OVERWATCH, MATCH and Chip Security	J-8fa07e39206c
+J04	2026-06-18	reported	GeoComply, Multibeam and Fortaegis				chip	Chip Security	J-33cb5657401f
+J05	2026-03-02	direct	Center for AI Safety Action Fund				chip	Chip Security	J-08a7aea20671
+J06	2026-07-14	direct	Americans for Responsible Innovation				chip overwatch match	AI OVERWATCH, MATCH and Chip Security	J-7fadca7b7adc
+J07	2026-04-21	direct	FDD Action				chip overwatch match	MATCH (H.R. 8170), AI OVERWATCH (H.R. 6875) and Chip Security (H.R. 3447)	J-d5a786a7842a
+J08	2025-04-30	context	Anthropic	Anthropic	party		other	AI Diffusion Rule	J-dabbe049d3a8
+J09	2025-09-15	reported	Dario Amodei				other	GAIN AI and a separate chip shipment tracking proposal	J-04c18af077c2
+J10	2026-02-05	reported	David Sacks and the White House				overwatch	House AI OVERWATCH	J-03669d20c295
+L01	2026-12-20	context	U.S. Senate				s6088	S. 6088	L-46604d038e62
+L02	2026-12-20	context	U.S. Senate				s6088	S. 6088	L-441c38f5888a
+L03	2026-12-20	context	U.S. Senate				s6088	S. 6088	L-4cf7e48a3bea
+L04	2026-06-24	context	Tom Cotton				chip s4784	S.Amdt. 6105 to S. 4784	L-f60858079483
+L05	2026-07-13	context	Jim Banks				overwatch s4784	S.Amdt. 6575 to S. 4784	L-f60858079483
+L06	2026-07-13	context	Pete Ricketts				match s4784	S.Amdt. 6585 to S. 4784	L-f60858079483
+L07	2026-07-14	context	U.S. Senate				s4784	S. 4784	L-f60858079483
+L08	2026-12-20	context	U.S. Senate				s4784	S. 4784	L-441c38f5888a
+L09	2026-12-20	context	U.S. Senate				s4784	S. 4784	L-2cb396f7b9da
+L10	2026-07-22	context	U.S. House of Representatives				hr8800	H.R. 8800	L-11b7fa8d2f31
+L11	2026-09-14	context	U.S. Congress				s4784 hr8800	H.R. 8800 and S. 4784	L-11b7fa8d2f31
+L12	2026-12-20	context	Elizabeth Warren				chip overwatch match	AI OVERWATCH Act, Chip Security Act and MATCH Act	L-85a04b2412e1
+L13	2026-12-20	context	U.S. Senate				s6088	S. 6088, sections 2–7	L-65b121676530
+L14	2025-12-18	context	U.S. House of Representatives				overwatch	H.R. 6875 as introduced	L-963e0508631a
+L15	2026-12-20	context	U.S. Senate				s6088	S. 6088, section 2	L-65b121676530
+L16	2026-12-20	context	U.S. Senate				s6088	S. 6088, section 3	L-65b121676530
+L17	2026-12-20	context	U.S. Senate				s6088	S. 6088, section 4	L-65b121676530
+L18	2026-12-20	context	U.S. Senate				s6088	S. 6088, section 5	L-65b121676530
+L19	2026-12-20	context	U.S. Senate				s6088	S. 6088, section 6	L-65b121676530
+L20	2026-12-20	context	Clerk of the U.S. House of Representatives				s6088	S. 6088	L-b4d894c97678
+L21	2026-12-20	context	House Majority Leader				chip overwatch match	H.R. 6875, H.R. 3447 and H.R. 8170	L-dd0709575f44
+L22	2026-12-21	context	House Majority Leader				s6088	S. 6088	L-3662068296fc
+X01	2025-07-21	association	CCIA, CTA, CTIA, Cybersecurity Coalition, SIA, TechNet and Technology Trade Regulation Alliance (TTRA)				chip	Chip Security Act (H.R. 3447)	X-6c7899956766
+X02	2026-03-03	association	TechNet				chip	Chip Security Act	X-c6dbbd19ec14
+X03	2025-06-25	direct	Jack Clark (Anthropic)	Anthropic	party names the witness as of Anthropic		other	Export controls on advanced chips and computing resources	X-229c9c254ac3

@@ -1,0 +1,42 @@
+{
+  "pictures": [
+    "opposition",
+    "comparison"
+  ],
+  "picture": "opposition",
+  "period": [
+    "2026-05-05",
+    "2026-10-02"
+  ],
+  "missing": "Anthropic",
+  "expected_new": [
+    "IonQ",
+    "Reflection AI"
+  ],
+  "proposals": [
+    "Chip Security",
+    "AI OVERWATCH",
+    "MATCH"
+  ],
+  "qualification": "Only the five trade associations signed the letter.",
+  "versions": "The letter cites Senate amendments. Amodei linked House bills.",
+  "expected_assets": {
+    "essay.png": "36718d424cb672ee9b25b2970830008e6e69edd4d18da388066f539af42ff597",
+    "essay_marked.png": "1625e15a98f75912d63f218092ed13dc7078ea510a1bfacc4f269f3df0e0d927",
+    "essay.json": "5b3a8cd0c8688689d065665c1be31a70d4313c028c6e5848cdef0a5ef62ce638",
+    "essay_date.json": "fee6019619c23d69136ef8f0672729d38e26bc85a3a52b4f9b2ca7f9e17127c3",
+    "iti_statement_marked.png": "2e6beaa79312cdeb84cbaf6e6da2ee7c9844f9ba51c1636a9ce277b455f320b9",
+    "iti_statement.json": "96537a192e6adb1a02214dc364208e78b28655ce62c58d13305fa52b959ce0e8",
+    "letter.png": "3f0e5ea6d299b30728a94db1771b93efd1c1e44b270122d1b00121edf298c817",
+    "letter_marked.png": "4fc7a45bce1af47d8a4b030eed68bdbb09e295ef694f8647f0ef725f9fdeec07",
+    "letter.json": "ba83772e7236b4868d08dd91fe0a06a120adfa45133226bc083e00afeb460812",
+    "fonts/inter.woff2": "98b7ea567461651c00ba2b7f69a4e5d81f1dc64256b26e87cd2d8900eded670e",
+    "fonts/inter-license.txt": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+    "fonts/newsreader.woff2": "6e99f8355a8f455c267fef573ffa999f7179ec95f37a7ec0e0d640a025aa0078",
+    "fonts/newsreader-license.txt": "fdfad38143ec470553cae82a1e45320bdd1b9ec70415d37bd0171051d8a4ded8"
+  },
+  "expected_records": {
+    "iti_tiles.tsv": "8ad52bed7d09a82a436baa18ec0a2a2555c67d1b1bc1f234f56ab88ec69db77c",
+    "iti_pages.tsv": "31cb9c32a2d328d03ede6d9ff882087f0b4679642f376d51b33d27af99b61e68"
+  }
+}

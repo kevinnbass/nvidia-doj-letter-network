@@ -1,0 +1,76 @@
+finding_id	action	decision
+0031ba6c-81de-421e-b91b-c64b2b974cc5/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+04da1401-d6f5-47de-a241-b2598bf85cf7/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+0727bd1b-a572-4955-adc6-b35a1133bf09/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+14f03996-3644-4334-89b2-5eb1250a2be8/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+17779cea-aee1-47c4-8124-eea899bcd802/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+1b13df3e-8e63-4c7e-a218-8334d5e4225c/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+21e22231-f25e-4f21-ad63-122cff0190b0/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+2638d832-1bbb-4c91-a318-acb27554f133/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+2a4161fb-9741-46d3-a370-89f90b07f31c/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+2d3dcc12-ad8c-49b8-9f05-94db814195c1/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+2e1f6a15-b924-43ac-a3b6-80dec84eafb4/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+2ed0165a-eb8c-4be8-9cc8-99dcc6879a55/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+342832c2-08e4-49cf-99d3-8c0a79549a6c/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+35666d45-ddcb-4b00-8939-57527b26c059/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+3eee2735-f17f-4c69-9fdd-fcc7f0215b31/amendment_first	retained	Earliest available version is an amendment. Count the latest saved report once.
+42947206-aa34-49ea-aed6-7534a97dd625/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+451f1c8a-578c-4ba6-a419-548311b544a4/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+4f11377c-8913-4514-a10b-01b034a3f80d/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+545a7a76-cf20-4394-8223-fa370b6380cf/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+578a34cb-03e6-4e96-8c52-7229f13f0016/penn_workforce	retained	The printed number and short name identify H.R.8170. Workforce context creates ambiguity. Keep the literal match and show totals without these reports.
+5aa6f58b-07ba-4a80-bc16-bab6f8fa6f8f/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+5ab101f4-b53b-40aa-a58a-97d026628408/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+5b29371f-252a-4d72-a320-631a5e1e8bd5/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+61760c0d-5de8-43b5-bc49-a7feb75b0349/house_prefix	retained	Keep this termination in the denominator. Printed House 364460016 differs from the API registrant prefix 39431. The Senate pair, names, quarter, termination date, timestamp and issue agree. Both IDs remain recorded.
+65a8514a-c96a-47fd-ae3c-0759cb909052/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+68742d08-cd99-4fee-acf5-bbe27920c15f/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+68ceca3f-c3f6-4bc3-982e-7513fc5e0787/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+6c4a1fff-30ba-4089-a165-42109baab848/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+6deea4d2-e191-49b0-b197-86dce2d5bd0a/amendment_first	retained	Earliest available version is an amendment. Count the latest saved report once.
+6f2e19e5-9eac-4265-b5dd-25d37b65aa30/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+7300f3b6-1047-404f-ac92-350e41774db7/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+7510ec08-d770-4cd7-8516-55b40d4d304f/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+7a03e727-0a11-4937-9a07-b18bb3058687/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+7c921e66-2c9a-4838-afc6-82fc4633c673/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+7d16065c-e4c6-465e-8b1b-1dc1e0bd3105/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+7d7c433d-ca84-4b3b-b05d-7130e1b329ae/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+7db31b25-d4bb-4e2e-9f37-2150dcc1f239/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+82c6a922-fe9d-417c-ad00-4d76ac316b5c/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+82dffc72-d655-4b79-a5d1-8ce96fc69be9/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+941a14f0-ed04-4369-94ab-57c2507da2b2/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+95d8da8c-90af-4e1d-a5b4-a35908fd0b75/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+96671fdb-ac7e-4b50-b372-0eafe57dbe3d/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+96cb724c-30bb-4c15-83b3-b1021f7c67b1/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+978e8aaf-6afc-4f2d-bbad-3c60462fc56c/print_only_DOD	retained	Use the printed DEF issue. The API activity list is empty. This statement mentions none of the four target proposals.
+9bd6b23a-09ec-4281-8aed-c60264d10ed6/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+9dfadbd8-15e3-4a47-b6a6-c8652f5be39c/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+a56b463b-e29b-49c4-bcc8-d582b2ba2ab1/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+a6746657-df37-4af3-9024-f57470beed26/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+aa052fb7-c948-47ec-a96c-37bea78cfa3a/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+aa94e0d6-6198-4057-b487-fa6700ba22eb/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+ab7cf154-c5d4-434e-b7cd-9a0d8bd417f7/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+b14428d5-f4b7-4f4a-9a6c-a33eb33fd98a/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+b1589260-954e-4ec1-a2e2-a576d12b3d2c/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+bc10d750-52e2-4302-8d5c-926d1990a751/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+c3081329-8dc7-4cc1-a5f4-2d494ebf7389/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+c56caace-7bec-410d-a382-9374838d5c4d/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+c7d38357-7543-49c5-a117-6f02167f09ab/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+c7efb58c-e8f1-40f1-bc6c-d5b4be854a6a/multiple_ordinary	retained	Two ordinary filings share the same Senate ID pair and quarter. Retain the later posting.
+c8c8ac89-f53b-400e-a28a-2f2effcc63a1/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+ccb2f5b9-4098-43ae-bf32-d66e6ad49908/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+d1328df7-9080-49a3-b416-a78bb70ec050/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+d277df06-3a59-4da2-95ef-1e90b7bc3f32/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+d6f37c84-ef4f-4422-bb98-419abaf28588/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+d76cd042-7e31-42c4-a17d-e0c90ef1f098/later_termination	retained	Latest version is a termination report. Keep this version in the denominator.
+df72b2e9-0b99-4892-a9da-ad9fcfd314ca/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+e31897a2-79ce-46c1-9512-0509ce8ba80f/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+e6a68e93-d5ab-494e-8999-760ccfe8378a/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+e88d650b-96a1-47fb-9d28-1c038fa92ef2/client_label	retained	Preserve Line 7. The printed and API client labels differ within the same group. Keep the paired Senate IDs.
+eae91755-71b5-4876-89fa-b65a1e0fb75a/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+ed9c9b47-68bf-4b53-89a3-f602a250615d/penn_workforce	retained	The printed number and short name identify H.R.8170. Workforce context creates ambiguity. Keep the literal match and show totals without these reports.
+edc38169-32ce-4ac5-a0f1-edc5a50ace0b/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+f2354091-a552-400f-a3e1-6da35cf3d3cb/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+f32dee68-30f7-456c-a733-04343bbc242e/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+f8764a1d-5b86-4a37-b21a-1e201a611271/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.
+fe124ecd-c5cf-4968-9b13-2c1999594b37/registrant_label	retained	Keep Line 1. The API and printed registrant names differ. Use the printed IDs to identify the filing.

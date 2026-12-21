@@ -1,0 +1,69 @@
+{
+  "description": "Marked source excerpts from consecutive ITI member links. Each excerpt starts at the title attribute and ends at the closing angle bracket on the link. The dates and headings were added for this print. These examples show page order. Only the complete title comparison establishes which names changed.",
+  "print_sha256": "c7de64a35d8825f86003cf42f37682d493cef9b3c9a0a6221d213dea19665548",
+  "dpi": 288,
+  "pages": [
+    {
+      "date": "2026-05-05",
+      "url": "https://web.archive.org/web/20260505195644id_/https://www.itic.org/about/membership/iti-members",
+      "capture_utc": "2026-05-05T19:56:44Z",
+      "saved_utc": "2026-12-21T06:50:03Z",
+      "sha256": "bc6006ddb7a8bbd51b04ddb73d9b0b3bbbc9ca13663e438b49762677a5b930fd",
+      "title": "May 5, 2026",
+      "excerpts": [
+        {
+          "ordinal": 5,
+          "html_line": 711,
+          "name": "Amazon.com",
+          "source_excerpt": "title=\"Amazon.com\" target=\"_blank\">"
+        },
+        {
+          "ordinal": 6,
+          "html_line": 718,
+          "name": "Anthropic",
+          "source_excerpt": "title=\"Anthropic\" target=\"_blank\">"
+        },
+        {
+          "ordinal": 7,
+          "html_line": 725,
+          "name": "Apple, Inc.",
+          "source_excerpt": "title=\"Apple, Inc.\" target=\"_blank\">"
+        }
+      ],
+      "image": "iti_2026-05-05_marked.png",
+      "image_sha256": "5841a705527e647c0882ab7f83a98e3f61905c2214b0bc17f436a437e3b8e624",
+      "print_page": 1
+    },
+    {
+      "date": "2026-10-02",
+      "url": "https://web.archive.org/web/20261002124632id_/https://www.itic.org/about/membership/iti-members",
+      "capture_utc": "2026-10-02T12:46:32Z",
+      "saved_utc": "2026-12-21T06:46:11Z",
+      "sha256": "11deedb15cba73118d9358220ca288975a48368ef2c843c4c72214b39b0c52b9",
+      "title": "October 2, 2026",
+      "excerpts": [
+        {
+          "ordinal": 5,
+          "html_line": 729,
+          "name": "Amazon.com",
+          "source_excerpt": "title=\"Amazon.com\" target=\"_blank\">"
+        },
+        {
+          "ordinal": 6,
+          "html_line": 736,
+          "name": "Apple, Inc.",
+          "source_excerpt": "title=\"Apple, Inc.\" target=\"_blank\">"
+        },
+        {
+          "ordinal": 7,
+          "html_line": 743,
+          "name": "Applied Materials",
+          "source_excerpt": "title=\"Applied Materials\" target=\"_blank\">"
+        }
+      ],
+      "image": "iti_2026-10-02_marked.png",
+      "image_sha256": "ff8a66507a3bf5ba529b048700531a8cf6c3dabaa459ecb9ebea16ca8c2b1068",
+      "print_page": 2
+    }
+  ]
+}

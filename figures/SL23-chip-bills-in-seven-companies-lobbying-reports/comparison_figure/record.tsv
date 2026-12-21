@@ -1,0 +1,76 @@
+id	value	source
+data	412d8b1b43421e3c49aa6dee805de853d23d6be853b6e8e2bfbd1303ce4004e8	../tables/comparison.tsv
+labor	f8b1a64b8e206f147ac672dcdff4a5336b4e825bc3f5d0d773e6528e3b913229	../tables/labor_context.tsv
+reports	9440bb1dcd401424c695a99523eb7a1c4911573299090beb0443c5b546ea8e4b	../tables/reports.tsv
+numbers	"{""chip"":[""HR3447"",""S1705""],""overwatch"":[""HR6875"",""S4456""],""match"":[""HR8170"",""S4281""]}"	../record/search.tsv
+any	any3	scope.json#any
+all	all3	scope.json#all
+kicker	FEDERAL LOBBYING · 7 SELECTED CLIENTS	scope.json#clients
+dates	JAN. 2025 – SEPT. 2026	scope.json#period
+number	2 / 2	scope.json#pictures,picture
+ratio	5 of 6	max(all) of sum(all) across clients
+title.1	reports listing all three	scope.json#proposals
+title.2	chip proposals by bill number	reports#numbers | scope.json#method
+title.3	were for Anthropic.	unique client with max(all) | scope.json#proposals
+second	Google led the seven with 12 reports listing at least one.	scope.json#clients | client with max(any) | max(any)
+header.company	Client	company
+header.total	Total reports	reports
+header.any	At least one	any
+header.all	All three	all
+Anthropic.company	Anthropic	company=Anthropic,period=all#company
+Anthropic.reports	41	company=Anthropic,period=all#reports
+Anthropic.any.bar	8	company=Anthropic,period=all#any3
+Anthropic.any	8	company=Anthropic,period=all#any3
+Anthropic.all.bar	5	company=Anthropic,period=all#all3
+Anthropic.all	5	company=Anthropic,period=all#all3
+Google.company	Google	company=Google,period=all#company
+Google.reports	134	company=Google,period=all#reports
+Google.any.bar	12	company=Google,period=all#any3
+Google.any	12	company=Google,period=all#any3
+Google.all.bar	0	company=Google,period=all#all3
+Google.all	0	company=Google,period=all#all3
+Amazon.company	Amazon	company=Amazon,period=all#company
+Amazon.reports	176	company=Amazon,period=all#reports
+Amazon.any.bar	1	company=Amazon,period=all#any3
+Amazon.any	1	company=Amazon,period=all#any3
+Amazon.all.bar	1	company=Amazon,period=all#all3
+Amazon.all	1	company=Amazon,period=all#all3
+Microsoft.company	Microsoft	company=Microsoft,period=all#company
+flag	†	labor#filing_uuid,issue,filed,number_as_printed | reports#company,posted | 578a34cb-03e6-4e96-8c52-7229f13f0016 ed9c9b47-68bf-4b53-89a3-f602a250615d
+Microsoft.reports	140	company=Microsoft,period=all#reports
+Microsoft.any.bar	2	company=Microsoft,period=all#any3
+Microsoft.any	2	company=Microsoft,period=all#any3
+Microsoft.all.bar	0	company=Microsoft,period=all#all3
+Microsoft.all	0	company=Microsoft,period=all#all3
+Meta.company	Meta	company=Meta,period=all#company
+Meta.reports	155	company=Meta,period=all#reports
+Meta.any.bar	0	company=Meta,period=all#any3
+Meta.any	0	company=Meta,period=all#any3
+Meta.all.bar	0	company=Meta,period=all#all3
+Meta.all	0	company=Meta,period=all#all3
+OpenAI.company	OpenAI	company=OpenAI,period=all#company
+OpenAI.reports	35	company=OpenAI,period=all#reports
+OpenAI.any.bar	0	company=OpenAI,period=all#any3
+OpenAI.any	0	company=OpenAI,period=all#any3
+OpenAI.all.bar	0	company=OpenAI,period=all#all3
+OpenAI.all	0	company=OpenAI,period=all#all3
+Scale AI.company	Scale AI	company=Scale AI,period=all#company
+Scale AI.reports	31	company=Scale AI,period=all#reports
+Scale AI.any.bar	0	company=Scale AI,period=all#any3
+Scale AI.any	0	company=Scale AI,period=all#any3
+Scale AI.all.bar	0	company=Scale AI,period=all#all3
+Scale AI.all	0	company=Scale AI,period=all#all3
+note	"""At least one"" includes reports listing all three."	scope.json#any | scope.json#all
+report.source	LDA.gov	reports#print_url
+workforce.marker	†	labor#filing_uuid,issue,filed,number_as_printed | reports#company,posted | 578a34cb-03e6-4e96-8c52-7229f13f0016 ed9c9b47-68bf-4b53-89a3-f602a250615d
+workforce.1	Both Microsoft reports citing H.R. 8170 (MATCH)	labor#filing_uuid,issue,filed,number_as_printed | reports#company,posted | 578a34cb-03e6-4e96-8c52-7229f13f0016 ed9c9b47-68bf-4b53-89a3-f602a250615d | company=Microsoft,period=all#any3
+workforce.2	list it among workforce issues. Without those entries,	labor#filing_uuid,issue,filed,number_as_printed | reports#company,posted | 578a34cb-03e6-4e96-8c52-7229f13f0016 ed9c9b47-68bf-4b53-89a3-f602a250615d | company=Microsoft,period=all#any3
+workforce.3	"Microsoft's ""At least one"" count falls from 2 to 0."	labor#filing_uuid,issue,filed,number_as_printed | reports#company,posted | 578a34cb-03e6-4e96-8c52-7229f13f0016 ed9c9b47-68bf-4b53-89a3-f602a250615d | company=Microsoft,period=all#any3
+byline	Dario Amodei · November 2026	essay.json#author,date
+quote.1	"""I urge Congress to pass the bipartisan MATCH,"	essay.json#excerpt
+quote.2	AI OVERWATCH, and Chip Security acts as part	essay.json#excerpt
+quote.3	"of the National Defense Authorization Act …"""	essay.json#excerpt
+source.crop	Underlined passage	essay_marked.png | essay.json#marks
+credit	We Must Pace the Frontier, Part 2 · print p. 4 · saved Dec. 5, 2026	essay.json#title,page,read_utc
+qualification	A listing alone does not tell us the client's position.	scope.json#qualification
+method	Latest LD-2 per registration and quarter. House or Senate bill numbers count.	scope.json#source,method

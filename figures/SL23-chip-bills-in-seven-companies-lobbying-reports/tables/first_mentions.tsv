@@ -1,0 +1,57 @@
+company	measure	found	first_period	period_example	first_posted	first_posted_uuid
+Anthropic	any3	8	2026 Q1	342832c2-08e4-49cf-99d3-8c0a79549a6c	2026-04-19T22:09:16-04:00	342832c2-08e4-49cf-99d3-8c0a79549a6c
+Anthropic	all3	5	2026 Q2	9389667a-a5ea-4572-bf77-a71207627990	2026-07-20T12:07:40-04:00	9389667a-a5ea-4572-bf77-a71207627990
+Anthropic	chip	5	2026 Q2	9389667a-a5ea-4572-bf77-a71207627990	2026-07-20T12:07:40-04:00	9389667a-a5ea-4572-bf77-a71207627990
+Anthropic	overwatch	8	2026 Q1	342832c2-08e4-49cf-99d3-8c0a79549a6c	2026-04-19T22:09:16-04:00	342832c2-08e4-49cf-99d3-8c0a79549a6c
+Anthropic	match	5	2026 Q2	9389667a-a5ea-4572-bf77-a71207627990	2026-07-20T12:07:40-04:00	9389667a-a5ea-4572-bf77-a71207627990
+Anthropic	remote	0				
+Anthropic	house_any3	8	2026 Q1	342832c2-08e4-49cf-99d3-8c0a79549a6c	2026-04-19T22:09:16-04:00	342832c2-08e4-49cf-99d3-8c0a79549a6c
+Anthropic	house_all3	3	2026 Q2	9389667a-a5ea-4572-bf77-a71207627990	2026-07-20T12:07:40-04:00	9389667a-a5ea-4572-bf77-a71207627990
+Google	any3	12	2025 Q2	5f5bff4f-0eee-4e29-847a-fbf97637cd00	2025-07-21T07:36:42-04:00	5f5bff4f-0eee-4e29-847a-fbf97637cd00
+Google	all3	0				
+Google	chip	12	2025 Q2	5f5bff4f-0eee-4e29-847a-fbf97637cd00	2025-07-21T07:36:42-04:00	5f5bff4f-0eee-4e29-847a-fbf97637cd00
+Google	overwatch	3	2026 Q1	534610dc-d423-47a6-819e-26409b01ea6c	2026-04-20T15:31:13-04:00	534610dc-d423-47a6-819e-26409b01ea6c
+Google	match	0				
+Google	remote	5	2025 Q3	289972fc-977b-4357-a330-f3589a1cb786	2025-10-20T15:27:11-04:00	289972fc-977b-4357-a330-f3589a1cb786
+Google	house_any3	6	2025 Q2	6e9426dd-f07f-4504-9c0c-369f90ab9f52	2025-07-21T15:17:46-04:00	6e9426dd-f07f-4504-9c0c-369f90ab9f52
+Google	house_all3	0				
+Amazon	any3	1	2026 Q3	f57759bc-7305-428e-83b4-7c4ce6195bbf	2026-10-20T17:24:14-04:00	f57759bc-7305-428e-83b4-7c4ce6195bbf
+Amazon	all3	1	2026 Q3	f57759bc-7305-428e-83b4-7c4ce6195bbf	2026-10-20T17:24:14-04:00	f57759bc-7305-428e-83b4-7c4ce6195bbf
+Amazon	chip	1	2026 Q3	f57759bc-7305-428e-83b4-7c4ce6195bbf	2026-10-20T17:24:14-04:00	f57759bc-7305-428e-83b4-7c4ce6195bbf
+Amazon	overwatch	1	2026 Q3	f57759bc-7305-428e-83b4-7c4ce6195bbf	2026-10-20T17:24:14-04:00	f57759bc-7305-428e-83b4-7c4ce6195bbf
+Amazon	match	1	2026 Q3	f57759bc-7305-428e-83b4-7c4ce6195bbf	2026-10-20T17:24:14-04:00	f57759bc-7305-428e-83b4-7c4ce6195bbf
+Amazon	remote	1	2026 Q3	f57759bc-7305-428e-83b4-7c4ce6195bbf	2026-10-20T17:24:14-04:00	f57759bc-7305-428e-83b4-7c4ce6195bbf
+Amazon	house_any3	1	2026 Q3	f57759bc-7305-428e-83b4-7c4ce6195bbf	2026-10-20T17:24:14-04:00	f57759bc-7305-428e-83b4-7c4ce6195bbf
+Amazon	house_all3	1	2026 Q3	f57759bc-7305-428e-83b4-7c4ce6195bbf	2026-10-20T17:24:14-04:00	f57759bc-7305-428e-83b4-7c4ce6195bbf
+Microsoft	any3	2	2026 Q2	578a34cb-03e6-4e96-8c52-7229f13f0016	2026-07-20T09:19:37-04:00	578a34cb-03e6-4e96-8c52-7229f13f0016
+Microsoft	all3	0				
+Microsoft	chip	0				
+Microsoft	overwatch	0				
+Microsoft	match	2	2026 Q2	578a34cb-03e6-4e96-8c52-7229f13f0016	2026-07-20T09:19:37-04:00	578a34cb-03e6-4e96-8c52-7229f13f0016
+Microsoft	remote	0				
+Microsoft	house_any3	2	2026 Q2	578a34cb-03e6-4e96-8c52-7229f13f0016	2026-07-20T09:19:37-04:00	578a34cb-03e6-4e96-8c52-7229f13f0016
+Microsoft	house_all3	0				
+Meta	any3	0				
+Meta	all3	0				
+Meta	chip	0				
+Meta	overwatch	0				
+Meta	match	0				
+Meta	remote	0				
+Meta	house_any3	0				
+Meta	house_all3	0				
+OpenAI	any3	0				
+OpenAI	all3	0				
+OpenAI	chip	0				
+OpenAI	overwatch	0				
+OpenAI	match	0				
+OpenAI	remote	0				
+OpenAI	house_any3	0				
+OpenAI	house_all3	0				
+Scale AI	any3	0				
+Scale AI	all3	0				
+Scale AI	chip	0				
+Scale AI	overwatch	0				
+Scale AI	match	0				
+Scale AI	remote	0				
+Scale AI	house_any3	0				
+Scale AI	house_all3	0				

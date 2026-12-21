@@ -1,0 +1,753 @@
+filing_uuid	status	version_event	comparison_to_previous	verdict	finding	decision
+0031ba6c-81de-421e-b91b-c64b2b974cc5	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+006eec38-47e5-4902-b739-894977f8dcfc	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+00ae8beb-3dc8-400a-a94f-be7b94ffda1b	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+014a68ed-d419-4718-b358-f3da811bf0ac	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+01e2808e-3bfa-4235-807a-ea0ae7eb1c10	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+01f31fca-dc0f-4c2c-a3a6-cc29a47212e1	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+025d1686-8fe3-4279-acd8-f2b32ff85f1b	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+03200b20-9439-4be3-8c77-3605778f47f4	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+038ace8c-a981-4a85-91b2-a1bc556ab8dd	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+03f54319-1364-43f3-b3b2-60d6d1a0f1e6	superseded	first saved report		ok	Form identity, period, filing type and issues agree.	Retain the earlier version for comparison only.
+040ff236-5982-4729-b7e4-a712c03ad74f	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+04997d3a-44c2-4553-ac05-6792b6ff342e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+049ae75f-8e37-4de2-8d0b-0010cef2fc17	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+04a1d859-c054-4fb4-969a-ded2d5561188	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+04bd048b-2daf-4a83-837e-e8bc7c83752b	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+04da1401-d6f5-47de-a241-b2598bf85cf7	current	first saved report		qualification	The client names differ between the print and the API. The order of the issues differs.	Keep both labels. The Senate IDs, period and signature time agree. Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+0559f07a-5a94-4412-ae7b-05c01d48179c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+056ba8b4-4a73-48af-8dab-5d230acc3bd2	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+0589a986-5e79-4067-96c8-1a64891fe57f	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+05bc3408-ac5c-416a-84a7-87d49fbb0545	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+05cc0b3d-8186-44d1-9246-96f0cae78c35	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+0648546c-70bb-43f9-bc0b-75fd4f4d7f91	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+0676fd59-1d30-4323-aad2-83e03d2ff407	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+0727bd1b-a572-4955-adc6-b35a1133bf09	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+08837d92-519d-4607-b01a-9186702f755c	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+08899aa3-37d6-4111-9474-cf576203a9ae	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+08e6a0ff-aa73-490e-8258-9b893012a8e4	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+09a05db6-a3f0-4310-b32d-bfbb62156c25	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+09c614b0-1c0a-454e-a601-a35ebf1d2628	superseded	first saved report		ok	Form identity, period, filing type and issues agree.	Retain the earlier version for comparison only.
+09d0693a-18c8-47bd-a5c0-4f37738e13fc	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+0a1dce63-5b6f-44d2-91fd-e638906c0d3f	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+0a78aae0-381e-48b4-b987-58e2d64da508	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+0ad58556-9497-4476-8c91-175267c1cc84	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+0b2e93b7-29fe-4838-9b65-4271f2c866b2	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+0b8ceb3c-3b98-40ff-9f15-517809400f40	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+0ba6005f-d997-46af-a8b2-172d76970b14	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+0bc9d5cf-72dd-4b5a-a252-d6401aff48dc	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+0be8d8b8-e686-4829-aa8a-477803c232d2	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+0c02bfae-fbda-4455-965b-7c0733b643ca	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+0d73882a-6011-4023-b883-de10d904e6e9	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+0f1cfb5d-663f-4af2-b8d1-45e8d66eb2ac	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+0f9a84fa-3a96-421f-b280-f2c635c07e0c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+0fc07fd8-b0d6-4af4-bd6a-da6e42de104e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+10119e1b-77e7-4537-ab88-f4ecb8439048	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+102b402a-79e2-45e6-80c8-3f8ef0a3a44b	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+1066dcce-34fe-4d92-87dd-839be0ceb287	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+10bdc3d7-fc05-403c-8969-d54cc60cf493	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+10c06dee-f551-46ae-9601-758c571c6d7c	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+10c1836a-b5af-4416-aeca-401d9fe989ef	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+117d4e92-b3ca-460a-b009-d12a113e07b6	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+1281e273-1138-4c3c-8621-ecb6a5cb181e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+130fded8-ca5a-4fed-86b9-73669bfd40e4	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+13266d74-f6ec-4d8c-b1b2-04545fced4cf	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+1411a203-c7a0-4255-99ed-eb7cd2e10ba4	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+14144893-476c-4d63-b273-671a353973f2	current	amendment	identical	ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+145db9b7-f17b-430a-bb8b-c0ae45d55c8c	superseded	amendment	identical	ok	Form identity, period, filing type and issues agree.	Retain the earlier version for comparison only.
+1489b8ba-a657-46c3-91f4-ad9ae8b10d3d	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+14b45126-3246-4c66-bfa7-92f63bf75887	current	first saved report		qualification	Line 11 is checked and Line 16 is blank.	Keep the blank sheet. It contributes no issue text. Use as the latest saved report for this period.
+14f03996-3644-4334-89b2-5eb1250a2be8	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+153010e4-7f0b-4a16-8b15-5b0c3f1a9b9a	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+15393ff5-59c0-4fd0-956a-da9e30715af4	current	first saved report		qualification	Line 11 is checked and Line 16 is blank.	Keep the blank sheet. It contributes no issue text. Use as the latest saved report for this period.
+15a633a6-6b49-40a3-b7f0-abb16e16d976	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+161e1f1e-fc10-41ad-8635-b5a38d7394e1	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+162dbf13-77cd-445c-bf3b-ca6e4a73a135	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+1643d159-7d88-4054-9411-bac151815127	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+168ccbfa-9a58-4bb2-9471-0e38dc6f5cd7	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+170f00d6-6e60-4d42-bac6-86e2aa4a89d9	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+1743222d-786e-4970-a4a5-aabb85853cc3	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+174cd0fb-cca8-4d90-8a8d-bad5cf1cb46b	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+1769c7ac-1c9d-4430-8660-8f473bd390f3	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+17779cea-aee1-47c4-8124-eea899bcd802	superseded	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Retain the earlier version for comparison only.
+17ec5286-a2e8-428c-82a8-bab409b95736	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+1887f9ba-ce03-4264-8b81-8d9c2b1a8eb6	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+18b2326c-bfbb-4ca5-9ff4-bc72780d0e56	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+18d55101-4ff4-4b9c-8baf-e8f65aa5eab7	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+1931ae85-b9ac-4300-a80a-f8879982563b	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+198dc3fb-000d-4305-99aa-9d53c7f984b6	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+19b2d9ce-3a3c-4892-823a-d38a680c48a7	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+1a516b65-3c0f-4872-a05f-672a5c3dd8c6	current	first saved report		qualification	Line 11 is checked and Line 16 is blank.	Keep the blank sheet. It contributes no issue text. Use as the latest saved report for this period.
+1ac695c4-ec5b-4dad-9d35-0d33cb1c95df	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+1aeeeb42-9c5e-4974-8ade-3fe4fb3f531c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+1b0e9132-3ba8-489c-9c88-81bdd8737921	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+1b13df3e-8e63-4c7e-a218-8334d5e4225c	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+1b834c7f-29e3-48e6-80b9-f87fe6ca6a40	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+1b92c644-fa40-4498-b982-8944c61b24d5	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+1b970e17-e10c-47d4-b6ab-a92d5e51db10	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+1d49ce7b-d5b3-49d5-b741-2a044e864c7d	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+1d85a8ff-d088-402a-8787-ed8f4a8e5f19	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+1e368027-a83f-4325-8ec8-17ddbb914511	current	first saved report		qualification	Line 11 is checked and Line 16 is blank.	Keep the blank sheet. It contributes no issue text. Use as the latest saved report for this period.
+1e8368c7-b06c-4d93-843e-2f2be8211914	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+1ef5e53f-54db-4861-a0f6-3dcf0c51ab0a	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+1f0afe96-5bff-43a1-974f-0fa8fd628e9e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+1f2043c5-8bbd-48d8-9da5-6700cc968d2e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+1f79f12e-3b8a-49ab-af0b-b5953466bbf2	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+1fc93141-c0f8-4174-98dd-850afbed1b12	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+21102e1e-8b4d-42c1-ba55-ff3e7088398f	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+21b26c32-3f65-461d-8a42-c5fdf72bfeb8	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+21e22231-f25e-4f21-ad63-122cff0190b0	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+230d7baf-9995-4099-921b-e75672d18b8c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+23f00601-21d2-4b32-bdee-8abd31210819	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+24dd6623-c53a-4e3b-8ec8-d8749e16a3b9	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+24f320ee-f586-4618-8bc0-35d1c7b6f181	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+25432e67-591b-4e9f-85ae-4437532f7e7e	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+25a30092-8dad-4357-9559-429d2ce15cf2	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+2638d832-1bbb-4c91-a318-acb27554f133	superseded	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Retain the earlier version for comparison only.
+2656b465-1173-413e-bd07-7ad8b9a9c715	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+26b66184-467c-4a34-9110-f94aada0bb1c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+271de625-95f0-4233-9658-b1cafa4e75a5	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+2796fa63-8416-4e28-ab64-a242a084b2a3	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+2797e93c-4d13-4570-aee7-d61488b3023e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+282f4e25-7b21-4813-9573-ec5f70e4b880	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+2837e978-4559-4d8f-8ec6-b5960468568f	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+286af20c-b842-423a-84ec-f9712051587b	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+287bf5ca-ea7b-4745-bf18-0a5bd16b4ed9	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+289972fc-977b-4357-a330-f3589a1cb786	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+2925a998-a6c7-4249-a0cf-a224a9305e03	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+2a202209-0cd4-4eeb-a5f9-ae868337eac1	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+2a4161fb-9741-46d3-a370-89f90b07f31c	current	first saved report		qualification	The registrant names differ between the print and the API. Line 11 is checked and Line 16 is blank.	Keep both labels. The Senate IDs, period and signature time agree. Keep the blank sheet. It contributes no issue text. Use as the latest saved report for this period.
+2a70e49f-4d6b-4dbf-9446-4f129a452f9f	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+2a9ea1da-25a9-4ee6-ac9d-af5b599dc335	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+2aa6c170-9ab1-49b6-a7ff-93abf9e3f330	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+2af89927-4a25-4f9b-86d4-d63de40bb85c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+2be0da5e-0104-4f01-af96-252c922bb643	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+2c39e2b1-bf1a-4eee-9b27-d2d5ecae7471	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+2cc797fa-e091-4272-96a3-bc0f11dc1c3e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+2cfa18ec-ce9e-4ffc-9523-a9557314a324	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+2cfc1136-0a0e-44f9-807e-ed4493ae626e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+2d012741-1beb-4281-8ac5-be68c3edf5ab	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+2d20cbe2-cf1e-4e76-9b40-b63d86a378bb	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+2d3dcc12-ad8c-49b8-9f05-94db814195c1	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+2e1f6a15-b924-43ac-a3b6-80dec84eafb4	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+2e46fe97-415b-4fda-86b8-5419b0265f7b	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+2ed0165a-eb8c-4be8-9cc8-99dcc6879a55	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+2f892bfb-fac6-4b65-a0dc-bffbb011bd96	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+3021d048-40e2-4dd5-9ed9-1e44b7b1219b	superseded	first saved report		ok	Form identity, period, filing type and issues agree.	Retain the earlier version for comparison only.
+305f131b-97cc-4479-8e22-15647570a147	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+30d3f980-b55a-46f4-bc9c-fe80a9054b54	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+30e21189-1af6-4398-a43d-84b85cf457d9	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+30e96546-a5d5-459b-ae08-9b3efffca45b	superseded	first saved report		ok	Form identity, period, filing type and issues agree.	Retain the earlier version for comparison only.
+3118d87f-23fc-4d7a-a0ea-4d5eca218088	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+31517af0-8301-4565-a235-ff5bacb63a21	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+3152db0a-5a23-4445-88f5-ca18e2b525eb	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+3153f7f7-0225-4eb2-999f-d2990c405927	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+32e846b6-e26e-43b4-8fbe-7e854f18de13	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+332171bf-e594-40c1-a772-8e213ad8eed1	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+336a77e7-922a-4f73-a052-b55c79e07251	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+33bcfa66-79ed-49b3-b454-c19caebf0612	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+33e14adb-73b7-4416-adab-6048bf254af7	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+342832c2-08e4-49cf-99d3-8c0a79549a6c	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+3443474d-d891-4b24-89ea-8af33e2ee57e	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+34c085cc-0855-4350-828f-b588fd3f002e	current	amendment	identical	ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+353cb880-7e1c-4ac5-84ea-4c98534c0be5	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+35666d45-ddcb-4b00-8939-57527b26c059	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+3667faf8-edf5-49a2-afb0-5c027b3834b4	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+36ed2759-815a-4d44-8834-a5e2c48a80c7	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+36ffd991-83c9-437e-b1f2-3d59ff0df58d	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+3724450f-89dc-4587-a4de-14ade7a5b229	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+378289e4-3b7b-47ff-827c-41c147dfa670	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+3804b860-2bf8-413c-84b7-795db76608e2	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+38a11338-72a4-49d6-ba17-082fd72af634	current	first saved report		qualification	Line 11 is checked and Line 16 is blank.	Keep the blank sheet. It contributes no issue text. Use as the latest saved report for this period.
+38aab9ec-4c60-42a8-a44c-69f20c65b0b4	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+38e8fe6a-b73f-48ec-9884-b68702592526	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+38f945a0-3beb-4d35-b386-399c1c0aeca2	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+38fb0703-9f2c-4b98-bce7-ba13637e3605	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+392e24fa-3ebe-4a7d-94fb-951ea8a2fb17	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+398ea05d-8027-49d7-910d-a7d2ae768250	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+398f753d-72fb-4dee-8c2b-eadc2f48ea7c	current	amendment	identical	qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+3a166844-f13a-4c05-8b29-150c75e660f7	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+3a9370ec-91fd-44ca-b08e-1cb4cefcff9d	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+3aaf966d-dc2f-4c60-9d69-d753d8cf1d82	current	first saved report		qualification	Line 11 is checked and Line 16 is blank.	Keep the blank sheet. It contributes no issue text. Use as the latest saved report for this period.
+3b53980f-bada-4f50-8f05-47630767aaff	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+3b828df3-1b40-4bb7-beb0-eb827eca3bcd	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+3cdec2be-afff-483d-b04a-597fe681c1b3	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+3ceec69f-bcf2-4451-98ad-6fe84e456055	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+3d769820-fda9-4529-92cd-28cf1833a896	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+3e16679b-65e8-402a-8d24-275adaae5dba	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+3e3eee92-0016-4269-8119-80d039cbd946	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+3ece9511-d1db-43ad-bd16-5456787dcc81	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+3eee2735-f17f-4c69-9fdd-fcc7f0215b31	current	amendment without earlier return		qualification	The earliest saved version is an amendment.	Limit the comparison to the versions returned by the searches. Use as the latest saved report for this period.
+3f1c1812-8d7a-43f2-9b22-c2454de9336f	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+4011124b-c347-4454-ac72-55de6488e50c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+401ebb96-4f9d-40cc-ad59-bbf73430cc10	current	first saved report		qualification	Line 11 is checked and Line 16 is blank.	Keep the blank sheet. It contributes no issue text. Use as the latest saved report for this period.
+40229a4f-ba7a-43b6-9143-0ce058f0ab2a	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+40632f71-3a0b-4da9-830e-8f7893142189	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+40c29a5f-5b6d-49fb-a4b4-a84736f2b1a8	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+40e8d3fa-b10a-4db3-b95f-ebf1323599fc	superseded	first saved report		ok	Form identity, period, filing type and issues agree.	Retain the earlier version for comparison only.
+41ad63ff-b30e-4a65-9c42-55439836258a	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+420c9fff-9682-4426-b9ab-265896a4e654	superseded	first saved report		ok	Form identity, period, filing type and issues agree.	Retain the earlier version for comparison only.
+42947206-aa34-49ea-aed6-7534a97dd625	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+42f1944a-0af8-474f-87ea-75d989c2a079	current	first saved report		qualification	Line 11 is checked and Line 16 is blank.	Keep the blank sheet. It contributes no issue text. Use as the latest saved report for this period.
+43151e20-3759-4ecb-9d01-9ff1102f40ac	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+435c3b66-74a7-4c0c-8066-05204517b0a9	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+436e12a5-c3b8-4499-a0b8-8e00d8d1c31e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+4458feda-795e-415e-b30f-e4d8c5112be4	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+44614ffe-4fc8-4535-ba94-d82748fbfe59	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+450077dd-20e8-4a74-9291-b70818250409	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+451f1c8a-578c-4ba6-a419-548311b544a4	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+454ab303-ec4c-4e85-b027-2c747e5c6886	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+460f35df-5561-4723-a812-c11800471fce	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+464a846c-8fe9-485c-baec-82be34efdb0a	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+467c7696-9ac3-4f8f-9e50-895c712ea991	current	first saved report		qualification	Line 11 is checked and Line 16 is blank.	Keep the blank sheet. It contributes no issue text. Use as the latest saved report for this period.
+46ba960b-dd6b-40d5-a792-d996c941f2fd	current	amendment	identical	ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+47be6b6e-6950-4517-9ea5-8e21b37f19a0	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+47e15bd1-acc6-4220-bb24-3b3c384238ca	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+48742cae-2e82-4e93-a272-4d79266bc810	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+488aeeec-9098-49c7-a5ea-462cb92fadaf	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+48e7f48c-068a-44a5-a7f3-38082afd594b	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+49c1260f-f13d-4c45-ae8c-7cb08f98e212	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+49da1648-f45a-4fb0-8cb1-89db11227b2b	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+4ac0f059-13db-47c5-9223-f037acee63f1	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+4adfdda9-052c-4b68-8650-1b58250511b0	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+4af674e2-9651-4645-8004-6963d7ebad1a	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+4cba537b-241e-40f9-b3a4-fb472d345779	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+4d8b0609-b765-4a92-8462-797e5328204a	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+4dfa5485-f894-4963-8dfc-9a8a96755648	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+4e008fc2-f8bd-40af-97f9-af17f752f7dc	current	first saved report		qualification	Line 11 is checked and Line 16 is blank.	Keep the blank sheet. It contributes no issue text. Use as the latest saved report for this period.
+4e6f2d55-b300-450f-bba8-e7474fdb39b0	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+4eb6b367-1fb0-499b-931e-64ed0c6f7f82	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+4ebe1bae-e70b-4df7-83d1-bd39890b565c	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+4edd9163-016f-47a7-9df1-c06043654b04	superseded	amendment	identical	ok	Form identity, period, filing type and issues agree.	Retain the earlier version for comparison only.
+4eefe1b4-0328-43b1-9d47-210ca9e7bcf2	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+4f11377c-8913-4514-a10b-01b034a3f80d	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+4f65477c-e875-40d6-a3ee-cfdcd59e7953	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+4fc98122-2437-44c5-844f-1744af383eab	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+50158dff-e680-46ee-a1a9-a35edb78fe3d	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+5016be3f-442a-4c81-8c9c-ff656bd05894	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+509752ec-d1ed-4289-8f9d-f76c444a53f1	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+50b34183-dbc1-4d71-ab8b-6847344c5d3c	current	first saved report		qualification	Line 11 is checked and Line 16 is blank.	Keep the blank sheet. It contributes no issue text. Use as the latest saved report for this period.
+5134c182-7a89-41db-805e-afe6f927adbd	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+5194af1a-36a3-4f0b-a79f-88e880702abc	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+51d6db41-974b-4aa5-ad91-37a18981947f	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+523faab9-42e2-4709-9a6f-49fc65164ec8	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+52638f7c-7548-46be-9101-1eac1423bb7f	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+52a79b31-d95c-4f61-b342-c594e4486dd6	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+534610dc-d423-47a6-819e-26409b01ea6c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+53c96e3d-6604-4e42-91bb-12f51686106c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+53fa5fc9-93ef-46c0-8abb-8f8d8a94f928	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+545a7a76-cf20-4394-8223-fa370b6380cf	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+549ee9c9-bce4-446e-bfbe-7eaefa00ed13	superseded	first saved report		ok	Form identity, period, filing type and issues agree.	Retain the earlier version for comparison only.
+54ea4ac1-4490-49d7-b0c7-37c058a811e0	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+55036595-4efb-45ac-a5b2-51bf398b9009	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+5531510f-d27c-44c7-ad8e-c418146a057b	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+556a0a35-f2da-4eb3-8066-00e351955073	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+55b21574-8e87-44af-b487-e1c5b57077c9	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+55efca8d-9847-4686-8bff-ad83712cd49c	current	amendment	identical	ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+560358c9-ebbb-4fa6-886b-3d001feaebe8	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+563799c6-d002-4fce-991a-2a29c823535d	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+56b82c08-364f-4bf0-b273-0fb756238b34	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+573f2b81-c10c-437d-a7b9-c11db1eee1bd	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+578a34cb-03e6-4e96-8c52-7229f13f0016	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+5791e34b-3df1-4912-bc87-e47f7dae46b9	current	amendment	identical	ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+57df9f0e-178a-416b-a442-6e48ab74f62f	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+580b8a40-1329-4809-af8b-95cb56311da3	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+58eaf68d-4b46-411c-b1d8-40d781a8d634	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+59caea22-8fd8-4db3-8379-92b6e2bd2e73	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+5a35fb33-2aa6-43be-a5d4-f813cf086c11	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+5aa6f58b-07ba-4a80-bc16-bab6f8fa6f8f	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+5ab101f4-b53b-40aa-a58a-97d026628408	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+5af18744-f8a3-4a64-bd8b-a6d0cbd2edc2	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+5b29371f-252a-4d72-a320-631a5e1e8bd5	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+5bff38a9-0656-42de-a27e-7958ec1f5005	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+5c9e195f-d7d1-4ce3-9d09-e5a919773586	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+5ca35724-9d58-4cb7-9808-e8055e7ad56e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+5cfa3101-72f4-4cd0-ac47-9518efa68e66	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+5d569db2-6242-44d0-940e-1f112a3a8874	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+5d6f30f6-ebc8-4074-b514-412626280494	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+5e2ab294-980c-4a6d-918e-bc4064b6f8ab	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+5e4102f8-825b-4512-b8c1-486b1c6cc142	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+5e4e51d7-5ab6-421c-96b1-cbd8afc321aa	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+5e65494e-5321-48c7-98eb-ed4901930c0d	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+5eab7e19-4351-4011-aabb-8d5edb237e22	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+5f0f79ab-c479-4802-85dd-660d405a35ad	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+5f5bff4f-0eee-4e29-847a-fbf97637cd00	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+5fb4be0a-615f-43fe-8502-f43dfdf6ecf7	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+5fc35a68-22d6-477d-ac22-3c64449a0c29	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+5fff5235-f4d1-4296-bca8-1d1c78567a8d	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+60470075-65fc-4e54-a5b1-dbfd9a94d2fa	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+605e66cd-4b5a-4417-81ce-1d648fdd54a2	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+608fc08d-170a-4f8f-bd18-94329eac4417	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+613971ad-dc9a-4209-adaf-342b5a1f889e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+61427fd0-15c7-47dc-b040-d2afb8513c5b	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+61760c0d-5de8-43b5-bc49-a7feb75b0349	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+62079cf1-23ea-4988-918e-c690b0f61217	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+62bbfd9c-2498-4545-9f0f-f5bfc06732f5	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+62cac228-b504-4184-94fd-bffbb3e0cb0e	current	amendment	identical	ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+6350df50-7f51-44ef-98ee-f6a2cabd9e26	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+64017c56-028d-489d-91df-9326dc7d0d6d	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+643be163-d046-484b-8595-019f915490e8	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+64613a82-fb6f-4cf6-b8e7-da3bd03a24c9	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+64add7f8-d451-41c3-9b10-4e48f9a95311	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+64f301f4-32d8-4066-8567-c9967ec6c02c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+6550e31d-3c65-48ca-a324-587e494cd273	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+65a8514a-c96a-47fd-ae3c-0759cb909052	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+6610cf33-9790-45c3-9034-0443c173cf77	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+661b18ad-fef3-4976-abcc-0982602dd4d8	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+66e8aa28-f1ea-4233-a85f-31cbdf7195f1	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+66f5fbd0-55df-4b2f-8d47-065a9e98fe78	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+672bdf90-62f6-48cb-ae79-2f4555d319ab	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+68344856-c86f-4b76-89a3-4990bfaea288	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+68603067-9641-4964-b227-482fb272869a	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+686f1d2e-36fd-4393-aaeb-65eb9816987c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+68742d08-cd99-4fee-acf5-bbe27920c15f	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+68ceca3f-c3f6-4bc3-982e-7513fc5e0787	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+68fa431b-da41-4aa9-b207-305aea396c48	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+6a179232-9da4-49ff-8aeb-57ed308964a7	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+6a3c1189-5a9a-4df1-99fe-87dff69d022b	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+6a7e2481-4b15-4b69-9383-f0428d10e78f	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+6a7f2828-2b32-40da-874b-a9a49fed51dd	current	amendment	identical	ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+6ab1aea4-ad7f-40f4-a99d-58fe5f59a50b	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+6af6dcc6-6131-4a34-9415-3433ee4daf4f	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+6b21d0ab-3e9b-4f2a-b86b-164ec4b5dd3f	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+6b66df89-98f9-4c32-9547-c833a1246308	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+6b882935-a140-4106-bfbf-27edeeb5b895	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+6c1e7be5-4d36-446e-b041-7c9f1aeb13f5	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+6c4a1fff-30ba-4089-a165-42109baab848	current	amendment	identical	qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+6d14a4ac-4644-429e-a02c-bd66bbf7bf08	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+6d390c96-2596-4d88-9e8d-80eb2141ed34	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+6d621fb7-8b65-4d7c-afcd-43c49117633c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+6d7fefd4-747a-4e9c-a51a-8a1caae08c1e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+6deea4d2-e191-49b0-b197-86dce2d5bd0a	current	amendment without earlier return		qualification	The earliest saved version is an amendment.	Limit the comparison to the versions returned by the searches. Use as the latest saved report for this period.
+6dff6279-4b44-49dc-be23-e312d37faa7f	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+6e085f4c-28fb-422b-b9db-13a32d5e903a	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+6e3a33c9-01f9-4559-a483-d071a4bd2972	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+6e9426dd-f07f-4504-9c0c-369f90ab9f52	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+6edb8ebd-b2b8-47e3-ab22-57a1759b2982	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+6f04f5b4-9269-4aea-80d3-c18abb4f555d	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+6f21bfd3-2111-4f29-a223-c92098fa16f2	superseded	first saved report		ok	Form identity, period, filing type and issues agree.	Retain the earlier version for comparison only.
+6f2e19e5-9eac-4265-b5dd-25d37b65aa30	current	first saved report		qualification	The client names differ between the print and the API. The order of the issues differs.	Keep both labels. The Senate IDs, period and signature time agree. Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+6fdae63a-6a19-4c9e-ace7-2eb1e307b874	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+717e5d8c-4c2b-4a61-adf5-6b032066c159	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+71867c62-8bc4-497d-a0c2-2c3ee24a6c75	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+7211b335-adce-48a6-9fea-658cdfe3df49	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+7259e597-3d0d-4edb-9886-fb7a71d01093	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+7271bccb-fc83-4579-81ca-4c5d11933910	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+7300f3b6-1047-404f-ac92-350e41774db7	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+7302393a-c1fc-43e0-985a-4761c04645c5	superseded	first saved report		ok	Form identity, period, filing type and issues agree.	Retain the earlier version for comparison only.
+7303326b-b0ce-422f-9c5f-4aae472d8f2a	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+73a0f070-de33-4761-8606-90babd8f9e4a	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+73a18955-dfbc-4b3e-b151-34d82e321a1c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+73a54927-d02b-4a12-9e12-5fb9decdf240	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+7492b3ef-ea63-4908-8589-0061c364f121	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+74da491b-7dfb-489e-92cd-708613e10815	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+7510ec08-d770-4cd7-8516-55b40d4d304f	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+751c8b56-72db-4b08-8165-4ca4d4fdca72	current	amendment	changed	ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+758fb718-a96e-407f-b6d3-a643b7c0f952	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+75cdcfac-802b-4729-9878-ce6c638503a0	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+764c6eb7-7a39-4f4c-ab48-d78b83bea5ed	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+769cd6f2-89e9-42d7-ae56-a082f583fb2e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+772a51dd-7d35-42a4-80db-0f1e578cd678	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+7745fbd3-8e79-41e1-9d09-7e8cc1e8aa3c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+778eaf24-0128-4fd1-8d1a-636dc2e16c75	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+77c2b014-bdf8-40c8-a5b4-3bd3338ad4e3	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+7818dbe2-e3b2-41c7-83b5-8741dc7ab3ea	current	first saved report		qualification	Line 11 is checked and Line 16 is blank.	Keep the blank sheet. It contributes no issue text. Use as the latest saved report for this period.
+7843103e-0ddb-4bc3-8583-66d5aa99d926	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+7886bc80-5e4c-4c13-be0b-f04f0f9f0fec	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+788e23b6-fda9-4c0e-8ee4-efb55111bbfd	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+78a08b9a-d7a0-4cfc-9638-0a9338bf0c4f	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+7945b0c4-ec95-4dda-8bc5-57a8230d2621	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+796a01a0-2f10-4cf9-b2aa-023dfc3c32e8	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+79b7ca21-fc5b-4dc6-ac8e-1ba15ebfd9cf	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+79bbbebb-b8c9-4331-b229-9a1e7e6d02d7	superseded	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Retain the earlier version for comparison only.
+79ce9b87-1ee1-47a1-8977-2bff57b7b46d	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+7a03e727-0a11-4937-9a07-b18bb3058687	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+7ae59c3a-c80e-41ff-a147-135925fe3f55	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+7b06ef34-b68a-4e0b-beb2-baf258659e44	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+7b077098-cf19-45e1-a46c-f609c31f41de	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+7b1bbdbe-e74f-401e-b5d2-9b26d81bf562	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+7b5bc578-9fa1-4190-bf2d-0c25a3c1dedb	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+7c921e66-2c9a-4838-afc6-82fc4633c673	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+7cb40d72-7a0c-44b6-ac62-ca8e81ee60e1	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+7d0af0e8-eba3-4c5b-8ca8-5668aa454325	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+7d16065c-e4c6-465e-8b1b-1dc1e0bd3105	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+7d421afd-2a76-4bfa-a971-44b99dd6fa65	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+7d7c433d-ca84-4b3b-b05d-7130e1b329ae	current	first saved report		qualification	The client names differ between the print and the API. The order of the issues differs.	Keep both labels. The Senate IDs, period and signature time agree. Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+7db31b25-d4bb-4e2e-9f37-2150dcc1f239	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+7dc3d0ce-1b23-4021-83b2-588f8f6eb068	superseded	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Retain the earlier version for comparison only.
+7e586cbc-dcda-4a85-8e9e-091adf857458	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+7eb19354-9ed1-4cda-895f-34718a04d425	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+7f7435b4-526f-4004-99d2-83d9becd5186	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+8017a158-51ec-497d-bb0f-ff4db3ec62f4	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+80f216ee-3176-40d0-81fa-eac023fcacac	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+810b5ac0-4637-4e8e-93b6-e106ec59512a	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+812e5787-90df-48ef-a801-500468d63047	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+815b35a7-7156-4249-8184-eed922be976a	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+81e6f7a8-2f6b-49c4-a04f-f39bff79adcc	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+81e83fa3-9a11-4cbd-be37-3032cb4696f4	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+8212db1e-3511-4b8d-b829-5e71d27d3c72	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+825f1daf-5fc2-4293-abed-2e9001765741	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+8261b275-d7c0-45f4-bd9d-f80412ae6775	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+8290a5ac-bf25-452c-826e-6c82ee6ee8c7	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+82b49638-47ba-4797-8247-c55dfe440067	superseded	first saved report		ok	Form identity, period, filing type and issues agree.	Retain the earlier version for comparison only.
+82c6a922-fe9d-417c-ad00-4d76ac316b5c	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+82dffc72-d655-4b79-a5d1-8ce96fc69be9	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+835e0f4d-7007-4e79-ba68-321124bc2882	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+836b6724-174c-42e2-810c-91a3891b2d8d	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+83fddf92-01f1-4481-b4f8-1fefeb5d971e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+841b7906-3d61-4634-bd0e-7dd5729f8f09	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+85c6c9dc-0166-4b34-b8b0-b26a0fbb7c6d	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+86199843-d0db-4cf3-862a-4a9a07dcc812	current	first saved report		qualification	Line 11 is checked and Line 16 is blank.	Keep the blank sheet. It contributes no issue text. Use as the latest saved report for this period.
+86c084da-ff0e-436a-a541-f3298b88df73	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+86c5707c-e910-46cb-901a-2d22e7771b29	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+87091492-cd9c-458b-9e8e-99919f737998	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+875bcd7e-752b-423e-bf49-240efdd544fa	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+887c16e0-6615-4fc0-9e4b-13ef1e33a0d2	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+88b6813e-cd7f-4942-b2db-5329561091a3	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+88d9d207-6e7f-4eed-9819-cc2320795cbe	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+892eb051-71a5-43f9-a5db-2517b71943c4	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+899c06eb-5398-40a3-998d-4980b2e554b3	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+89ccc248-47a0-4290-a726-8131ccb2ec15	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+8a017c91-63e5-44c0-958a-3ddb6f7974dc	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+8a2c1cbf-3e72-4359-963e-2148871088df	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+8aaebf1d-4ad9-4686-93d0-48be80d7f93f	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+8adbd719-37a2-44bd-91fb-c3761ef8157f	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+8b01e248-2ae9-47cb-87c8-e1978c5f69ab	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+8b355d78-23f9-4b3a-855f-303fff989233	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+8b69f12d-1c23-4c4b-b93d-fb42b05d1720	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+8bd47079-9991-44ee-b28c-aba29aa43292	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+8c9edcba-dc14-4fc4-b70c-33b66a57f526	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+8ca0fa5e-c5ac-461c-8d20-f64952d86f24	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+8cf49c24-1acd-446f-a124-ed376105dac6	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+8d939d9e-2663-4290-9d66-1018dbbedf70	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+8db3955e-600c-4e0a-8944-91a7878ae110	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+8dce73c6-f0b3-472d-bd49-1fd94e95206a	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+8e832906-be25-45a1-aaad-d82e2cf02b0b	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+8e8b5f64-4eb2-4897-a7d1-7f91fe3c1e9d	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+8f18f3b8-b5b4-4fc2-b8c9-ba14572c4af5	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+8f89db71-4375-455e-868f-d2b7bc724bc8	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+8fa765f2-dcfb-4741-8fd7-9b0856c5b417	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+8fd00332-8a97-439d-9348-bef9437f524d	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+9030b970-d3ec-45ce-b494-ab27bdc93532	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+904e45d4-244c-470f-ae02-9f32f5be3eff	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+917a904b-8486-4b22-82a1-38f0ff346af8	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+9191015e-fd19-408c-a1ae-7aa4edafbdcf	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+91ab77a7-9cd8-476f-a04d-1652ec3ef93c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+92fe824b-3bce-4e57-bbd0-dbcc424cb9cb	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+935bbe10-fce8-4470-995c-f7ec466d264b	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+9389667a-a5ea-4572-bf77-a71207627990	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+941a14f0-ed04-4369-94ab-57c2507da2b2	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+9491b34c-0d09-4830-ad31-77eac1afe8cf	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+94ed28d3-d272-40ba-994d-34045d92c6da	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+94fe9a7b-831a-4084-a7d0-bf757a011424	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+95af5087-a029-42c7-b2fb-b10f0e4aa459	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+95d8da8c-90af-4e1d-a5b4-a35908fd0b75	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+96671fdb-ac7e-4b50-b372-0eafe57dbe3d	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+96814efe-eeb9-49e1-933b-647b68e9189b	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+9688d7c4-b53c-4294-8d3e-994444b8a79f	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+96cb724c-30bb-4c15-83b3-b1021f7c67b1	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+976180fe-cf46-4011-9052-cf10365f6bfc	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+978e8aaf-6afc-4f2d-bbad-3c60462fc56c	current	first saved report		qualification	The API activity list is empty. Line 11 is unchecked and Line 16 has text.	Use all printed issues. Leave the API indexes empty. Use as the latest saved report for this period.
+97e705c2-c0c9-42c6-af69-e20438359e3e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+981bff7e-8c8e-47ca-be47-be194875c56d	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+98201e78-b489-4a36-bfcd-709d77cc2d50	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+9825aa24-899b-4577-96b1-4c6d27bbf623	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+984c7913-409f-40cd-99bb-943c3037f6ce	current	first saved report		qualification	Line 11 is checked and Line 16 is blank.	Keep the blank sheet. It contributes no issue text. Use as the latest saved report for this period.
+98a16ae4-617d-4f0a-a326-513fdf87c063	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+98c9f24d-000f-4bfc-bbfa-daaea866ca64	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+99476e4d-adce-40bf-90f7-78d7bf82732e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+9b23866b-0c73-4b51-937c-dc9bdd3db1d0	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+9b5b59eb-8140-4699-b8f8-e5658750b5de	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+9bd6b23a-09ec-4281-8aed-c60264d10ed6	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+9cbd18e7-a8c8-40d5-8cac-1f1956a8214e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+9cc722f4-752f-4448-a7a8-39e9cd7c4b99	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+9d01b564-16ec-4427-b43e-38a4f1c83357	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+9d83af86-eb8b-4eb0-b43e-22f1aa9aff25	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+9da42e0b-e11d-4d88-8b21-0568329e3d13	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+9dfadbd8-15e3-4a47-b6a6-c8652f5be39c	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+9e03241e-9eef-413a-bfe6-70e90bc88256	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+9e29211f-636c-4ec9-861d-db7eb6294a9f	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+9e38acf4-31e2-4028-9861-7a2134485aac	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+9e87b82e-81ab-43c2-8bf0-2d11baf802fc	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+9eba5b12-5236-402d-9010-e814404f9044	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+9f0b8d52-9bac-4803-9235-35f4cc52f4cf	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+9f436145-9344-423d-88a9-9724cbbc086a	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+a0cf7d1a-938b-4973-9616-4094ccbb28bd	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+a1bc2bec-7f58-4c35-87fd-d37efa44d10a	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+a1f5c77e-1998-4d5f-9e79-9d1ef76128e5	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+a223bb55-9ffb-4889-80cb-e875f6eca8a3	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+a226436d-4297-4af1-a894-44fbcd293e23	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+a23d864d-a595-48b3-af91-50843bce1a6a	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+a2585cc7-53ef-4d24-9a7e-13f2829d52d1	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+a25d03a1-870f-44a0-a6d5-d7e4a15a4162	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+a2cfd92b-3cc4-4663-a674-b0c724110691	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+a31e3725-2bdf-4ee3-b25a-9bb18334a5f6	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+a37fc3d0-bad5-449b-a9cb-4c53464be069	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+a417c18a-11ed-4a19-93b2-30d787476f31	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+a4185da2-1bf1-4f6e-a76c-33054cbceca9	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+a512de9f-18a6-487c-a578-e1739ecdd3f4	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+a56b463b-e29b-49c4-bcc8-d582b2ba2ab1	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+a5bedc8b-6849-40c3-8195-a6865a846076	current	amendment	identical	ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+a62ee8bb-3dfc-4271-9dac-37af00c0619c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+a6746657-df37-4af3-9024-f57470beed26	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+a7d77136-bc02-416c-b612-e4089439a64e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+a7e95535-1d70-48be-9356-ce5ffe1acfdb	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+a8040c01-31bc-45c9-afb1-7ab54820ae32	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+a8fd4565-2b2a-48c0-9f96-4a5439b6b8c3	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+a9440fbe-49ce-4832-9939-0b828e0659c7	superseded	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Retain the earlier version for comparison only.
+aa052fb7-c948-47ec-a96c-37bea78cfa3a	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+aa1661a0-121e-4456-9fc5-8088ba07e32f	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+aa8ba9d5-0bde-4f0b-aa30-e59922652609	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+aa94e0d6-6198-4057-b487-fa6700ba22eb	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+aaaa933d-0986-4acc-91ce-f65c78326ab6	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+aad929ea-15cb-48e7-8d74-a9a4df15bfc4	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+aadd9e40-333e-4b3f-b3f9-0fece96b3752	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+ab1582f9-42ef-486b-b11f-a4dd9a005702	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+ab7cf154-c5d4-434e-b7cd-9a0d8bd417f7	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+ab82da1c-a84d-4b6e-8a5a-0dd135878c75	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+abadcaa4-ae0d-4090-9328-b6ef83049359	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+abb434bd-62fc-4fdf-a1ec-f1995508fd6e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+abc974e3-a2b3-41a8-aa82-08e2fae4756c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+ac1445fa-397b-4673-bf1d-2eeb90e2404f	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+acaa7a72-bfde-4163-91f9-ea62d7ff47a0	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+ad1f6af8-a866-4e64-aa42-27f7e3cf3a0f	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+ad3bb2ee-1374-49e2-b90c-be6f247cfad8	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+ad611cd0-d2fd-41f2-b77c-ab753244f3b9	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+ae29a41a-f65f-4158-9d48-d668fd35dbe1	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+ae3f81d1-def6-466d-be34-a8e6e8ef7afe	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+ae3f863f-1d26-4a51-9b83-5013aada5069	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+afde2c50-1793-4e83-b7f0-cb7e7b533952	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+affd45ff-7683-4fcc-8aab-62faaa8e08b6	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+b06587b0-6ca4-40ec-9ba8-bf84a1ecd851	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+b0e6f976-3cb6-499d-885e-9ae42150c81e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+b0ebd414-166b-4537-9757-f9f8a0c2d33e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+b14428d5-f4b7-4f4a-9a6c-a33eb33fd98a	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+b1589260-954e-4ec1-a2e2-a576d12b3d2c	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+b213b1bf-673a-4b84-bb5a-2daa26aadbc7	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+b40e7223-4e2a-47bb-8e60-5bad603c69fe	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+b4686b4e-9eaf-4bd9-b9af-8a2167630313	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+b4a7bfb1-4f3c-45d0-9330-acfa4ce83483	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+b696a4cf-0cd6-467f-9227-596e4112b168	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+b6d8e9b7-86ce-4717-8bcb-de8bd59e84c5	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+b73445ed-15e5-42e7-a1e8-aeb224755267	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+b84110db-17c2-4014-a9ef-7d83b241d9d8	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+b8715e7d-7d1d-4e25-9985-5fe2731cc319	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+b9dcc7f4-5c45-46a4-8c28-39fa3e9dfdbf	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+b9fa97ef-809a-4b42-8bf4-c3267103b3c8	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+ba009696-5d9d-4684-8207-4fdb1d8ee9df	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+ba06f625-3641-4523-b6e6-15770861edff	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+ba1c612a-ab19-4d32-9212-b8169ad918a6	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+ba2fc44f-6b7a-42c0-abc8-a833ef824d69	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+baae0f45-0014-4c73-9963-90c90f8393b8	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+bb3f6b04-0173-4272-8f65-eed90444e0df	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+bb40c659-c692-46aa-8105-3b07f861337f	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+bb5ec394-c3a8-46a9-b068-b4692cc953bb	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+bbbbc67f-7337-4f1c-a70c-15240d0f6bcb	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+bc10d750-52e2-4302-8d5c-926d1990a751	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+bc2d4194-bfa2-452a-b5fc-fe4c307d8270	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+bc308178-ff8f-474c-b19a-4cbcbf6477a2	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+bc636952-7b7d-4d19-8530-58cb2765b591	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+bca9651f-b689-4cae-8ed0-24349f6c5595	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+bcbc9e07-2fb3-4e23-8224-bb7d15f5d53f	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+bd2c4096-e185-4ed4-bb73-f94c52107f4f	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+bd3da9a5-81d7-4ab9-beb9-ae6328c80c2b	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+be39ad7b-658a-4741-b7e7-98b1073c7395	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+c0b187c7-618e-4621-a57f-87161e7d0360	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+c0e762ce-e528-4fa1-8afb-e5b6a22e8ba7	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+c118c2f0-2546-43e3-a30c-bd25c27235c1	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+c18357a4-8aaa-4433-b3a2-3df9b7de4dd4	current	first saved report		qualification	Line 11 is checked and Line 16 is blank.	Keep the blank sheet. It contributes no issue text. Use as the latest saved report for this period.
+c1b56fb6-ef7b-4d87-8917-55b00ccbbcaa	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+c1dec91d-34b5-41ad-b342-51e0f7f0abb7	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+c21b70b3-2dc9-4203-aa93-2bc5ede7e060	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+c26f3e35-3c50-425b-9cd3-a717f241fec5	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+c288479b-e839-4971-99b6-b16ea5ac41a2	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+c2cac663-5651-4fc1-b9af-3a84162d337e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+c2f3a77f-fb10-4840-92f8-c3acabc17612	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+c3081329-8dc7-4cc1-a5f4-2d494ebf7389	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+c320cf19-a0a3-4576-9618-bf59eca438a0	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+c38c5eb7-6399-4569-b633-080e6510c8f6	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+c40a8070-bd49-4ee0-8afe-be2c1f778f5d	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+c41c4695-e69a-4bce-8722-e3e6f38afa4e	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+c44af3e2-1ca0-456b-98db-2533d059510b	superseded	first saved report		ok	Form identity, period, filing type and issues agree.	Retain the earlier version for comparison only.
+c49c5c2b-0cf8-4252-a2fc-f9d4b626b0e6	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+c4d7e0ad-6db7-420a-a7a0-fdd3bc0f503f	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+c4f9e85b-6540-486d-b785-1b2eb75794ad	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+c534286e-fd2d-48d2-8822-402354003625	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+c5678ee3-ccc2-4f36-8936-77a65ebb9672	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+c56caace-7bec-410d-a382-9374838d5c4d	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+c6733db4-0079-4046-9e73-2755bb4f4879	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+c673d99a-4331-4702-8118-00118af7001c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+c6822434-3e5e-4318-bc63-5845b2541934	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+c6af9132-f430-4848-969b-54b2d908527d	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+c6d3f33b-e4e2-4e2c-a0e7-a4843e51f342	superseded	first saved report		ok	Form identity, period, filing type and issues agree.	Retain the earlier version for comparison only.
+c7d38357-7543-49c5-a117-6f02167f09ab	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+c7efb58c-e8f1-40f1-bc6c-d5b4be854a6a	current	later ordinary report	identical	qualification	A later filing for the same quarter has Line 9 unchecked.	Retain both filings and distinguish the later filing from an amendment. Use as the latest saved report for this period.
+c845ccfd-cb9f-45d5-82c7-7ef1bdd71188	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+c88a6482-0b2f-4b11-a308-fb7b6ee31cfd	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+c8c8ac89-f53b-400e-a28a-2f2effcc63a1	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+c8dfcb77-173f-47cb-87bd-6b8761f7e816	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+c94afafc-067e-489d-9c88-94ce15c2a322	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+ca0913c4-a76c-4ac8-aa21-c0a87f9351f5	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+ca138deb-17cf-4793-950a-080c7c50a118	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+ca13e63e-3c36-4875-bfa0-eef71203f102	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+ca8b4015-a7ac-47e8-a198-9c6ffd429694	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+ca90d94a-2bb1-46ae-9d89-13a2278cc80e	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+cae6a37b-598d-4913-bb0e-65b3494fbb96	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+cbb6cdd1-2f68-4681-997b-db1c0e8c10e1	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+cbfa02a9-0ecb-446a-9416-384d0ac1af46	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+cc152088-7b3d-4881-836c-1c598e470539	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+ccb2f5b9-4098-43ae-bf32-d66e6ad49908	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+cd038a60-5af9-44aa-855e-b46bb0fcb112	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+cdb416d5-ab86-480f-9694-7fc1d350878d	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+ce03014e-a1c6-4a39-b703-67531020e3ba	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+cef3de71-71a8-4563-b19b-fba43145d59c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+cfcfdc5f-ac90-42b4-a335-5a5226b2e2f9	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+d06985c0-0fdf-461f-b221-3ba18652d970	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+d0b9f104-2212-4fcc-8304-5c978c366768	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+d0c0e182-d2de-49b7-8074-2322c128bba8	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+d1328df7-9080-49a3-b416-a78bb70ec050	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+d16bbed5-d9fd-4a5c-b259-22bb58bdd3ef	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+d1910071-da6e-4c6c-9017-759758e46aad	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+d1fc7251-32b4-4f44-b803-6888f5e8aa05	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+d2731b37-be9a-4cff-9b43-e1c213bca777	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+d277df06-3a59-4da2-95ef-1e90b7bc3f32	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+d27fb382-5dd0-4b1c-9039-3a3b2c7ab9f7	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+d2883bc9-f74c-4433-9a25-2da6e152fbd9	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+d303a005-8271-4fcc-a749-304dec7d0a3f	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+d30bd81c-b7cb-4092-a98f-b6982f316711	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+d30d75d3-e36e-4591-a33e-1b3684d4546c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+d34630c3-4e31-48d8-a8ad-a510bdaface1	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+d364e5d1-b0e8-48b4-ae87-5cea88c181b7	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+d3848438-7224-4dd0-b324-27d617f804ae	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+d3ab756e-2a05-4b5b-9de6-a6ec176ab543	current	first saved report		qualification	Line 11 is checked and Line 16 is blank.	Keep the blank sheet. It contributes no issue text. Use as the latest saved report for this period.
+d3cba37a-8535-48ae-a431-6e722955c12e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+d42f045e-90b1-4d6f-85f0-5d609ea75550	superseded	first saved report		ok	Form identity, period, filing type and issues agree.	Retain the earlier version for comparison only.
+d560319f-64f7-4783-8311-7ae2a21963c5	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+d59aaef4-ef42-4809-a12a-36d882a4d2ea	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+d59dfc82-5d12-4930-898d-e252127a56b9	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+d63dc62f-d710-43a5-ad81-208656f8b129	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+d6c1a9da-f42e-4411-bf50-b722a137708f	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+d6f37c84-ef4f-4422-bb98-419abaf28588	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+d759909a-f701-4c71-81f6-cb26a0f5a242	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+d76cd042-7e31-42c4-a17d-e0c90ef1f098	current	later termination	identical	qualification	A later filing for the same quarter has Line 9 unchecked.	Retain both filings and distinguish the later filing from an amendment. Use as the latest saved report for this period.
+d77d1511-e7a8-42c1-8620-0668d5921899	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+d8aa441e-a8df-4237-8199-4c3431221438	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+d8ca4287-706a-4b7e-a4a5-a186780f4914	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+d90708dd-f8ac-4bf1-8e72-db5e8a741062	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+d925efc1-80d5-4326-a598-364c28c7c1ec	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+d9bef3dd-c6c6-4aec-b7bb-886fd150f0dc	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+d9cfb09d-118c-4134-9aed-eb700a282ea6	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+da72a2f0-8c0f-4c57-9fe2-143d960ee000	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+da770073-fea4-4f0f-b354-22020559c0ff	current	first saved report		qualification	Line 11 is checked and Line 16 is blank.	Keep the blank sheet. It contributes no issue text. Use as the latest saved report for this period.
+da892c16-3566-4439-bf39-83d02e4926e0	current	amendment	identical	ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+da9d8fab-0ed5-4933-a02c-fde3fab68b24	current	amendment	changed	qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+dab81b4f-1328-4e91-b4ec-df62edc4739f	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+dade3216-99c0-43cd-b1ec-dda2ae93dbd4	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+db13686e-4d63-4f8f-b35a-447a0f31fd90	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+db20d2b9-e40a-4eff-893c-9aed03fda925	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+db33b69f-6f99-4dff-9573-bdf2ff42f116	current	amendment	identical	ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+db3e9e47-ab91-464c-9c1a-86765543d743	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+dbe5b9f7-5200-4ea8-b2bc-7411f6645d37	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+dbecd8d4-2cac-4178-81af-72b77bb60ed0	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+dbf3bb9f-f2fe-4d67-b469-1acbb1ab41f4	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+dc513807-585f-4d6d-8b2d-5a523bdcffcf	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+dc55ad9f-7ab1-499e-9119-c0ac3b64f001	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+dc5ae913-392b-4474-9e8e-5ad6e8a29860	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+dc78f012-0a59-434c-ae28-1774ae7793ae	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+dd6604a4-2c4a-477a-9f9e-504f9904be69	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+dd88e1d9-200e-4b31-a56c-7034b57672ec	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+de1c1bae-7ae1-4902-8168-8c6c78696409	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+de4e5ed5-65c4-44dc-8006-be3a20d10ef7	current	amendment	identical	qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+de8c0fc1-e82a-44f6-80ab-d0d415b6d5a9	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+deb63c8a-eef3-4fc6-a036-edf90bdd8f6c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+dee99383-024c-4b0b-a6fa-141f7219d7fe	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+df03939f-9d1d-4d6f-8798-54d9204993d7	current	amendment	identical	ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+df427627-9457-4d35-aa8b-3d9868ac7915	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+df57b82a-60c4-4f95-afa6-2f3f43a2675c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+df72b2e9-0b99-4892-a9da-ad9fcfd314ca	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+df792000-93aa-406d-ac66-b21290ad27d6	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+e163f0cf-f3f2-4139-ac63-087f971ae3a2	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+e1e70870-e644-4a22-8e89-28018edbe6ba	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+e31897a2-79ce-46c1-9512-0509ce8ba80f	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+e31dd79b-44ce-4328-af46-34a0bb7b142b	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+e386c960-3361-4b8c-b9a3-62ce8e9feaaf	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+e3de5c0f-bd34-4c67-a9b7-cfb5f16025e6	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+e4414c2c-11d4-4aa4-8e3f-2dd2ebb6c9b6	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+e44324c7-9249-488c-b376-9e6ea9babc68	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+e56e6125-86c1-423b-80dd-369c6e9a2f5d	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+e57d87cf-d97d-4017-91f1-bb93045b2063	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+e68c2a91-7a85-4ce0-85e6-db8e676c5e69	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+e6a68e93-d5ab-494e-8999-760ccfe8378a	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+e6a81173-e1b6-4777-8113-395d1c7027d4	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+e6d43594-198f-441a-9c0b-7f633f93836f	current	first saved report		qualification	Line 11 is checked and Line 16 is blank.	Keep the blank sheet. It contributes no issue text. Use as the latest saved report for this period.
+e764845a-1601-496b-88f4-0606ff8b5298	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+e76cd5ee-8a29-45e5-ae33-623558489d5f	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+e785e604-62ef-45b0-a4b2-e6f3a83ff6e9	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+e7ad53f7-20f6-427f-a5d9-2b27b4c0621e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+e7fbd18b-fa81-4563-afb2-df0a85c6a2f0	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+e82dbaec-b1a0-4f0b-8739-de48b672a038	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+e84bec68-0722-4e00-a59f-e90344a614ce	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+e88d650b-96a1-47fb-9d28-1c038fa92ef2	current	first saved report		qualification	The client names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+e905059b-0f1e-42e1-bf49-527cb5faf5bb	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+e9299f82-5721-442d-bea5-1fb27e439114	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+e956cfdf-a717-4731-825e-7d8adcf1c7bd	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+e987548e-2248-42c0-b6b8-6c42b2de6c59	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+e9bc50d8-5576-449e-a592-035d6fd41f33	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+e9f20834-c97d-47da-bf85-890683dca9f1	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+ea7b9ed1-5e08-4c31-a04b-fe04480d73d2	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+ea84ab8b-c7ca-4045-b468-0ab208815571	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+eabcc39d-a54a-4484-8352-d974005afeaa	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+eae91755-71b5-4876-89fa-b65a1e0fb75a	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+eb0c0299-7220-463e-aa71-6dae1f5513e6	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+eb3f08c4-a201-4bb0-b5d8-5bb6335d5846	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+eb88d053-1e97-4089-8e38-d2234c9bb80e	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+ebb79c83-360a-4bdf-a72d-f372e2c796f4	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+ebdb2ada-7fa1-4be5-8b87-d258f51ff316	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+ed25719c-0e81-4be5-aac8-001dbaf336a5	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+ed2e251d-8318-4d9d-8365-51f757a59cbd	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+ed9c9b47-68bf-4b53-89a3-f602a250615d	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+edc38169-32ce-4ac5-a0f1-edc5a50ace0b	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+edfbdfbc-8e4a-4065-b71f-057733579c5c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+ee2b9386-0545-4d2c-92f0-a1542ff1122c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+ee37be48-d106-4f12-b7cb-ee2204c82e2b	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+ee5e9232-1716-49dd-a793-14c609f8d80e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+ef76b082-52a3-43b1-8d7e-5109f27ed2f9	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+f032e024-8c56-45a1-9395-702b8f1cb40e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+f0bfd1a9-38d0-457b-be2a-594fc38abfd1	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+f1591b68-45c1-4c3d-945f-9b0241001962	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+f1f12efe-e53f-4396-886b-2fb674e4e22e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+f2354091-a552-400f-a3e1-6da35cf3d3cb	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+f27c7a79-8966-4e0f-9336-5f4a6602a669	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+f32dee68-30f7-456c-a733-04343bbc242e	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+f3906bab-4252-47a6-9afb-7ebf378ab942	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+f3f812c3-fe68-4090-aa8a-3cdca42b0b28	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+f4667913-5356-489c-85a7-5901892695cb	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+f49ea065-32ae-4552-90b0-d46a3720171a	current	first saved report		qualification	Line 11 is checked and Line 16 is blank.	Keep the blank sheet. It contributes no issue text. Use as the latest saved report for this period.
+f528a5e8-19b0-4ada-9916-1e60b8b0b6ce	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+f57759bc-7305-428e-83b4-7c4ce6195bbf	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+f5c65c51-03d7-4e67-9818-0c56abb2615a	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+f62e666a-c95a-42ee-a293-2cd35933b8c2	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+f6449d57-3dc3-459c-93f0-e93210053421	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+f665f9eb-a423-40d4-bdd3-44204e3bdeae	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+f6d9c009-8157-4fb8-9eb6-da4b869674dd	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+f79c699f-d80c-441a-bb36-80d1960777fb	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+f79e58eb-fcde-4fac-ae3f-96b88dcc731c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+f7d98f35-fb5d-41e4-b56d-f30b89bf4841	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+f821e371-a1ce-48f8-bffb-b34a2c5d94d9	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+f8764a1d-5b86-4a37-b21a-1e201a611271	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+f87b4302-f982-4eec-b668-bafe36d1f4b3	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+f8cd9ce7-878e-454a-84a3-774a9e84acf9	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+f976d7c4-0a93-4b4b-9e68-2a1cc1b9ba0c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+f9d0fe60-1381-45c7-9cb5-34e01711fbd8	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+fa6d0385-b57a-4561-b548-b4b30434b5bc	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+faa7b978-4836-480e-a31d-32db7b2b2406	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+fac4e34a-817b-42bc-a5ab-ea7614e43cc5	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+fbb19a62-3ef5-4b7c-b718-29d16e7b8f00	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+fc42259e-5b4f-455c-8db0-de44f7858a77	current	first saved report		qualification	The order of the issues differs.	Match the code and full text once per occurrence. Keep printed order. Use as the latest saved report for this period.
+fd01eda1-172c-48c7-ab2c-aee722fc2676	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+fd1f6b00-6e42-4546-8c2c-e3dfc4bc539c	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+fd280947-150f-4846-9998-035e76af613e	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+fd995c64-125e-45ae-af42-faf78b363c43	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.
+fe124ecd-c5cf-4968-9b13-2c1999594b37	current	first saved report		qualification	The registrant names differ between the print and the API.	Keep both labels. The Senate IDs, period and signature time agree. Use as the latest saved report for this period.
+fff1bec4-9015-454b-8afd-10021dff15d9	current	first saved report		ok	Form identity, period, filing type and issues agree.	Use as the latest saved report for this period.

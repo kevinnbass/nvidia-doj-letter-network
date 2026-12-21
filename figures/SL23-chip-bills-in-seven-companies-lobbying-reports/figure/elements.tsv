@@ -1,0 +1,112 @@
+id	kind	text	record_id	left	top	right	bottom	color	size_px	print_page	underlines_px
+subject	text	INFORMATION TECHNOLOGY INDUSTRY COUNCIL (ITI)	subject	135	54	2122	118	#77736a	71		
+year	text	2026	year	2433	56	2620	109	#77736a	71		
+order	text	1 / 2	order	2704	54	2865	116	#4a4843	71		
+fraction	text	1 of 80	fraction	194	275	1025	463	#141413	254		
+title.1	text	names on ITI’s May 5 member list	title.1	1100	256	2854	369	#141413	116		
+title.2	text	was missing Oct. 2. Anthropic.	title.2	1099	402	2677	516	#141413/#9a3e20	116/116		
+marker.1	member	Accenture	marker.1	135	616	160	684	#77736a	0		
+marker.2	member	Adobe Systems	marker.2	169	616	194	684	#77736a	0		
+marker.3	member	Advanced Micro Devices	marker.3	203	616	229	684	#77736a	0		
+marker.4	member	Akamai	marker.4	238	616	263	684	#77736a	0		
+marker.5	member	Amazon.com	marker.5	272	616	297	684	#77736a	0		
+marker.6	member	Anthropic	marker.6	306	590	331	710	#c96442	0		
+marker.7	member	Apple, Inc.	marker.7	340	616	366	684	#77736a	0		
+marker.8	member	Applied Materials	marker.8	375	616	400	684	#77736a	0		
+marker.9	member	Aura	marker.9	409	616	434	684	#77736a	0		
+marker.10	member	Broadcom	marker.10	443	616	468	684	#77736a	0		
+marker.11	member	Canon, Inc.	marker.11	477	616	503	684	#77736a	0		
+marker.12	member	Canva	marker.12	512	616	537	684	#77736a	0		
+marker.13	member	CDW	marker.13	546	616	571	684	#77736a	0		
+marker.14	member	Cisco Systems, Inc.	marker.14	580	616	605	684	#77736a	0		
+marker.15	member	Cloudflare	marker.15	614	616	640	684	#77736a	0		
+marker.16	member	Cognizant Technology Solutions	marker.16	649	616	674	684	#77736a	0		
+marker.17	member	CoreWeave	marker.17	683	616	708	684	#77736a	0		
+marker.18	member	Corning Incorporated	marker.18	717	616	742	684	#77736a	0		
+marker.19	member	CrowdStrike	marker.19	751	616	777	684	#77736a	0		
+marker.20	member	Dell, Inc.	marker.20	786	616	811	684	#77736a	0		
+marker.21	member	Dropbox	marker.21	820	616	845	684	#77736a	0		
+marker.22	member	Equinix	marker.22	854	616	879	684	#77736a	0		
+marker.23	member	Ericsson	marker.23	888	616	913	684	#77736a	0		
+marker.24	member	Fujitsu Limited	marker.24	922	616	948	684	#77736a	0		
+marker.25	member	Gen	marker.25	957	616	982	684	#77736a	0		
+marker.26	member	Gigamon	marker.26	991	616	1016	684	#77736a	0		
+marker.27	member	GitLab	marker.27	1025	616	1050	684	#77736a	0		
+marker.28	member	Google	marker.28	1059	616	1085	684	#77736a	0		
+marker.29	member	Hewlett Packard Enterprise	marker.29	1094	616	1119	684	#77736a	0		
+marker.30	member	Honeywell	marker.30	1128	616	1153	684	#77736a	0		
+marker.31	member	HP Inc.	marker.31	1162	616	1187	684	#77736a	0		
+marker.32	member	IBM	marker.32	1196	616	1222	684	#77736a	0		
+marker.33	member	Intel Corporation	marker.33	1231	616	1256	684	#77736a	0		
+marker.34	member	Intuit, Inc.	marker.34	1265	616	1290	684	#77736a	0		
+marker.35	member	Iron Mountain	marker.35	1299	616	1324	684	#77736a	0		
+marker.36	member	Keysight Technologies	marker.36	1333	616	1359	684	#77736a	0		
+marker.37	member	Lenovo	marker.37	1368	616	1393	684	#77736a	0		
+marker.38	member	Logitech	marker.38	1402	616	1427	684	#77736a	0		
+marker.39	member	Mastercard	marker.39	1436	616	1461	684	#77736a	0		
+marker.40	member	Medtronic	marker.40	1470	616	1496	684	#77736a	0		
+marker.41	member	Meta	marker.41	1505	616	1530	684	#77736a	0		
+marker.42	member	Microsoft Corporation	marker.42	1539	616	1564	684	#77736a	0		
+marker.43	member	Motorola Solutions	marker.43	1573	616	1598	684	#77736a	0		
+marker.44	member	NetApp	marker.44	1607	616	1632	684	#77736a	0		
+marker.45	member	Nielsen	marker.45	1641	616	1667	684	#77736a	0		
+marker.46	member	NVIDIA	marker.46	1676	616	1701	684	#77736a	0		
+marker.47	member	OpenAI	marker.47	1710	616	1735	684	#77736a	0		
+marker.48	member	Palo Alto Networks	marker.48	1744	616	1769	684	#77736a	0		
+marker.49	member	Qualcomm	marker.49	1778	616	1804	684	#77736a	0		
+marker.50	member	Rapid7	marker.50	1813	616	1838	684	#77736a	0		
+marker.51	member	Sage, Inc.	marker.51	1847	616	1872	684	#77736a	0		
+marker.52	member	Salesforce	marker.52	1881	616	1906	684	#77736a	0		
+marker.53	member	SAP	marker.53	1915	616	1941	684	#77736a	0		
+marker.54	member	Schneider Electric	marker.54	1950	616	1975	684	#77736a	0		
+marker.55	member	Seagate Technology	marker.55	1984	616	2009	684	#77736a	0		
+marker.56	member	ServiceNow	marker.56	2018	616	2043	684	#77736a	0		
+marker.57	member	Siemens	marker.57	2052	616	2078	684	#77736a	0		
+marker.58	member	SK Americas	marker.58	2087	616	2112	684	#77736a	0		
+marker.59	member	Snap Inc.	marker.59	2121	616	2146	684	#77736a	0		
+marker.60	member	SoftBank Group	marker.60	2155	616	2180	684	#77736a	0		
+marker.61	member	Spotify	marker.61	2189	616	2214	684	#77736a	0		
+marker.62	member	SWIFT	marker.62	2223	616	2249	684	#77736a	0		
+marker.63	member	Synopsys	marker.63	2258	616	2283	684	#77736a	0		
+marker.64	member	Tata Consultancy Services	marker.64	2292	616	2317	684	#77736a	0		
+marker.65	member	Tenable	marker.65	2326	616	2351	684	#77736a	0		
+marker.66	member	Teradata Corporation	marker.66	2360	616	2386	684	#77736a	0		
+marker.67	member	Texas Instruments	marker.67	2395	616	2420	684	#77736a	0		
+marker.68	member	Toshiba	marker.68	2429	616	2454	684	#77736a	0		
+marker.69	member	Trellix	marker.69	2463	616	2488	684	#77736a	0		
+marker.70	member	TSMC	marker.70	2497	616	2523	684	#77736a	0		
+marker.71	member	Twilio	marker.71	2532	616	2557	684	#77736a	0		
+marker.72	member	Vantage Data Centers	marker.72	2566	616	2591	684	#77736a	0		
+marker.73	member	VeriSign	marker.73	2600	616	2625	684	#77736a	0		
+marker.74	member	Visa, Inc.	marker.74	2634	616	2660	684	#77736a	0		
+marker.75	member	Western Digital	marker.75	2669	616	2694	684	#77736a	0		
+marker.76	member	Xerox Corporation	marker.76	2703	616	2728	684	#77736a	0		
+marker.77	member	Yahoo, Inc.	marker.77	2737	616	2762	684	#77736a	0		
+marker.78	member	Zoom Video Communications, Inc.	marker.78	2771	616	2797	684	#77736a	0		
+marker.79	member	Zscaler	marker.79	2806	616	2831	684	#77736a	0		
+marker.80	member	ZT Systems	marker.80	2840	616	2865	684	#77736a	0		
+dates	text	79 on both lists  +  2 new names  =  81 in October	dates	135	754	2678	837	#141413/#77736a/#141413/#77736a/#141413	106/106/106/106/106		
+statement.source	text	ITI spokesperson in Axios’s Sept. 8 article	statement.source	135	952	2043	1043	#4a4843	93		
+statement.1	text	Anthropic told ITI it was leaving because the group	statement.1	135	1084	2684	1188	#141413	106		
+statement.2	text	opposed adding these measures to the defense bill.	statement.2	135	1213	2732	1318	#141413	106		
+comparison	text	What each side asked Congress to do	comparison	133	1451	2242	1578	#141413	129		
+proposal.label	text	Chip export bill	proposal.label	135	1633	779	1718	#4a4843	88		
+letter.label	text	ITI + 4 groups	letter.label	1440	1635	2030	1721	#4a4843	88		
+essay.label	text	Anthropic’s CEO	essay.label	2163	1633	2857	1718	#4a4843	88		
+Chip Security.label	text	Chip Security Act	Chip Security.label	135	1775	958	1870	#141413	97		
+Chip Security.letter	text	Keep out	Chip Security.letter	1519	1778	1950	1870	#4a4843	100		
+Chip Security.essay	text	Include	Chip Security.essay	2315	1775	2705	1857	#9a3e20	108		
+AI OVERWATCH.label	text	AI OVERWATCH Act	AI OVERWATCH.label	135	1926	1067	2000	#141413	97		
+AI OVERWATCH.letter	text	Keep out	AI OVERWATCH.letter	1519	1926	1950	2018	#4a4843	100		
+AI OVERWATCH.essay	text	Include	AI OVERWATCH.essay	2315	1923	2705	2005	#9a3e20	108		
+MATCH.label	text	MATCH Act	MATCH.label	135	2074	677	2148	#141413	97		
+MATCH.letter	text	Keep out	MATCH.letter	1519	2074	1950	2166	#4a4843	100		
+MATCH.essay	text	Include	MATCH.essay	2315	2071	2705	2153	#9a3e20	108		
+letter.source	text	ITI and four other groups  ·  Sept. 3 letter, p. 2	letter.source	135	2232	2204	2324	#4a4843	93		
+letter.words	text	“urge you to reject inclusion”	letter.words	135	2347	1800	2474	#141413	129		
+letter.crop	crop	the undersigned associations urge you to reject inclusion of the Chip Security Act, AI OVERWATCH Act, and MATCH Act in this year’s NDAA.	letter.crop	135	2512	2865	2693	#eeebe2	0	2	[[2001,3700,108],[24,3254,216]]
+essay.source	text	Anthropic CEO Dario Amodei  ·  Essay shared Nov. 30, p. 4	essay.source	135	2778	2784	2869	#4a4843	93		
+essay.words	text	“I urge Congress to pass”	essay.words	135	2899	1561	3026	#9a3e20	129		
+essay.crop	crop	I urge Congress to pass the bipartisan MATCH, AI OVERWATCH, and Chip Security acts as part of the National Defense Authorization Act	essay.crop	135	3071	2865	3304	#eeebe2	0	4	[[3906,4130,107],[22,4118,215],[22,3744,323]]
+signer.scope	text	Only the five trade associations signed the letter.	signer.scope	135	3372	2318	3463	#4a4843	92		
+versions	text	The letter cites Senate amendments. Amodei linked House bills.	versions	135	3482	2317	3537	#4a4843	73		

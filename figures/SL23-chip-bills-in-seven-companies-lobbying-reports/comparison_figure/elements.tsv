@@ -1,0 +1,70 @@
+id	kind	text	record_id	left	top	right	bottom	color	size_px	print_page	underlines_px
+kicker	text	FEDERAL LOBBYING · 7 SELECTED CLIENTS	kicker	135	56	1703	109	#77736a	71		
+dates	text	JAN. 2025 – SEPT. 2026	dates	1753	56	2620	109	#77736a	71		
+number	text	2 / 2	number	2704	54	2865	116	#4a4843	71		
+ratio	text	5 of 6	ratio	194	254	1014	482	#141413	310		
+title.1	text	reports listing all three	title.1	1100	197	2283	311	#141413	116		
+title.2	text	chip proposals by bill number	title.2	1100	323	2631	436	#141413	116		
+title.3	text	were for Anthropic.	title.3	1099	449	2123	561	#141413/#9a3e20	116/116		
+second	text	Google led the seven with 12 reports listing at least one.	second	135	609	2774	707	#4a4843	97		
+header.company	text	Client	header.company	135	755	383	824	#4a4843	88		
+header.total	text	Total reports	header.total	568	757	1110	840	#4a4843	88		
+header.any	text	At least one	header.any	1280	757	1786	824	#4a4843	88		
+header.all	text	All three	header.all	2145	757	2501	824	#4a4843	88		
+Anthropic.company	text	Anthropic	Anthropic.company	135	899	597	994	#141413	97		
+Anthropic.reports	text	41	Anthropic.reports	987	904	1110	974	#4a4843	95		
+Anthropic.any.bar	bar	8	Anthropic.any.bar	1280	918	1624	960	#141413	0		
+Anthropic.any	text	8	Anthropic.any	1935	901	2000	976	#141413	100		
+Anthropic.all.bar	bar	5	Anthropic.all.bar	2145	918	2360	960	#c96442	0		
+Anthropic.all	text	5	Anthropic.all	2795	899	2865	979	#9a3e20	108		
+Google.company	text	Google	Google.company	135	1050	469	1145	#141413	97		
+Google.reports	text	134	Google.reports	925	1051	1110	1123	#4a4843	95		
+Google.any.bar	bar	12	Google.any.bar	1280	1066	1796	1108	#c96442	0		
+Google.any	text	12	Google.any	1860	1046	2000	1126	#9a3e20	108		
+Google.all.bar	bar	0	Google.all.bar	2145	1066	2145	1108	#141413	0		
+Google.all	text	0	Google.all	2800	1050	2865	1124	#77736a	100		
+Amazon.company	text	Amazon	Amazon.company	135	1198	520	1272	#141413	97		
+Amazon.reports	text	176	Amazon.reports	925	1199	1110	1271	#4a4843	95		
+Amazon.any.bar	bar	1	Amazon.any.bar	1280	1214	1323	1256	#141413	0		
+Amazon.any	text	1	Amazon.any	1935	1198	2000	1271	#141413	100		
+Amazon.all.bar	bar	1	Amazon.all.bar	2145	1214	2188	1256	#141413	0		
+Amazon.all	text	1	Amazon.all	2800	1198	2865	1271	#141413	100		
+Microsoft.company	text	Microsoft	Microsoft.company	135	1343	582	1421	#141413	97		
+flag	text	†	flag	596	1337	645	1402	#4a4843	88		
+Microsoft.reports	text	140	Microsoft.reports	925	1347	1110	1419	#4a4843	95		
+Microsoft.any.bar	bar	2	Microsoft.any.bar	1280	1362	1366	1404	#141413	0		
+Microsoft.any	text	2	Microsoft.any	1935	1345	2000	1419	#141413	100		
+Microsoft.all.bar	bar	0	Microsoft.all.bar	2145	1362	2145	1404	#141413	0		
+Microsoft.all	text	0	Microsoft.all	2800	1346	2865	1420	#77736a	100		
+Meta.company	text	Meta	Meta.company	135	1495	372	1569	#141413	97		
+Meta.reports	text	155	Meta.reports	925	1496	1110	1567	#4a4843	95		
+Meta.any.bar	bar	0	Meta.any.bar	1280	1510	1280	1552	#141413	0		
+Meta.any	text	0	Meta.any	1935	1494	2000	1568	#77736a	100		
+Meta.all.bar	bar	0	Meta.all.bar	2145	1510	2145	1552	#141413	0		
+Meta.all	text	0	Meta.all	2800	1494	2865	1568	#77736a	100		
+OpenAI.company	text	OpenAI	OpenAI.company	135	1642	484	1734	#141413	97		
+OpenAI.reports	text	35	OpenAI.reports	987	1643	1110	1715	#4a4843	95		
+OpenAI.any.bar	bar	0	OpenAI.any.bar	1280	1658	1280	1700	#141413	0		
+OpenAI.any	text	0	OpenAI.any	1935	1642	2000	1716	#77736a	100		
+OpenAI.all.bar	bar	0	OpenAI.all.bar	2145	1658	2145	1700	#141413	0		
+OpenAI.all	text	0	OpenAI.all	2800	1642	2865	1716	#77736a	100		
+Scale AI.company	text	Scale AI	Scale AI.company	135	1790	517	1865	#141413	97		
+Scale AI.reports	text	31	Scale AI.reports	987	1791	1110	1863	#4a4843	95		
+Scale AI.any.bar	bar	0	Scale AI.any.bar	1280	1806	1280	1848	#141413	0		
+Scale AI.any	text	0	Scale AI.any	1935	1790	2000	1864	#77736a	100		
+Scale AI.all.bar	bar	0	Scale AI.all.bar	2145	1806	2145	1848	#141413	0		
+Scale AI.all	text	0	Scale AI.all	2800	1790	2865	1864	#77736a	100		
+note	text	"""At least one"" includes reports listing all three."	note	135	1946	1974	2029	#4a4843	85		
+report.source	text	LDA.gov	report.source	2509	1947	2865	2033	#4a4843	88		
+workforce.marker	text	†	workforce.marker	135	2075	184	2140	#4a4843	88		
+workforce.1	text	Both Microsoft reports citing H.R. 8170 (MATCH)	workforce.1	199	2068	2442	2170	#141413	97		
+workforce.2	text	list it among workforce issues. Without those entries,	workforce.2	199	2190	2614	2286	#141413	97		
+workforce.3	text	"Microsoft's ""At least one"" count falls from 2 to 0."	workforce.3	199	2305	2491	2383	#141413	97		
+byline	text	Dario Amodei · November 2026	byline	135	2488	1571	2562	#141413	93		
+quote.1	text	"""I urge Congress to pass the bipartisan MATCH,"	quote.1	135	2607	2340	2702	#141413	98		
+quote.2	text	AI OVERWATCH, and Chip Security acts as part	quote.2	135	2721	2314	2814	#141413	98		
+quote.3	text	"of the National Defense Authorization Act …"""	quote.3	135	2832	2196	2908	#141413	98		
+source.crop	crop	Underlined passage	source.crop	135	2950	2865	3183	#eeebe2	0	4	[[3906,4130,107],[22,4118,215],[22,3744,323]]
+credit	text	We Must Pace the Frontier, Part 2 · print p. 4 · saved Dec. 5, 2026	credit	135	3226	2550	3300	#4a4843	78		
+qualification	text	A listing alone does not tell us the client's position.	qualification	135	3372	2391	3463	#4a4843	92		
+method	text	Latest LD-2 per registration and quarter. House or Senate bill numbers count.	method	135	3482	2804	3551	#4a4843	73		
