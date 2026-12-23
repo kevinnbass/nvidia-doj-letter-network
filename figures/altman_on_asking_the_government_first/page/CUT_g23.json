@@ -1,0 +1,55 @@
+{
+ "sha256": "e441de705b03e585c7cc95d1681e1d032b45b4e207230b2e63b053f3311c69a8",
+ "document": "Senate Judiciary subcommittee, Oversight of A.I., hearing of May 16, 2023, official record, page 32 of the PDF",
+ "page": 32,
+ "box": [
+  1750,
+  3313,
+  5594,
+  3673
+ ],
+ "words": "Do you agree, Mr. Altman, that these tools you’re creating should be licensed? Mr. ALTMAN. Yes. We’ve been calling for this.",
+ "marked_words": "should be licensed? | Yes We’ve been calling for this",
+ "marks": [
+  [
+   1785,
+   124,
+   2870,
+   235
+  ],
+  [
+   912,
+   247,
+   2761,
+   358
+  ]
+ ],
+ "rows": [
+  [
+   2268,
+   0,
+   3844,
+   115
+  ],
+  [
+   0,
+   122,
+   2880,
+   237
+  ],
+  [
+   120,
+   245,
+   2771,
+   360
+  ]
+ ],
+ "row_words": [
+  "Do you agree, Mr. Altman,",
+  "that these tools you’re creating should be licensed?",
+  "Mr. ALTMAN. Yes. We’ve been calling for this."
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/CHRG-118shrg52706/pdf/CHRG-118shrg52706.pdf",
+ "page_sha256": "e56ed1afd6135bb40ea95edb6b49881cf39d6ea8a3fef7d214215a6365701d74",
+ "how": "pieces of lines of the page, rendered from the PDF at 864 dots an inch, nothing set anew"
+}

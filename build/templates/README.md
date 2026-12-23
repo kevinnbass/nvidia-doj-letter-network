@@ -17,6 +17,10 @@ Each line is one figure folder; within a subject the newest stands first (by the
 - [The wide flow map, version 1: 10 of the 15 signers tied by record to Anthropic or three of its Series A investors](figures/wide-map/)
 - [The signers network map: 9 of the 15 signers sign for groups with money from funders tied to three of Anthropic's Series A investors](figures/signers-map/)
 
+### OpenAI on AI rules, in its own words
+
+- [Should AI companies have to ask the government first? Sam Altman said yes in 2023, no in 2025, and yes in 2026](figures/altman_on_asking_the_government_first/)
+
 ### Anthropic in Congress: its asks, its lobbying reports and the chip bills
 
 - [Anthropic and its trade group wanted opposite decisions on three chip proposals](figures/SL23-chip-bills-in-seven-companies-lobbying-reports/)

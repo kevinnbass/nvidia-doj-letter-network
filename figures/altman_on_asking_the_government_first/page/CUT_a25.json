@@ -1,0 +1,68 @@
+{
+ "sha256": "e369ce319270ba971a693b9ab5a3f4a117a467fd04a70162a3bf5237b458d49d",
+ "document": "Senate Commerce Committee, Winning the AI Race, hearing of May 8, 2025, official record, S. Hrg. 119-143, page 43 of the PDF",
+ "page": 43,
+ "box": [
+  1750,
+  2202,
+  5594,
+  2654
+ ],
+ "words": "How harmful would it be to winning the race for AI if America goes down the road of the EU and creates a heavy handed prior approval government regulatory process for AI? Mr. ALTMAN. I think that would be disastrous.",
+ "marked_words": "heavy handed prior approval | I think that would be disastrous",
+ "marks": [
+  [
+   2693,
+   122,
+   3833,
+   233
+  ],
+  [
+   7,
+   242,
+   504,
+   353
+  ],
+  [
+   930,
+   362,
+   2885,
+   450
+  ]
+ ],
+ "rows": [
+  [
+   120,
+   0,
+   3843,
+   115
+  ],
+  [
+   0,
+   120,
+   3844,
+   235
+  ],
+  [
+   0,
+   240,
+   2703,
+   355
+  ],
+  [
+   120,
+   360,
+   2895,
+   452
+  ]
+ ],
+ "row_words": [
+  "How harmful would it be to winning the race for AI if America",
+  "goes down the road of the EU and creates a heavy handed prior",
+  "approval government regulatory process for AI?",
+  "Mr. ALTMAN. I think that would be disastrous."
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/CHRG-119shrg61426/pdf/CHRG-119shrg61426.pdf",
+ "page_sha256": "98e10f4f102e7217e57bddaccf83d6d36d3005f564d80d60a8210c2a54d711e1",
+ "how": "pieces of lines of the page, rendered from the PDF at 864 dots an inch, nothing set anew"
+}

@@ -1,0 +1,398 @@
+{
+ "card": {
+  "foot": [
+   "In 2023 he wanted the license for far stronger AI than there was then. Senator Cruz’s question was about a process",
+   "like Europe’s. Asked that day if the companies can regulate themselves: “No. I think some policy is good.” The",
+   "agency of 2026 should look “exclusively” at “the handful of companies developing the most advanced AI systems”."
+  ],
+  "foot_size": 54,
+  "high": 3500,
+  "kind": "yesno",
+  "once": [
+   "OpenAI and Anthropic have already",
+   "tested each other once.",
+   "Summer 2025, and both published what they found"
+  ],
+  "rows": [
+   {
+    "marks": [
+     [
+      1785,
+      124,
+      2870,
+      235
+     ],
+     [
+      912,
+      247,
+      2761,
+      358
+     ]
+    ],
+    "pieces": [
+     [
+      2268,
+      0,
+      3844,
+      115
+     ],
+     [
+      0,
+      122,
+      2880,
+      237
+     ],
+     [
+      120,
+      245,
+      2771,
+      360
+     ]
+    ],
+    "print": "CUT_g23",
+    "says": "Do you agree, Mr. Altman, that these tools you’re creating should be licensed? Mr. ALTMAN. Yes. We’ve been calling for this.",
+    "where": [
+     "The U.S. Senate, May 16, 2023,",
+     "asked by Senator Graham, page 26"
+    ],
+    "year": "2023",
+    "yes": true
+   },
+   {
+    "marks": [
+     [
+      2693,
+      122,
+      3833,
+      233
+     ],
+     [
+      7,
+      242,
+      504,
+      353
+     ],
+     [
+      930,
+      362,
+      2885,
+      450
+     ]
+    ],
+    "pieces": [
+     [
+      120,
+      0,
+      3843,
+      115
+     ],
+     [
+      0,
+      120,
+      3844,
+      235
+     ],
+     [
+      0,
+      240,
+      2703,
+      355
+     ],
+     [
+      120,
+      360,
+      2895,
+      452
+     ]
+    ],
+    "print": "CUT_a25",
+    "says": "How harmful would it be to winning the race for AI if America goes down the road of the EU and creates a heavy handed prior approval government regulatory process for AI? Mr. ALTMAN. I think that would be disastrous.",
+    "where": [
+     "The U.S. Senate, May 8, 2025,",
+     "asked by Senator Cruz, page 39"
+    ],
+    "year": "2025",
+    "yes": false
+   },
+   {
+    "bold": [
+     "with safety case requirements for advancing beyond them”"
+    ],
+    "says": "“It should set common capability limits for the most powerful AI systems, with safety case requirements for advancing beyond them”",
+    "typed": [
+     "“It should set common capability limits for the most powerful AI systems,",
+     "with safety case requirements for advancing beyond them”"
+    ],
+    "where": [
+     "His post on X, for a federal agency,",
+     "December 23, 2026"
+    ],
+    "year": "2026",
+    "yes": true
+   }
+  ],
+  "title": [
+   "Should AI companies have to ask",
+   "the government first? Sam Altman:"
+  ],
+  "title_size": 150,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2406,
+    267
+   ],
+   "text": "Should AI companies have to ask"
+  },
+  {
+   "box": [
+    130,
+    301,
+    2551,
+    444
+   ],
+   "text": "the government first? Sam Altman:"
+  },
+  {
+   "box": [
+    130,
+    3333,
+    2796,
+    3385
+   ],
+   "text": "agency of 2026 should look “exclusively” at “the handful of companies developing the most advanced AI systems”."
+  },
+  {
+   "box": [
+    130,
+    3256,
+    2666,
+    3307
+   ],
+   "text": "like Europe’s. Asked that day if the companies can regulate themselves: “No. I think some policy is good.” The"
+  },
+  {
+   "box": [
+    130,
+    3178,
+    2813,
+    3230
+   ],
+   "text": "In 2023 he wanted the license for far stronger AI than there was then. Senator Cruz’s question was about a process"
+  },
+  {
+   "box": [
+    130,
+    627,
+    500,
+    740
+   ],
+   "text": "2023"
+  },
+  {
+   "box": [
+    610,
+    553,
+    1098,
+    741
+   ],
+   "text": "YES"
+  },
+  {
+   "box": [
+    1630,
+    595,
+    2465,
+    655
+   ],
+   "text": "The U.S. Senate, May 16, 2023,"
+  },
+  {
+   "box": [
+    1630,
+    677,
+    2578,
+    737
+   ],
+   "text": "asked by Senator Graham, page 26"
+  },
+  {
+   "box": [
+    130,
+    1267,
+    497,
+    1380
+   ],
+   "text": "2025"
+  },
+  {
+   "box": [
+    610,
+    1193,
+    978,
+    1381
+   ],
+   "text": "NO"
+  },
+  {
+   "box": [
+    1630,
+    1235,
+    2441,
+    1295
+   ],
+   "text": "The U.S. Senate, May 8, 2025,"
+  },
+  {
+   "box": [
+    1630,
+    1317,
+    2494,
+    1377
+   ],
+   "text": "asked by Senator Cruz, page 39"
+  },
+  {
+   "box": [
+    130,
+    1997,
+    500,
+    2110
+   ],
+   "text": "2026"
+  },
+  {
+   "box": [
+    610,
+    1923,
+    1098,
+    2111
+   ],
+   "text": "YES"
+  },
+  {
+   "box": [
+    1630,
+    1966,
+    2560,
+    2025
+   ],
+   "text": "His post on X, for a federal agency,"
+  },
+  {
+   "box": [
+    1630,
+    2047,
+    2171,
+    2103
+   ],
+   "text": "December 23, 2026"
+  },
+  {
+   "box": [
+    134,
+    2212,
+    2452,
+    2281
+   ],
+   "text": "“It should set common capability limits for the most powerful AI systems,"
+  },
+  {
+   "box": [
+    134,
+    2319,
+    2639,
+    2408
+   ],
+   "text": "with safety case requirements for advancing beyond them”"
+  },
+  {
+   "box": [
+    740,
+    2524,
+    2503,
+    2626
+   ],
+   "text": "OpenAI and Anthropic have already"
+  },
+  {
+   "box": [
+    740,
+    2651,
+    1915,
+    2731
+   ],
+   "text": "tested each other once."
+  },
+  {
+   "box": [
+    740,
+    2773,
+    2389,
+    2843
+   ],
+   "text": "Summer 2025, and both published what they found"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    1220,
+    558,
+    1550,
+    738
+   ],
+   "name": "switch 2023"
+  },
+  {
+   "box": [
+    130,
+    786,
+    2870,
+    1096
+   ],
+   "name": "print 2023"
+  },
+  {
+   "box": [
+    1220,
+    1198,
+    1550,
+    1378
+   ],
+   "name": "switch 2025"
+  },
+  {
+   "box": [
+    130,
+    1426,
+    2870,
+    1826
+   ],
+   "name": "print 2025"
+  },
+  {
+   "box": [
+    1220,
+    1928,
+    1550,
+    2108
+   ],
+   "name": "switch 2026"
+  },
+  {
+   "box": [
+    130,
+    2528,
+    676,
+    2788
+   ],
+   "name": "each other"
+  }
+ ],
+ "size": 1
+}

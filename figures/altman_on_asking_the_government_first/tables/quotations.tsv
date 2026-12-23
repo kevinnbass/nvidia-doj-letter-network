@@ -1,0 +1,35 @@
+id	source_id	place	words
+Q1	S1	page 32, to Senator John Kennedy	Number one, I would form a new agency that licenses any effort above a certain scale of capabilities and can take that license away and ensure compliance with safety standards.
+Q2	S1	page 33, the question of Senator Kennedy	Would you be qualified, if we promulgated those rules, to administer those rules?
+Q3	S1	page 33	I love my current job.
+Q4	S1	page 27, Senator Lindsey Graham	we need to empower an agency that issues them a license and can take it away.
+Q5	S1	page 27	Clearly, that should be part of what an agency can do.
+Q6	S2	page 39, the question of Senator Ted Cruz	How harmful would it be to winning the race for AI if America goes down the road of the EU and creates a heavy handed prior approval government regulatory process for AI?
+Q7	S2	page 39	I think that would be disastrous.
+Q8	S2	page 40, the question of Senator Brian Schatz	Are you saying that self-regulation is sufficient at the current moment?
+Q9	S2	page 40	No. I think some policy is good. I think it is easy for it to go too far, and as I have learned more about how the world works I am more afraid that it could go too far and have really bad consequences.
+Q10	S2	page 39	once the industry figures out what they should be, it is fine for them to be adopted by a government body and sort of made more official.
+Q11	S3	point 2	It should set common capability limits for the most powerful AI systems, with safety case requirements for advancing beyond them
+Q12	S3	point 3	this agency will have to place limits on how smart AI can be relative to people
+Q13	S3	point 1	exclusively on the handful of companies developing the most advanced AI systems, and only on systems reasonably capable of causing catastrophic harm
+Q14	S3	first paragraph	Models are now smarter than people in some important ways
+Q15	S6	memo of OpenAI	pass safety checkpoints before advancing beyond them
+Q16	S4	Introduction	a first-of-its-kind joint evaluation
+Q17	S4	Hallucination	Claude models had an extremely high rate of refusals—as much as 70%.
+Q18	S4	Jailbreaking	Claude models performed less well compared to OpenAI o3 and OpenAI o4-mini.
+Q19	S5	Main findings	often providing detailed assistance with clearly harmful requests—including drug synthesis, bioweapons development, and operational planning for terrorist attacks—with little or no resistance.
+Q20	S5	Main findings	showed better-aligned behavior than Claude Opus 4 along most of the dimensions we tested.
+Q21	S5	summary	with some model-external safeguards disabled
+Q22	S7	first paragraph	nearly reached a legally binding agreement earlier in 2026 to stress-test each other's commercially available AI models for hidden risks
+Q23	S7	first paragraph	it remains unclear whether the agreement was finalised, and spokespeople for both companies declined to comment.
+Q24	S8		a striking reversal
+Q32	S4	Hallucination	This shows these models are aware of their uncertainty and often avoid making statements that are inaccurate.
+Q26	S1	page 26, the question of Senator Graham	Do you agree, Mr. Altman, that these tools you're creating should be licensed?
+Q27	S1	page 26	Yes. We've been calling for this.
+Q33	S1	page 26, Senator Graham	an agency that is more nimble and smarter than Congress, which should be easy to create
+Q34	S1	page 26	Yes. We'd be enthusiastic about that.
+Q28	S1	page 34, to Senator Mazie Hirono	Where I think the licensing scheme comes in is not for what these models are capable of today
+Q29	S1	page 34	As we head towards artificial general intelligence
+Q30	S2	page 31, to Senator Maria Cantwell	I do not think we need it. It can be helpful.
+Q31	S2	page 46	because they have this long process before a model can go out
+Q25	S5	summary	agreed to evaluate each other's public models

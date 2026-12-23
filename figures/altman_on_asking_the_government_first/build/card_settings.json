@@ -1,0 +1,75 @@
+{
+ "card": {
+  "title": [
+   "Should AI companies have to ask",
+   "the government first? Sam Altman:"
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "In 2023 he wanted the license for far stronger AI than there was then. Senator Cruz's question was about a process",
+   "like Europe's. Asked that day if the companies can regulate themselves: \"No. I think some policy is good.\" The",
+   "agency of 2026 should look \"exclusively\" at \"the handful of companies developing the most advanced AI systems\"."
+  ]
+ },
+ "picture": {
+  "kind": "yesno",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 3500,
+  "title_size": 150,
+  "rows": [
+   {
+    "said": [
+     "Do you agree, Mr. Altman, that these tools you're creating should be licensed?",
+     "Yes. We've been calling for this."
+    ],
+    "year": "2023",
+    "yes": true,
+    "where": [
+     "The U.S. Senate, May 16, 2023,",
+     "asked by Senator Graham, page 26"
+    ],
+    "print": "CUT_g23"
+   },
+   {
+    "said": [
+     "How harmful would it be to winning the race for AI if America goes down the road of the EU and creates a heavy handed prior approval government regulatory process for AI?",
+     "I think that would be disastrous."
+    ],
+    "year": "2025",
+    "yes": false,
+    "where": [
+     "The U.S. Senate, May 8, 2025,",
+     "asked by Senator Cruz, page 39"
+    ],
+    "print": "CUT_a25"
+   },
+   {
+    "said": [
+     "It should set common capability limits for the most powerful AI systems, with safety case requirements for advancing beyond them"
+    ],
+    "year": "2026",
+    "yes": true,
+    "where": [
+     "His post on X, for a federal agency,",
+     "December 23, 2026"
+    ],
+    "typed": [
+     "\"It should set common capability limits for the most powerful AI systems,",
+     "with safety case requirements for advancing beyond them\""
+    ],
+    "bold": [
+     "with safety case requirements for advancing beyond them\""
+    ]
+   }
+  ],
+  "once": [
+   "OpenAI and Anthropic have already",
+   "tested each other once.",
+   "Summer 2025, and both published what they found"
+  ]
+ }
+}
