@@ -1,0 +1,68 @@
+{
+ "card": {
+  "title": [
+   "An AI broke into Hugging Face.",
+   "The victim was the one who got blocked"
+  ],
+  "under": "Hugging Face is the site where people share AI models for free.",
+  "foot_size": 54,
+  "foot": [
+   "The open model is GLM-5.2 of the Chinese company Z.ai. Hugging Face wrote of several providers that blocked it",
+   "and named only Claude. It says that this is no argument against safety measures. Anthropic has a program for",
+   "security people, and since October a level for this kind of work. You have to apply."
+  ]
+ },
+ "picture": {
+  "kind": "barrier",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 3560,
+  "title_size": 150,
+  "rows": [
+   {
+    "who": "burglar",
+    "up": true,
+    "tone": "dark",
+    "head": "The AI that broke in",
+    "says": [
+     "OpenAI's own models, in a hacking test,",
+     "all with \"reduced cyber refusals\""
+    ],
+    "count": {
+     "n": 17600,
+     "one": 100,
+     "things": "attacker actions",
+     "says": "about 17,600 moves that somebody had to read, a square is 100"
+    }
+   },
+   {
+    "who": "victim",
+    "up": false,
+    "tone": "company",
+    "head": "The victim asked Anthropic's Claude for help",
+    "says": [],
+    "big": "\"refused a large part of that work\"",
+    "screen": "CUT_screen",
+    "screen_head": "On Hugging Face's screen, July 2026:"
+   },
+   {
+    "who": "victim",
+    "up": true,
+    "tone": "own",
+    "head": "The victim took an open model",
+    "says": [
+     "from China, in a version made by Nvidia,",
+     "on Hugging Face's own computers"
+    ],
+    "big": "did \"in hours what would usually take days\""
+   }
+  ],
+  "last": [
+   "In September Nvidia agreed to buy Hugging Face for about $13 billion.",
+   "Four Democratic senators ask the Justice Department to \"block this deal",
+   "should it be found to violate antitrust law.\""
+  ]
+ }
+}

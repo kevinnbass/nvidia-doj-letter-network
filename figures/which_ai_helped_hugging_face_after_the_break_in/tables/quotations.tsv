@@ -1,0 +1,28 @@
+id	source_id	place	words
+Q1	S1	TL;DR	Over roughly two and a half days inside our infrastructure, an autonomous AI agent driven by a combination of OpenAI models ran an end-to-end intrusion against our platform
+Q2	S1	TL;DR	Our forensic reconstruction covers ~17,600 attacker actions
+Q3	S3	third paragraph	all with reduced cyber refusals for evaluation purposes
+Q4	S3	Actions we are taking now	These deployment safeguards were intentionally not enabled during this evaluation because it was aimed at testing cyber vulnerabilities.
+Q5	S1	How we intercepted and analyzed the attack	The models we reached for first, Claude Opus and Fable, refused a large part of that work: their safety guardrails treated reverse-engineering an exploit the same as launching one.
+Q6	S1	under the picture	Guardrails on Opus tripped every time we tried to analyze the attack logs.
+Q7	S10	read from the picture	API Error: Opus 4.8 (1M context) has safety measures that flagged this message for a cybersecurity topic. To learn about the Cyber Verification Program and apply for access, visit our help center
+Q8	S2	The asymmetry problem	these requests were blocked by the providers' safety guardrails, which cannot distinguish an incident responder from an attacker
+Q9	S2	The asymmetry problem	the attacker was bound by no usage policy, while our own forensic work was blocked by the guardrails of the hosted models we first tried
+Q10	S1	How we intercepted and analyzed the attack	We stood up the quantized version of ZAI's GLM-5.2 by Nvidia (nvidia/GLM-5.2-NVFP4) on our own infrastructure and rerouted the entire pipeline through it
+Q11	S2	Analyzing an AI-driven intrusion	we were able to do in hours what would usually take days
+Q12	S2	The asymmetry problem	no attacker data, and none of the credentials it referenced, left our environment
+Q13	S2	The asymmetry problem	This is not an argument against safety measures on hosted models, and we are sharing this feedback with the providers concerned.
+Q14	S6	second paragraph	have conservative cyber safeguards that block most cyber work
+Q15	S6	New access tiers	is for defensive work, including security operations center and incident response tasks, reverse-engineering malware, and analyzing and validating vulnerabilities.
+Q16	S6	New access tiers	We aim to respond to applications within a few days.
+Q17	S7	note of October 6, 2026	previously covered Claude Opus 5, 4.8, and 4.7, and Sonnet 5 with a single level of access
+Q18	S5	first paragraph	NVIDIA has agreed to acquire Hugging Face for $12,930,300,000
+Q19	S5	text	Hugging Face will remain an open platform for the entire AI ecosystem.
+Q20	S5	text	NVIDIA compute will not be required to build on or deploy through Hugging Face.
+Q21	S4	page 5	OpenAI failed to contain hundreds of its internal agents during a benchmark evaluation, allowing them to gain unauthorized access to Hugging Face's internal infrastructure.
+Q22	S4	page 6	NVIDIA invested $30 billion in a March 2026 OpenAI financing round
+Q23	S4	page 6	closely scrutinize this deal for anticompetitive harms to businesses and consumers and block this deal should it be found to violate antitrust law.
+Q24	S8	first paragraphs	Access to all other Anthropic models will not be affected.
+Q25	S8	on the safeguards	our safeguards are so strong that many users have complained that they are overly broad
+Q26	S9	Timeline and safeguard updates	Working closely with the government, we trained an improved safety classifier that targets and blocks the behavior described in the report.
+Q27	S9	Timeline and safeguard updates	The new classifier also comes at the cost of flagging benign requests more often during routine coding and debugging tasks.

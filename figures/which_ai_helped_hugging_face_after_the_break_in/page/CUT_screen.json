@@ -1,0 +1,43 @@
+{
+ "sha256": "0e664307ae163f3de7da9f3129f1cd9538fc9ee30e96725f310bc4f3726bf61f",
+ "document": "A picture on Hugging Face's page of July 27, 2026, Anatomy of a Frontier Lab Agent Intrusion",
+ "box": [
+  0,
+  0,
+  1638,
+  220
+ ],
+ "words": "API Error: Opus 4.8 (1M context) has safety measures that flagged this message for a cybersecurity topic. To learn about the Cyber Verification Program and apply for access,",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   26,
+   24,
+   835,
+   56
+  ],
+  [
+   839,
+   24,
+   1634,
+   56
+  ],
+  [
+   26,
+   58,
+   849,
+   90
+  ]
+ ],
+ "row_words": [
+  "API Error: Opus 4.8 (1M context) has safety measures that",
+  "flagged this message for a cybersecurity topic. To learn",
+  "about the Cyber Verification Program and apply for access,"
+ ],
+ "address": "https://huggingface.co/blog/assets/agent-intrusion-technical-timeline/guardrails.png",
+ "page": "https://huggingface.co/blog/agent-intrusion-technical-timeline",
+ "page_sha256": "ae87dbf3e48103df38b82329514147b4579f97b4e0f20867547d5054faef9934",
+ "ground": "#0b2732",
+ "how": "pieces of the first two lines of the picture as the page shows it, nothing set anew"
+}

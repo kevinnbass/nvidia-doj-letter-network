@@ -1,0 +1,314 @@
+{
+ "card": {
+  "foot": [
+   "The open model is GLM-5.2 of the Chinese company Z.ai. Hugging Face wrote of several providers that blocked it",
+   "and named only Claude. It says that this is no argument against safety measures. Anthropic has a program for",
+   "security people, and since October a level for this kind of work. You have to apply."
+  ],
+  "foot_size": 54,
+  "high": 3560,
+  "kind": "barrier",
+  "last": [
+   "In September Nvidia agreed to buy Hugging Face for about $13 billion.",
+   "Four Democratic senators ask the Justice Department to “block this deal",
+   "should it be found to violate antitrust law.”"
+  ],
+  "rows": [
+   {
+    "big": "",
+    "count_says": "about 17,600 moves that somebody had to read, a square is 100",
+    "head": "The AI that broke in",
+    "n": 17600,
+    "one": 100,
+    "says": [
+     "OpenAI’s own models, in a hacking test,",
+     "all with “reduced cyber refusals”"
+    ],
+    "squares": 176,
+    "tone": "dark",
+    "up": true,
+    "who": "burglar"
+   },
+   {
+    "big": "“refused a large part of that work”",
+    "ground": "#0b2732",
+    "head": "The victim asked Anthropic’s Claude for help",
+    "rows": [
+     [
+      26,
+      24,
+      835,
+      56
+     ],
+     [
+      839,
+      24,
+      1634,
+      56
+     ],
+     [
+      26,
+      58,
+      849,
+      90
+     ]
+    ],
+    "says": [],
+    "screen": "CUT_screen",
+    "screen_head": "On Hugging Face’s screen, July 2026:",
+    "screen_says": "API Error: Opus 4.8 (1M context) has safety measures that flagged this message for a cybersecurity topic. To learn about the Cyber Verification Program and apply for access,",
+    "tone": "company",
+    "up": false,
+    "who": "victim"
+   },
+   {
+    "big": "did “in hours what would usually take days”",
+    "head": "The victim took an open model",
+    "says": [
+     "from China, in a version made by Nvidia,",
+     "on Hugging Face’s own computers"
+    ],
+    "tone": "own",
+    "up": true,
+    "who": "victim"
+   }
+  ],
+  "title": [
+   "An AI broke into Hugging Face.",
+   "The victim was the one who got blocked"
+  ],
+  "title_size": 150,
+  "under": "Hugging Face is the site where people share AI models for free.",
+  "under_low": 60
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2225,
+    265
+   ],
+   "text": "An AI broke into Hugging Face."
+  },
+  {
+   "box": [
+    130,
+    299,
+    2862,
+    439
+   ],
+   "text": "The victim was the one who got blocked"
+  },
+  {
+   "box": [
+    130,
+    487,
+    2864,
+    581
+   ],
+   "text": "Hugging Face is the site where people share AI models for free."
+  },
+  {
+   "box": [
+    130,
+    3393,
+    2027,
+    3445
+   ],
+   "text": "security people, and since October a level for this kind of work. You have to apply."
+  },
+  {
+   "box": [
+    130,
+    3315,
+    2685,
+    3367
+   ],
+   "text": "and named only Claude. It says that this is no argument against safety measures. Anthropic has a program for"
+  },
+  {
+   "box": [
+    130,
+    3237,
+    2783,
+    3289
+   ],
+   "text": "The open model is GLM-5.2 of the Chinese company Z.ai. Hugging Face wrote of several providers that blocked it"
+  },
+  {
+   "box": [
+    830,
+    680,
+    1600,
+    744
+   ],
+   "text": "The AI that broke in"
+  },
+  {
+   "box": [
+    830,
+    783,
+    2029,
+    849
+   ],
+   "text": "OpenAI’s own models, in a hacking test,"
+  },
+  {
+   "box": [
+    830,
+    876,
+    1799,
+    941
+   ],
+   "text": "all with “reduced cyber refusals”"
+  },
+  {
+   "box": [
+    830,
+    1170,
+    2427,
+    1226
+   ],
+   "text": "about 17,600 moves that somebody had to read, a square is 100"
+  },
+  {
+   "box": [
+    830,
+    1395,
+    2594,
+    1475
+   ],
+   "text": "The victim asked Anthropic’s Claude for help"
+  },
+  {
+   "box": [
+    830,
+    1507,
+    2395,
+    1601
+   ],
+   "text": "“refused a large part of that work”"
+  },
+  {
+   "box": [
+    830,
+    1708,
+    1783,
+    1764
+   ],
+   "text": "On Hugging Face’s screen, July 2026:"
+  },
+  {
+   "box": [
+    830,
+    2302,
+    2044,
+    2382
+   ],
+   "text": "The victim took an open model"
+  },
+  {
+   "box": [
+    830,
+    2405,
+    2046,
+    2471
+   ],
+   "text": "from China, in a version made by Nvidia,"
+  },
+  {
+   "box": [
+    830,
+    2498,
+    1878,
+    2563
+   ],
+   "text": "on Hugging Face’s own computers"
+  },
+  {
+   "box": [
+    830,
+    2597,
+    2822,
+    2692
+   ],
+   "text": "did “in hours what would usually take days”"
+  },
+  {
+   "box": [
+    130,
+    2815,
+    2499,
+    2893
+   ],
+   "text": "In September Nvidia agreed to buy Hugging Face for about $13 billion."
+  },
+  {
+   "box": [
+    130,
+    2916,
+    2323,
+    2981
+   ],
+   "text": "Four Democratic senators ask the Justice Department to “block this deal"
+  },
+  {
+   "box": [
+    130,
+    3006,
+    1384,
+    3058
+   ],
+   "text": "should it be found to violate antitrust law.”"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    651,
+    770,
+    1121
+   ],
+   "name": "barrier 1"
+  },
+  {
+   "box": [
+    830,
+    973,
+    2870,
+    1148
+   ],
+   "name": "the squares"
+  },
+  {
+   "box": [
+    130,
+    1308,
+    770,
+    1778
+   ],
+   "name": "barrier 2"
+  },
+  {
+   "box": [
+    130,
+    1794,
+    2870,
+    2179
+   ],
+   "name": "the message"
+  },
+  {
+   "box": [
+    130,
+    2273,
+    770,
+    2743
+   ],
+   "name": "barrier 3"
+  }
+ ],
+ "size": 1
+}
