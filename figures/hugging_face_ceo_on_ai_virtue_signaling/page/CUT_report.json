@@ -1,0 +1,76 @@
+{
+ "sha256": "ba7fb7e1a0dee033ca196bbc800802c6da67a7219b4eea6f032dc7cd4307d1d8",
+ "box": null,
+ "document": "Hugging Face, Security incident disclosure, July 16, 2026",
+ "words": "either way, the attacker was bound by no usage policy, while our own forensic work was blocked by the guardrails of the hosted models we first tried.",
+ "marked_words": "bound by no usage policy, blocked by the guardrails",
+ "marks": [
+  [
+   1648,
+   0,
+   3153,
+   145
+  ],
+  [
+   1348,
+   201,
+   2825,
+   346
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3750,
+   145
+  ],
+  [
+   0,
+   201,
+   3622,
+   346
+  ],
+  [
+   0,
+   402,
+   1257,
+   547
+  ]
+ ],
+ "row_words": [
+  "either way, the attacker was bound by no usage policy, while our",
+  "own forensic work was blocked by the guardrails of the hosted",
+  "models we first tried."
+ ],
+ "places": [
+  [
+   66,
+   798,
+   3816,
+   943
+  ],
+  [
+   66,
+   1033,
+   3688,
+   1178
+  ],
+  [
+   66,
+   1269,
+   1323,
+   1414
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://huggingface.co/blog/security-incident-july-2026",
+ "page_sha256": "ad412a5b27d03fbaedcf9203b96e93fc1551553cb82f0f71496b6bc5bed24032",
+ "how": "the second half of one sentence, whole lines as the page shows them in a narrow window, nothing set anew",
+ "seen": "2026-12-23T19:13:12Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

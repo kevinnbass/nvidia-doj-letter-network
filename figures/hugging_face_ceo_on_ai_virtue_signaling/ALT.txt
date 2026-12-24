@@ -1,0 +1,9 @@
+The guardrails hurt “more the good guys than the bad guys”
+A still from the show. Clement Delangue, the CEO of Hugging Face, has a name for Anthropic’s safety rules: “AI virtue signaling”, asked about Anthropic on All-In, Dec. 23, 2026.
+In July an AI broke into his company: The attacker: a robot behind a road barrier that is up, got in. OpenAI’s own AI, in a hacking test, with its refusals turned down The victim: a house behind a road barrier that is down, “blocked”. Hugging Face, asking the big AI companies’ models for help
+His company’s report of July 16, 2026, before it knew whose AI it was: “either way, the attacker was bound by no usage policy, while our own forensic work was blocked by the guardrails of the hosted models we first tried.”
+Nvidia is buying his company, so he has a stake in this. Several companies’
+models blocked the work. Claude is the only one that his company named later.
+He says that Anthropic does it “with good intentions”. The report adds that
+this is “not an argument against safety measures”. The barriers are drawings.
+Sources: All-In, Hugging Face, OpenAI.

@@ -1,0 +1,63 @@
+{
+ "card": {
+  "title": [
+   "The guardrails hurt \"more the",
+   "good guys than the bad guys\""
+  ],
+  "under": "",
+  "foot_size": 58,
+  "foot": [
+   "Nvidia is buying his company, so he has a stake in this. Several companies'",
+   "models blocked the work. Claude is the only one that his company named later.",
+   "He says that Anthropic does it \"with good intentions\". The report adds that",
+   "this is \"not an argument against safety measures\". The barriers are drawings.",
+   "Sources: All-In, Hugging Face, OpenAI."
+  ]
+ },
+ "picture": {
+  "kind": "twogates",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 3750,
+  "title_size": 200,
+  "still": "CUT_still",
+  "title_row": "Q6",
+  "who": [
+   "Clement Delangue, the CEO of",
+   "Hugging Face, has a name for",
+   "Anthropic's safety rules:"
+  ],
+  "name": "\"AI virtue signaling\"",
+  "name_row": "Q4",
+  "day": "asked about Anthropic on All-In, Dec. 23, 2026",
+  "gates_line": "In July an AI broke into his company:",
+  "gates": [
+   {
+    "who": "robot",
+    "up": true,
+    "head": "The attacker",
+    "big": "got in",
+    "says": [
+     "OpenAI's own AI, in a hacking test,",
+     "with its refusals turned down"
+    ]
+   },
+   {
+    "who": "house",
+    "up": false,
+    "head": "The victim",
+    "big": "\"blocked\"",
+    "says": [
+     "Hugging Face, asking the big AI",
+     "companies' models for help"
+    ]
+   }
+  ],
+  "print": "CUT_report",
+  "print_row": "Q17",
+  "print_line": "His company's report of July 16, 2026, before it knew whose AI it was:",
+  "size": 0.7
+ }
+}

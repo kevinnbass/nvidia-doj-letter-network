@@ -1,0 +1,16 @@
+{
+ "sha256": "c139790dec8d072eb21ed6842340cff203d35eb5723b224f02bcfa16cd92a5ca",
+ "box": [
+  440,
+  60,
+  1500,
+  830
+ ],
+ "document": "All-In, December 23, 2026, the film, minute 20:24",
+ "words": "hurts more the good guys than the bad guys",
+ "marks": [],
+ "address": "https://www.youtube.com/watch?v=22RCfIWi4-Y",
+ "page_sha256": "9b5b719cf86e40624e43032c922dc685226c28b03e9439c294cb256f346e1d05",
+ "how": "a piece of one frame of the film, 1920 by 1080, nothing changed inside of it",
+ "left_out_after": null
+}

@@ -1,0 +1,336 @@
+{
+ "card": {
+  "day": "asked about Anthropic on All-In, Dec. 23, 2026",
+  "foot": [
+   "Nvidia is buying his company, so he has a stake in this. Several companies’",
+   "models blocked the work. Claude is the only one that his company named later.",
+   "He says that Anthropic does it “with good intentions”. The report adds that",
+   "this is “not an argument against safety measures”. The barriers are drawings.",
+   "Sources: All-In, Hugging Face, OpenAI."
+  ],
+  "gates": [
+   {
+    "big": "got in",
+    "head": "The attacker",
+    "says": [
+     "OpenAI’s own AI, in a hacking test,",
+     "with its refusals turned down"
+    ],
+    "up": true,
+    "who": "robot"
+   },
+   {
+    "big": "“blocked”",
+    "head": "The victim",
+    "says": [
+     "Hugging Face, asking the big AI",
+     "companies’ models for help"
+    ],
+    "up": false,
+    "who": "house"
+   }
+  ],
+  "gates_line": "In July an AI broke into his company:",
+  "high": 3750,
+  "kind": "twogates",
+  "name": [
+   "“AI virtue",
+   "signaling”"
+  ],
+  "said": {
+   "cut": "CUT_report",
+   "line": "His company’s report of July 16, 2026, before it knew whose AI it was:",
+   "marks": [
+    [
+     1648,
+     0,
+     3153,
+     145
+    ],
+    [
+     1348,
+     201,
+     2825,
+     346
+    ]
+   ],
+   "words": "either way, the attacker was bound by no usage policy, while our own forensic work was blocked by the guardrails of the hosted models we first tried."
+  },
+  "size": 0.7,
+  "still": {
+   "cut": "CUT_still",
+   "words": "hurts more the good guys than the bad guys"
+  },
+  "title": [
+   "The guardrails hurt “more the",
+   "good guys than the bad guys”"
+  ],
+  "title_size": 200,
+  "under": "",
+  "who": [
+   "Clement Delangue, the CEO of",
+   "Hugging Face, has a name for",
+   "Anthropic’s safety rules:"
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2826,
+    313
+   ],
+   "text": "The guardrails hurt “more the"
+  },
+  {
+   "box": [
+    130,
+    347,
+    2859,
+    534
+   ],
+   "text": "good guys than the bad guys”"
+  },
+  {
+   "box": [
+    130,
+    3567,
+    1341,
+    3635
+   ],
+   "text": "Sources: All-In, Hugging Face, OpenAI."
+  },
+  {
+   "box": [
+    130,
+    3474,
+    2504,
+    3541
+   ],
+   "text": "this is “not an argument against safety measures”. The barriers are drawings."
+  },
+  {
+   "box": [
+    130,
+    3381,
+    2429,
+    3448
+   ],
+   "text": "He says that Anthropic does it “with good intentions”. The report adds that"
+  },
+  {
+   "box": [
+    130,
+    3287,
+    2591,
+    3355
+   ],
+   "text": "models blocked the work. Claude is the only one that his company named later."
+  },
+  {
+   "box": [
+    130,
+    3193,
+    2447,
+    3261
+   ],
+   "text": "Nvidia is buying his company, so he has a stake in this. Several companies’"
+  },
+  {
+   "box": [
+    1330,
+    619,
+    2529,
+    700
+   ],
+   "text": "Clement Delangue, the CEO of"
+  },
+  {
+   "box": [
+    1330,
+    727,
+    2496,
+    808
+   ],
+   "text": "Hugging Face, has a name for"
+  },
+  {
+   "box": [
+    1330,
+    835,
+    2290,
+    915
+   ],
+   "text": "Anthropic’s safety rules:"
+  },
+  {
+   "box": [
+    1330,
+    953,
+    2329,
+    1114
+   ],
+   "text": "“AI virtue"
+  },
+  {
+   "box": [
+    1330,
+    1156,
+    2352,
+    1363
+   ],
+   "text": "signaling”"
+  },
+  {
+   "box": [
+    1330,
+    1376,
+    2586,
+    1436
+   ],
+   "text": "asked about Anthropic on All-In, Dec. 23, 2026"
+  },
+  {
+   "box": [
+    130,
+    1506,
+    1567,
+    1586
+   ],
+   "text": "In July an AI broke into his company:"
+  },
+  {
+   "box": [
+    790,
+    1735,
+    1326,
+    1804
+   ],
+   "text": "The attacker"
+  },
+  {
+   "box": [
+    790,
+    1863,
+    1159,
+    1994
+   ],
+   "text": "got in"
+  },
+  {
+   "box": [
+    180,
+    2143,
+    1189,
+    2207
+   ],
+   "text": "OpenAI’s own AI, in a hacking test,"
+  },
+  {
+   "box": [
+    180,
+    2231,
+    1024,
+    2282
+   ],
+   "text": "with its refusals turned down"
+  },
+  {
+   "box": [
+    2190,
+    1734,
+    2636,
+    1804
+   ],
+   "text": "The victim"
+  },
+  {
+   "box": [
+    2190,
+    1862,
+    2832,
+    1966
+   ],
+   "text": "“blocked”"
+  },
+  {
+   "box": [
+    1580,
+    2143,
+    2513,
+    2207
+   ],
+   "text": "Hugging Face, asking the big AI"
+  },
+  {
+   "box": [
+    1580,
+    2231,
+    2389,
+    2295
+   ],
+   "text": "companies’ models for help"
+  },
+  {
+   "box": [
+    130,
+    2439,
+    2422,
+    2506
+   ],
+   "text": "His company’s report of July 16, 2026, before it knew whose AI it was:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    608,
+    1260,
+    1429
+   ],
+   "name": "the still"
+  },
+  {
+   "box": [
+    130,
+    1613,
+    1470,
+    2363
+   ],
+   "holds": [
+    "The attacker",
+    "got in",
+    "OpenAI’s own AI, in a hacking test,",
+    "with its refusals turned down"
+   ],
+   "name": "the gate of The attacker"
+  },
+  {
+   "box": [
+    1530,
+    1613,
+    2870,
+    2363
+   ],
+   "holds": [
+    "The victim",
+    "“blocked”",
+    "Hugging Face, asking the big AI",
+    "companies’ models for help"
+   ],
+   "name": "the gate of The victim"
+  },
+  {
+   "box": [
+    130,
+    2523,
+    2870,
+    2978
+   ],
+   "name": "the print"
+  }
+ ],
+ "size": 1
+}

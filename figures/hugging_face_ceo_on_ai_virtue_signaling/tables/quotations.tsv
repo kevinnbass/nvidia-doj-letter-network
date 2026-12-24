@@ -1,0 +1,19 @@
+id	source_id	place	words
+Q1	S1	11:40	17,000 different kind of like actions
+Q2	S1	12:19	blocked by the guardrails of the frontier APIs
+Q3	S1	19:06	this announcement by Claude this week and Anthropic
+Q4	S1	19:33	AI virtue signaling
+Q5	S1	19:50	the defenders, like we were, are not able to use it either
+Q6	S1	20:10	hurts more the good guys than the bad guys
+Q7	S1	20:30	with good intentions
+Q8	S3	the page	were blocked by the providers' safety guardrails, which cannot distinguish an incident responder from an attacker
+Q9	S2	the page	The models we reached for first, Claude Opus and Fable, refused a large part of that work
+Q10	S3	the page	on our own infrastructure
+Q11	S4	the page	all with reduced cyber refusals for evaluation purposes
+Q12	S5	the page	Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs).
+Q13	S5	the page	Most reinforcement learning (RL) and kernel work won't be blocked on our next Opus model
+Q14	S6	the page	defensive work, including security operations center and incident response tasks
+Q15	S6	the page	We aim to respond to applications within a few days.
+Q16	S7	the page	has agreed to acquire Hugging Face for $12,930,300,000.
+Q17	S3	the page	either way, the attacker was bound by no usage policy, while our own forensic work was blocked by the guardrails of the hosted models we first tried.
+Q18	S3	the page	This is not an argument against safety measures on hosted models, and we are sharing this feedback with the providers concerned.

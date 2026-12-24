@@ -37,6 +37,7 @@ Each line is one figure folder; within a subject the newest stands first (by the
 
 ### Anthropic's rules for its users and the block on AI research
 
+- [The CEO of Hugging Face calls Anthropic's guardrails "AI virtue signaling". In July an AI broke into his company, and the guardrails of the big AI companies' models got in the way of reading the evidence](figures/hugging_face_ceo_on_ai_virtue_signaling/)
 - [After an AI broke into Hugging Face, Claude refused a large part of the work on the evidence. An open model did it, in Nvidia's version](figures/which_ai_helped_hugging_face_after_the_break_in/)
 - [Anthropic's own count of the accounts it banned, half-year by half-year, and the bans it overturned on appeal](figures/SF8-anthropics-own-count-of-banned-accounts/)
 - [Whom Anthropic's rules have cut off or blocked, case by case, by tie to a rival AI company](figures/SF7-whom-anthropics-rules-cut-off/)
