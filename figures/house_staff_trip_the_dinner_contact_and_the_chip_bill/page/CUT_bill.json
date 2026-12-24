@@ -1,0 +1,31 @@
+{
+ "sha256": "305ce9c8fb818f84a72f98d421eba74351139c837887712cea32cea3ced26d53",
+ "document": "Lobbying report of the Center for AI Safety Action Fund for April to June 2025, filed July 21, 2025, line 16",
+ "line": 16,
+ "words": "General issues related to artificial intelligence and machine learning, national security, and export controls H.R. 3447: Chip Security Act; provisions related to U.S. competitiveness, national security, and export controls",
+ "row_words": [
+  "General issues related to artificial intelligence and machine",
+  "learning, national security, and export controls",
+  "H.R. 3447: Chip Security Act; provisions related to U.S.",
+  "competitiveness, national security, and export controls"
+ ],
+ "box": [
+  64,
+  40,
+  2384,
+  656
+ ],
+ "marks": [
+  [
+   8,
+   366,
+   1149,
+   482
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://lda.gov/filings/public/filing/ab9ea806-85cc-4b21-88ba-dc0a52f1c811/print/",
+ "page_sha256": "220d7b94ec9c214a7d7abb5c681a0b746caa492cb06673c09063bdd254b900f4",
+ "seen": "2026-12-24T14:17:53Z",
+ "how": "as the page shows it in a narrow window, with the lines of the form, nothing set anew"
+}

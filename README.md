@@ -23,6 +23,7 @@ Each line is one figure folder; within a subject the newest stands first (by the
 
 ### Anthropic in Congress: its asks, its lobbying reports and the chip bills
 
+- [House staff got a free trip to San Francisco to learn about AI. The contact for the first dinner was a registered lobbyist, and that lobbyist's group was lobbying the House on an AI chip bill](figures/house_staff_trip_the_dinner_contact_and_the_chip_bill/)
 - [Anthropic and its trade group wanted opposite decisions on three chip proposals](figures/SL23-chip-bills-in-seven-companies-lobbying-reports/)
 - [Which chip proposals appeared in lobbying reports for Anthropic and seven policy groups](figures/SL22-four-chip-bills-in-federal-lobbying-reports/)
 - [The antitrust bill on Anthropic's lobbying report](figures/SL19-the-antitrust-exemption-bill-on-anthropics-lobbying-report/)

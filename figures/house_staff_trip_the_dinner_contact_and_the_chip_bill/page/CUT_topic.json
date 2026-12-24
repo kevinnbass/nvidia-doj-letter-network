@@ -1,0 +1,30 @@
+{
+ "sha256": "9ebae9c93291a5a7a8a3cbb27d8aeb685601a8bb40d889bb8260f5c101094437",
+ "document": "Innovative Future Collective, final program, June 16 to 18, 2025, House Clerk, filing 500031351, page 5 of the filing",
+ "page": 5,
+ "words": "Lecture/Discussion Topic: Superintelligence Strategy",
+ "row_words": [
+  "Lecture/Discussion Topic: Superintelligence Strategy"
+ ],
+ "places": [
+  [
+   908,
+   884,
+   1978,
+   937
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1070,
+   53
+  ]
+ ],
+ "marks": [],
+ "left_out_after": null,
+ "address": "https://disclosures-clerk.house.gov/gtimages/ST/2025/500031351.pdf",
+ "page_sha256": "6ba3ccc8d938eb7d3bc2a26976cd17aff3432264d952f60c76e9792582753bac",
+ "how": "lines of page 5 of the scan at its own 300 dots an inch, nothing set anew"
+}

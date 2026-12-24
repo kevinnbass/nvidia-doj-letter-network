@@ -1,0 +1,63 @@
+{
+ "sha256": "a99428ec1145eccc0f85439d3514fe7ae17f4b9242bf37ec7726085f6d5da40a",
+ "document": "Innovative Future Collective, final program, June 16 to 18, 2025, House Clerk, filing 500031351, page 4 of the filing",
+ "page": 4,
+ "words": "Working Dinner with Guest Speaker Dan Hendrycks, Center for AI Safety Point of Contact: Varun Krovi",
+ "row_words": [
+  "Working Dinner with Guest Speaker Dan Hendrycks, Center",
+  "for AI Safety",
+  "Point of Contact: Varun Krovi"
+ ],
+ "places": [
+  [
+   894,
+   2520,
+   2193,
+   2572
+  ],
+  [
+   895,
+   2581,
+   1169,
+   2632
+  ],
+  [
+   896,
+   2762,
+   1515,
+   2806
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1299,
+   52
+  ],
+  [
+   1,
+   68,
+   275,
+   119
+  ],
+  [
+   2,
+   181,
+   621,
+   225
+  ]
+ ],
+ "marks": [
+  [
+   377,
+   181,
+   627,
+   225
+  ]
+ ],
+ "left_out_after": 1,
+ "address": "https://disclosures-clerk.house.gov/gtimages/ST/2025/500031351.pdf",
+ "page_sha256": "6ba3ccc8d938eb7d3bc2a26976cd17aff3432264d952f60c76e9792582753bac",
+ "how": "lines of page 4 of the scan at its own 300 dots an inch, nothing set anew"
+}

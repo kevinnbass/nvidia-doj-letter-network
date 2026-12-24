@@ -1,0 +1,374 @@
+{
+ "card": {
+  "boxes": [
+   {
+    "cut": "CUT_who",
+    "gone": null,
+    "head": "The lobbyist",
+    "line": "line 18",
+    "marks": [
+     [
+      8,
+      3,
+      776,
+      119
+     ],
+     [
+      805,
+      3,
+      1041,
+      119
+     ]
+    ],
+    "rows": null,
+    "words": "Venkatasatya Varun Krovi"
+   },
+   {
+    "cut": "CUT_bill",
+    "gone": null,
+    "head": "The bill",
+    "line": "line 16",
+    "marks": [
+     [
+      8,
+      366,
+      1149,
+      482
+     ]
+    ],
+    "rows": null,
+    "words": "General issues related to artificial intelligence and machine learning, national security, and export controls H.R. 3447: Chip Security Act; provisions related to U.S. competitiveness, national security, and export controls"
+   },
+   {
+    "cut": "CUT_house",
+    "gone": null,
+    "head": "Lobbied",
+    "line": "line 17",
+    "marks": [
+     [
+      8,
+      6,
+      1557,
+      122
+     ]
+    ],
+    "rows": null,
+    "words": "U.S. HOUSE OF REPRESENTATIVES, U.S. SENATE, Office of Science & Technology Policy (OSTP)"
+   }
+  ],
+  "dinner": {
+   "cut": "CUT_dinner",
+   "gone": 1,
+   "marks": [
+    [
+     377,
+     181,
+     627,
+     225
+    ]
+   ],
+   "rows": [
+    [
+     0,
+     0,
+     1299,
+     52
+    ],
+    [
+     1,
+     68,
+     275,
+     119
+    ],
+    [
+     2,
+     181,
+     621,
+     225
+    ]
+   ],
+   "words": "Working Dinner with Guest Speaker Dan Hendrycks, Center for AI Safety Point of Contact: Varun Krovi"
+  },
+  "foot": [
+   "The agenda doesn’t say what a point of contact did, and no paper shows that Krovi",
+   "planned or arranged the dinner or the trip. Twelve people from the House went on the",
+   "trip of June 16 to 18, 2025. The second dinner had a partner of Andreessen Horowitz",
+   "and a vice president of Cisco. Sources: House Clerk, filing 500031351; lda.gov."
+  ],
+  "heads": [
+   "The program for the first evening, June 16, 2025:",
+   "The lobbying report of Krovi’s group, April to June 2025:",
+   "The next day on the program:"
+  ],
+  "high": 3750,
+  "kind": "contact",
+  "last": {
+   "cut": "CUT_next",
+   "gone": null,
+   "marks": [
+    [
+     1352,
+     0,
+     1576,
+     57
+    ]
+   ],
+   "rows": null,
+   "words": "3:30 PM - 5:00 PM Demonstration of AI technology at Anthropic Headquarters"
+  },
+  "same": "the same name",
+  "sizes": {
+   "last": 1.4,
+   "program": 1.95,
+   "report": 0.75
+  },
+  "title": [
+   "House staff got a free trip",
+   "to learn about AI.",
+   "The contact for the first dinner",
+   "was a registered lobbyist."
+  ],
+  "title_size": 164,
+  "topic": {
+   "cut": "CUT_topic",
+   "gone": null,
+   "marks": [],
+   "rows": null,
+   "words": "Lecture/Discussion Topic: Superintelligence Strategy"
+  },
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2055,
+    281
+   ],
+   "text": "House staff got a free trip"
+  },
+  {
+   "box": [
+    130,
+    315,
+    1413,
+    437
+   ],
+   "text": "to learn about AI."
+  },
+  {
+   "box": [
+    130,
+    504,
+    2442,
+    627
+   ],
+   "text": "The contact for the first dinner"
+  },
+  {
+   "box": [
+    130,
+    693,
+    2061,
+    849
+   ],
+   "text": "was a registered lobbyist."
+  },
+  {
+   "box": [
+    130,
+    3567,
+    2564,
+    3635
+   ],
+   "text": "and a vice president of Cisco. Sources: House Clerk, filing 500031351; lda.gov."
+  },
+  {
+   "box": [
+    130,
+    3473,
+    2752,
+    3541
+   ],
+   "text": "trip of June 16 to 18, 2025. The second dinner had a partner of Andreessen Horowitz"
+  },
+  {
+   "box": [
+    130,
+    3380,
+    2779,
+    3447
+   ],
+   "text": "planned or arranged the dinner or the trip. Twelve people from the House went on the"
+  },
+  {
+   "box": [
+    130,
+    3287,
+    2704,
+    3354
+   ],
+   "text": "The agenda doesn’t say what a point of contact did, and no paper shows that Krovi"
+  },
+  {
+   "box": [
+    130,
+    933,
+    1729,
+    1000
+   ],
+   "text": "The program for the first evening, June 16, 2025:"
+  },
+  {
+   "box": [
+    130,
+    1795,
+    1978,
+    1862
+   ],
+   "text": "The lobbying report of Krovi’s group, April to June 2025:"
+  },
+  {
+   "box": [
+    174,
+    1934,
+    607,
+    2004
+   ],
+   "text": "The lobbyist"
+  },
+  {
+   "box": [
+    174,
+    2022,
+    325,
+    2066
+   ],
+   "text": "line 18"
+  },
+  {
+   "box": [
+    174,
+    2134,
+    427,
+    2190
+   ],
+   "text": "The bill"
+  },
+  {
+   "box": [
+    174,
+    2223,
+    325,
+    2266
+   ],
+   "text": "line 16"
+  },
+  {
+   "box": [
+    174,
+    2632,
+    458,
+    2688
+   ],
+   "text": "Lobbied"
+  },
+  {
+   "box": [
+    174,
+    2722,
+    321,
+    2764
+   ],
+   "text": "line 17"
+  },
+  {
+   "box": [
+    2277,
+    1367,
+    2756,
+    1418
+   ],
+   "text": "the same name"
+  },
+  {
+   "box": [
+    130,
+    2909,
+    1099,
+    2976
+   ],
+   "text": "The next day on the program:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    1015,
+    2870,
+    1733
+   ],
+   "holds": [
+    "the same name"
+   ],
+   "name": "the program"
+  },
+  {
+   "box": [
+    130,
+    1877,
+    2870,
+    2847
+   ],
+   "holds": [
+    "The lobbyist",
+    "line 18",
+    "The bill",
+    "line 16",
+    "Lobbied",
+    "line 17"
+   ],
+   "name": "the report"
+  },
+  {
+   "box": [
+    1401,
+    1435,
+    2802,
+    1994
+   ],
+   "name": "the line between the names",
+   "points": [
+    [
+     1411,
+     1451
+    ],
+    [
+     2796,
+     1451
+    ],
+    [
+     2796,
+     1962
+    ],
+    [
+     2000,
+     1962
+    ]
+   ]
+  },
+  {
+   "box": [
+    130,
+    2991,
+    2870,
+    3151
+   ],
+   "holds": [],
+   "name": "the next day"
+  }
+ ],
+ "size": 1
+}

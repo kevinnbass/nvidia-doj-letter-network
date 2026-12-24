@@ -1,0 +1,63 @@
+{
+ "card": {
+  "title": [
+   "House staff got a free trip",
+   "to learn about AI.",
+   "The contact for the first dinner",
+   "was a registered lobbyist."
+  ],
+  "under": "",
+  "foot_size": 58,
+  "foot": [
+   "The agenda doesn't say what a point of contact did, and no paper shows that Krovi",
+   "planned or arranged the dinner or the trip. Twelve people from the House went on the",
+   "trip of June 16 to 18, 2025. The second dinner had a partner of Andreessen Horowitz",
+   "and a vice president of Cisco. Sources: House Clerk, filing 500031351; lda.gov."
+  ]
+ },
+ "picture": {
+  "kind": "contact",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 3750,
+  "title_size": 164,
+  "dinner": "CUT_dinner",
+  "topic": "CUT_topic",
+  "last": "CUT_next",
+  "dinner_row": "Q1",
+  "contact_row": "Q2",
+  "topic_row": "Q3",
+  "last_row": "Q4",
+  "bill_row": "Q5",
+  "heads": [
+   "The program for the first evening, June 16, 2025:",
+   "The lobbying report of Krovi's group, April to June 2025:",
+   "The next day on the program:"
+  ],
+  "same": "the same name",
+  "sizes": {
+   "program": 1.95,
+   "report": 0.75,
+   "last": 1.4
+  },
+  "boxes": [
+   {
+    "cut": "CUT_who",
+    "head": "The lobbyist",
+    "line": "line 18"
+   },
+   {
+    "cut": "CUT_bill",
+    "head": "The bill",
+    "line": "line 16"
+   },
+   {
+    "cut": "CUT_house",
+    "head": "Lobbied",
+    "line": "line 17"
+   }
+  ]
+ }
+}

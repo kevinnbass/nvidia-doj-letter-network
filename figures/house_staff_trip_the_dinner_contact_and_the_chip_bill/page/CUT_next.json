@@ -1,0 +1,37 @@
+{
+ "sha256": "bca86e8429294aa492d1d3e97393eb5cc5bafed0b86df4ba7e772912528100f7",
+ "document": "Innovative Future Collective, final program, June 16 to 18, 2025, House Clerk, filing 500031351, page 7 of the filing",
+ "page": 7,
+ "words": "3:30 PM - 5:00 PM Demonstration of AI technology at Anthropic Headquarters",
+ "row_words": [
+  "3:30 PM - 5:00 PM Demonstration of AI technology at Anthropic Headquarters"
+ ],
+ "places": [
+  [
+   310,
+   1357,
+   2193,
+   1414
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1883,
+   57
+  ]
+ ],
+ "marks": [
+  [
+   1352,
+   0,
+   1576,
+   57
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://disclosures-clerk.house.gov/gtimages/ST/2025/500031351.pdf",
+ "page_sha256": "6ba3ccc8d938eb7d3bc2a26976cd17aff3432264d952f60c76e9792582753bac",
+ "how": "lines of page 7 of the scan at its own 300 dots an inch, nothing set anew"
+}
