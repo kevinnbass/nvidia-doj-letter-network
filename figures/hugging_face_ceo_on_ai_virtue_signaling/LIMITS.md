@@ -8,6 +8,6 @@
 - **Not everything was refused.** "A large part" are Hugging Face's words.
 - **The attackers' brakes** were turned down by OpenAI for a test. So the break-in doesn't show that attackers get around the guardrails of a model on sale. That they do so easily is what Delangue says.
 - **Defenders can apply.** Whether Hugging Face had applied to Anthropic's program in July isn't known here. The level for incident response came in October.
-- **The next Opus** wasn't out on December 24, 2026. What it will block in practice nobody outside can know yet. Anthropic says that the blocks will be visible and that blocked work goes to an earlier model.
+- **The new Opus** came out on December 21, 2026, with the block. What it stops in practice we haven't tested. Anthropic says that the block is visible and that blocked work goes to an earlier model.
 - **"Build your own"** is the post's plain word for research on pretraining. Whoever changes a model that is there already does something else.
 - **The words of the show** were written down by a machine. A small word may be off.

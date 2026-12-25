@@ -17,3 +17,7 @@ Q15	S6	the page	We aim to respond to applications within a few days.
 Q16	S7	the page	has agreed to acquire Hugging Face for $12,930,300,000.
 Q17	S3	the page	either way, the attacker was bound by no usage policy, while our own forensic work was blocked by the guardrails of the hosted models we first tried.
 Q18	S3	the page	This is not an argument against safety measures on hosted models, and we are sharing this feedback with the providers concerned.
+Q19	S9	the page	We're launching Opus 5.6 with a new classifier that blocks research on pretraining large language models.
+Q20	S9	the page	reroute the request to Opus 5.5 instead
+Q21	S9	the page	fewer than 0.1% of sessions
+Q22	S9	the page	We've simplified the application for the Defense Access tier of the program, which reduces blocks on cyberdefense work, and made the review process much faster.

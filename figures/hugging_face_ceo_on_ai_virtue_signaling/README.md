@@ -43,13 +43,17 @@ More on the evidence and on the letter of four senators stands on [another page 
 
 The question in the show was about Anthropic's announcement of [December 18, 2026](https://www.anthropic.com/news/expanding-safeguards-ai-research): "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs)." Anthropic's reason is safety, it wants to slow down how fast AI makes AI better. It also says: "Most reinforcement learning (RL) and kernel work won't be blocked on our next Opus model". [A page here](../SF6-anthropics-next-model-blocks-ai-research-for-all-users/) has the whole announcement.
 
+That model is out now. On [December 21, 2026](https://www.anthropic.com/news/claude-opus-5-6), two days before the show came out, Anthropic wrote: "We're launching Opus 5.6 with a new classifier that blocks research on pretraining large language models." The block will "reroute the request to Opus 5.5 instead", and the user sees a notice. By Anthropic's own estimate that's "fewer than 0.1% of sessions".
+
 ## For defenders, since October
 
-Anthropic has a program for security people who want fewer blocks. Since [October 6, 2026](https://www.anthropic.com/news/cyber-verification-program) it has a level for "defensive work, including security operations center and incident response tasks", and Anthropic writes: "We aim to respond to applications within a few days."
+Anthropic has a program for security people who want fewer blocks. Since [October 6, 2026](https://www.anthropic.com/news/cyber-verification-program) it has a level for "defensive work, including security operations center and incident response tasks", and Anthropic writes: "We aim to respond to applications within a few days." On December 21 it wrote: "We've simplified the application for the Defense Access tier of the program, which reduces blocks on cyberdefense work, and made the review process much faster."
 
 ## The deal
 
 [Nvidia, September 3, 2026](https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/): it "has agreed to acquire Hugging Face for $12,930,300,000."
+
+Corrected on Dec. 25, 2026: the page still spoke of the next Opus. That model came out on December 21, 2026 with the block, and Anthropic's words on it stand here now.
 
 ## Check it
 
