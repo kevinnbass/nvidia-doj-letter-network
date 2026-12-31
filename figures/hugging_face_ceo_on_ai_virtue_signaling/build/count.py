@@ -7,7 +7,7 @@ def rows(n):
     if any(len(r)!=len(L[0]) for r in L): bad(n+': a line with too few or too many cells'); return []
     return [dict(zip(L[0],r)) for r in L[1:]]
 Q,T,S=(rows(n) for n in ('tables/quotations.tsv','tables/the_show.tsv','sources.tsv')); R,X=((O/n).read_text(encoding='utf-8') for n in ('README.md','LIMITS.md')); A=R+X; adr={s['source_id']:s['address'] for s in S}; H={s['source_id']:s['sha256_of_the_saved_file'] for s in S}
-if [s['source_id'] for s in S]!='S1 S2 S3 S4 S5 S6 S7 S9'.split() or [q['id'] for q in Q]!=[f'Q{i}' for i in range(1,23)]: bad('ids of the sources or quotations')
+if [s['source_id'] for s in S]!='S1 S8 S2 S3 S4 S5 S6 S7 S9'.split() or [q['id'] for q in Q]!=[f'Q{i}' for i in range(1,23)]: bad('ids of the sources or quotations')
 if [q['source_id'] for q in Q]!='S1 S1 S1 S1 S1 S1 S1 S3 S2 S3 S4 S5 S5 S6 S6 S7 S3 S3 S9 S9 S9 S9'.split(): bad('a quotation with another source')
 def need(w,t=R,k=1):
     if t.count(w)!=k: bad(f'{t.count(w)} times and not {k}: {w[:90]}')
