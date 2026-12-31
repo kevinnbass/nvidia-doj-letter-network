@@ -8,6 +8,8 @@ In July 2026 AI models of OpenAI broke into Hugging Face, the site where people 
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
 - **What it does not show:** [LIMITS.md](LIMITS.md).
 
+**A new card with one point only:** [Hacked, Hugging Face asked Claude for help. Claude refused a large part](CARD__v2.png). [That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 ## The break-in
 
 - **Hugging Face, [July 27, 2026](https://huggingface.co/blog/agent-intrusion-technical-timeline).** "Over roughly two and a half days inside our infrastructure, an autonomous AI agent driven by a combination of OpenAI models ran an end-to-end intrusion against our platform". And: "Our forensic reconstruction covers ~17,600 attacker actions".

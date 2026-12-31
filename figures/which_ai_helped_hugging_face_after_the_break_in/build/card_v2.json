@@ -1,0 +1,13 @@
+{
+ "title": "Hacked, Hugging Face asked Claude for help. Claude *refused a large part*",
+ "sub": "The work was reading the evidence of the break-in. The burglars were OpenAI's own models, in a hacking test.",
+ "passage": [
+  {
+   "label": "Hugging Face, the site where people share AI models, July 27, 2026",
+   "text": "The models we reached for first, Claude Opus and Fable, ==refused a large part of that work:== their safety guardrails treated reverse-engineering an exploit the same as launching one."
+  }
+ ],
+ "foot": [
+  "Hugging Face wrote of several providers that blocked it and named only Claude. It says that this is no argument against safety measures. Anthropic has a program for security people. You have to apply. Set in our type. The yellow is ours."
+ ]
+}
